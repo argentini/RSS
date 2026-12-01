@@ -7,23 +7,103 @@
   "favicon": "https://www.reuters.com/pf/resources/images/reuters/favicon/tr_fvcn_kinesis_32x32_v2.ico?d=393&mxId=00000000",
   "items": [
     {
-      "title": "'Excessive' punishment? US Supreme Court weighs seizure of plane over smuggled beers",
+      "title": "US Army agrees to delay resumption of Washington-area helicopter flights",
+      "date_published": "2026-12-01T18:19:38Z",
+      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/6XZTOWRLUNIFZCUUHJALUTNWPA.jpg?auth=9877e7be777cecc998cad7ea15be5aa5fb45be81990eb14fa4d54576b1fd8c2c&height=1005&width=1920&quality=80&smart=true\" alt=\"Emergency personnel work at the site of the crash after a Black Hawk helicopter and an American Eagle flight 5342 approaching Reagan Washington National Airport collided and crashed in the Potomac River, outside Washington, U.S., January 30, 2025. REUTERS/Kevin Lamarque/File Photo\"><figcaption>Emergency personnel work at the site of the crash after a Black Hawk helicopter and an American Eagle flight 5342 approaching Reagan Washington National Airport collided and crashed in the Potomac River, outside Washington, U.S., January 30, 2025. REUTERS/Kevin Lamarque/File Photo</figcaption></figure><p>WASHINGTON, Dec 1 (Reuters) - US lawmakers said on Tuesday the Army had told them it would not resume helicopter training flights in the airspace surrounding Ronald Reagan Washington National Airport this month as it had previously planned.</p><p>The flights were halted after a January 2025 collision between an American Airlines (AAL.O) regional jet and a US Army Black Hawk helicopter that killed 67 people near Reagan airport and sparked dozens of safety recommendations from the National Transportation Safety Board.</p><p>Republican Senator Jerry Moran said it was the right plan to delay those flights \"until the necessary aviation safety measures are in place.\"</p><p>The Army did not immediately respond to a request for comment.</p><p>FAA Administrator Bryan Bedford said at a hearing on Tuesday that the agency had not yet received a formal request from the Army to resume helicopter flights in the Washington area. He vowed a vigorous safety review when it submitted a request.</p><p>NTSB Chair Jennifer Homendy said separately she would review the request once it was formally submitted to the FAA for evaluation.</p><p>Representative Sam Graves, the chair of the House Transportation and Infrastructure Committee, said the Army told lawmakers late on Monday it was delaying resumption \"pending additional interagency coordination\" and vowed to brief lawmakers before it resumed flights.</p><p>Last month, a bipartisan group of key House and Senate lawmakers struck a deal in principle on key aviation safety provisions that have been stalled for nearly a year, although some key questions remain.</p><p>Senators Ted Cruz and Maria Cantwell said there is agreement on key aviation tracking requirements for civilian airplanes as well as helicopter safety requirements, but not yet agreement on requirements for military aircraft.</p><p>A bill approved by the Senate would mandate operators to equip their fleets with a safety system known as the Automatic Dependent Surveillance-Broadcast system, or ADS-B, by the end of 2031. The House in March fell one vote short of the two-thirds majority to pass it under fast-track rules.</p><p>The House passed a separate aviation safety bill earlier this year.</p><p>Homendy has said ADS-B would have prevented the 2025 collision and noted the agency has called for it to be mandated for more than 20 years.</p><p>The NTSB said ADS-B could have alerted the passenger plane pilot 59 seconds before the collision and the helicopter crew 48 seconds before.</p>",
+      "authors": [
+        {
+          "name": "David Shepardson",
+          "url": "https://www.reuters.com/authors/david-shepardson/"
+        }
+      ],
+      "image": "https://www.reuters.com/resizer/v2/6XZTOWRLUNIFZCUUHJALUTNWPA.jpg?auth=9877e7be777cecc998cad7ea15be5aa5fb45be81990eb14fa4d54576b1fd8c2c&height=1005&width=1920&quality=80&smart=true",
+      "language": "en",
+      "tags": [
+        "AER",
+        "AERO",
+        "AERO1",
+        "AIR",
+        "AIRL",
+        "GEN",
+        "INDG",
+        "INDS",
+        "NEWS1",
+        "POL",
+        "PSSNGR",
+        "REGAIR",
+        "TPT",
+        "TRAN",
+        "WASH",
+        "AMERS",
+        "US",
+        "NAMER",
+        "CLJ",
+        "CMPNY",
+        "CWP",
+        "LAW",
+        "MILAIR",
+        "PUBL",
+        "SEN",
+        "MTPIX"
+      ],
+      "attachments": [],
+      "id": "https://www.reuters.com/world/us/us-army-agrees-delay-resumption-washington-area-helicopter-flights-2026-12-01/",
+      "url": "https://www.reuters.com/world/us/us-army-agrees-delay-resumption-washington-area-helicopter-flights-2026-12-01/",
+      "external_url": "https://www.reuters.com/world/us/us-army-agrees-delay-resumption-washington-area-helicopter-flights-2026-12-01/"
+    },
+    {
+      "title": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense",
+      "date_published": "2026-12-01T11:01:42.989Z",
+      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/7ONX7CJWXZMI3DOSDFH6DSZV74.jpg?auth=51f64fab0fc533fc07118bd00fd2e779cefafab18d87af8bfda5f2338c1981cf&height=1005&width=1920&quality=80&smart=true\" alt=\"NVIDIA CEO Jensen Huang arrives for a closed, transcribed interview before the House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party, amid reports of extramarital affairs including one involving a suspected Chinese spy that raised questions over exports of the company's advanced AI chips to China, on Capitol Hill in Washington, DC, US, December 1, 2026. REUTERS/Kevin Lamarque\" /></figure><p>WASHINGTON, Dec 1 (Reuters) - Nvidia (NVDA.O) CEO Jensen Huang said on Tuesday that he did not believe he had provided \"sensitive or confidential information\" to a woman with whom he had a romantic relationship, and that he did not believe she was a spy for the Chinese government.</p><p>Huang released a written statement ahead of a closed-door interview on Tuesday with two US House committees, scheduled after reports that the Nvidia executive had a romantic relationship with businesswoman Alice Huang, who is suspected of spying for China. The interview will test whether he can repair his standing with lawmakers amid scrutiny of his conduct and Nvidia's role in supplying advanced AI chips that eventually reached China despite US export restrictions.</p><p>\"During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy,\" he said, adding that he never received a \"defensive intelligence briefing\" on the matter. Such a briefing is a formal warning from the US government that a person is being targeted by a foreign intelligence service.</p><p>US President Donald Trump said on Tuesday that Huang's statement \"sounded to me to be a very truthful statement.\" Huang returned to the chief executive role after Trump pushed for his reinstatement. Trump owns between $11 million and $55 million in Nvidia stock, according to a Reuters review of his annual financial disclosure for 2025 and share trading disclosures for 2026.</p><p>The Chinese government has previously denied allegations that Alice Huang was a spy.</p><p>Nvidia's Huang on Tuesday also said that his company \"complied with all applicable\" US laws prohibiting the sale of advanced AI chips to Chinese customers.</p><p>He said that, to his knowledge, Alice Huang's Singapore-based cloud company Megaspeed did not divert chips to China, and that Nvidia has not sold restricted chips to any customer it believed \"was diverting or would divert chips to China.\"</p><p>Megaspeed has been under investigation by US authorities since 2024 for potential export control violations, the US Departments of Commerce and Justice have said. Megaspeed recorded $13.3 billion in contracts in 2024 and 2025 for Nvidia AI hardware subject to US export controls on China, including transactions with a subsidiary of tech giant Alibaba (9988.HK), according to internal documents reviewed by Reuters.</p><h2>AI RACE</h2><p>In his statement, Jensen Huang acknowledged multiple extramarital relationships.</p><p>\"My affairs brought turmoil to the company that my colleagues and I worked so hard to build,\" he said.</p><p>The stakes extend beyond Huang's future. The US and China are locked in a race to develop increasingly powerful AI systems, with Nvidia at the center because its advanced chips are widely used to run cutting-edge AI tools.</p><p>US officials for years have used export controls to limit China's access to advanced chips, with the goal of slowing the country's AI development and preventing China's military from using them to build weapons. Lawmakers' assessment of Huang's testimony could influence whether they pursue tougher restrictions.</p><p>Three lawyers accompanied Huang to the interview, according to a person familiar with the matter. They included Joshua Levy, a Washington lawyer who previously worked for Senate Democratic Leader Chuck Schumer of New York. Trial lawyer Walter Brown, managing partner at the Paul, Weiss law firm, and Melinda Haag, a former US Attorney for the Northern District of California and also a partner at the firm, were also present.</p><p>Nvidia general counsel Tim Teter did not attend, the person and another source said. Teter is scheduled for a closed-door interview with the committees on Wednesday.</p><p>Huang is slated to testify in a public hearing before the Senate Banking Committee on Thursday.</p><p>Reporting by Courtney Rozen, David Shepardson and Alexandra Alper in Washington; Karen Freifeld in New York; Editing by Chizu Nomiyama and Deepa Babington</p>",
+      "authors": [
+        {
+          "name": "Courtney Rozen",
+          "url": "https://www.reuters.com/authors/courtney-rozen/"
+        },
+        {
+          "name": "Karen Freifeld",
+          "url": "https://www.reuters.com/authors/karen-freifeld/"
+        },
+        {
+          "name": "Alexandra Alper",
+          "url": "https://www.reuters.com/authors/alexandra-alper/"
+        }
+      ],
+      "image": "https://www.reuters.com/resizer/v2/7ONX7CJWXZMI3DOSDFH6DSZV74.jpg?auth=51f64fab0fc533fc07118bd00fd2e779cefafab18d87af8bfda5f2338c1981cf&height=1005&width=1920&quality=80&smart=true",
+      "attachments": [
+        {
+          "url": "https://www.reuters.com/resizer/v2/7ONX7CJWXZMI3DOSDFH6DSZV74.jpg?auth=51f64fab0fc533fc07118bd00fd2e779cefafab18d87af8bfda5f2338c1981cf&height=1005&width=1920&quality=80&smart=true",
+          "mime_type": "image/jpeg",
+          "title": "NVIDIA CEO Jensen Huang arrives for a closed, transcribed interview before the House Foreign Affairs Committee and the House Select Committee on the Chinese Communist Party, amid reports of extramarital affairs including one involving a suspected Chinese spy that raised questions over exports of the company's advanced AI chips to China, on Capitol Hill in Washington, DC, US, December 1, 2026. REUTERS/Kevin Lamarque"
+        }
+      ],
+      "id": "https://www.reuters.com/world/china/nvidias-huang-face-congress-after-spy-scandal-triggered-leadership-crisis-2026-12-01/",
+      "url": "https://www.reuters.com/world/china/nvidias-huang-face-congress-after-spy-scandal-triggered-leadership-crisis-2026-12-01/",
+      "external_url": "https://www.reuters.com/world/china/nvidias-huang-face-congress-after-spy-scandal-triggered-leadership-crisis-2026-12-01/"
+    },
+    {
+      "title": "US Supreme Court split over Alaska's seizure of man's plane for smuggled beers",
       "date_published": "2026-12-01T11:05:15.956Z",
-      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/GXCZNW72NZOTPOBQAJ2XVVWJAM.jpg?auth=af302a85c41b514fd661cd816836bc09f887adbbc05b48cc7d5e3fc614dbd53b&height=1005&width=1920&quality=80&smart=true\" alt=\"Alaskan bush pilot Ken Jouppi holds cans of beer as he poses for a photo in Fairbanks, Alaska, US, in this undated handout photo.\"><figcaption>Alaskan bush pilot Ken Jouppi holds cans of beer as he poses for a photo in Fairbanks, Alaska, US, in this undated handout photo. J. Justin Wilson/Institute for Justice/Handout via REUTERS</figcaption></figure><p>WASHINGTON, Dec 1 (Reuters) - The US Supreme Court hears arguments on Tuesday over whether Alaska can seize a bush pilot's seaplane after a passenger tried to smuggle beer into a remote village that bans alcohol, in a case exploring what constitutes an excessive financial punishment under the US Constitution.</p><p>Retired pilot Ken Jouppi, who ran a one-man air taxi service called KenAir that carried groceries and other cargo to remote villages in rugged Alaska, is seeking to block the state from seizing his 1969 Cessna U206D in a misdemeanor criminal case brought against him for transporting 72 cans of beer in 2012.</p><p>The justices will hear arguments in Jouppi's appeal of a lower court's ruling that upheld the legality of the seizure. The dispute involves the Excessive Fines Clause, a provision in the Constitution's Eighth Amendment that prohibits unduly harsh financial penalties as punishment.</p><p>Lawyers for Jouppi at the libertarian nonprofit group Institute for Justice contend that the forfeiture represented an excessive fine under the Eighth Amendment, which states: \"Excessive bail shall not be required, nor excessive fines imposed, nor cruel and unusual punishments inflicted.\"</p><p>A ruling in favor of Jouppi could make it easier for a wide range of individuals and corporations to challenge financial penalties imposed on them by the US government, as well as state and municipal agencies.</p><p>A lower court previously valued the plane at $95,000, but Jouppi told Reuters its current value is about $150,000.</p><p>Jouppi, 83, is now retired and living in Idaho.</p><p>Some of the villages where Jouppi flew restrict or outright ban alcohol because of a history of rampant alcoholism and alcohol-fueled crime. Alaska state troopers executed a warrant to search Jouppi's plane when he was about to take off from the city of Fairbanks with a customer heading to Beaver, a village that prohibits the sale, importation and possession of alcohol.</p><p>Alaska authorities already were investigating Jouppi after receiving information that he had repeatedly transported passengers with alcohol, the state said in a court filing. Inside the passenger's luggage, authorities found three cases of beer, containing about 9 gallons in total.</p><p>Jouppi has said he did not see the beer cases. Police said at least one six-pack was clearly visible inside a plastic grocery bag.</p><p>A jury found Jouppi guilty of violating a state law that makes it a crime to knowingly transport alcoholic beverages into a dry village. A judge then imposed $3,000 in fines on Jouppi and his company, and sentenced him to three days in jail, though he subsequently never was incarcerated.</p><p>Alaska also seized his Cessna through a state statute that mandates forfeiture of airplanes used to commit certain alcohol-related offenses.</p><p>The Alaska Supreme Court ruled in 2025 that the forfeiture was constitutional and did not violate the Excessive Fines Clause.</p><p>The airplane has sat in a lot in Fairbanks, with Jouppi paying storage fees, while the litigation over the forfeiture has bounced between different courts. A judge in 2013 blocked the forfeiture, allowing Jouppi to regain possession, but Alaska has been fighting for its right to seize it again.</p><p>Beth Colgan, a professor at the UCLA School of Law, said there have been relatively few Supreme Court cases interpreting what constitutes an unconstitutionally excessive fine or forfeiture.</p><p>Colgan said Jouppi's arguments may draw sympathy from a majority of the justices.</p><p>\"I would not be surprised if they do vote in his favor,\" Colgan said.</p><p>A ruling is expected by the end of June.</p><p>Reporting by Jan Wolfe; Editing by Will Dunham</p>",
+      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/GXCZNW72NZOTPOBQAJ2XVVWJAM.jpg?auth=af302a85c41b514fd661cd816836bc09f887adbbc05b48cc7d5e3fc614dbd53b&height=1005&width=1920&quality=80&smart=true\" alt=\"Alaskan bush pilot Ken Jouppi holds cans of beer as he poses for a photo in Fairbanks, Alaska, US, in this undated handout photo. The US Supreme Court is set to hear arguments on December 1, 2026 in a challenge by Jouppi under the US Constitution's prohibition on excessive fines, to the state's bid to seize his $95,000 plane under a forfeiture law as a penalty for transporting beer to a community where alcohol is banned. J. Justin Wilson/Institute for Justice/Handout via REUTERS\" /></figure><p>WASHINGTON, Dec 1 (Reuters) - The US Supreme Court appeared divided on Tuesday over whether Alaska can seize a bush pilot's airplane after a passenger tried to smuggle beer into a remote village that bans alcohol, in a case exploring what constitutes an excessive financial punishment under the US Constitution.</p><p>Retired pilot Ken Jouppi, who ran a one-man air taxi service called KenAir that carried groceries and other cargo to remote villages in rugged Alaska, is seeking to block the state from seizing his 1969 Cessna U206D in a misdemeanor criminal case brought against him for transporting 72 cans of beer in 2012.</p><p>The justices heard arguments in Jouppi's appeal of a lower court's ruling that upheld the legality of the seizure. The dispute involves the Excessive Fines Clause, a provision in the Constitution's Eighth Amendment that prohibits unduly harsh financial penalties as punishment.</p><p>Sam Gedge, the lawyer arguing for Jouppi, told the justices that the seizure of Jouppi's airplane was grossly disproportionate in light of his actual conduct.</p><p>\"In evaluating the gravity of the defendant's offense, the defendant's particular misconduct is part of that analysis,\" Gedge said. \"And it is on that ground that the (lower court's) judgment below should be reversed.\"</p><p>The Alaska Supreme Court ruled in 2025 that the forfeiture was constitutional and did not violate the Excessive Fines Clause.</p><p>\"Under that court's standard, it is enough that the legislature reasonably believes its statute addresses a serious problem, at which point the degree and the gravity of the defendant's particular offense becomes irrelevant. Under this standard, even the state struggles to identify any fine or forfeiture, in any state under any statute, that will ever violate the Excessive Fines Clause,\" Gedge said.</p><p>Conservative Justice Neil Gorsuch expressed skepticism toward Alaska's approach to the case, saying it would allow for confiscation of an airplane over a single can of beer.</p><p>\"One beer and you lose your plane and your livelihood forever,\" Gorsuch said. \"And the Excessive Fines Clause we fought a revolution for and put in the founding document has nothing to say about the matter?\"</p><p>Lawyers for Jouppi at the libertarian nonprofit group Institute for Justice contend that the forfeiture represented an excessive fine under the Eighth Amendment, which states: \"Excessive bail shall not be required, nor excessive fines imposed, nor cruel and unusual punishments inflicted.\"</p><p>Some of the villages where Jouppi flew restrict or outright ban alcohol because of a history of rampant alcoholism and alcohol-fueled crime. Alaska state troopers executed a warrant to search Jouppi's plane when he was about to take off from the city of Fairbanks with a customer heading to Beaver, a village that prohibits the sale, importation and possession of alcohol.</p><p>Some of the justices asked questions suggesting they were concerned about preserving the ability of officials to seize property used as a tool — or instrumentality — of a crime.</p><p>\"This is not a case, for example, where they're seizing his car. What makes it particularly harmful is that it's a plane getting to Beaver. In other words, this wouldn't have worked without the plane. It is a very key instrumentality. Doesn't that make a difference?\" conservative Chief Justice John Roberts asked Gedge.</p><p>\"There's a real reason for forfeiting instrumentalities,\" liberal Justice Elena Kagan said. \"It's to make sure that the person doesn't do what the person did again. You take the plane so that Mr. Jouppi can't bring more alcohol into a dry town.\"</p><p>\"It just has a kind of 'rough justice' to it, you know — you use the thing in a crime, you lose the thing. There is a kind of fairness element to that as well,\" Kagan said.</p><p>An Alaska statute mandates forfeiture of airplanes used to commit certain alcohol-related offenses.</p><p>Some of the justices expressed concern over whether the court had enough detail to properly decide the case, and mentioned the possibility of sending the case back to the lower court to reexamine the matter.</p><h2>CONCERNS BY BIG BUSINESS</h2><p>A ruling in favor of Jouppi could make it easier for a wide range of individuals and corporations to challenge financial penalties imposed on them by the US government, as well as state and municipal agencies.</p><p>Big business groups contend that state and local governments often wield consumer-protection and other laws to seek disproportionate penalties from corporations, citing examples such as lawsuits against oil companies over climate change and against social media companies over youth addiction.</p><p>A lower court previously valued the plane at $95,000, but Jouppi told Reuters its current value is about $150,000.</p><p>Jouppi, 83, is now retired and living in Idaho.</p><p>Alaska authorities already were investigating Jouppi after receiving information that he had repeatedly transported passengers with alcohol, the state said in a court filing. Inside the passenger's luggage, authorities found three cases of beer, containing about 9 gallons in total.</p><p>Jouppi has said he did not see the beer cases. Police said at least one six-pack was clearly visible inside a plastic grocery bag.</p><p>A jury found Jouppi guilty of violating a state law that makes it a crime to knowingly transport alcoholic beverages into a dry village. A judge then imposed $3,000 in fines on Jouppi and his company, and sentenced him to three days in jail, though he subsequently never was incarcerated.</p><p>The airplane has sat in a lot in Fairbanks, with Jouppi paying storage fees, while the litigation over the forfeiture has bounced between different courts. A judge in 2013 blocked the forfeiture, allowing Jouppi to regain possession, but Alaska has been fighting for its right to seize it again.</p><p>A ruling is expected by the end of June.</p>",
       "authors": [
         {
           "name": "Jan Wolfe",
           "url": "https://www.reuters.com/authors/jan-wolfe/"
+        },
+        {
+          "name": "Andrew Chung"
         }
       ],
       "image": "https://www.reuters.com/resizer/v2/GXCZNW72NZOTPOBQAJ2XVVWJAM.jpg?auth=af302a85c41b514fd661cd816836bc09f887adbbc05b48cc7d5e3fc614dbd53b&height=1005&width=1920&quality=80&smart=true",
       "tags": [
-        "Legal",
-        "Government",
-        "Supreme Court",
+        "US Supreme Court",
         "Alaska",
         "Excessive Fines",
-        "Eighth Amendment"
+        "Eighth Amendment",
+        "airplane seizure",
+        "smuggled beer",
+        "Ken Jouppi",
+        "Institute for Justice"
       ],
       "attachments": [],
       "id": "https://www.reuters.com/legal/government/excessive-punishment-us-supreme-court-weighs-seizure-plane-over-smuggled-beers-2026-12-01/",
@@ -31,9 +111,50 @@
       "external_url": "https://www.reuters.com/legal/government/excessive-punishment-us-supreme-court-weighs-seizure-plane-over-smuggled-beers-2026-12-01/"
     },
     {
+      "title": "US Senate Democrats reelect Schumer; leader vows 'economic populism'",
+      "date_published": "2026-12-01T11:01:08.633Z",
+      "content_html": "<img src=\"https://www.reuters.com/resizer/v2/XKN52DWB6VIB5BPHVSA2XUTFXM.jpg?auth=e1bb92be1d8d2c0d57d848c3183e54459cf3b16dd62cd4cda7257e5bfc10a36a&width=1920&quality=80\" alt=\"US Senate Democratic Leader Chuck Schumer (D-NY) walks on the day of the Senate Democratic leadership election between Schumer and challenger US Senator Chris Van Hollen (D-MD), on Capitol Hill in Washington, DC, US, December 1, 2026. REUTERS/Kylie Cooper\" /><p>WASHINGTON, Dec 1 (Reuters) - Newly reelected US Senate Democratic leader Chuck Schumer on Tuesday vowed to pursue an agenda of \"economic populism\" in a joint appearance with his challenger Senator Chris Van Hollen shortly after winning the party's leadership election.</p><p>Schumer, a 76-year-old New York Democrat, will lead the party's biggest majority in nearly 20 years, including 13 new Democratic senators-elect.</p><p>Schumer and Van Hollen, in a show of unity, spoke with reporters together after the vote.</p><p>\"I've confidence that Democrats will meet the moment successfully. Maintaining unity is key to an effective response, and we are already united,\" Schumer said.</p><p>Schumer emphasized that Democrats would be pushing \"a policy of economic populism\" that voters across America made clear they wanted to see enacted.</p><p>Van Hollen, of Maryland, said he respected the outcome of the vote and pledged to work with all Democrats to advance a \"populist agenda.\"</p><h2>CALL FOR NEW AGENDA</h2><p>Neither spoke in detail about specific policy proposals, but party leaders in recent weeks have ticked off major legislative goals they will seek early in 2027. They include rolling back cuts to Medicaid and SNAP food stamp benefits, raising the federal minimum wage that has been at $7.25 an hour since 2009 and ending Trump tariffs.</p><p>While Democrats will hold majorities in both the House of Representatives and Senate for the next two years, they will still need Republican support to achieve many goals. Their upcoming 56-44 majority still will be four short of the Senate's 60-vote threshold needed to pass most legislation and they won't have near the two-thirds majority in both chambers required to overturn a veto by Republican President Donald Trump.</p><p>Senator Mazie Hirono, a Democrat from Hawaii, said after the vote that Van Hollen's ideas could still help shape the agenda going forward.</p><p>\"I have made it plain that I was voting for Chuck,\" she said. \"But you know, I admire and respect Van Hollen a lot, so I expect all of us to be working together because some of the ideas that Van Hollen had were really good.\"</p><p>Trump, speaking at the White House, said he thought Schumer deserved to win, and that he thought healthcare was an area where he and Schumer could work together.</p><p>\"I've been called by many people, Democrats already in the Senate. They want to get together. They want to talk about health care,\" Trump said.</p><p>Schumer oversaw midterm election wins that delivered Democrats a 56-44 seat majority, but also raised party calls for a generational change in leadership. Van Hollen, 67, had argued that the election was less a product of Schumer's leadership than a call for change from a public angered by Republican fealty to Trump.</p><p>Schumer supporters pointed to his fundraising prowess, legislative experience and winning election strategy. Backers of Van Hollen, who represents Maryland, had said they expected him to be more aggressive on legislation and to push progressive policies on healthcare costs and wages.</p><p>Newly elected Democrats Abdul El-Sayed of Michigan, Peggy Flanagan of Minnesota and Troy Jackson of Maine had endorsed Van Hollen. Democrat Sherrod Brown, who is returning to the Senate from Ohio, supported Schumer. Other senators-elect, including those from Kansas, Iowa, Mississippi, South Carolina and Texas, had called for change but had not said whom they supported.</p><p>The vote settles the last unresolved post among Congress' top leadership. House Democrats have nominated Hakeem Jeffries to be speaker, John Thune will continue to lead Senate Republicans and Representative Jim Jordan of Ohio will succeed Speaker Mike Johnson as the top House Republican.</p>",
+      "authors": [
+        {
+          "name": "David Morgan",
+          "url": "https://www.reuters.com/authors/david-morgan/"
+        },
+        {
+          "name": "Richard Cowan"
+        }
+      ],
+      "image": "https://www.reuters.com/resizer/v2/XKN52DWB6VIB5BPHVSA2XUTFXM.jpg?auth=e1bb92be1d8d2c0d57d848c3183e54459cf3b16dd62cd4cda7257e5bfc10a36a&width=1920&quality=80",
+      "attachments": [
+        {
+          "url": "https://www.reuters.com/resizer/v2/XKN52DWB6VIB5BPHVSA2XUTFXM.jpg?auth=e1bb92be1d8d2c0d57d848c3183e54459cf3b16dd62cd4cda7257e5bfc10a36a&width=1920&quality=80",
+          "mime_type": "image/jpeg",
+          "title": "US Senate Democratic Leader Chuck Schumer (D-NY) walks on the day of the Senate Democratic leadership election between Schumer and challenger US Senator Chris Van Hollen (D-MD), on Capitol Hill in Washington, DC, US, December 1, 2026. REUTERS/Kylie Cooper"
+        }
+      ],
+      "id": "https://www.reuters.com/world/schumer-faces-verdict-us-senate-democratic-leadership-election-2026-12-01/",
+      "url": "https://www.reuters.com/world/schumer-faces-verdict-us-senate-democratic-leadership-election-2026-12-01/",
+      "external_url": "https://www.reuters.com/world/schumer-faces-verdict-us-senate-democratic-leadership-election-2026-12-01/"
+    },
+    {
+      "title": "US job openings near 2-1/2-year high in October; layoffs drop further",
+      "date_published": "2026-12-01T15:26:56.629Z",
+      "content_html": "<img src=\"https://www.reuters.com/resizer/v2/25HRW6KCLRLARAGFCBJUVPN6QY.jpg?auth=4bb82d6bdc6498ccf37b78f15c4d2ec084f7a91273f7d8043158b405b1c13db6&amp;height=1005&amp;width=1920&amp;quality=80&amp;smart=true\" alt=\"\"><figure><img src=\"https://www.reuters.com/resizer/v2/25HRW6KCLRLARAGFCBJUVPN6QY.jpg?auth=4bb82d6bdc6498ccf37b78f15c4d2ec084f7a91273f7d8043158b405b1c13db6&width=1920&quality=80\" alt=\"A “Help Wanted” sign hangs in restaurant window in Medford, Massachusetts, U.S., January 25, 2023. REUTERS/Brian Snyder/File Photo\" /><figcaption>A “Help Wanted” sign hangs in restaurant window in Medford, Massachusetts, U.S., January 25, 2023. REUTERS/Brian Snyder/File Photo</figcaption></figure><p>WASHINGTON, Dec 1 (Reuters) - US job openings unexpectedly increased in October, hitting their highest level in nearly 2-1/2 years, pointing to continued labor market resilience even as hiring weakened.</p><p>The Job Openings and Labor Turnover Survey report from the Labor Department on Tuesday also showed layoffs dropping for a second straight month to the lowest level since June 2024.</p><p>There were 1.09 jobs for every unemployed person, up from 1.06 in September. Labor market strength, reflecting robust domestic demand, was reinforced by a separate Institute for Supply Management survey showing a gauge of manufacturing employment increased to the highest level in more than four years in November.</p><p>That likely clears the way for the Federal Reserve to raise interest rates again beyond next week's anticipated hike as it tries to bring inflation, also stemming from the ongoing US-Israel war with Iran, under control.</p><p>“The labor market is on an upswing which frees the Fed to focus solely on fighting the inflation side of its dual mandate,” said Christopher Rupkey, chief economist at FWDBONDS.</p><p>Job openings, a measure of labor demand, had risen by 214,000 to 7.739 million by the last day of October, the highest level since May 2024, the Labor Department's Bureau of Labor Statistics said. Economists polled by Reuters had forecast 7.450 million open positions in October.</p><h2>SEARCH FOR WORKERS</h2><p>The increase in job openings was led by financial activities, where vacancies rose by 161,000, mainly in finance and insurance. There were an additional 108,000 open positions in the professional and business services sector. Vacancies in the healthcare and social assistance industry rose by 85,000 while unfilled jobs in the retail sector increased by 31,000.</p><p>But open jobs in the construction industry declined by 51,000 and there were 27,000 fewer vacancies in manufacturing. Unfilled positions in the transportation, warehousing and utilities sector dropped by 87,000.</p><p>The job openings rate increased to 4.6% from 4.5% in September. The bulk of open positions were in businesses with nine employees or fewer. Vacancies declined in establishments with 1,000 employees and more.</p><p>Despite the increase in vacancies, companies are either not rushing to hire or they cannot find suitable workers. Hiring decreased by 104,000 to 5.365 million in October. The decline was concentrated in the retail, healthcare and social assistance sectors. Accommodation and food services hires also fell.</p><p>The hires rate was unchanged at 3.4%. The decline in overall hires was among businesses with 50 to 249 employees.</p><p>Layoffs and discharges dropped by 90,000 to 1.567 million, the lowest level in nearly 2-1/2 years. The layoffs rate was unchanged at 1.0%. There were fewer layoffs among small and large employers.</p><h2>LABOR MARKET TIGHTENING</h2><p>Some economists believe the labor market could be tightening, with first-time applications for unemployment benefits at 57-year lows.</p><p>A tightening labor market would also suggest stronger wage gains, which would add to inflation pressures. But wage growth has so far been moderate, with fewer workers job hopping even as consumers are growing increasingly confident in the labor market. A Conference Board survey last week showed the share of consumers saying jobs were “plentiful” soared in November to its highest level since May 2025.</p><p>The JOLTS report showed the number of people voluntarily quitting their jobs dropped 134,000 to 3.3 million in October, with the decline mostly among healthcare and social assistance workers as well as accommodation and food services. There were also fewer resignations in retail trade. The quits rate, viewed by policymakers and economists as a measure of job market confidence, fell to 2.1% from 2.2% in September.</p><p>“Despite the dip in October, the quits rate is off its recent bottom,” said Nancy Vanden Houten, lead US economist at Oxford Economics. “The quits rate is a good signal of wage growth, and we think the current rate is consistent with our view that the moderation in wage growth we've seen over the last several years has probably run its course.”</p><h2>FED TIGHTENING</h2><p>The Fed is expected to raise its benchmark overnight interest rate by 25 basis points next week to a 4.00%-4.25% range. Some economists expect another rate hike in January.</p><p>The government is likely to report on Friday that nonfarm payrolls increased by 90,000 jobs in November after surging 165,000 in October, a Reuters survey of economists showed. The unemployment rate is forecast unchanged at 4.1%.</p><p>That forecast was boosted by the ISM survey showing its measure of factory jobs rose to 54.2 in November, the highest reading since August 2022, from 52.4 in October. Manufacturing payrolls have increased by 101,000 jobs this year.</p><p>The ISM's manufacturing PMI was little changed at 55.4 last month, and within striking distance of July's reading of 55.6, which was the highest level since May 2022. The PMI has stayed above the 50 threshold this year, indicating growth in manufacturing, which accounts for about 9.7% of the economy.</p><p>Robust domestic demand, mostly resilient consumer spending and businesses aggressively investing in artificial intelligence, have blunted the hit on manufacturing from the Middle East conflict. Still, sentiment among manufacturers remained mostly negative last month, with pricing volatility dominating comments from respondents. Manufacturers also complained about longer lead times, tariffs and the Iran war.</p><p>Some makers of machinery said “negotiations and pricing discounts are getting more difficult due to rising costs that have no end in sight.” Others noted that “domestic raw materials pricing appears to be around 40 percent higher than European pricing for sourcing on a global scale.”</p><p>Manufacturers of transportation equipment said tariffs had severely impacted profits this year, with some adding “until this horrible economic policy is reversed, we expect business to remain subpar.”</p><p>The Trump administration last week proposed new maximum potential rates of 20% to 40% on 14 major trading partners including China, Japan and the European Union, to counter what the White House said was excess industrial capacity that these countries are promoting. President Donald Trump has defended the duties as necessary to shrink the US trade deficit and rejuvenate the nation's industrial base.</p><p>“Solid growth conditions have been sustained well into the fourth quarter, reflecting the tailwind to US manufacturing from the AI capex boom and continued resilience of household spending,” said Jonathan Millar, a senior economist at Barclays. “This should reinforce the sense within the FOMC that demand conditions are sufficiently strong to withstand additional rate hikes without triggering labor market weakness.”</p><p>Reporting by Lucia Mutikani; Editing by Chizu Nomiyama and Jonathan Spicer</p>",
+      "authors": [
+        {
+          "name": "Lucia Mutikani",
+          "url": "https://www.reuters.com/authors/lucia-mutikani/"
+        }
+      ],
+      "image": "https://www.reuters.com/resizer/v2/25HRW6KCLRLARAGFCBJUVPN6QY.jpg?auth=4bb82d6bdc6498ccf37b78f15c4d2ec084f7a91273f7d8043158b405b1c13db6&height=1005&width=1920&quality=80&smart=true",
+      "attachments": [],
+      "id": "https://www.reuters.com/world/us/us-job-openings-increase-highest-level-nearly-2-12-years-2026-12-01/",
+      "url": "https://www.reuters.com/world/us/us-job-openings-increase-highest-level-nearly-2-12-years-2026-12-01/",
+      "external_url": "https://www.reuters.com/world/us/us-job-openings-increase-highest-level-nearly-2-12-years-2026-12-01/"
+    },
+    {
       "title": "Trump envoys to give classified US Senate briefing as new Ukraine talks loom",
       "date_published": "2026-12-01T11:03:33Z",
-      "content_html": "<img src=\"https://www.reuters.com/resizer/v2/WZXAN35UE5OZFAJCH5AUQAQNBE.jpg?auth=b7c8d4cbdb987c8668f7fe7c115f3b26dfeca08b0fc55205f40214a708dbfd02&height=1005&width=1920&quality=80&smart=true\" alt=\"US President Donald Trump's son-in-law Jared Kushner and US Special Envoy Steve Witkoff attend a joint press conference at the summit of the so-called 'Coalition of the Willing' group of pro-Ukrainian countries at the Chancellery in Berlin, Germany, November 19, 2026. REUTERS/Hannah McKay/Pool/File Photo\" /><p>WASHINGTON, Dec 1 (Reuters) - Trump envoys Steve Witkoff and Jared Kushner will brief US senators behind closed doors on Tuesday on efforts to end Russia's war in Ukraine ahead of new talks and amid lawmakers' demands for more information about the negotiations.</p><p>The classified appearance before the Senate Foreign Relations Committee will be Witkoff's first Ukraine briefing to the panel.</p><p>Witkoff, a real estate developer and longtime friend of US President Donald Trump, is the lead US negotiator on the war. He and Kushner, Trump's son-in-law, have been preparing for a new round of multi-sided talks to end the war.</p><p>\"The briefing will focus on the status of negotiations and how we can help bring this conflict to an end. This is a priority for the White House and my committee,\" Idaho Republican Senator Jim Risch, the panel's chairman, said in a statement.</p><p>A Senate aide and another person familiar with the briefing said that Kushner would also participate, although the panel's Republican leadership had not announced his presence by Monday evening.</p><p>No date or location has been announced for the next round of Ukraine talks, but Ukrainian President Volodymyr Zelenskiy said on Monday that he and NATO's top commander had discussed specific proposals for security guarantees and the process of resolving the nearly five-year-old war with Russia.</p><p>The Trump administration's attempts to settle the conflict have largely come to nothing since his second term began in January 2025. Negotiations had stalled this year before a meeting in November in Abu Dhabi.</p><h2>MORE SCRUTINY AFTER JANUARY</h2><p>Members of Congress, including some of Trump's fellow Republicans as well as Democrats, have been clamoring for more information about efforts to end the war.</p><p>Democrats in particular had called for public hearings on the conflict, and promised stricter scrutiny after they take control of Congress in January following sweeping victories in November's midterm elections.</p><p>Senator Jeanne Shaheen of New Hampshire, the leading Democrat on the foreign relations panel, said it was unacceptable that it had taken nearly two years for Witkoff to brief the committee, especially after Trump had promised to end the war as soon as he took office in January 2025.</p><p>\"The American people deserve transparency into this important negotiation, and a closed-door, classified briefing alone falls woefully short,\" she said in a statement.</p><p>Lawmakers have criticized the administration for failing to deliver financial assistance to Ukraine that was authorized by Congress. Recently they have also blasted Witkoff and Kushner for statements they deemed too friendly to Moscow.</p><p>In October, Witkoff called Russian President Vladimir Putin a \"humanitarian\" in thanking him for a prisoner release. Lawmakers from both parties responded angrily.</p><p>Republican Senator Kevin Cramer of North Dakota condemned Witkoff's comments, saying in a statement at the time that he would \"rather die\" than have someone refer to Putin as a humanitarian on his behalf.</p><p>Kushner was criticized, especially by European officials and Ukrainian lawmakers, when he praised Putin last week as a \"grandmaster of politics\" and a \"historic figure\" in a podcast interview with Mathias Dopfner, chief executive of German media group Axel Springer.</p><p>The White House did not immediately respond to a request for comment on the criticism of the two envoys.</p><p>Reporting by Patricia Zengerle; editing by Don Durfee and Howard Goller</p>",
+      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/WZXAN35UE5OZFAJCH5AUQAQNBE.jpg?auth=b7c8d4cbdb987c8668f7fe7c115f3b26dfeca08b0fc55205f40214a708dbfd02&height=1005&width=1920&quality=80&smart=true\" alt=\"US President Donald Trump's son-in-law Jared Kushner and US Special Envoy Steve Witkoff attend a joint press conference at the summit of the so-called 'Coalition of the Willing' group of pro-Ukrainian countries at the Chancellery in Berlin, Germany, November 19, 2026. REUTERS/Hannah McKay/Pool/File Photo\"><figcaption>US President Donald Trump's son-in-law Jared Kushner and US Special Envoy Steve Witkoff attend a joint press conference at the summit of the so-called \"Coalition of the Willing\" group of pro-Ukrainian countries at the Chancellery in Berlin, Germany, November 19, 2026. REUTERS/Hannah McKay/Pool/File Photo</figcaption></figure><p>WASHINGTON, Dec 1 (Reuters) - Trump envoys Steve Witkoff and Jared Kushner will brief US senators behind closed doors on Tuesday on efforts to end Russia's war in Ukraine ahead of new talks and amid lawmakers' demands for more information about the negotiations.</p><p>The classified appearance before the Senate Foreign Relations Committee will be Witkoff's first Ukraine briefing to the panel.</p><p>Witkoff, a real estate developer and longtime friend of US President Donald Trump, is the lead US negotiator on the war. He and Kushner, Trump's son-in-law, have been preparing for a new round of multi-sided talks to end the war.</p><p>\"The briefing will focus on the status of negotiations and how we can help bring this conflict to an end. This is a priority for the White House and my committee,\" Idaho Republican Senator Jim Risch, the panel's chairman, said in a statement.</p><p>A Senate aide and another person familiar with the briefing said that Kushner would also participate, although the panel's Republican leadership had not announced his presence by Monday evening.</p><p>No date or location has been announced for the next round of Ukraine talks, but Ukrainian President Volodymyr Zelenskiy said on Monday that he and NATO's top commander had discussed specific proposals for security guarantees and the process of resolving the nearly five-year-old war with Russia.</p><p>The Trump administration's attempts to settle the conflict have largely come to nothing since his second term began in January 2025. Negotiations had stalled this year before a meeting in November in Abu Dhabi.</p><h2>MORE SCRUTINY AFTER JANUARY</h2><p>Members of Congress, including some of Trump's fellow Republicans as well as Democrats, have been clamoring for more information about efforts to end the war.</p><p>Democrats in particular had called for public hearings on the conflict, and promised stricter scrutiny after they take control of Congress in January following sweeping victories in November's midterm elections.</p><p>Senator Jeanne Shaheen of New Hampshire, the leading Democrat on the foreign relations panel, said it was unacceptable that it had taken nearly two years for Witkoff to brief the committee, especially after Trump had promised to end the war as soon as he took office in January 2025.</p><p>\"The American people deserve transparency into this important negotiation, and a closed-door, classified briefing alone falls woefully short,\" she said in a statement.</p><p>Lawmakers have criticized the administration for failing to deliver financial assistance to Ukraine that was authorized by Congress. Recently they have also blasted Witkoff and Kushner for statements they deemed too friendly to Moscow.</p><p>In October, Witkoff called Russian President Vladimir Putin a \"humanitarian\" in thanking him for a prisoner release. Lawmakers from both parties responded angrily.</p><p>Republican Senator Kevin Cramer of North Dakota condemned Witkoff's comments, saying in a statement at the time that he would \"rather die\" than have someone refer to Putin as a humanitarian on his behalf.</p><p>Kushner was criticized, especially by European officials and Ukrainian lawmakers, when he praised Putin last week as a \"grandmaster of politics\" and a \"historic figure\" in a podcast interview with Mathias Dopfner, chief executive of German media group Axel Springer.</p><p>The White House did not immediately respond to a request for comment on the criticism of the two envoys.</p>",
       "authors": [
         {
           "name": "Patricia Zengerle",
@@ -41,75 +162,250 @@
         }
       ],
       "image": "https://www.reuters.com/resizer/v2/WZXAN35UE5OZFAJCH5AUQAQNBE.jpg?auth=b7c8d4cbdb987c8668f7fe7c115f3b26dfeca08b0fc55205f40214a708dbfd02&height=1005&width=1920&quality=80&smart=true",
-      "attachments": [
-        {
-          "url": "https://www.reuters.com/resizer/v2/WZXAN35UE5OZFAJCH5AUQAQNBE.jpg?auth=b7c8d4cbdb987c8668f7fe7c115f3b26dfeca08b0fc55205f40214a708dbfd02&height=1005&width=1920&quality=80&smart=true",
-          "mime_type": "image/jpeg",
-          "title": "Coalition of the Willing summit on Ukraine, in Berlin"
-        }
+      "tags": [
+        "Ukraine Crisis",
+        "United States",
+        "World News",
+        "US Politics"
       ],
+      "attachments": [],
       "id": "https://www.reuters.com/world/us/trump-envoys-give-classified-us-senate-briefing-new-ukraine-talks-loom-2026-12-01/",
       "url": "https://www.reuters.com/world/us/trump-envoys-give-classified-us-senate-briefing-new-ukraine-talks-loom-2026-12-01/",
       "external_url": "https://www.reuters.com/world/us/trump-envoys-give-classified-us-senate-briefing-new-ukraine-talks-loom-2026-12-01/"
     },
     {
-      "title": "Schumer faces verdict in US Senate Democratic leadership election",
-      "date_published": "2026-12-01T11:01:08Z",
-      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/VAGCIZCMVVN3VIKOUUOMVECVQY.jpg?auth=6314dcc3617691f89b026e67063f8580aa47a683d4b58d8aa9bd60e96c681a94&height=1005&width=1920&quality=80&smart=true\" alt=\"US Senate Democratic Leader Chuck Schumer (D-NY) speaks about Democrats reclaiming the Senate majority in the US midterm elections, during a press conference at the Democratic Senatorial Campaign Committee in Washington, DC, US, November 4, 2026. REUTERS/Elizabeth Frantz\" /></figure><p>WASHINGTON, Dec 1 (Reuters) - US Senate Democrats will decide whether to keep Senator Chuck Schumer as their party leader on Tuesday, less than a month after they stormed to victory in both chambers of Congress in the midterm elections and captured their biggest incoming Senate majority in nearly 20 years.</p><p>Schumer, 76, oversaw Democratic wins that delivered a 56-44 seat majority but also raised party calls for a generational change in leadership. He faces a challenge from Senator Chris Van Hollen of Maryland in a contest that will test the commitments of 13 new Democratic senators-elect.</p><p>A New York Democrat who has served as party leader for the past decade, Schumer insists that he will become Senate majority leader when the next Congress is sworn in on January 3.</p><p>Lawmakers agree that he is strongly favored to win Tuesday's secret ballot.</p><p>Van Hollen, 67, claims he has momentum and the support of more than 15 Democrats, after a midterm election that some view as less a product of Schumer's leadership than a call for change from a public angered by Republican fealty to President Donald Trump and his policies.</p><p>Schumer supporters point to his fundraising prowess, legislative experience and winning election strategy. Van Hollen supporters say they expect he will be more aggressive on legislation and push for progressive policies to address healthcare costs and wages. Van Hollen has also called for reform of the Senate filibuster, which allows the minority party to block bills by requiring 60 votes to pass most legislation.</p><p>Newly elected Democrats Abdul El-Sayed of Michigan, Peggy Flanagan of Minnesota and Troy Jackson of Maine have endorsed Van Hollen. Democrat Sherrod Brown, who is returning to the Senate from Ohio, supports Schumer. Other senators-elect, including those from Kansas, Iowa, Mississippi, South Carolina and Texas, have called for change but have not said whom they will support.</p><p>The role of Senate Democratic leader is the only unresolved position among Congress' top leadership posts. House Democrats have already nominated Hakeem Jeffries to be speaker in the next Congress, John Thune will continue to lead Senate Republicans and Representative Jim Jordan of Ohio will succeed Speaker Mike Johnson as the top House Republican.</p><p>Reporting by David Morgan; editing by Andy Sullivan and Nia Williams</p>",
+      "title": "US construction spending rebounds in October as home renovations rise",
+      "date_published": "2026-12-01T15:48:28Z",
+      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/JA5FPYGYLZLLXM45EMKOTFWU7I.jpg?auth=b590b4f9bf4bf61f4f8b359d22a0b63e6a2ee264f35e9825260e393094f1b3b2&height=1005&width=1920&quality=80&smart=true\" alt=\"Workers install steel rods at a construction site in Miami, Florida, U.S., March 11, 2025. REUTERS/Giorgio Viera/File Photo\" /><figcaption>Workers install steel rods at a construction site in Miami, Florida, U.S., March 11, 2025. REUTERS/Giorgio Viera/File Photo</figcaption></figure><p>WASHINGTON, Dec 1 (Reuters) - US construction spending rebounded in October, more than reversing the prior month's plunge, amid a rise in the volatile home renovations category.</p><p>The Commerce Department's Census Bureau said on Tuesday that construction spending surged 1.7% after a revised 1.2% decline in September. Economists polled by Reuters had forecast construction spending increasing 0.7% after a previously reported 1.9% drop in September.</p><p>Construction spending dropped 1.1% on a year-over-year basis in October. Outlays on private construction projects increased 2.1% after tumbling 6.0% in September. Investment in residential projects shot up 3.1% reflecting a jump in home renovations after a sharp decline in September. Home renovations have been volatile this year.</p><p>Spending on single-family housing projects declined 1.2% in October and plunged 3.8% on a year-over-year basis.</p><p>The US-Israeli war with Iran, which is stoking inflation and driving up borrowing costs, has worsened a housing market slump that started in mid-2024. Economists expect the housing market downturn to persist in 2027, especially with the Federal Reserve forecast to continue raising interest rates after next week's widely expected hike to tame inflation.</p><p>The average rate on a 30-year fixed-rate mortgage has risen by more than 120 basis points since the US and Israel attacked Iran at the end of February. It averaged 7.21% last week, data from mortgage finance firm Freddie Mac showed.</p><p>Spending on multifamily housing units, which account for a small share of the housing market, eased 0.2% in October.</p><p>Investment in private nonresidential structures advanced 1.0%, with outlays on power plants increasing 0.9%. It is being supported by the construction of data centers as part of an artificial intelligence infrastructure buildout.</p><p>Public construction investment rose 0.4% after being unchanged in September. State and local government construction spending was unchanged, but outlays on federal government projects jumped 6.0%.</p><p>Reporting by Lucia Mutikani</p>",
       "authors": [
         {
-          "name": "David Morgan",
-          "url": "https://www.reuters.com/authors/david-morgan/"
+          "name": "Reuters"
+        },
+        {
+          "name": "Lucia Mutikani"
         }
       ],
-      "image": "https://www.reuters.com/resizer/v2/VAGCIZCMVVN3VIKOUUOMVECVQY.jpg?auth=6314dcc3617691f89b026e67063f8580aa47a683d4b58d8aa9bd60e96c681a94&height=1005&width=1920&quality=80&smart=true",
+      "image": "https://www.reuters.com/resizer/v2/JA5FPYGYLZLLXM45EMKOTFWU7I.jpg?auth=b590b4f9bf4bf61f4f8b359d22a0b63e6a2ee264f35e9825260e393094f1b3b2&height=1005&width=1920&quality=80&smart=true",
+      "attachments": [
+        {
+          "url": "https://www.reuters.com/resizer/v2/JA5FPYGYLZLLXM45EMKOTFWU7I.jpg?auth=b590b4f9bf4bf61f4f8b359d22a0b63e6a2ee264f35e9825260e393094f1b3b2&height=1005&width=1920&quality=80&smart=true",
+          "mime_type": "image/jpeg",
+          "title": "Workers install steel rods at a construction site in Miami, Florida, U.S., March 11, 2025. REUTERS/Giorgio Viera/File Photo"
+        }
+      ],
+      "id": "https://www.reuters.com/business/us-construction-spending-rebounds-october-home-renovations-rise-2026-12-01/",
+      "url": "https://www.reuters.com/business/us-construction-spending-rebounds-october-home-renovations-rise-2026-12-01/",
+      "external_url": "https://www.reuters.com/business/us-construction-spending-rebounds-october-home-renovations-rise-2026-12-01/"
+    },
+    {
+      "title": "US financial crime defenses strong but gaps remain, FATF says",
+      "date_published": "2026-12-01T13:02:25Z",
+      "content_html": "<img src=\"https://www.reuters.com/resizer/v2/DTU77PAQLRJGRJMMVZQ6D5WFP4.jpg?auth=3a7002e9e1e9f55864310233b5f667ed6b00406b6a225d0b1caaf91f3672b18b&amp;height=1005&amp;width=1920&amp;quality=80&amp;smart=true\" alt=\"\"><img src=\"https://www.reuters.com/resizer/v2/DTU77PAQLRJGRJMMVZQ6D5WFP4.jpg?auth=3a7002e9e1e9f55864310233b5f667ed6b00406b6a225d0b1caaf91f3672b18b&width=1920&quality=80\" alt=\"A hooded man holds a laptop computer as cyber code is projected on him in this illustration picture taken on May 13, 2017. REUTERS/Kacper Pempel/Illustration\" /><p>WASHINGTON, Dec 1 (Reuters) - The US has strong defenses against illicit finance, but anonymous companies and weak regulatory oversight of lawyers, accountants and other professionals leave it vulnerable to criminal abuse, the world's top financial crime watchdog said on Tuesday.</p><p>The Paris-based Financial Action Task Force said the Trump administration's rollback of a 2021 corporate transparency law had limited authorities' ability to proactively identify fraudsters, drug traffickers and those behind sanctions-evasion schemes.</p><p>The findings will keep the US under the watchdog's \"enhanced follow-up\" process, increasing pressure on Washington to address the weaknesses.</p><p>\"Overall, the US has a strong, effective, and in many aspects world-leading, system to confront the evolving criminal threats we face,\" FATF President Giles Thomson said in a statement.</p><p>\"But as fraudsters, professional money launderers and other criminals become increasingly sophisticated, we must ensure there is no place to hide,\" the statement said.</p><p>FATF is an independent intergovernmental body that develops and promotes policies to protect the global financial system against financial crime. Its last full US review was in 2016.</p><p>On Tuesday, FATF cited improved US compliance with two technical due diligence and beneficial ownership recommendations as well as strong intelligence and law enforcement capabilities, financial sector oversight and use of sanctions.</p><p>But anonymous shell companies remain a major weakness for the country, it continued.</p><p>To address that, Congress in 2021 adopted the Corporate Transparency Act to create a centralized federal registry of corporate beneficial owners. The Trump administration in August subsequently exempted US companies and US owners of foreign companies from those reporting obligations.</p><p>Treasury Secretary Scott Bessent said at the time that the changes would eliminate a \"burdensome reporting requirement for millions of law-abiding business owners.\" Democratic-led states are suing over the changes.</p><p>The Treasury did not respond to a request for comment on the FATF report.</p><p>FATF marked the US only partially compliant with its corporate transparency ownership recommendations, saying: \"Fundamental improvements are needed.\"</p><p>The watchdog also marked the US as non-compliant with standards to stop financial crime in the non-financial sector, saying lawyers, accountants, trust and company service providers and real estate agents remain outside comprehensive illicit-finance rules despite their exposure to money-laundering risks.</p><p>Reporting by Michelle Price; Editing by Howard Goller</p>",
+      "authors": [
+        {
+          "name": "Michelle Price"
+        }
+      ],
+      "image": "https://www.reuters.com/resizer/v2/DTU77PAQLRJGRJMMVZQ6D5WFP4.jpg?auth=3a7002e9e1e9f55864310233b5f667ed6b00406b6a225d0b1caaf91f3672b18b&height=1005&width=1920&quality=80&smart=true",
       "tags": [
-        "MTPIX",
+        "Legal",
+        "Government",
+        "Financial Crime",
+        "FATF",
+        "Corporate Transparency"
+      ],
+      "attachments": [],
+      "id": "https://www.reuters.com/legal/government/us-financial-crime-defenses-strong-gaps-remain-fatf-says-2026-12-01/",
+      "url": "https://www.reuters.com/legal/government/us-financial-crime-defenses-strong-gaps-remain-fatf-says-2026-12-01/",
+      "external_url": "https://www.reuters.com/legal/government/us-financial-crime-defenses-strong-gaps-remain-fatf-says-2026-12-01/"
+    },
+    {
+      "title": "Trump's FTC nominee says agency will continue pricing enforcement",
+      "date_published": "2026-12-01T11:05:43.687Z",
+      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/2DKBVXMAMJK6REB3CCO3IHFAYQ.jpg?auth=e64fec837ea9ab5e942d6b6fd89ae783b8559dfc07baf0fa3e19f76e81554f1c&height=1005&width=1920&quality=80&smart=true\" alt=\"Signage is seen at the Federal Trade Commission headquarters in Washington, D.C., U.S., August 29, 2020. REUTERS/Andrew Kelly\"/><figcaption>Signage is seen at the Federal Trade Commission headquarters in Washington, D.C., U.S., August 29, 2020. REUTERS/Andrew Kelly</figcaption></figure><p>Dec 1 (Reuters) - President Donald Trump's latest pick for the US Federal Trade Commission said at his confirmation hearing on Tuesday that the agency will continue to crack down on deceptive pricing practices in the coming year.</p><p>Trump nominated Chris Mufarrige, who currently leads the FTC's consumer protection work, for an open commission seat in November. The FTC has a key role in tackling unlawful business practices that drive up the cost of living.</p><p>US Senator Shelley Moore Capito, a West Virginia Republican, asked at the hearing whether the FTC would prioritize enforcement against deceptive pricing practices such as hidden fees.</p><p>\"It's a very important issue for us and you can expect more activity in this space in the coming year,\" Mufarrige said.</p><p>Mufarrige pointed to FTC actions against auto dealerships over bait-and-switch advertising and landlords over hidden fees. The FTC also settled a case with Instacart (CART.O) after it said the company deceptively offered \"free delivery\" while charging service fees, claims that Instacart denied.</p><p>The FTC enforces consumer protection and antitrust laws. FTC Chairman Andrew Ferguson has highlighted the FTC's consumer protection authority, saying it brings quicker results than antitrust enforcement.</p><p>Mufarrige was an adviser at the Consumer Financial Protection Bureau during the first Trump administration. He has also worked at financial technology platform Marqeta, law firm Wilson Sonsini Goodrich &amp; Rosati and the US Commodity Futures Trading Commission.</p><p>By law, no more than three of the five commissioners can come from the same party. Mufarrige would be the third Republican on the commission.</p><p>Trump fired the two Democratic commissioners in 2025, in a move that shifted more power over regulatory agencies to the White House.</p><p>The president had nominated WeatherTech CEO David MacNeil to fill an open FTC seat but withdrew the nomination last month.</p><p>Reporting by Jody Godoy in New York; editing by David Gaffen and Jonathan Spicer</p>",
+      "authors": [
+        {
+          "name": "Jody Godoy",
+          "url": "https://www.reuters.com/authors/jody-godoy/"
+        }
+      ],
+      "image": "https://www.reuters.com/resizer/v2/2DKBVXMAMJK6REB3CCO3IHFAYQ.jpg?auth=e64fec837ea9ab5e942d6b6fd89ae783b8559dfc07baf0fa3e19f76e81554f1c&height=1005&width=1920&quality=80&smart=true",
+      "attachments": [
+        {
+          "url": "https://www.reuters.com/resizer/v2/2DKBVXMAMJK6REB3CCO3IHFAYQ.jpg?auth=e64fec837ea9ab5e942d6b6fd89ae783b8559dfc07baf0fa3e19f76e81554f1c&height=1005&width=1920&quality=80&smart=true",
+          "mime_type": "image/jpeg",
+          "title": "Signage is seen at the Federal Trade Commission headquarters in Washington, D.C., U.S., August 29, 2020. REUTERS/Andrew Kelly"
+        }
+      ],
+      "id": "https://www.reuters.com/legal/litigation/trumps-latest-ftc-commissioner-pick-faces-senate-hearing-2026-12-01/",
+      "url": "https://www.reuters.com/legal/litigation/trumps-latest-ftc-commissioner-pick-faces-senate-hearing-2026-12-01/",
+      "external_url": "https://www.reuters.com/legal/litigation/trumps-latest-ftc-commissioner-pick-faces-senate-hearing-2026-12-01/"
+    },
+    {
+      "title": "FAA chief faults L3Harris installation in ground stop",
+      "date_published": "2026-12-01T14:50:03Z",
+      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/27HHMDWYVFJC3NTN5XILXCZDT4.jpg?auth=e9cd2d04d4d85e7aaca8346b5849ca40de4d33fa4e6b082f7ed23ff78a523460&height=1005&width=1920&quality=80&smart=true\" alt=\"FAA Administrator Bryan Bedford arrives to testify at a House Transportation and Infrastructure Aviation Subcommittee hearing on 'Examining the Delivery of the Brand-New Air Traffic Control System (BNATCS)' on Capitol Hill in Washington, DC, US, December 1, 2026. REUTERS/Kevin Lamarque\" /><figcaption>FAA Administrator Bryan Bedford arrives to testify at a House Transportation and Infrastructure Aviation Subcommittee hearing on \"Examining the Delivery of the Brand-New Air Traffic Control System (BNATCS)\" on Capitol Hill in Washington, DC, US, December 1, 2026. REUTERS/Kevin Lamarque</figcaption></figure><p>WASHINGTON, Dec 1 (Reuters) - The head of the Federal Aviation Administration on Tuesday faulted actions by defense contractor L3Harris that led to a nearly five-hour-long nationwide ground stop on November 13 that disrupted more than 1.5 million passengers.</p><p>\"We had a bad installation,\" FAA Administrator Bryan Bedford said at a House aviation subcommittee hearing.</p><p>Transportation Secretary Sean Duffy said earlier a router produced by Hewlett Packard Enterprise-owned (HPE.N) Juniper Networks that L3Harris installed in a remote Arkansas facility triggered the aviation ground stop.</p><p>The event forced the FAA to halt nearly all departing flights for about five hours on November 13 and led to massive delays and more than 18,000 cancellations over three days, making it the longest nationwide ground stop since the September 11, 2001, attacks.</p><p>Bedford said an L3Harris technician on October 21 had attempted a router installation in Arkansas but was unsuccessful.</p><p>On November 13, the L3Harris employee \"came back and tried to reinstall it\" and had considerable difficulty.</p><p>\"What he didn't realize at the time was the primary fiber-optic line that he was trying to connect to had a fault in it, and that fault was causing an instability that the router couldn't configure itself properly,\" Bedford said, adding the employee \"ultimately forced it through, which caused this configuration to create a cascading event on a backup copper line that created a essentially a firestorm, a flooding of signaling across our network.\"</p><p>Late on Monday, L3Harris (LHX.N), the government contractor that installed a key router that caused a nationwide ground stop disrupting more than 18,000 US flights and 1.5 million passengers, blamed \"incompatibility\" with another type of router for the problems.</p><p>\"The investigation revealed an incompatibility between two different types of network routers that was compounded after a recent copper-to-fiber upgrade of a telecom circuit,\" L3Harris said.</p>",
+      "authors": [
+        {
+          "name": "David Shepardson",
+          "url": "https://www.reuters.com/authors/david-shepardson/"
+        }
+      ],
+      "image": "https://www.reuters.com/resizer/v2/27HHMDWYVFJC3NTN5XILXCZDT4.jpg?auth=e9cd2d04d4d85e7aaca8346b5849ca40de4d33fa4e6b082f7ed23ff78a523460&height=1005&width=1920&quality=80&smart=true",
+      "tags": [
+        "AER",
+        "AERO",
+        "AERO1",
+        "CMPNY",
         "GEN",
+        "HREP",
+        "INDG",
+        "INDS",
+        "NEWS1",
         "POL",
-        "POTUS",
+        "PUBL",
+        "REGS",
         "SEN",
-        "VOTE",
         "WASH",
         "AMERS",
         "US",
-        "NAMER"
+        "NAMER",
+        "LEGAL",
+        "REUTERS-LEGAL",
+        "TPT",
+        "TRAN",
+        "AIRP",
+        "AIRP1",
+        "TNSI",
+        "TOPNWS",
+        "TOPCMB"
       ],
       "attachments": [],
-      "id": "https://www.reuters.com/world/schumer-faces-verdict-us-senate-democratic-leadership-election-2026-12-01/",
-      "url": "https://www.reuters.com/world/schumer-faces-verdict-us-senate-democratic-leadership-election-2026-12-01/",
-      "external_url": "https://www.reuters.com/world/schumer-faces-verdict-us-senate-democratic-leadership-election-2026-12-01/"
+      "id": "https://www.reuters.com/world/faa-chief-urges-congress-approve-501-billion-air-traffic-control-airports-2026-12-01/",
+      "url": "https://www.reuters.com/world/faa-chief-urges-congress-approve-501-billion-air-traffic-control-airports-2026-12-01/",
+      "external_url": "https://www.reuters.com/world/faa-chief-urges-congress-approve-501-billion-air-traffic-control-airports-2026-12-01/"
     },
     {
-      "title": "Nvidia's Huang to face Congress after spy scandal triggered leadership crisis",
-      "date_published": "2026-12-01T11:01:42.989Z",
-      "content_html": "<img src=\"https://www.reuters.com/resizer/v2/GPP7SPTFKVJOLCOH4EZWDT5OVE.jpg?auth=970809bdf7d3c69abd6e21bc35aaf0800c4c3ae8ede376bbc6a0de86d412cf1a&height=1005&width=1920&quality=80&smart=true\" alt=\"Nvidia founder and CEO Jensen Huang signs autographs ahead of a meeting with the Senate Banking Committee on Capitol Hill in Washington, D.C., U.S., December 3, 2025. REUTERS/Evelyn Hockstein/File Photo\" /><p>WASHINGTON, Dec 1 (Reuters) - Nvidia (NVDA.O) CEO Jensen Huang is set to answer questions from US lawmakers in a closed-door interview on Tuesday, appearing for the first time on Capitol Hill since he and his company were engulfed in a geopolitical scandal.</p><p>Huang will face the US House committees that oversee foreign affairs and the US-China relationship. The committees requested the recorded interview after news reports emerged that Huang had a romantic relationship with a woman suspected of spying for the Chinese government. Huang resigned as CEO following those reports and Nvidia's board later voted to reinstate him.</p><p>\"He has done everything possible to work around US export controls because he has very specifically wanted to get his best chips into China and we want to know every single thing about that,\" US Representative Brian Mast, a Florida Republican who chairs the House Foreign Affairs Committee, told Fox News in an interview published on Monday.</p><p>Mast confirmed he would be conducting the interview. It was not immediately clear how long the encounter would last, but a person familiar with the matter said the company had agreed to make Huang available for as long as needed and that the transcripts would be made public later.</p><p>Huang's Tuesday appearance will test whether he can repair his standing with lawmakers as questions mount over both his conduct and Nvidia's role in supplying advanced AI chips that eventually reached China despite US export restrictions.</p><p>Huang and his company are facing a slew of records requests and potential investigations from US House and Senate committees. The company's board said it would assemble a new committee to oversee the company's compliance with export controls, according to a November 17 statement.</p><p>The US House Permanent Select Committee on Intelligence, which had previously been slated to join the Tuesday session, pulled out on Monday. A spokesperson for the committee did not immediately respond to a request for comment on the reason.</p><h2>AI RACE</h2><p>The stakes extend beyond Huang's future. The US and China are locked in a race to develop increasingly powerful AI systems, with Nvidia at the center because its advanced chips are widely used to run cutting-edge AI tools. US officials for years have used export controls to limit China's access to advanced chips, with the goal of slowing the country's AI development and preventing China's military from using them to build weapons. Lawmakers' assessment of Huang's testimony could influence whether they pursue tougher restrictions.</p><p>The scrutiny comes as members of Congress increasingly clash with President Donald Trump over China policy. The Trump administration approved shipments of nearly 900,000 advanced AI chips made by Nvidia and AMD (AMD.O) for Chinese companies from December 2025 through May 2026, the House Foreign Affairs Committee said on November 19.</p><p>The decision to summon Huang underscores a growing rift between Trump and congressional Republicans over Nvidia and China. Huang returned to the chief executive role after Trump and senior administration officials privately and publicly pushed for his reinstatement. Trump took credit for Huang's reinstatement in an interview with CNBC.</p><p>\"The NVIDIA board's brief internal investigation and reinstatement of Jensen Huang do not erase the national security threats and questions that must be addressed,\" Mast and two other committee chairs, US Representatives John Moolenaar of Michigan and Rick Crawford of Arkansas, said in a statement after Huang's reinstatement.</p><p>Huang will appear before Congress the same week the company hosts its flagship conference Nvidia GTC, which was scheduled months before the scandal. The event often includes technology and product updates from the Silicon Valley chip giant such as launching new lines of AI processors and revealing plans for the company's products.</p><p>An Nvidia spokesperson did not answer Reuters questions about whether Huang will give a speech at the conference but the Wall Street Journal reported on Sunday that he wasn't expected to appear at any public events at the conference. Several Nvidia executives such as Ian Buck, Kari Briski and Justin Boitano are expected to speak at the Washington event.</p><p>Huang will separately testify in a public hearing before the US Senate Banking Committee on December 3.</p>",
+      "title": "US House to vote on sweeping energy and infrastructure permitting bill",
+      "date_published": "2026-12-01T16:48:07Z",
+      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/EKCK3V3GIRPWXM7FLDEKLBOICM.jpg?auth=8ff7d36bbe4f19b588c6cc5082badc4ab9bc92c2dd753eff0102a649f675dcd4&height=1005&width=1920&quality=80&smart=true\" alt=\"Fall foliage frames the US Capitol building on a cloudy day on Capitol Hill in Washington, D.C., US, September 28, 2026. REUTERS/Kylie Cooper/File Photo\"><figcaption>Fall foliage frames the US Capitol building on a cloudy day on Capitol Hill in Washington, D.C., US, September 28, 2026. REUTERS/Kylie Cooper/File Photo</figcaption></figure><p>WASHINGTON, Dec 1 (Reuters) - The US House of Representatives on Tuesday will vote on a bill to speed permitting for energy projects that supporters say will lower power bills and create jobs but that critics say would weaken safeguards for public lands, clean water and Native American cultural resources.</p><p>The <a href=\"https://www.reuters.com/legal/litigation/what-know-about-energy-permitting-overhaul-bill-before-us-congress-2026-11-30/\">Bipartisan American Affordability and Jobs Act</a> will face a preliminary vote at 1:30 p.m. (1830 GMT) to be followed by a final vote on the measure that could come later in the day. The legislation passed last month in the Senate and the House rules committee voted late on Monday to let it proceed to the chamber's floor without amendments.</p><p>Passage would require a simple majority, which could mean no Democratic votes are needed if enough Republicans are present.</p><p>US House Democratic Leader Hakeem Jeffries said on Monday that most Democrats in the chamber have deep concerns about the bill.</p><p>Republican House Speaker Mike Johnson said on Tuesday that he expects nearly all Republicans to be in attendance for voting.</p><p>Some major labor groups, traditional allies of Democratic lawmakers, warned that they would rethink their support for lawmakers voting against the bill.</p><p>\"As for members who are in this Congress and will return next Congress, if they vote against the bill, they'll have to do a whole lot better job explaining their position before we move forward with any kind of cooperative relationship,\" said Sean McGarvey, president of North America's Building Trades Unions.</p><p>Environmental group League of Conservation Voters, which scores lawmakers on how they vote on environmental issues, has urged lawmakers to vote against BAAJA if it is not amended before the floor vote and warned their votes will affect future LCV scores.</p><p>\"Without improvements that address these adverse impacts, we call on you to reject BAAJA,\" the group wrote.</p><p>Reporting by Valerie Volcovici and Nichola Groom; Editing by Nia Williams</p>",
       "authors": [
         {
-          "name": "Courtney Rozen",
-          "url": "https://www.reuters.com/authors/courtney-rozen/"
+          "name": "Valerie Volcovici"
         },
         {
-          "name": "Alexandra Alper"
-        },
-        {
-          "name": "Max Cherney"
+          "name": "Nichola Groom"
         }
       ],
-      "image": "https://www.reuters.com/resizer/v2/GPP7SPTFKVJOLCOH4EZWDT5OVE.jpg?auth=970809bdf7d3c69abd6e21bc35aaf0800c4c3ae8ede376bbc6a0de86d412cf1a&height=1005&width=1920&quality=80&smart=true",
+      "image": "https://www.reuters.com/resizer/v2/EKCK3V3GIRPWXM7FLDEKLBOICM.jpg?auth=8ff7d36bbe4f19b588c6cc5082badc4ab9bc92c2dd753eff0102a649f675dcd4&height=1005&width=1920&quality=80&smart=true",
       "tags": [
-        "Nvidia",
-        "Jensen Huang",
-        "Congress",
-        "China",
-        "AI chips",
-        "export controls",
-        "spy scandal"
+        "energy",
+        "infrastructure",
+        "permitting",
+        "US House",
+        "BAAJA",
+        "renewable energy",
+        "public lands"
       ],
       "attachments": [],
-      "id": "https://www.reuters.com/world/china/nvidias-huang-face-congress-after-spy-scandal-triggered-leadership-crisis-2026-12-01/",
-      "url": "https://www.reuters.com/world/china/nvidias-huang-face-congress-after-spy-scandal-triggered-leadership-crisis-2026-12-01/",
-      "external_url": "https://www.reuters.com/world/china/nvidias-huang-face-congress-after-spy-scandal-triggered-leadership-crisis-2026-12-01/"
+      "id": "https://www.reuters.com/legal/litigation/us-house-vote-sweeping-energy-infrastructure-permitting-bill-2026-12-01/",
+      "url": "https://www.reuters.com/legal/litigation/us-house-vote-sweeping-energy-infrastructure-permitting-bill-2026-12-01/",
+      "external_url": "https://www.reuters.com/legal/litigation/us-house-vote-sweeping-energy-infrastructure-permitting-bill-2026-12-01/"
+    },
+    {
+      "title": "New York fines Target $13.25 million for violating plastic bag ban",
+      "date_published": "2026-12-01T16:40:41.703Z",
+      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/UXHDMBPCZVLPZHFS33M2QM4ZRA.jpg?auth=37040e3beb87f85a22179e2dadcd4e7af94fe835b0cda26a57c8dda225fb63ee&height=1005&width=1920&quality=80&smart=true\" alt=\"A Target store is seen in the Brooklyn borough of New York, U.S., November 14, 2017. REUTERS/Brendan McDermid/File Photo\" /><figcaption>A Target store is seen in the Brooklyn borough of New York, U.S., November 14, 2017. REUTERS/Brendan McDermid/File Photo</figcaption></figure><p>NEW YORK, Dec 1 (Reuters) - Target (TGT.N) will pay a $13.25 million civil fine and remove more than 8.8 million pounds of plastic from store-branded packaging to settle charges it violated New York's plastic bag ban, the state's Attorney General Letitia James said on Tuesday.</p><p>James said at least 53 of Target's 109 stores in the state gave customers bags made of non-woven polypropylene, a plastic that looks and feels like fabric, for six years after the Bag Waste Reduction Act took effect in 2020.</p><p>Most of the stores were in the New York City area, and plastic bags were distributed as recently as October, James said. The law allows plastic bags for raw meat and produce.</p><p>Target did not immediately respond to a request for comment.</p><p>Under an assurance of discontinuance, Target pledged to reduce the weight of plastic in store-branded packaging by 4,000 metric tons (8.82 million pounds) by the end of its 2031 fiscal year, expected around January 31, 2032.</p><p>Target cooperated with James' probe. The Minneapolis-based retailer had 2,026 stores as of October 31.</p><p>Reporting by Jonathan Stempel in New York; Editing by Chizu Nomiyama</p>",
+      "authors": [
+        {
+          "name": "Jonathan Stempel",
+          "url": "https://www.reuters.com/authors/jonathan-stempel/"
+        }
+      ],
+      "image": "https://www.reuters.com/resizer/v2/UXHDMBPCZVLPZHFS33M2QM4ZRA.jpg?auth=37040e3beb87f85a22179e2dadcd4e7af94fe835b0cda26a57c8dda225fb63ee&height=1005&width=1920&quality=80&smart=true",
+      "language": "en",
+      "tags": [
+        "Legal",
+        "Litigation",
+        "Target Corp",
+        "Plastic Bag Ban",
+        "New York"
+      ],
+      "attachments": [],
+      "id": "https://www.reuters.com/legal/litigation/new-york-fines-target-1325-million-violating-plastic-bag-ban-2026-12-01/",
+      "url": "https://www.reuters.com/legal/litigation/new-york-fines-target-1325-million-violating-plastic-bag-ban-2026-12-01/",
+      "external_url": "https://www.reuters.com/legal/litigation/new-york-fines-target-1325-million-violating-plastic-bag-ban-2026-12-01/"
+    },
+    {
+      "title": "US Cyber Week shoppers jump to about 220 million, NRF data shows",
+      "date_published": "2026-12-01T16:28:08Z",
+      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/FTMSN74THVOKVF7BVFUTWQ7OPM.jpg?auth=11ff264f73eb130bbd2b7a18dae50578dada5a43480c11ac61f381f1f4fb9de9&height=1005&width=1920&quality=80&smart=true\" alt=\"Shoppers browse for Black Friday sales at a Finish Line shoe store inside the Macy's flagship store in the Herald Square neighborhood of New York City, US, November 27, 2026. REUTERS/Bing Guan/File Photo\"/><figcaption>Shoppers browse for Black Friday sales at a Finish Line shoe store inside the Macy's flagship store in the Herald Square neighborhood of New York City, US, November 27, 2026. REUTERS/Bing Guan/File Photo</figcaption></figure><p>Dec 1 (Reuters) - Roughly 220 million Americans shopped over the five days from Thanksgiving through Cyber Monday this year, data from the National Retail Federation showed on Tuesday, surpassing its forecast of 182.7 million shoppers and topping last year's 203 million.</p><ul><li>Over the long weekend, consumers spent an average of $346.73 on holiday-related purchases, the highest since 2019</li><li>Gifts accounted for the largest share of purchases at $252.42, on average</li><li>Consumers also used AI for product recommendations and image searches, as well as to track budgets and gift lists, the report showed</li><li>\"Consumers are choosing to spend rather than save despite higher costs due to tariffs, inflation, and energy costs\", NRF Chief Economist Mark Mathews said</li><li>About 154.3 million consumers shopped in stores, while about 132 million bought merchandise online, the report said</li><li>Major retailers including Amazon (AMZN.O), Walmart (WMT.O) and Best Buy (BBY.N) began offering early discounts across discretionary categories, including deals on TVs, markdowns on grills, home goods and appliances as well as offers on beauty products</li></ul><p>Reporting by Shania S Thomas and Juveria Tabassum in Bengaluru; Editing by Diti Pujara</p>",
+      "authors": [
+        {
+          "name": "Shania S Thomas",
+          "url": "https://www.reuters.com/authors/shania-s-thomas/"
+        },
+        {
+          "name": "Juveria Tabassum",
+          "url": "https://www.reuters.com/authors/juveria-tabassum/"
+        }
+      ],
+      "image": "https://www.reuters.com/resizer/v2/FTMSN74THVOKVF7BVFUTWQ7OPM.jpg?auth=11ff264f73eb130bbd2b7a18dae50578dada5a43480c11ac61f381f1f4fb9de9&height=1005&width=1920&quality=80&smart=true",
+      "attachments": [
+        {
+          "url": "https://www.reuters.com/resizer/v2/FTMSN74THVOKVF7BVFUTWQ7OPM.jpg?auth=11ff264f73eb130bbd2b7a18dae50578dada5a43480c11ac61f381f1f4fb9de9&height=1005&width=1920&quality=80&smart=true",
+          "mime_type": "image/jpeg",
+          "title": "Shoppers browse for Black Friday sales at a Finish Line shoe store inside the Macy's flagship store in the Herald Square neighborhood of New York City, US, November 27, 2026. REUTERS/Bing Guan/File Photo"
+        }
+      ],
+      "id": "https://www.reuters.com/world/us/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says-2026-12-01/",
+      "url": "https://www.reuters.com/world/us/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says-2026-12-01/",
+      "external_url": "https://www.reuters.com/world/us/about-220-million-shopped-during-cyber-week-this-year-trade-body-nrf-says-2026-12-01/"
+    },
+    {
+      "title": "Wall Street Journal seeks $1 million in legal fees from Trump after defeating lawsuit",
+      "date_published": "2026-12-01T16:03:58Z",
+      "content_html": "<img src=\"https://www.reuters.com/resizer/v2/7BQHWKCH4JOBZEI2EY3SLLV2R4.jpg?auth=e6f9990f90869f6ee5af82e5ce1a01eeda235856b82e30b1e21116f8d7ab511b&height=1005&width=1920&quality=80&smart=true\" alt=\"US President Donald Trump arrives at the White House in Washington, DC US, November 29, 2026. REUTERS/Anna Rose Layden/File Photo\" /><p>WASHINGTON, Dec 1 (Reuters) - The Wall Street Journal has asked a judge to award it more than $1 million in legal fees after defeating a lawsuit by US President Donald Trump that alleged the news organization defamed him in its reporting on his ties to deceased financier and sex offender Jeffrey Epstein.</p><p>In a <a href=\"https://fingfx.thomsonreuters.com/gfx/legaldocs/gdvzldxygvw/Motion%20for%20Attorneys'%20Fees%20(Trump%20v.%20Dow%20Jones)%204928-8773-4496%20v.10.pdf\" target=\"_blank\" rel=\"noopener\">court filing</a> late on Monday, the Journal and its parent companies, Dow Jones and Rupert Murdoch's News Corp <a href=\"https://www.reuters.com/markets/companies/NWSA.O\" target=\"_blank\" rel=\"noopener\">(NWSA.O)</a>, told US District Judge Darrin Gayles in Miami that they are entitled to recover legal fees under a Florida law designed to discourage lawsuits aimed at silencing protected speech on matters of public concern.</p><p>The lawsuit was one of several that Trump has filed in his personal capacity against news organizations, amid what critics describe as a <a href=\"https://www.reuters.com/investigates/special-report/usa-trump-retribution-tracker/\">broader effort</a> to pressure the media.</p><p>Gayles in October <a href=\"https://www.reuters.com/world/us-judge-dismisses-trumps-lawsuit-against-wall-street-journal-with-prejudice-2026-10-31/\">dismissed</a> the case after finding the Republican president had not proven the Journal acted with “actual malice,” a key requirement in defamation lawsuits. Trump has appealed to the Atlanta-based 11th US Circuit Court of Appeals.</p><p>A spokesperson for Trump's legal team in a statement said the president “will continue to press forward in his powerhouse lawsuit against the Wall Street Journal and all of the other defendants.”</p><p>The Journal and its lawyers did not immediately respond to requests for comment on Tuesday.</p><p>Trump had sought <a href=\"https://www.reuters.com/legal/government/trump-refiles-10-billion-defamation-suit-against-wsj-over-report-epstein-ties-2026-05-28/\">$10 billion</a> in damages, claiming the Journal and Dow Jones tarnished his reputation with an article describing a birthday card to Epstein as bearing Trump’s signature. Trump and his lawyers said the card is fake.</p><p>The Journal's lawyers at law firms Dechert, Davis Wright Tremaine and Gunster, Yoakley &amp; Stewart said in their filing that they spent 1,130 hours defending against Trump’s claims, which they called meritless.</p><p>They said the case had been “prolonged and multiplied by plaintiff’s own litigation choices.”</p><p>Reporting by Mike Scarcella; Editing by David Bario and Hugh Lawson</p>",
+      "authors": [
+        {
+          "name": "Mike Scarcella",
+          "url": "https://www.reuters.com/authors/mike-scarcella/"
+        }
+      ],
+      "image": "https://www.reuters.com/resizer/v2/7BQHWKCH4JOBZEI2EY3SLLV2R4.jpg?auth=e6f9990f90869f6ee5af82e5ce1a01eeda235856b82e30b1e21116f8d7ab511b&height=1005&width=1920&quality=80&smart=true",
+      "tags": [
+        "Legal",
+        "Government",
+        "Litigation"
+      ],
+      "attachments": [],
+      "id": "https://www.reuters.com/legal/government/wall-street-journal-seeks-1-million-legal-fees-trump-after-defeating-lawsuit-2026-12-01/",
+      "url": "https://www.reuters.com/legal/government/wall-street-journal-seeks-1-million-legal-fees-trump-after-defeating-lawsuit-2026-12-01/",
+      "external_url": "https://www.reuters.com/legal/government/wall-street-journal-seeks-1-million-legal-fees-trump-after-defeating-lawsuit-2026-12-01/"
+    },
+    {
+      "title": "Strong demand keeps US manufacturing PMI near four-year high in November",
+      "date_published": "2026-12-01T15:04:13Z",
+      "content_html": "<img src=\"https://www.reuters.com/resizer/v2/4SQ2Z4F76NNMPNKAIC4O2L2ULU.jpg?auth=d4a4730b1ab42c7acffc43c1aacb4dcc9ac5db0a1bb16f72c9ee706c5bc29f88&height=1005&width=1920&quality=80&smart=true\" alt=\"Line workers spot weld parts of the frame on the flex line at Nissan Motor Co's automobile manufacturing plant in Smyrna, Tennessee, U.S., August 23, 2018. REUTERS/William DeShazer/File Photo\" /><p>WASHINGTON, Dec 1 (Reuters) - US manufacturing activity hovered near four-year highs in November, underpinned by strong order growth that is boosting factory employment, though price pressures remained elevated.</p><p>The Institute for Supply Management said on Tuesday its manufacturing PMI inched down to 55.4 last month from 55.5 in October. The PMI is within striking distance of July's reading of 55.6, which was the highest level since May 2022. Economists polled by Reuters had forecast the PMI dipping to 55.0.</p><p>The PMI has stayed above the 50 threshold this year, indicating growth in manufacturing, which accounts for about 9.7% of the economy. Robust domestic demand, mostly resilient consumer spending and businesses aggressively investing in artificial intelligence, have blunted the hit on manufacturing from the US-Israeli war with Iran.</p><p>The conflict, now in its 10th month, has raised energy prices and is fueling inflation. A cloud, however, is hanging over AI.</p><p>Broader questions about AI funding, profitability, regulation and public resistance to data-center developments have emerged and persist even after the surprise reinstatement of Nvidia CEO Jensen Huang. Tech firms have borrowed huge sums over the past year for AI spending.</p><p>Economists said these factors could slow AI-related investment next year. They were already expecting higher interest rates as the Federal Reserve tries to tame inflation to weigh on the non-AI segments of manufacturing.</p><p>The ISM survey's new orders measure increased to 56.9 last month from 55.5 in October. There was also an increase in export orders. Strong demand kept supply chains under strain. The survey's supplier deliveries index rose to 60.2 from 59.1 in October. A reading above 50 indicates slower deliveries. As a result, input prices remained elevated, though the pace of increase slowed. That likely reflected a pullback in oil prices.</p><p>The survey's gauge of prices paid for inputs slipped to a still-high 70.2 from 75.2 in October, compared with forecasts for 72.0.</p><p>Economists expect inflation will remain above the Federal Reserve's 2% target next year. The US central bank is expected to raise its benchmark overnight interest rate by 25 basis points next week to a 4.00%-4.25% range. Some economists expect another rate hike in January.</p><p>With demand remaining strong, manufacturing employment increased further. A measure of factory jobs rose to 54.2, the highest reading since August 2022, from 52.4 in October and above forecasts for 52.5. Manufacturing payrolls have increased by 101,000 jobs this year.</p><p>Reporting by Lucia Mutikani; Editing by Chizu Nomiyama</p>",
+      "authors": [
+        {
+          "name": "Lucia Mutikani"
+        }
+      ],
+      "image": "https://www.reuters.com/resizer/v2/4SQ2Z4F76NNMPNKAIC4O2L2ULU.jpg?auth=d4a4730b1ab42c7acffc43c1aacb4dcc9ac5db0a1bb16f72c9ee706c5bc29f88&height=1005&width=1920&quality=80&smart=true",
+      "tags": [
+        "Business",
+        "PMI",
+        "US Manufacturing",
+        "ISM",
+        "Inflation",
+        "AI",
+        "Federal Reserve"
+      ],
+      "attachments": [],
+      "id": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/",
+      "url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/",
+      "external_url": "https://www.reuters.com/business/strong-demand-keeps-us-manufacturing-pmi-near-four-year-high-november-2026-12-01/"
     },
     {
       "title": "How soaring diesel prices have raised costs across the US oil patch",
@@ -442,385 +738,6 @@
       "id": "https://www.reuters.com/legal/government/mlb-pitchers-clase-ortiz-cheated-all-fans-with-bet-rigging-scheme-jury-hears-2026-11-30/",
       "url": "https://www.reuters.com/legal/government/mlb-pitchers-clase-ortiz-cheated-all-fans-with-bet-rigging-scheme-jury-hears-2026-11-30/",
       "external_url": "https://www.reuters.com/legal/government/mlb-pitchers-clase-ortiz-cheated-all-fans-with-bet-rigging-scheme-jury-hears-2026-11-30/"
-    },
-    {
-      "title": "US Senate backs replacement for Alaska federal judge toppled by misconduct scandal",
-      "date_published": "2026-12-01T00:55:51.976Z",
-      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/VC2QRKPIKBJSDBWFQPS6R2XO74.jpg?auth=9f5955209a97304b5cc0ba09f980b657ec93972102c213dbb664d13deda5d40a&height=1005&width=1920&quality=80&smart=true\" alt=\"Kyle Reardon appears before the US Senate Judiciary Committee in Washington, DC, US, September 16, 2026, for a hearing on his nomination to be a federal district court judge in Alaska, in this screengrab from video. US Senate/Handout via REUTERS THIS IMAGE HAS BEEN SUPPLIED BY A THIRD PARTY\" /><figcaption>Kyle Reardon appears before the US Senate Judiciary Committee in Washington, DC, US, September 16, 2026, for a hearing on his nomination to be a federal district court judge in Alaska, in this screengrab from video. US Senate/Handout via REUTERS THIS IMAGE HAS BEEN SUPPLIED BY A THIRD PARTY</figcaption></figure><p>Nov 30 (Reuters) - The US Senate on Monday provided bipartisan backing to one of President Donald Trump's judicial nominees as it moved to fill an Alaska district court vacancy stemming from a misconduct scandal two years ago.</p><p>Ten members of the Democratic caucus joined with Senate Republicans in voting 59-36 to elevate US Magistrate Judge Kyle Reardon and confirm him to a district court seat previously held by former US District Judge Joshua Kindred, who resigned after being accused of sexual misconduct.</p><p>The vote was the first of several expected in the days after Thanksgiving on Trump's remaining judicial nominees, as Republicans race to confirm as many as possible before Democrats take control of the chamber on January 3 after winning a majority in the midterm elections.</p><p>Kindred <a href=\"https://www.reuters.com/world/us/federal-judge-alaska-resigned-after-sexual-misconduct-probe-panel-says-2024-07-09/\">resigned</a> in July 2024 after the 9th Circuit Judicial Council found that he created a hostile work environment for his law clerks and fostered an inappropriate sexualized relationship with one of them, whom he went on to have two sexual encounters with after she joined the local US Attorney's Office.</p><p>The Alaska Supreme Court in November 2025 disbarred Kindred, who had been appointed to the bench in 2020 by Trump.</p><p>His resignation contributed to a prolonged shortage of judges in Alaska, where one of the state's three other district court seats had been open since 2022. Both vacancies have now been filled by Trump during his second term with Reardon's confirmation.</p><p>\"We certainly need this given the extended vacancies that the court has experienced,\" Republican Senator Lisa Murkowski said at a Senate Judiciary Committee hearing in September on Reardon's <a href=\"https://www.reuters.com/legal/government/trump-names-nine-new-judicial-nominees-november-midterms-loom-2026-08-19/\">nomination</a>.</p><p>Reardon has served as a federal magistrate judge since 2007. Before joining the bench, he worked as a federal prosecutor and served in the US Army Judge Advocate General's Corps.</p><p>His nomination encountered little Democratic opposition. Several Democrats supported him, including Senator Dick Durbin, the top Democrat on the Senate Judiciary Committee, who was among the Democrats who voted in favor of Reardon on Monday.</p><p>In his February 2025 application to Murkowski for judgeship, Reardon wrote that, \"At this time, when confidence in the judiciary is at historic lows, it is critical that a district court judge be someone who has a demonstrated record of service and leadership.\"</p><p>Responding later to a written question from Durbin about why he thought confidence was so low, Reardon cited broader public perceptions about how courts decide cases and \"unique issues\" in Alaska stemming from the 9th Circuit's findings in Kindred's misconduct case.</p>",
-      "authors": [
-        {
-          "name": "Nate Raymond",
-          "url": "https://www.reuters.com/authors/nate-raymond/"
-        }
-      ],
-      "image": "https://www.reuters.com/resizer/v2/VC2QRKPIKBJSDBWFQPS6R2XO74.jpg?auth=9f5955209a97304b5cc0ba09f980b657ec93972102c213dbb664d13deda5d40a&height=1005&width=1920&quality=80&smart=true",
-      "tags": [
-        "NRLIN:OJUD",
-        "TOPIC:WORLD-US-ALASKA",
-        "RULES:TRUMP",
-        "TOPIC:US-ELECTION-SECURITY",
-        "BACT",
-        "BIZ",
-        "CLJ",
-        "GEN",
-        "JUDIC",
-        "MNGISS",
-        "POL",
-        "POTUS",
-        "SEN",
-        "VOTE",
-        "VOTS",
-        "WASH",
-        "AMERS",
-        "US",
-        "NAMER",
-        "USAAK",
-        "LEGAL",
-        "REUTERS-LEGAL",
-        "NRLIN:OLEG",
-        "NRLPA:OPUB",
-        "NRLIN:OGOV",
-        "DEST:OUSDNM",
-        "DEST:OLEG",
-        "DEST:OPUB",
-        "DEST:OGOV",
-        "DEST:OJUD",
-        "DEST:LIT"
-      ],
-      "attachments": [],
-      "id": "https://www.reuters.com/legal/government/us-senate-backs-replacement-alaska-federal-judge-toppled-by-misconduct-scandal-2026-12-01/",
-      "url": "https://www.reuters.com/legal/government/us-senate-backs-replacement-alaska-federal-judge-toppled-by-misconduct-scandal-2026-12-01/",
-      "external_url": "https://www.reuters.com/legal/government/us-senate-backs-replacement-alaska-federal-judge-toppled-by-misconduct-scandal-2026-12-01/"
-    },
-    {
-      "title": "Toyflation? US holiday shoppers face rare price rises for playthings",
-      "date_published": "2026-11-30T11:02:19Z",
-      "content_html": "<img src=\"https://www.reuters.com/resizer/v2/5QIRGY6N7RMGPN3B4XBNOS4TBY.jpg?auth=80566d6d20f59fdbbff252b7f83aad66c81a05f1a92bfbdd81461842b69fe4fd&height=1005&width=1920&quality=80&smart=true\" alt=\"A customer shops for toys for holiday gifts at a Walmart Supercenter retail store in North Bergen, New Jersey, U.S., November 21, 2025. REUTERS/Mike Segar\" /><p>Nov 30 (Reuters) - Shoppers are in for a big sticker shock in the toy aisle this holiday season as the effects of high oil prices from the war in Iran deliver a lasting bite.</p><p>Not only will shoppers find things pricier, in some cases they may find slimmer pickings as some retailers opt not to carry some toys rather than pass along higher costs.</p><p>Government data shows toy prices have climbed about 13.2% over the last 10 months, roughly three times the pace of overall inflation.</p><p>If that rate is sustained through the end of the year, it would mark the largest annual increase since the US began tracking toys as a category about 50 years ago, according to the Bureau of Labor Statistics. This is a dramatic shift for consumers who have come to expect falling prices for playthings.</p><p>Since the 1990s, toy prices almost always fell each year — until the post-pandemic inflation surge that boosted all prices. But even in the big year for COVID inflation, 2021, toys only rose 2.2% compared to the overall 7% inflation rate that year.</p><p>Some economists blame this year's price jump on tariffs, which have contributed. But the main reason is the war in the Middle East, they say.</p><p>Research by Caroline Freund, an economics professor at the University of California, San Diego, looked at the largest toy import category from China and found that when duties went up, import prices fell, largely offsetting the tariffs.</p><p>Consumer prices followed suit: She said that toy inflation in the Consumer Price Index was below 1% after tariffs hit and only began to rise notably after the US-Iran war began, and oil prices spiked due to shipping disruptions.</p><h2>SOME RELIEF EXPECTED</h2><p>Toy manufacturers say they are indeed dealing with a wave of rising costs, as toys travel long distances — mostly from Asia — and supply chains rely on pricier fuel. Also, the toys themselves are largely made of plastic, a petroleum product.</p><p>\"Frankly I think some of the shipping companies are also taking advantage\" of the situation to hike prices, said Isaac Larian, chief executive of Bratz doll maker MGA Entertainment.</p><p>Larian said he believes the spike in oil prices is \"temporary,\" so MGA hasn't increased the prices it charges.</p><p>\"Right after Chinese New Year, we expect prices to go down,\" he said, referring to the holiday in China in February. \"We already see the price of oil coming down,\" he said.</p><p>Larian's main concern is whether there will be enough toys on shelves this holiday season.</p><p>Many retailers cut back on orders this year, fearing consumers would balk at higher price tags and shy away from purchases, he said. Larian thinks that's misguided. \"The consumer will not buy extra clothes or not upgrade their iPhone to make sure there's a toy for that child under the Christmas tree,\" he said.</p><p>Mark Mintman, CFO of Atlanta-based Kids2, a maker of toys and infant products, also sees the current commodity price surge as a passing phenomenon. Kids2 makes most of its products in China.</p><p>Mintman said commodity inflation is hitting the industry hard, but it's not the only factor pushing up prices. For instance, the price of computer chips used in electronic toys is up sharply and supplies are strained. But by mid-2027, he said he expects to see \"some normalcy\" in those prices.</p><h2>TARIFFS AND TOYS</h2><p>When President Donald Trump's administration levied sweeping \"liberation day\" tariffs on Chinese and other foreign goods last year, many toys faced a constantly changing level of tariffs, which peaked as high as 145%. The US Supreme Court later invalidated those tariffs, and rates now stand at 12.5%.</p><p>Tariff relief could be coming.</p><p>In late September, the administration said toys are among the goods designated for favorable tariff treatment under a new US-China Board of Trade. Toys are the largest category on the relief list. Though no reductions have been implemented so far, new tariffs announced on November 25 didn't apply to toys.</p><p>Still, a year of rising prices has taken a toll on the shelves of Mischief Toy Store in St. Paul, Minnesota. Dan Marshall, the store's co-owner, said he has discontinued some lines rather than try to pass the bill along to consumers.</p><p>One popular line of play figurines was a \"great\" $25 toy, he said. \"But it doesn't work as a $45 toy. We stopped ordering after last Christmas and didn't order for 2026.\"</p><p>Marshall said he now spends much of his time tracking price increases on every order that comes in. \"Every shipment we get,\" he said, \"we have to reevaluate what we paid for it, what we charge for it.\"</p>",
-      "authors": [
-        {
-          "name": "Timothy Aeppel",
-          "url": "https://www.reuters.com/authors/timothy-aeppel/"
-        }
-      ],
-      "image": "https://www.reuters.com/resizer/v2/5QIRGY6N7RMGPN3B4XBNOS4TBY.jpg?auth=80566d6d20f59fdbbff252b7f83aad66c81a05f1a92bfbdd81461842b69fe4fd&height=1005&width=1920&quality=80&smart=true",
-      "tags": [
-        "BUSINESS-TARIFFS",
-        "INFL",
-        "OILG",
-        "TOYRET",
-        "TOYWHL",
-        "RET",
-        "SHOP",
-        "US",
-        "NAMER"
-      ],
-      "attachments": [],
-      "id": "https://www.reuters.com/business/retail-consumer/toyflation-us-holiday-shoppers-face-rare-price-rises-playthings-2026-11-30/",
-      "url": "https://www.reuters.com/business/retail-consumer/toyflation-us-holiday-shoppers-face-rare-price-rises-playthings-2026-11-30/",
-      "external_url": "https://www.reuters.com/business/retail-consumer/toyflation-us-holiday-shoppers-face-rare-price-rises-playthings-2026-11-30/"
-    },
-    {
-      "title": "Consumer advocates ask US to delay PJM capacity auction over data center demand",
-      "date_published": "2026-11-30T21:32:52Z",
-      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/EKG4NK7GMRIVXKXOL5L4GJETAY.jpg?auth=51b0b6288514634423580fee6f8efa136b345c161cbb6127b492c598024aad19&height=1005&width=1920&quality=80&smart=true\" alt=\"A sign opposing data centers is posted in the front yard of a home near Circleville, Ohio, US, October 29, 2026. REUTERS/Shannon Stapleton/File Photo\" /><figcaption>A sign opposing data centers is posted in the front yard of a home near Circleville, Ohio, US, October 29, 2026. REUTERS/Shannon Stapleton/File Photo</figcaption></figure><p>NEW YORK, Nov 30 (Reuters) - Consumer advocates with five US states urged federal regulators on Monday to delay the country's biggest power auction, which grid operator PJM Interconnection plans to hold, arguing that inflated data center demand forecasts will drive up electricity costs for everyday homes and businesses.</p><ul><li>The Maryland Office of People's Counsel and consumer advocates for Ohio, Pennsylvania, Delaware and Illinois filed a complaint with the Federal Energy Regulatory Commission on Friday seeking to postpone PJM's December auction until the grid operator recalculates its data center demand forecasts.</li><li>\"The auction would procure capacity for forecasts of data center demand that are outdated, speculative, and don't account for recent public reports of significant reductions in expected data center demand during the auction's delivery year,\" the Maryland Office of People's Counsel said in a Monday release.</li><li>PJM said a postponement would not fix the grid's supply-and-demand imbalance and that consumer costs would not rise significantly as a result of the upcoming auction, partly due to a price ceiling that is currently in effect.</li><li>Energy demand from data centers is quickly outpacing electricity supplies in PJM, which covers 13 Midwest and Mid-Atlantic states, leading to sharply higher capacity prices. Those prices filter down to power bills for the 67 million people within PJM's footprint.</li><li>Not all of that demand is expected to materialize, however, meaning the supply crunch that is driving up prices may be exaggerated, the group said.</li></ul><p>Reporting by Laila Kearney in New York; editing by David Gaffen</p>",
-      "authors": [
-        {
-          "name": "Laila Kearney",
-          "url": "https://www.reuters.com/authors/laila-kearney/"
-        }
-      ],
-      "image": "https://www.reuters.com/resizer/v2/EKG4NK7GMRIVXKXOL5L4GJETAY.jpg?auth=51b0b6288514634423580fee6f8efa136b345c161cbb6127b492c598024aad19&height=1005&width=1920&quality=80&smart=true",
-      "attachments": [
-        {
-          "url": "https://www.reuters.com/resizer/v2/EKG4NK7GMRIVXKXOL5L4GJETAY.jpg?auth=51b0b6288514634423580fee6f8efa136b345c161cbb6127b492c598024aad19&height=1005&width=1920&quality=80&smart=true",
-          "mime_type": "image/jpeg",
-          "title": "A sign opposing data centers is posted in the front yard of a home near Circleville, Ohio, US, October 29, 2026. REUTERS/Shannon Stapleton/File Photo"
-        }
-      ],
-      "id": "https://www.reuters.com/world/us/consumer-advocates-ask-us-delay-pjm-capacity-auction-over-data-center-demand-2026-11-30/",
-      "url": "https://www.reuters.com/world/us/consumer-advocates-ask-us-delay-pjm-capacity-auction-over-data-center-demand-2026-11-30/",
-      "external_url": "https://www.reuters.com/world/us/consumer-advocates-ask-us-delay-pjm-capacity-auction-over-data-center-demand-2026-11-30/"
-    },
-    {
-      "title": "Trump says he is working on legislation to bring film, TV production back to US",
-      "date_published": "2026-11-30T04:11:04Z",
-      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/RUJSR43RJZMGHKI2NODAXZJ3SI.jpg?auth=5a91912f98d24fb67bf02595c750ec0c2721c6411adc00c13718cbe314c31c72&height=1005&width=1920&quality=80&smart=true\" alt=\"An installation of the Hollywood Sign for tourists to pose with is fenced off on the day U.S. President Donald Trump ordered a 100% tariff on foreign-made films in Los Angeles, California, U.S., September 29, 2025. REUTERS/Daniel Cole/File Photo\"><figcaption>An installation of the Hollywood Sign for tourists to pose with is fenced off on the day U.S. President Donald Trump ordered a 100% tariff on foreign-made films in Los Angeles, California, U.S., September 29, 2025. REUTERS/Daniel Cole/File Photo</figcaption></figure><p>Nov 29 (Reuters) - US President Donald Trump said on Sunday that he is working on legislation to bring back production of film, TV and other entertainment to the US, keen to reduce Hollywood's growing reliance on overseas production hubs.</p><p>Hollywood has increasingly turned to countries such as Canada, the UK and Australia, which offer attractive tax breaks for big-budget films and television productions.</p><p>\"Working hard on legislation to bring back Motion Picture, Television, and Entertainment PRODUCTION to the United States, where it belongs,\" Trump said in a post on Truth Social.</p><p>Trump said in September 2025 he would impose a 100% tariff on all films produced overseas that are brought to the US.</p><p>It was not clear from Trump's post on Sunday if he was referring to tariffs.</p><p>A coalition of American film unions and guilds has urged Trump to support tax incentives for domestic film production in a reconciliation package being drafted in Congress.</p><p>Reporting by Angela Christy in Bengaluru; Editing by Edwina Gibbs</p>",
-      "authors": [
-        {
-          "name": "Reuters"
-        }
-      ],
-      "image": "https://www.reuters.com/resizer/v2/RUJSR43RJZMGHKI2NODAXZJ3SI.jpg?auth=5a91912f98d24fb67bf02595c750ec0c2721c6411adc00c13718cbe314c31c72&height=1005&width=1920&quality=80&smart=true",
-      "tags": [
-        "Business",
-        "Media & Telecom",
-        "Trump",
-        "Film",
-        "TV",
-        "Tariffs",
-        "Hollywood"
-      ],
-      "attachments": [],
-      "id": "https://www.reuters.com/business/media-telecom/trump-says-he-is-working-legislation-bring-film-tv-production-back-us-2026-11-30/",
-      "url": "https://www.reuters.com/business/media-telecom/trump-says-he-is-working-legislation-bring-film-tv-production-back-us-2026-11-30/",
-      "external_url": "https://www.reuters.com/business/media-telecom/trump-says-he-is-working-legislation-bring-film-tv-production-back-us-2026-11-30/"
-    },
-    {
-      "title": "EPA water tests after Iowa blast show no lead contamination of drinking supplies",
-      "date_published": "2026-11-28T09:55:41Z",
-      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/VEEOFA5MMZPJVIJIRBEP465VPQ.jpg?auth=c63602658f3895c6f66e4d39324f1d2807b0fbd9fed3aa71f6818912033079b1&height=1005&width=1920&quality=80&smart=true\" alt=\"The US Army detonates a degraded stockpile of lead azide at the Iowa Army Ammunition Plant in Middletown, Iowa, US, November 25, 2026. REUTERS/Jim Urquhart\" /></figure><ul><li>EPA posts early water readings three days after detonation</li><li>US officials had declared success of operation on first day</li><li>Over 1,600 post-blast air, water, soil, dust samples collected</li></ul><p>Nov 28 (Reuters) - Lab results from the first water samples collected after the US Army detonation of an aging stockpile of lead-based explosives in Iowa found no evidence of contaminated drinking supplies attributed to the blast in surrounding areas, the US government said on Saturday.</p><p>The Environmental Protection Agency posted its findings online three days after the Army blew up nearly 5 tons (4,500 kg) of highly volatile lead azide stored in 68 degrading plastic drums.</p><p>The orchestrated demolition was carried out in two simultaneous explosions at an Army munitions depot in the tiny farming town of Middletown, Iowa, about 150 miles (240 km) southeast of Des Moines, the state capital.</p><p>Initial lab results found no lead in any of 38 samples taken from public water supplies in the region after the explosions, including samples of fully treated drinking water and samples of untreated water taken from the point of intake, the EPA said.</p><p>The results show the detonation \"did not result in an elevation of lead in water bodies that serve as sources of drinking water,\" the EPA said in its statement.</p><p>The statement did not explain the geographic distribution of the water samples analyzed so far or clarify how many bodies of water or treatment plants were covered by the findings.</p><p>The agency said further lab results were still to come from additional samples collected from tap water, soil, outdoor structural surfaces and interior surfaces of homes and other buildings.</p><p>The EPA said its teams collected a total of more than 1,600 air, water, soil and dust samples after the detonation, roughly the same number taken before the blast, and that 187 homes and other structures were assessed, including schools, playgrounds, churches and daycare centers.</p><h2>ZERO AIRBORNE LEAD DETECTED FOR 30 HOURS</h2><p>Residents living closest to the Iowa Army Ammunition Plant were evacuated before Wednesday's detonation as a precaution, while others sheltered in place inside their homes to avoid exposure to any lead dust emitted from the blast.</p><p>Immediately following the detonation, the Army and EPA said emission monitors had detected zero levels of airborne lead in the surrounding region, and an all-clear notice later in the day advised residents they could resume normal activities.</p><p>The EPA said on Saturday that its air monitoring operations recorded zero detection of airborne lead for 30 consecutive hours after the controlled detonation.</p><p>Army officials attributed the favorable air testing to an array of containment measures designed to muffle the blast and prevent toxic dust from being spewed over homes, crops and livestock beyond the detonation site.</p><p>Independent experts welcomed initial air quality readings but said atmospheric sampling was of limited value and that the real measure of lead fallout would come from sampling of water, soil, and structural surfaces, the analysis of which would take longer.</p><p>Lead exposure can cause a range of health problems, particularly in children, in whom it can interfere with cognitive development. Once it settles in the environment, it does not break down.</p><h2>DETONATION FOLLOWED DAYS OF PUBLIC RANCOR</h2><p>The \"controlled, mitigated detonation\" was conducted after days of public rancor and legal wrangling over the disposal plan, which US officials said was far safer than waiting for the chemicals to eventually blow up on their own.</p><p>The Army said that by the time an inspection of the stockpiled barrels in March found them to be on the verge of spontaneous explosion, it was too late to safely move the containers or to chemically neutralize them.</p><p>Critics, however, suggested that the situation reached crisis proportions because of inept management of the stockpile and poor planning.</p><p>Environmental groups filed suit challenging an emergency permit the EPA granted the Army to carry out the detonation, and President Donald Trump intervened on Monday to order the Army to hold off on the operation until the courts approved it.</p><p>Later that same day, the 8th US Circuit Court of Appeals upheld the EPA's permit and lifted an earlier injunction it had imposed on the demolition, clearing the way for the Army to proceed two days later.</p><p>Following the blast, residents of the area expressed a mix of relief that toxic exposure appeared to have been minimized, and skepticism about the government's level of transparency.</p><p>Army projections before the blast had shown that lead dust could settle on surfaces as far as 40 miles (64 km) southwest of the detonation site, extending through southeastern Iowa into northern Missouri.</p><p>US and Iowa agriculture officials also estimated that 350 farms might be affected by lead fallout based on weather forecasts.</p><p>Reporting by Steve Gorman in Los Angeles; additional reporting by Rishabh Jaiswal; Editing by Alex Richardson and Rod Nickel</p>",
-      "authors": [
-        {
-          "name": "Steve Gorman",
-          "url": "https://www.reuters.com/authors/steve-gorman/"
-        },
-        {
-          "name": "Rishabh Jaiswal"
-        }
-      ],
-      "image": "https://www.reuters.com/resizer/v2/VEEOFA5MMZPJVIJIRBEP465VPQ.jpg?auth=c63602658f3895c6f66e4d39324f1d2807b0fbd9fed3aa71f6818912033079b1&height=1005&width=1920&quality=80&smart=true",
-      "tags": [
-        "RSBI:CLIMATE-CHANGE",
-        "TOPIC:WORLD-US-IOWA",
-        "TOPIC:REUTERS-IMPACT-TOP-STORIES",
-        "SUSTAINABLE-BUSINESS",
-        "LEGAL",
-        "REUTERS-LEGAL"
-      ],
-      "attachments": [],
-      "id": "https://www.reuters.com/business/environment/first-soil-water-tests-after-iowa-lead-azide-blast-show-negligible-contamination-2026-11-28/",
-      "url": "https://www.reuters.com/business/environment/first-soil-water-tests-after-iowa-lead-azide-blast-show-negligible-contamination-2026-11-28/",
-      "external_url": "https://www.reuters.com/business/environment/first-soil-water-tests-after-iowa-lead-azide-blast-show-negligible-contamination-2026-11-28/"
-    },
-    {
-      "title": "Years after Sandy Hook massacre, US Supreme Court case targets assault weapons ban",
-      "date_published": "2026-11-28T11:06:22Z",
-      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/YL3RAQOJ5FKZPC5PTR6U2S5WKY.jpg?auth=f34eab8919735e7392ab11562e89ed22f56bff174e058305a0d60435cfdc4a92&height=1005&width=1920&quality=80&smart=true\" alt=\"Guns for sale at Southbury Trading Post in Southbury, Connecticut, US, November 25, 2026. REUTERS/Vincent Alban\"><figcaption>Guns for sale at Southbury Trading Post in Southbury, Connecticut, US, November 25, 2026. REUTERS/Vincent Alban</figcaption></figure><p>NEWTOWN, Connecticut, Nov 28 (Reuters) - In a country of frequent mass shootings, the December 14, 2012, massacre at Sandy Hook Elementary School in Newtown, Connecticut, has stood out. A lone gunman fired 154 rounds in under five minutes, killing 20 first-grade schoolchildren, ages 6 and 7, and 6 adults.</p><p>Connecticut lawmakers quickly responded to the deadliest elementary school shooting in US history by extending the state's ban on what it refers to as \"assault weapons\" to include the AR-15 and other semiautomatic rifles like the one used by the Sandy Hook shooter.</p><p>Nearly 14 years later, the US Supreme Court is scheduled to hear arguments on Wednesday in a case that could strike down that ban and declare a right under the US Constitution to possess firearms like the AR-15. Currently, 11 US states and Washington, DC, prohibit the AR-15 and similar weapons.</p><h2>A MOTHER'S PAIN</h2><p>For Nicole Hockley, whose 6-year-old son Dylan was killed at Sandy Hook — shot five times in the torso and head — the idea that the Supreme Court could upend the very law that emerged from the deaths of children in her community stirs anger.</p><p>\"This would basically be saying, 'We don't care what happened at Sandy Hook. We don't care that Connecticut wants to do something about it.' It would almost be saying, yet again, 'Dylan's life didn't matter,'\" Hockley, 55, said in an interview.</p><p>\"We have to value children's safety and people's safety as strongly as we value the right to have guns,\" Hockley added.</p><p>The Supreme Court, which has a 6-3 conservative majority, has taken an expansive view of the Constitution's Second Amendment, which protects the right to \"keep and bear arms.\" The court steadily broadened gun rights in landmark rulings in 2008, 2010 and 2022.</p><p>The justices will review Connecticut's ban and a similar ordinance in Cook County, Illinois, which includes Chicago. Lower courts ruled against plaintiffs who filed legal challenges to the bans, including the Second Amendment Foundation gun rights group and individuals seeking to own AR-15 platform firearms.</p><p>President Donald Trump's administration has backed the challengers in the case. A ruling is expected by the end of June.</p><p>The plaintiffs contend that the Supreme Court's recent precedents make it clear that, because rifles like the AR-15 are owned by tens of millions of Americans and therefore are in \"common use,\" they cannot be banned.</p><p>They note that the court's 2008 ruling in a case called District of Columbia v. Heller, which struck down a ban on handguns in Washington, DC, concluded that \"the sorts of weapons protected\" by the Second Amendment are those that are \"in common use.\"</p><p>\"The stakes in this case couldn't be higher,\" Bill Sack, an official at the Second Amendment Foundation, told Reuters. \"If the government has the power to categorically ban the most popular guns in the country, then the right to 'keep and bear arms' is a dead letter.\"</p><h2>'UNUSUALLY DANGEROUS'</h2><p>Connecticut, which further extended its ban in 2023, has said that under current Supreme Court precedents, governments may restrict excessively dangerous weapons, and historically have done so precisely because their popularity posed immediate dangers to society.</p><p>\"From 14th-century England to 21st century America, governments have restricted weapons because of their unusually dangerous properties,\" the state wrote in a brief, citing the launcegay, Bowie knife and the \"Tommy gun\" as past examples.</p><p>\"And the AR-15 is the signal example of an unusually dangerous weapon today given its unprecedented lethality and frequent use in mass-casualty events and law-enforcement killings,\" the state said.</p><p>Originally developed for the military, AR-15 rifles have features that can kill more people more quickly than any other commercially available weapon, the state said. Since 2012, AR-15s or similar rifles have been used in 12 of the 17 deadliest mass shootings in the United States, including at Sandy Hook Elementary School, the state said.</p><p>To Dane Hassan, owner of Southbury Trading Post, a small gun shop about 6 miles (10 km) from the school, Connecticut's strict gun laws mean that firearms enthusiasts like him are constantly on the defensive.</p><p>\"Every year, more and more seems to be taken away,\" said Hassan, a former US Marine and state police officer. \"It's frustrating for the law-abiding citizen.\"</p><p>Hassan, 56, said he supports certain restrictions, such as criminal background checks for gun buyers. But Hassan said the Supreme Court should strike down the ban on AR-15s, though he is not involved in the case.</p><p>\"Unfortunately there have been some bad actors over the years that have used that platform to commit heinous crimes. And obviously I feel terrible for the victims and their families,\" Hassan said.</p><p>\"But just to take that one platform and ban it doesn't stop anything,\" Hassan said, urging a stronger, national focus on people with mental health issues.</p><p>\"Bad people with bad intentions will use whatever they can get to commit heinous crimes,\" Hassan said.</p><p>The individual plaintiffs challenging Connecticut's law declined to comment for this story, according to their lawyer.</p><p>Outside a busy preschool in Newtown, a teaching assistant who had cared for some of the children killed at Sandy Hook said she worries about the consequences of lifting the ban.</p><p>\"What would you do to protect everybody? Children are so innocent. They don't have a voice,\" said Debi, 61, who asked that her last name not be used.</p><p>The Manhattan-based 2nd US Circuit Court of Appeals sided with Connecticut, rejecting the argument that AR-15s are protected because they are \"in common use.\" The Chicago-based 7th US Circuit Court of Appeals similarly upheld the Cook County measure.</p><h2>HOTLY CONTESTED CASE</h2><p>The case involves one of the most polarizing issues in the United States, which has the highest rate of gun ownership in the world. Both sides have attracted numerous outside groups backing their positions in briefs submitted to the court.</p><p>Even the use of the words \"assault weapon\" is contested. The plaintiffs call it a political term that exploits public confusion between semiautomatic rifles and fully automatic machineguns. Ban proponents point out that the firearms industry itself had long referred to them as assault rifles or assault weapons.</p><p>Hockley, who co-founded a national group called Sandy Hook Promise that trains students and educators on preventing school shootings, lamented the \"politicized and divisive landscape\" over gun regulation in the US.</p><p>\"Protecting children and protecting constitutional rights can coexist,\" Hockley said.</p><p>\"I'm imagining that the Supreme Court justices have children in their lives. And I recognize their job is to interpret and uphold the law,\" Hockley said. \"But can they look at their child and say, 'I'm going to override Connecticut's laws to protect its own people, and I'm going to value the AR-15 and semiautomatic rifles over your life?' It just makes no sense.\"</p><p>(This Nov 28 story has been repeated with no changes to text.)</p><p>Reporting by Andrew Chung; Editing by Will Dunham</p>",
-      "authors": [
-        {
-          "name": "Andrew Chung",
-          "url": "https://www.reuters.com/authors/andrew-chung/"
-        }
-      ],
-      "image": "https://www.reuters.com/resizer/v2/YL3RAQOJ5FKZPC5PTR6U2S5WKY.jpg?auth=f34eab8919735e7392ab11562e89ed22f56bff174e058305a0d60435cfdc4a92&height=1005&width=1920&quality=80&smart=true",
-      "tags": [
-        "Legal",
-        "Government",
-        "Litigation",
-        "Second Amendment",
-        "Supreme Court",
-        "Assault Weapons",
-        "Sandy Hook",
-        "Connecticut",
-        "Cook County"
-      ],
-      "attachments": [
-        {
-          "url": "https://www.reuters.com/resizer/v2/YL3RAQOJ5FKZPC5PTR6U2S5WKY.jpg?auth=f34eab8919735e7392ab11562e89ed22f56bff174e058305a0d60435cfdc4a92&height=1005&width=1920&quality=80&smart=true",
-          "mime_type": "image/jpeg",
-          "title": "Guns for sale at Southbury Trading Post in Southbury, Connecticut, US, November 25, 2026. REUTERS/Vincent Alban"
-        }
-      ],
-      "id": "https://www.reuters.com/legal/government/years-after-sandy-hook-massacre-us-supreme-court-case-targets-assault-weapons-2026-11-28/",
-      "url": "https://www.reuters.com/legal/government/years-after-sandy-hook-massacre-us-supreme-court-case-targets-assault-weapons-2026-11-28/",
-      "external_url": "https://www.reuters.com/legal/government/years-after-sandy-hook-massacre-us-supreme-court-case-targets-assault-weapons-2026-11-28/"
-    },
-    {
-      "title": "US Black Friday online spend rises 11% to a new high of $13.1 billion",
-      "date_published": "2026-11-28T14:07:40.902Z",
-      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/XLJCK3Z4ERKOLG3DISZ6NRNB4Y.jpg?auth=544da1cc296a2722cbc4ddad6da3edfecfb3e02412d4c40dc361a44572112dfb&height=1005&width=1920&quality=80&smart=true\" alt=\"Shoppers move through the Tysons Corner Center on Black Friday in Tysons, Virginia, US, November 27, 2026. REUTERS/Anna Rose Layden\" /><figcaption>Shoppers move through the Tysons Corner Center on Black Friday in Tysons, Virginia, US, November 27, 2026. REUTERS/Anna Rose Layden</figcaption></figure><p>Nov 28 (Reuters) - US online spending rose 11% to $13.1 billion on Black Friday, data from Adobe Analytics showed, topping its forecast as shoppers snapped up popular toys and AI-powered gadgets and stocked up on essentials as inflation weighs on holiday budgets.</p><p>The spending total beat Adobe's forecast of about $12.9 billion, helped by discounts and promotions on apparel and appliances as retailers sought to woo Americans weighed down by inflation and high gas prices.</p><p>While electronics and gaming were among the strongest-selling categories, shoppers also used discounts to stock up on everyday essentials such as cleaning supplies, pet care products and personal hygiene items, the Adobe report said.</p><p>The data comes as inflation, running at 3.8%, continues to strain household finances. Foot traffic at US stores was down 2.2% from a year earlier at nearly 930 million visits on Black Friday, according to PassBy, a geospatial analytics company.</p><p>Black Friday and Cyber Monday bookend one of the retail sector's busiest periods of the year.</p><p>Adobe expects US online spending on Cyber Monday to jump 6.2% to $15.1 billion, contributing to about $47.5 billion in overall sales during the five-day Thanksgiving shopping period, the report said.</p><p>The morning after Black Friday, Kristy Martinez, 46, in Williamsburg, Brooklyn, said she planned to spend slightly more on gifts this holiday season after she and her husband \"really pulled back\" on spending last year.</p><p>Buy now, pay later options are expected to contribute $1.09 billion in online spending on Cyber Monday, up 5.3% from a year ago, Adobe Analytics said. Consumers are also increasingly using AI-powered shopping tools to compare prices, with traffic from chatbots and AI-enabled browsers converting into purchases 68% more effectively than a year earlier, according to Adobe data.</p>",
-      "authors": [
-        {
-          "name": "Juveria Tabassum",
-          "url": "https://www.reuters.com/authors/juveria-tabassum/"
-        },
-        {
-          "name": "Waylon Cunningham",
-          "url": "https://www.reuters.com/authors/waylon-cunningham/"
-        }
-      ],
-      "image": "https://www.reuters.com/resizer/v2/XLJCK3Z4ERKOLG3DISZ6NRNB4Y.jpg?auth=544da1cc296a2722cbc4ddad6da3edfecfb3e02412d4c40dc361a44572112dfb&height=1005&width=1920&quality=80&smart=true",
-      "tags": [
-        "Retail & Consumer",
-        "Black Friday",
-        "Adobe Analytics",
-        "Online Shopping",
-        "Inflation",
-        "Cyber Monday"
-      ],
-      "attachments": [],
-      "id": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
-      "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
-      "external_url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/"
-    },
-    {
-      "title": "Trump-backed World Liberty crypto token falls around 50% overnight",
-      "date_published": "2026-11-28T16:45:56Z",
-      "content_html": "<img src=\"https://www.reuters.com/resizer/v2/VSTSP7FXNJMPTGQK7OSIIZT6LE.jpg?auth=ca831383c3bcce09822ae3a61ddd79b8ee1c97f88db00914196b56a1caa3aa27&amp;height=1005&amp;width=1920&amp;quality=80&amp;smart=true\" alt=\"\"><figure><img src=\"https://www.reuters.com/resizer/v2/VSTSP7FXNJMPTGQK7OSIIZT6LE.jpg?auth=ca831383c3bcce09822ae3a61ddd79b8ee1c97f88db00914196b56a1caa3aa27&width=1920&quality=80\" alt=\"Silhouettes of figures depicting the U.S. President Donald Trump and his son Eric Trump are seen behind the World Liberty Financial logo in this illustration taken on August 11, 2026. REUTERS/Dado Ruvic/Illustration\" /><figcaption>Silhouettes of figures depicting the U.S. President Donald Trump and his son Eric Trump are seen behind the World Liberty Financial logo in this illustration taken on August 11, 2026. REUTERS/Dado Ruvic/Illustration</figcaption></figure><p>Nov 28 (Reuters) - The cryptocurrency token of Trump family-backed World Liberty Financial lost around 50% of its value overnight, highlighting volatility in politically linked crypto assets.</p><p>The token, which has lost more than 90% of its value since it started trading in September 2025, was valued at around $0.018 on Saturday morning, down from $0.039 a day earlier.</p><p>The selloff late Friday into early Saturday marks one of the sharpest single-day drops for a Trump-linked crypto asset and comes amid heightened scrutiny of the family's growing involvement in digital assets.</p><p>The token's fall underscores the risks in crypto assets, where exchange actions, token unlocks and shifts in market liquidity can drive dramatic swings.</p><p>World Liberty, a decentralized finance venture backed by US President Donald Trump and his family, said on social media that Binance had automatically settled and closed outstanding perpetual futures contracts tied to the token.</p><p>Cryptocurrency exchange Binance later posted on X that it was \"aware of the reports regarding WLFI perpetual futures positions. Our team is actively reviewing the market activity and execution data.\"</p><p>World Liberty and Binance did not immediately respond to requests for comment on Saturday.</p><p>Reuters reported in June that Trump-linked crypto ventures had generated billions of dollars for the Trump family while many outside investors had suffered steep losses.</p>",
-      "authors": [
-        {
-          "name": "Robin Respaut",
-          "url": "https://www.reuters.com/authors/robin-respaut/"
-        }
-      ],
-      "image": "https://www.reuters.com/resizer/v2/VSTSP7FXNJMPTGQK7OSIIZT6LE.jpg?auth=ca831383c3bcce09822ae3a61ddd79b8ee1c97f88db00914196b56a1caa3aa27&height=1005&width=1920&quality=80&smart=true",
-      "tags": [
-        "NRLPA:OSEC",
-        "RULES:FUTUREOFMONEY",
-        "RSBI:REGULATORY-OVERSIGHT",
-        "TOPIC:MARKETS-CRYPTOCURRENCY",
-        "RULES:TRUMP",
-        "BISV",
-        "BLKCC",
-        "BLKCC1",
-        "BNK",
-        "BNKS",
-        "BSVC",
-        "CMPNY",
-        "CRYCUR",
-        "CRYPLX",
-        "CRYPMN",
-        "FIN",
-        "FINREG",
-        "FINS",
-        "FRX",
-        "FTECH",
-        "GEN",
-        "INVBIS",
-        "POL",
-        "POTUS",
-        "PRIVT",
-        "REGS",
-        "TECH",
-        "TMT",
-        "WASH",
-        "AMERS",
-        "US",
-        "NAMER",
-        "NRLPA:OCAP",
-        "LEGAL",
-        "REUTERS-LEGAL",
-        "SUSTAINABLE-BUSINESS",
-        "DEST:OUKBSM",
-        "DEST:OUSTCM",
-        "DEST:OCABSM",
-        "DEST:OUSBSM",
-        "DEST:OCAP",
-        "DEST:OSEC",
-        "DEST:OUSTPM",
-        "DEST:OCATPM",
-        "DEST:OUSPOM",
-        "DEST:OUSDNM",
-        "DEST:OUSWDM",
-        "PACKAGE:US-POLITICS",
-        "PACKAGE:US-TOP-NEWS",
-        "PACKAGE:WORLD-NEWS"
-      ],
-      "attachments": [],
-      "id": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/",
-      "url": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/",
-      "external_url": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/"
-    },
-    {
-      "title": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85",
-      "date_published": "2026-11-29T05:37:35.788Z",
-      "content_html": "<img src=\"https://www.reuters.com/resizer/v2/DG3Q3EPIBRKPLNWNJ6DUQPV6EU.jpg?auth=2d0771089f2f4a05563cc1dd2f1296e6143d5981f87a53b265d94e60974311c9&height=1005&width=1920&quality=80&smart=true\" alt=\"Mike Love attends the world premiere of the documentary 'The Beach Boys' at TCL Chinese Theatre in Los Angeles, California, U.S., May 21, 2024. REUTERS/Mario Anzuoni\" style=\"max-width:100%;height:auto;\" /><p>Nov 29 (Reuters) - \"For those who believe that Brian walks on water, I will always be the Antichrist.\"</p><p>In his memoir, \"Good Vibrations: My Life as a Beach Boy,\" Mike Love distilled decades of controversy into a single sentence, reflecting both his long-running feud with the rock band's mastermind, Brian Wilson, and the distrust with which many fans and critics viewed him.</p><p>Love may have been the lead singer on some of the Beach Boys' biggest hits including \"California Girls,\" the group's frontman in live performances, and the only constant member since its formation in 1961, but many admirers of the sun-soaked California band also viewed him as abrasive, greedy and harmful to the creativity and mental health of Wilson, his cousin, who died at age 82 in June 2025.</p><p>Love, who in the 1990s successfully sued Wilson to receive songwriting credits on dozens of old tunes, disputed the accusations.</p><p>His legacy was a complicated one. \"Love has been perceived as a calculating opportunist involved in some nasty lawsuits over the past decade with former band members, as well as, allegedly, at times bullying his fragile cousin, without whom many Beach Boys fans believe the singer would never (have) had a proper career in music,\" Elliot Stephen Cohen wrote in the magazine Record Collector in 2007.</p><p>Yet Love also made many contributions that helped give the band its distinctive sound.</p><p>He co-wrote the lyrics for \"Fun, Fun, Fun,\" \"I Get Around,\" \"Good Vibrations\" and many other classic songs that remain embedded in American popular culture more than 60 years after their release. His vocals, meanwhile, helped define the 1960s dream of fun and endless summer.</p><p>Love died on Saturday at the age of 85, his publicist Katie Altman said. No cause of death was given.</p><p>His frail appearance at Beach Boys concerts in Cincinnati and Nashville in October had sparked widespread speculation about his health.</p><h2>'NO BETTER FRIEND'</h2><p>The oldest of six children, Michael Edward Love was born in Los Angeles on March 15, 1941. His mother, Emily Wilson, was the sister of Brian Wilson's father, Murry.</p><p>Emily, who sang and played the piano, encouraged her children to appreciate music. His father, Milt Love, worked in the sheet-metal industry. \"I admired my father's work ethic and my mom's love of music and culture,\" Love wrote in his autobiography.</p><p>The core lineup of the Beach Boys consisted of brothers Brian, Dennis and Carl Wilson, along with Love and high school friend Al Jardine. Several other members joined at different times.</p><p>As a teenager, Love shared a mischievous sense of humor with the band's leader, who was one year his junior. He fondly recalled evenings when Brian would sleep over and they would listen to music on Love's transistor radio in the wee hours. Brian admired 1950s harmony vocal groups like the Four Freshmen while Mike liked Little Richard, the Coasters and Chuck Berry.</p><p>\"We both had other friends and we both had girlfriends, but I don't know that either of us had a better friend,\" Love wrote in his memoir.</p><h2>'A BEACH BACHELOR'</h2><p>The Beach Boys scored their first, regional hit with \"Surfin'\" in 1961, which led to their signing the following year as Capitol Records' first rock act. Wilson's talents as a composer and arranger fully blossomed with the landmark album \"Pet Sounds\" and the single \"Good Vibrations,\" both released in 1966.</p><p>Love was a key part of the early success.</p><p>\"Looking less like a Beach Boy than a beach bachelor — lanky and bantering in demeanor, but balding and carefully poised in carriage — Love's sportive attitude and knowing nasal vocals lent roguish adult accreditation to his group's most sentimental visions,\" Timothy White wrote in his 1994 Beach Boys biography, \"The Nearest Faraway Place.\"</p><p>\"And of all Brian's collaborators, he was already the most important and least appreciated — or credited. A good ad-libber in the studio, Love had the glib tendency to offer memorable tag lines like 'she's real fine, my 409' (about a Chevrolet car) to fill out the spaces behind each scripted chorus.\"</p><p>By 1968, changing tastes in rock music made the barbershop quartet-inspired Beach Boys seem a bit quaint. Wilson struggled with mental health issues and withdrew from the spotlight.</p><p>The group released a string of albums including \"Sunflower\" in 1970 and \"Holland\" three years later, which became cult favorites but were ignored by mainstream listeners.</p><p>The oldies compilation \"Endless Summer\" revived the Beach Boys' career in 1974. In 1988, the song \"Kokomo\" — co-written by Love — hit No. 1 on the charts, some 22 years after \"Good Vibrations\" rose to the top.</p><p>Dennis Wilson drowned at age 39 in 1983. Carl Wilson, the youngest Wilson brother, died of cancer in 1998 at age 51.</p><p>Shortly after that, Love leased exclusive rights to tour under the Beach Boys name. Brian Wilson and the estate of Carl Wilson approved the deal. Heirs of the late Dennis Wilson were no longer involved in the band's corporate entity, Brother Records Inc. Founding member Jardine disagreed with the deal, leading to a lengthy legal battle with Love.</p><p>For decades thereafter, Love kept up an energetic touring schedule with his own edition of the group, attracting aging baby boomers and some younger fans.</p><h2>BAD VIBRATIONS</h2><p>At live shows, Love regaled fans with the band's old hits. His mantra, according to some accounts, was \"Don't mess with the formula.\" He denied ever saying that, however. Similarly, he rejected narratives in which he had supposedly resisted Brian Wilson's creative explorations on \"Pet Sounds\" or on the legendary, abandoned \"Smile\" album.</p><p>\"The people around Brian who do his PR have always (perpetuated) these myths about what I liked and didn't like,\" Love told Record Collector in 2007. \"It's a bunch of crap to say that I didn't like the 'Pet Sounds' album. It's fantastically crafted.\"</p><p>Wilson acknowledged tensions with Love, even saying in a 2005 British television documentary: \"I don't like Mike Love at all ... He's too egotistical.\" But he struck a more diplomatic note in his 2016 autobiography: \"I've always admired Mike's dedication to the music and to the group. We did some great work together.\"</p><p>A vegetarian and an environmentalist, Love was also an early advocate of Maharishi Mahesh Yogi's Transcendental Meditation technique. He accompanied the Beatles on their famous 1968 trip to the maharishi's ashram in India.</p><p>But 20 years later, Love gave a puzzling, notorious speech at a Rock and Roll Hall of Fame induction ceremony, in which he attacked the Beatles' Paul McCartney, as well as the Rolling Stones' Mick Jagger. It prompted Bob Dylan to quip: \"I want to thank Mike Love for not mentioning me.\"</p><p>Love was married five times and had eight children.</p><p>The surviving Beach Boys reunited in 2012 for the album \"That's Why God Made the Radio.\" The ensuing reunion tour, however, ended in disharmony when Love opted to resume performing with his own edition of the Beach Boys. He disputed perceptions that he had fired Brian Wilson and Jardine from the band.</p><p>Shortly after Wilson's death, Love posted a tribute on social media: \"Today, the world lost a genius, and I lost a cousin by blood and my partner in music.\"</p>",
-      "date_modified": "2026-11-30T01:10:39.77Z",
-      "authors": [
-        {
-          "name": "Matthew Lewis",
-          "url": "https://www.reuters.com/authors/matthew-lewis/"
-        },
-        {
-          "name": "Angela Christy M"
-        },
-        {
-          "name": "Olivier Holmey"
-        },
-        {
-          "name": "Diane Craft"
-        }
-      ],
-      "image": "https://www.reuters.com/resizer/v2/DG3Q3EPIBRKPLNWNJ6DUQPV6EU.jpg?auth=2d0771089f2f4a05563cc1dd2f1296e6143d5981f87a53b265d94e60974311c9&height=1005&width=1920&quality=80&smart=true",
-      "id": "https://www.reuters.com/business/media-telecom/mike-love-beach-boys-vocalist-classic-hits-endless-summer-dies-85-2026-11-29/",
-      "url": "https://www.reuters.com/business/media-telecom/mike-love-beach-boys-vocalist-classic-hits-endless-summer-dies-85-2026-11-29/",
-      "external_url": "https://www.reuters.com/business/media-telecom/mike-love-beach-boys-vocalist-classic-hits-endless-summer-dies-85-2026-11-29/"
-    },
-    {
-      "title": "US daily air passengers top 3 million for first time since November 2025",
-      "date_published": "2026-11-30T14:24:40Z",
-      "content_html": "<figure><img src=\"https://www.reuters.com/resizer/v2/JZZ25EVQX5NHBJJVE4W4UDZ7DQ.jpg?auth=6c1507c4fa7e7af9e212d881133a6766cee4a2bae1c5d2f82258f6281942deec&height=1005&width=1920&quality=80&smart=true\" alt=\"Travellers wait in a US Transportation Security Administration security line ahead of Thanksgiving at Hartsfield-Jackson Atlanta International Airport in Atlanta, Georgia, US November 24, 2026. REUTERS/Alyssa Pointer\" /></figure><p>WASHINGTON, Nov 30 (Reuters) - The number of US air travelers on Sunday topped 3 million for the first time in a single day since November 2025 as travelers returned from Thanksgiving holidays, a federal agency said Monday.</p><p>The Transportation Security Administration said it screened 3.04 million travelers on Sunday. TSA has screened about 15.1 million passengers since Tuesday, just under the same number screened last year.</p><p>American Airlines (AAL.O) said Sunday was its busiest day since 2019, operating just over 7,000 flights with nearly 740,000 customers.</p><p>The all-time single day record was set on Nov. 30, 2025 with 3.13 million passengers screened.</p><p>The Federal Aviation Administration said last week it expected nearly 418,000 flights to operate over the nine-day holiday period it uses, the most in 16 years and exceeding the nearly 410,000 flights in the same period last year.</p><p>Reporting by David Shepardson; Editing by Nick Zieminski</p>",
-      "authors": [
-        {
-          "name": "David Shepardson",
-          "url": "https://www.reuters.com/authors/david-shepardson/"
-        }
-      ],
-      "image": "https://www.reuters.com/resizer/v2/JZZ25EVQX5NHBJJVE4W4UDZ7DQ.jpg?auth=6c1507c4fa7e7af9e212d881133a6766cee4a2bae1c5d2f82258f6281942deec&height=1005&width=1920&quality=80&smart=true",
-      "tags": [
-        "AIR",
-        "AIRL",
-        "AIRL1",
-        "CMPNY",
-        "INDS",
-        "NEWS1",
-        "PSSNGR",
-        "PUBL",
-        "REGAIR",
-        "TPT",
-        "TRAN",
-        "AMERS",
-        "US",
-        "NAMER",
-        "DEST:OUSDNM",
-        "PXP",
-        "TOPNWS",
-        "TOPCMB"
-      ],
-      "attachments": [],
-      "id": "https://www.reuters.com/world/us/us-daily-air-passengers-top-3-million-first-time-since-november-2025-2026-11-30/",
-      "url": "https://www.reuters.com/world/us/us-daily-air-passengers-top-3-million-first-time-since-november-2025-2026-11-30/",
-      "external_url": "https://www.reuters.com/world/us/us-daily-air-passengers-top-3-million-first-time-since-november-2025-2026-11-30/"
-    },
-    {
-      "title": "Cyberattack on SAT administrator College Board exposed user data, organization says",
-      "date_published": "2026-11-28T22:33:08Z",
-      "content_html": "<img src=\"https://www.reuters.com/resizer/v2/CPD2VQZZAFNC7BIWCV2IOO2NTI.jpg?auth=af69c8c52f06f5f8c33ce5a40efd8d939cf38baeb06d6896ec16f0d140b56d4b&height=1005&width=1920&quality=80&smart=true\" alt=\"A keyboard and screens running computer code are displayed in this illustration taken on October 22, 2026. REUTERS/Dado Ruvic/Illustration\"><p>Nov 28 (Reuters) - The College Board, which administers the SAT college admissions exam, said hackers accessed systems used to create new accounts and submit financial aid applications, the latest in a recent surge of cyberattacks on large organizations and agencies.</p><p>The nonprofit, which also administers Advanced Placement exams and a widely used college financial aid application service, said in a statement late on Friday that the breach exposed basic account information for some users and allowed hackers to initiate password resets in certain cases.</p><p>The incident targeted a critical gateway to higher education in the United States. Millions of students use the College Board's programs each year to seek college admission, earn academic credit and apply for financial aid.</p><p>The New York-based organization temporarily suspended new account creation in response to the breach. It said there was no evidence of \"improper access to our repository of test scores and content.\"</p><p>Investigators were still assessing the impact on users of its CSS Profile financial aid application, said Massie Ritsch, a College Board spokesperson. Financial aid data can contain sensitive information about family income and taxes.</p><p>Early findings indicate the breach affected a \"small subset\" of the organization's millions of user accounts, exposing basic information such as names and email addresses, Ritsch said.</p><p>A wave of cyberattacks has hit major organizations worldwide. Recent incidents include a breach of the US <a href=\"https://www.reuters.com/world/hackers-breach-us-air-force-flagship-cloud-one-computing-platform-2026-11-27/\">Air Force's flagship cloud computing platform</a> and a <a href=\"https://www.reuters.com/sports/soccer/fifa-victim-cyber-attack-files-related-world-cup-stake-selloff-unaffected-2026-11-26/\">cyberattack on FIFA</a>, the global governing body for soccer.</p><p><a href=\"https://www.reuters.com/legal/government/india-cybercrime-agency-warns-financial-firms-ai-attacks-2026-11-04/\">Governments</a> and insurers have warned that AI has increased the risk of cyberattacks. Ritsch said preliminary findings suggest the College Board hackers used <a href=\"https://www.reuters.com/world/china/chinese-developer-makes-artex-ai-agent-closed-source-after-korean-bank-hack-2026-10-09/\">ARTEX</a>, an open-source artificial intelligence tool that the FBI warned last week had been deployed since August in cyberattacks targeting companies and government agencies.</p><p>Reporting by Nathan Layne in Wilton, Connecticut; Editing by Sergio Non and Deepa Babington</p>",
-      "authors": [
-        {
-          "name": "Reuters"
-        }
-      ],
-      "image": "https://www.reuters.com/resizer/v2/CPD2VQZZAFNC7BIWCV2IOO2NTI.jpg?auth=af69c8c52f06f5f8c33ce5a40efd8d939cf38baeb06d6896ec16f0d140b56d4b&height=1005&width=1920&quality=80&smart=true",
-      "tags": [
-        "DATA-PRIVACY",
-        "TOPNWS",
-        "CBSEC",
-        "EDU",
-        "FRAUD",
-        "HACK",
-        "ITEC",
-        "NEWS",
-        "POL",
-        "POTUS",
-        "SCHLS",
-        "SCI",
-        "SCLSEC",
-        "SECUR",
-        "SOCI",
-        "TECH",
-        "TMT",
-        "UNIVS",
-        "WASH",
-        "WWW",
-        "AMERS",
-        "US",
-        "NAMER"
-      ],
-      "attachments": [],
-      "id": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/",
-      "url": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/",
-      "external_url": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/"
     }
   ]
 }
