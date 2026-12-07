@@ -71,7 +71,7 @@ Edit the `LMStudio` section in `Generator/appsettings.json` when using another m
 ```
 
 `BaseUrl` must be an absolute loopback URL. Remote model servers are intentionally rejected.
-`UseReasoning` sends `none` when false. When true, `ReasoningEffort` sends `low`, `medium`, or `xhigh`. Both settings default to enabled reasoning with `low` effort.
+`UseReasoning` sends `reasoning_effort: "none"` when false, regardless of `ReasoningEffort`. When true, `ReasoningEffort` sends `low`, `medium`, or `xhigh`; setting it to `auto` omits `reasoning_effort` entirely so LM Studio uses the selected model's defaults. `auto` does not disable reasoning. Effort values are case-insensitive; blank values are invalid. Missing settings still default to enabled reasoning with `low` effort.
 
 ### 3. Add GitHub credentials
 

@@ -4,19 +4,26 @@ namespace Generator.Tests;
 public sealed class GeneratorSettingsTests
 {
     [TestMethod]
-    public void Load_LoopbackSettings_ReturnsConfiguredValues()
+    [DataRow(true, "medium", "medium", DisplayName = "Configured explicit effort")]
+    [DataRow(true, "auto", "auto", DisplayName = "Configured auto effort")]
+    [DataRow(true, "AUTO", "auto", DisplayName = "Uppercase auto effort")]
+    [DataRow(false, "auto", "auto", DisplayName = "Disabled reasoning with auto effort")]
+    public void Load_LoopbackSettings_ReturnsConfiguredValues(
+        bool useReasoning,
+        string reasoningEffort,
+        string expectedEffort)
     {
         using var workspace = new TestWorkspace();
         var path = Path.Combine(workspace.Root, "appsettings.json");
         File.WriteAllText(
             path,
-            """
+            $$"""
             {
               "LMStudio": {
                 "Model": "local-model",
                 "BaseUrl": "http://127.0.0.1:1235",
-                "UseReasoning": true,
-                "ReasoningEffort": "medium",
+                "UseReasoning": {{useReasoning.ToString().ToLowerInvariant()}},
+                "ReasoningEffort": "{{reasoningEffort}}",
                 "TimeoutMinutes": 15
               },
               "Schedule": [
@@ -38,8 +45,8 @@ public sealed class GeneratorSettingsTests
         Assert.AreEqual(
             "http://127.0.0.1:1235/",
             settings.BaseUrl.ToString());
-        Assert.IsTrue(settings.UseReasoning);
-        Assert.AreEqual("medium", settings.ReasoningEffort);
+        Assert.AreEqual(useReasoning, settings.UseReasoning);
+        Assert.AreEqual(expectedEffort, settings.ReasoningEffort);
         Assert.AreEqual(15, settings.TimeoutMinutes);
         Assert.HasCount(2, settings.Schedule);
         Assert.AreEqual(
@@ -110,19 +117,22 @@ public sealed class GeneratorSettingsTests
     }
 
     [TestMethod]
-    public void Load_InvalidReasoningEffort_ThrowsInvalidOperationException()
+    [DataRow("maximum", DisplayName = "Unsupported effort")]
+    [DataRow("", DisplayName = "Empty effort")]
+    [DataRow(" ", DisplayName = "Whitespace effort")]
+    public void Load_InvalidReasoningEffort_ThrowsInvalidOperationException(string reasoningEffort)
     {
         using var workspace = new TestWorkspace();
         var path = Path.Combine(workspace.Root, "appsettings.json");
         File.WriteAllText(
             path,
-            """
+            $$"""
             {
               "LMStudio": {
                 "Model": "local-model",
                 "BaseUrl": "http://127.0.0.1:1235",
                 "UseReasoning": true,
-                "ReasoningEffort": "maximum",
+                "ReasoningEffort": "{{reasoningEffort}}",
                 "TimeoutMinutes": 15
               },
               "Schedule": [

@@ -1,6 +1,7 @@
 using System.Net.Http.Json;
 using System.Text;
 using System.Text.Json;
+using System.Text.Json.Serialization;
 
 namespace Generator;
 
@@ -8,6 +9,11 @@ internal sealed class LMStudioClient(
     HttpClient httpClient,
     GeneratorSettings settings)
 {
+    private static readonly JsonSerializerOptions RequestJsonOptions = new(JsonSerializerDefaults.Web)
+    {
+        DefaultIgnoreCondition = JsonIgnoreCondition.WhenWritingNull
+    };
+
     public async Task<string> CompleteAsync(
         string systemPrompt,
         string prompt,
@@ -31,7 +37,7 @@ internal sealed class LMStudioClient(
                 }
             },
             reasoning_effort = settings.UseReasoning
-                ? settings.ReasoningEffort
+                ? settings.ReasoningEffort == "auto" ? null : settings.ReasoningEffort
                 : "none",
             response_format = responseFormat,
             temperature = 0,
@@ -41,7 +47,7 @@ internal sealed class LMStudioClient(
             HttpMethod.Post,
             "v1/chat/completions")
         {
-            Content = JsonContent.Create(payload)
+            Content = JsonContent.Create(payload, options: RequestJsonOptions)
         };
         using var timeout = CancellationTokenSource
             .CreateLinkedTokenSource(cancellationToken);

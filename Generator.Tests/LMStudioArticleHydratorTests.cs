@@ -12,11 +12,13 @@ public sealed class LMStudioArticleHydratorTests
     [DataRow(true, "low", "low", DisplayName = "Low reasoning")]
     [DataRow(true, "medium", "medium", DisplayName = "Medium reasoning")]
     [DataRow(true, "xhigh", "xhigh", DisplayName = "Xhigh reasoning")]
+    [DataRow(true, "auto", null, DisplayName = "Article auto effort omitted")]
     [DataRow(false, "low", "none", DisplayName = "Reasoning disabled")]
+    [DataRow(false, "auto", "none", DisplayName = "Disabled reasoning overrides auto")]
     public async Task HydrateAsync_Request_MapsReasoningSettingsToEffort(
         bool useReasoning,
         string reasoningEffort,
-        string expectedEffort)
+        string? expectedEffort)
     {
         var stream = CreateEvent(
             "content",
@@ -47,11 +49,12 @@ public sealed class LMStudioArticleHydratorTests
 
         Assert.IsNotNull(handler.RequestContent);
         using var payload = JsonDocument.Parse(handler.RequestContent);
-        Assert.AreEqual(
-            expectedEffort,
-            payload.RootElement
-                .GetProperty("reasoning_effort")
-                .GetString());
+        if (expectedEffort is null)
+            Assert.IsFalse(payload.RootElement.TryGetProperty("reasoning_effort", out _));
+        else
+            Assert.AreEqual(
+                expectedEffort,
+                payload.RootElement.GetProperty("reasoning_effort").GetString());
     }
 
     [TestMethod]

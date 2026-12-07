@@ -35,11 +35,15 @@ public sealed class LMStudioIndexPageParserTests
     }
 
     [TestMethod]
-    public async Task ParseAsync_Request_SuppliesSemanticContextAndConstrainedIds()
+    [DataRow("medium", "medium", DisplayName = "Index explicit effort sent")]
+    [DataRow("auto", null, DisplayName = "Index auto effort omitted")]
+    public async Task ParseAsync_Request_SuppliesSemanticContextAndConstrainedIds(
+        string reasoningEffort,
+        string? expectedEffort)
     {
         var handler = new ModelResponseHandler("{\"article_link_ids\":[0,3]}");
         using var client = CreateClient(handler);
-        var parser = CreateParser(client);
+        var parser = CreateParser(client, reasoningEffort);
 
         await parser.ParseAsync(IndexHtml, Configuration(), CancellationToken.None);
 
@@ -48,7 +52,10 @@ public sealed class LMStudioIndexPageParserTests
         using var payload = JsonDocument.Parse(handler.RequestContent);
         var root = payload.RootElement;
         Assert.AreEqual("test-model", root.GetProperty("model").GetString());
-        Assert.AreEqual("medium", root.GetProperty("reasoning_effort").GetString());
+        if (expectedEffort is null)
+            Assert.IsFalse(root.TryGetProperty("reasoning_effort", out _));
+        else
+            Assert.AreEqual(expectedEffort, root.GetProperty("reasoning_effort").GetString());
         Assert.IsTrue(root.GetProperty("stream").GetBoolean());
         var messages = root.GetProperty("messages");
         var systemPrompt = messages[0].GetProperty("content").GetString();
@@ -156,11 +163,13 @@ public sealed class LMStudioIndexPageParserTests
         BaseAddress = new Uri("http://127.0.0.1:1235/")
     };
 
-    private static LMStudioIndexPageParser CreateParser(HttpClient client) => new(client, new GeneratorSettings
+    private static LMStudioIndexPageParser CreateParser(
+        HttpClient client,
+        string reasoningEffort = "medium") => new(client, new GeneratorSettings
     {
         BaseUrl = client.BaseAddress ?? throw new AssertFailedException("Missing test base URL."),
         Model = "test-model",
-        ReasoningEffort = "medium",
+        ReasoningEffort = reasoningEffort,
         TimeoutMinutes = 1,
         Schedule = []
     });

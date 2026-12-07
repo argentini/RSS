@@ -67,9 +67,9 @@ public sealed class GeneratorSettings
                 "LMStudio").ToLowerInvariant()
             : "low";
 
-        if (reasoningEffort is not ("low" or "medium" or "xhigh"))
+        if (reasoningEffort is not ("auto" or "low" or "medium" or "xhigh"))
             throw new InvalidOperationException(
-                "LMStudio:ReasoningEffort must be low, medium, or xhigh.");
+                "LMStudio:ReasoningEffort must be auto, low, medium, or xhigh.");
 
         return new GeneratorSettings
         {
