@@ -288,6 +288,7 @@ public sealed class GeneratorRunner(
                             progress,
                             index,
                             cancellationToken);
+                        ArticleHtmlLayout.Apply(item);
                         await JsonFeedFiles.WriteAsync(
                             Path.Combine(
                                 workingDirectory,

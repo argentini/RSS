@@ -83,7 +83,11 @@ public static class JsonFeedFiles
         var array = new JsonArray();
 
         for (var index = 0; index < items.Count; index++)
-            array.Add(items[index].DeepClone());
+        {
+            var item = (JsonObject)items[index].DeepClone();
+            ArticleHtmlLayout.Apply(item);
+            array.Add(item);
+        }
 
         return new JsonObject
         {
