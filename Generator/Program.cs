@@ -66,6 +66,11 @@ using var modelClient = new HttpClient
     BaseAddress = settings.BaseUrl,
     Timeout = Timeout.InfiniteTimeSpan
 };
+var modelCleanup = new LMStudioRunCleanup(
+    modelClient,
+    settings,
+    appConsole,
+    TimeProvider.System);
 await using var scraper = new Agent360PageScraper();
 var runner = new GeneratorRunner(
     new WebFeedClient(webClient),
@@ -121,10 +126,10 @@ try
         {
             appConsole.BeginScheduleItem(
                 configurationResult.Configurations);
-            var summary = await runner.RunAsync(
+            var summary = await modelCleanup.RunAsync(() => runner.RunAsync(
                 context,
                 configurationResult.Configurations,
-                cancellationToken);
+                cancellationToken));
             var failures = configurationResult.Failures +
                 summary.ConfigurationFailures;
             appConsole.CompleteScheduleItem(summary, failures);

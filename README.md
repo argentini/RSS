@@ -73,6 +73,10 @@ Edit the `LMStudio` section in `Generator/appsettings.json` when using another m
 `BaseUrl` must be an absolute loopback URL. Remote model servers are intentionally rejected.
 `UseReasoning` sends `reasoning_effort: "none"` when false, regardless of `ReasoningEffort`. When true, `ReasoningEffort` sends `low`, `medium`, or `xhigh`; setting it to `auto` omits `reasoning_effort` entirely so LM Studio uses the selected model's defaults. `auto` does not disable reasoning. Effort values are case-insensitive; blank values are invalid. Missing settings still default to enabled reasoning with `low` effort.
 
+After each run, Generator attempts to unload the configured model, including when the run fails or is cancelled. Cleanup uses LM Studio's native [`GET /api/v1/models`](https://lmstudio.ai/docs/developer/rest/list) and [`POST /api/v1/models/unload`](https://lmstudio.ai/docs/developer/rest/unload) endpoints and has a separate 15-second deadline. Cleanup failures produce a warning without changing the run's result.
+
+`LMStudio:Model` can match a loaded instance ID or a model key with exactly one loaded instance. Other model instances are left loaded; ambiguous model keys produce a warning. Enable LM Studio's [Just-in-Time model loading](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict) and use a downloaded model's key so the next scheduled run can reload it automatically. Already unloaded models require no action. Forced process termination cannot run cleanup.
+
 ### 3. Add GitHub credentials
 
 Create `Credentials.json` in the repository root:
