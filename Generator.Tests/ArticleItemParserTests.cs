@@ -6,6 +6,78 @@ namespace Generator.Tests;
 public sealed class ArticleItemParserTests
 {
     [TestMethod]
+    [DataRow("<p><img src=... /></p>...", DisplayName = "Image placeholder")]
+    [DataRow("<p>...</p>", DisplayName = "Punctuation only")]
+    [DataRow("<script>Hidden article text</script>", DisplayName = "Script only")]
+    [DataRow("<div>The council approved the", DisplayName = "Truncated container")]
+    [DataRow("<section>The council approved the", DisplayName = "Truncated section")]
+    public void Parse_UnreadableBody_ThrowsJsonException(string content)
+    {
+        var response = System.Text.Json.JsonSerializer.Serialize(new
+        {
+            title = "Article",
+            date_published = "2026-12-06T12:00:00Z",
+            content_html = content
+        });
+
+        Assert.ThrowsExactly<JsonException>(() => ArticleItemParser.Parse(
+            response,
+            new Uri("https://source.test/article")));
+    }
+
+    [TestMethod]
+    public void Parse_InvalidEmbeddedImage_ThrowsJsonException()
+    {
+        const string response = """
+            {
+              "title": "Article",
+              "date_published": "2026-12-06T12:00:00Z",
+              "content_html": "<p><img src=...></p><p>The council approved the plan.</p>"
+            }
+            """;
+
+        Assert.ThrowsExactly<JsonException>(() => ArticleItemParser.Parse(
+            response,
+            new Uri("https://source.test/article")));
+    }
+
+    [TestMethod]
+    public void Parse_OptionalParagraphEndTag_AcceptsReadableBody()
+    {
+        const string response = """
+            {
+              "title": "Council decision",
+              "date_published": "2026-12-06T12:00:00Z",
+              "content_html": "<p>The council approved the plan."
+            }
+            """;
+
+        var item = ArticleItemParser.Parse(response, new Uri("https://source.test/article"));
+
+        Assert.AreEqual("<p>The council approved the plan.", item["content_html"]?.GetValue<string>());
+    }
+
+    [TestMethod]
+    [DataRow("<img src=\"https://source.test/photo.jpg?a=1&amp;b=2\">", DisplayName = "Bare image")]
+    [DataRow("<p><img src=\"https://source.test/photo.jpg?a=1&amp;b=2\"></p>", DisplayName = "Paragraph image")]
+    [DataRow("<figure><img src=\"https://source.test/photo.jpg?a=1&amp;b=2\"><figcaption>Town hall.</figcaption></figure>", DisplayName = "Figure image")]
+    public void Parse_EmbeddedPreview_PreservesImageAndRealEllipses(string image)
+    {
+        var content = image + "<p>\"We agreed... after debate,\" the mayor said.</p>";
+        var response = JsonSerializer.Serialize(new
+        {
+            title = "Council decision",
+            date_published = "2026-12-06T12:00:00Z",
+            content_html = content
+        });
+
+        var item = ArticleItemParser.Parse(response, new Uri("https://source.test/article"));
+
+        Assert.AreEqual("https://source.test/photo.jpg?a=1&b=2", item["image"]?.GetValue<string>());
+        Assert.AreEqual(content, item["content_html"]?.GetValue<string>());
+    }
+
+    [TestMethod]
     public void Parse_ImageResponse_ForcesCanonicalUrlsAndPrependsPreview()
     {
         const string response = """

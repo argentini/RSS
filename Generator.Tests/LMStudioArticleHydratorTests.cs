@@ -9,6 +9,64 @@ namespace Generator.Tests;
 public sealed class LMStudioArticleHydratorTests
 {
     [TestMethod]
+    [DataRow("<p><img src=... /></p>...", DisplayName = "Placeholder triggers fallback")]
+    [DataRow("<div>The council approved the", DisplayName = "Truncation triggers fallback")]
+    public async Task HydrateAsync_InvalidContent_RetriesWithoutSchemaAndRecoversPreview(string invalidContent)
+    {
+        const string body = "<p>The council approved the plan.</p><p>\"We agreed... after debate,\" the mayor said.</p>";
+        var handler = new SequenceResponseHandler(
+            CreateArticleResponse(invalidContent),
+            CreateArticleResponse(body));
+        using var client = new HttpClient(handler) { BaseAddress = new Uri("http://127.0.0.1:1235/") };
+        var hydrator = new LMStudioArticleHydrator(client, new GeneratorSettings { BaseUrl = new Uri("http://127.0.0.1:1235/"), Model = "test-model", TimeoutMinutes = 1, Schedule = [] });
+        var source = "<article><img src=\"/photo.jpg?a=1&amp;b=2\">" + body + "</article>";
+
+        var item = await hydrator.HydrateAsync(source, new Uri("https://source.test/article"), CancellationToken.None);
+
+        Assert.HasCount(2, handler.Requests);
+        using var first = JsonDocument.Parse(handler.Requests[0]);
+        using var second = JsonDocument.Parse(handler.Requests[1]);
+        Assert.AreEqual("json_schema", first.RootElement.GetProperty("response_format").GetProperty("type").GetString());
+        Assert.IsFalse(second.RootElement.TryGetProperty("response_format", out _));
+        Assert.AreEqual(first.RootElement.GetProperty("messages").GetRawText(), second.RootElement.GetProperty("messages").GetRawText());
+        Assert.AreEqual("https://source.test/photo.jpg?a=1&b=2", item["image"]?.GetValue<string>());
+        Assert.EndsWith(body, item["content_html"]?.GetValue<string>());
+        Assert.StartsWith("<img src=\"https://source.test/photo.jpg?a=1&amp;b=2\"", item["content_html"]?.GetValue<string>());
+        Assert.AreEqual("https://source.test/article", item["id"]?.GetValue<string>());
+    }
+
+    [TestMethod]
+    public async Task HydrateAsync_InvalidFallback_RejectsBothResponses()
+    {
+        var handler = new SequenceResponseHandler(CreateArticleResponse("..."), CreateArticleResponse("<p><img src=...></p>"));
+        using var client = new HttpClient(handler) { BaseAddress = new Uri("http://127.0.0.1:1235/") };
+        var hydrator = new LMStudioArticleHydrator(client, new GeneratorSettings { BaseUrl = new Uri("http://127.0.0.1:1235/"), Model = "test-model", TimeoutMinutes = 1, Schedule = [] });
+
+        await Assert.ThrowsExactlyAsync<JsonException>(() => hydrator.HydrateAsync(
+            "<article><p>The council approved the plan.</p></article>",
+            new Uri("https://source.test/article"),
+            CancellationToken.None));
+
+        Assert.HasCount(2, handler.Requests);
+    }
+
+    [TestMethod]
+    public async Task HydrateAsync_CancelledRequest_DoesNotRetry()
+    {
+        using var cancellation = new CancellationTokenSource();
+        var handler = new CancelledResponseHandler(cancellation);
+        using var client = new HttpClient(handler) { BaseAddress = new Uri("http://127.0.0.1:1235/") };
+        var hydrator = new LMStudioArticleHydrator(client, new GeneratorSettings { BaseUrl = new Uri("http://127.0.0.1:1235/"), Model = "test-model", TimeoutMinutes = 1, Schedule = [] });
+
+        await Assert.ThrowsAsync<OperationCanceledException>(() => hydrator.HydrateAsync(
+            "<article><p>Reporting.</p></article>",
+            new Uri("https://source.test/article"),
+            cancellation.Token));
+
+        Assert.AreEqual(1, handler.RequestCount);
+    }
+
+    [TestMethod]
     [DataRow(true, "low", "low", DisplayName = "Low reasoning")]
     [DataRow(true, "medium", "medium", DisplayName = "Medium reasoning")]
     [DataRow(true, "xhigh", "xhigh", DisplayName = "Xhigh reasoning")]
@@ -218,6 +276,43 @@ public sealed class LMStudioArticleHydratorTests
             "<p>Body</p>",
             item["content_html"]?.GetValue<string>());
         Assert.AreEqual("", output.ToString());
+    }
+
+    private static string CreateArticleResponse(string content)
+    {
+        return CreateEvent("content", JsonSerializer.Serialize(new
+        {
+            title = "Council decision",
+            date_published = "2026-12-06T12:00:00Z",
+            content_html = content
+        })) + "data: [DONE]\n\n";
+    }
+
+    private sealed class SequenceResponseHandler(params string[] responses) : HttpMessageHandler
+    {
+        public List<string> Requests { get; } = [];
+
+        protected override async Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            Assert.IsNotNull(request.Content);
+            Requests.Add(await request.Content.ReadAsStringAsync(cancellationToken));
+            return new HttpResponseMessage(HttpStatusCode.OK)
+            {
+                Content = new StringContent(responses[Requests.Count - 1], Encoding.UTF8, "text/event-stream")
+            };
+        }
+    }
+
+    private sealed class CancelledResponseHandler(CancellationTokenSource cancellation) : HttpMessageHandler
+    {
+        public int RequestCount { get; private set; }
+
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            RequestCount++;
+            cancellation.Cancel();
+            return Task.FromCanceled<HttpResponseMessage>(cancellation.Token);
+        }
     }
 
     private static string CreateEvent(string property, string value)

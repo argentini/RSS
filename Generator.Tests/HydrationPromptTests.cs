@@ -9,10 +9,22 @@ public sealed class HydrationPromptTests
         var prompt = HydrationPrompt.Create("<article>Body</article>");
 
         StringAssert.Contains(prompt, "Represent every author as an object");
-        StringAssert.Contains(prompt, "\"name\": \"Mike Scarcella\"");
-        Assert.DoesNotContain(
-            "\"authors\": [\n        \"Mike Scarcella\"",
-            prompt);
+        StringAssert.Contains(prompt, "article byline and reporting credits");
+        StringAssert.Contains(prompt, "values present in the source");
+    }
+
+    [TestMethod]
+    public void Create_RequestsFullArticleWithoutStaticExamples()
+    {
+        const string html = "<article><p>A council decision.</p></article>";
+
+        var prompt = HydrationPrompt.Create(html);
+
+        Assert.Contains("Preserve every", prompt);
+        Assert.Contains("Do not summarize", prompt);
+        Assert.Contains("actual full image URL", prompt);
+        Assert.Contains(html, prompt);
+        Assert.DoesNotContain("sample RSS item", prompt);
     }
 
     [TestMethod]

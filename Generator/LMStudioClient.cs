@@ -17,7 +17,7 @@ internal sealed class LMStudioClient(
     public async Task<string> CompleteAsync(
         string systemPrompt,
         string prompt,
-        JsonElement responseFormat,
+        JsonElement? responseFormat,
         CancellationToken cancellationToken)
     {
         var payload = new
