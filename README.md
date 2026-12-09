@@ -118,6 +118,7 @@ Each configuration supports these fields:
 | `UseIndexPage` | Uses the publisher index instead of Google News for this configuration. Defaults to false. |
 | `LatestCount` | Maximum article URLs to process. Must exceed zero. Index mode uses page order and processes all qualifying links if fewer are available. |
 | `ExcludedHosts` | Optional host names to exclude from discovery and generated feeds. |
+| `ExcludedPathPrefixes` | Optional URL paths to exclude, including their descendants. AppleInsider excludes `/topic/`. Exclusions also apply to saved articles and prior feed items. |
 | `DestinationRssFilePath` | Output path relative to `src/Generator`, or absolute. It must resolve directly inside the repository `feeds/` folder; for example, `../../feeds/ReutersUS.json`. |
 | `FeedName` | JSON Feed title. |
 | `FeedHomePageUrl` | Public home page for the source. |
@@ -170,10 +171,10 @@ The application first displays a framed **RSS Generator v1.2** title, followed b
 Any other key quits.
 ```
 
-- Press `1` to generate and publish once, then quit.
+- Press `1` to generate and publish once, then return to the menu.
 - Press `2` to wait for the next configured time and keep running on schedule.
-- Press `3` to run step 1 across all configurations, then quit. This discovers article URLs, downloads and cleans their HTML, and saves the source pages, `URLs.json`, and numbered HTML files under `src/.temp/<configuration-name>`. It recreates each working directory, performs no article JSON extraction or feed building, and makes no Git calls. The status summary reports prepared feeds and saved HTML files; its ETA includes only HTML prep. Publisher index discovery still uses the local model to select article links.
-- Press `4` to run step 2 and publish the resulting feeds, then quit. This reads `src/.temp/<configuration-name>/URLs.json`, reuses valid numbered article JSON files, and converts the remaining numbered HTML files into JSON before building the final feeds. It preserves the working files and starts no browser or downloads. Missing or invalid article JSON is retried from saved HTML; missing HTML is reported and skipped. Missing or invalid saved URL files are reported per configuration. Existing feed validation and merge rules still apply.
+- Press `3` to run step 1 across all configurations, then return to the menu. This discovers article URLs, downloads and cleans their HTML, and saves the source pages, `URLs.json`, and numbered HTML files under `src/.temp/<configuration-name>`. It recreates each working directory, performs no article JSON extraction or feed building, and makes no Git calls. The status summary reports prepared feeds and saved HTML files; its ETA includes only HTML prep. Publisher index discovery still uses the local model to select article links.
+- Press `4` to run step 2 and publish the resulting feeds, then return to the menu. This reads `src/.temp/<configuration-name>/URLs.json`, reuses valid numbered article JSON files, and converts the remaining numbered HTML files into JSON before building the final feeds. It preserves the working files and starts no browser or downloads. Missing or invalid article JSON is retried from saved HTML; missing HTML is reported and skipped. Missing or invalid saved URL files are reported per configuration. Existing feed validation and merge rules still apply.
 - Press any other key at the menu to quit. During a run or while waiting, press `Q`, `Escape`, or `Ctrl+C` to stop.
 
 When input is redirected, the application displays the menu and quits without starting work.
@@ -201,6 +202,9 @@ Run the application only from the intended repository, branch, and remote.
 - Final JSON Feed files are written in the repository `feeds/` folder; the folder is created when needed.
 - Full runs and step 1 recreate working files under `src/.temp/<configuration-name>`; step 2 preserves and reuses them.
 - Timing history is stored at `src/.temp/timings.json`.
+- Saved Google News article HTML includes feed headline and publication metadata as backup `<meta>` elements. The `URLs.json` format stays unchanged, and step 2 can use these backups without downloads.
+- Missing or invalid model titles fall back to the article heading, Open Graph title, document title, then feed headline. Publication dates fall back to source timestamps, readable dates with explicit timezones, then feed dates. Valid model fields are preserved; invalid optional tags are removed. Article body validation still applies.
+- Every rejected model reply is saved verbatim under `src/.temp/failures/<configuration>/<run>/`, alongside JSON recording its URL, attempt, schema mode, and validation error. This includes replies repaired from source metadata and failed intermediate retries. Full runs and step 1 preserve these logs; remove old run folders when no longer needed.
 - `src/.temp` is ignored by Git.
 - Existing feeds are preserved when no articles succeed or a candidate feed fails validation.
 

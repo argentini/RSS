@@ -4,6 +4,21 @@ namespace Generator.Tests;
 public sealed class IndexPageContentTests
 {
     [TestMethod]
+    public void Create_ExcludedTopicPaths_LeavesOnlyArticleCandidates()
+    {
+        var content = IndexPageContent.Create("""
+            <main><a href="/topic/Powermat">Topic listing</a><a href="/topic">Topic index</a>
+            <a href="/topical-report">Written report</a><a href="/articles/report">Another report</a></main>
+            """, new FeedConfiguration
+        {
+            BasePageUrl = "https://source.test/news/", UseIndexPage = true, ExcludedPathPrefixes = ["/topic/"]
+        });
+
+        CollectionAssert.AreEqual(new[] { "https://source.test/topical-report", "https://source.test/articles/report" },
+            content.Links.Select(url => url.AbsoluteUri).ToArray());
+    }
+
+    [TestMethod]
     public void Create_MultipleCards_PreservesContextAndRemovesExecutableContent()
     {
         var content = IndexPageContent.Create("""

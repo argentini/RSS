@@ -3,12 +3,14 @@ namespace Generator;
 public interface IConsoleKeyReader
 {
     bool CanRead { get; }
+    bool KeyAvailable { get; }
     ConsoleKeyInfo ReadKey();
 }
 
 public sealed class SystemConsoleKeyReader : IConsoleKeyReader
 {
     public bool CanRead => Console.IsInputRedirected == false;
+    public bool KeyAvailable => CanRead && Console.KeyAvailable;
 
     public ConsoleKeyInfo ReadKey()
     {
@@ -24,27 +26,31 @@ internal static class ConsoleKeyCommands
 
 public sealed class ConsoleExitMonitor(IConsoleKeyReader keyReader)
 {
-    public void Start(CancellationTokenSource shutdown)
+    public async Task ListenAsync(CancellationTokenSource shutdown, CancellationToken cancellationToken)
     {
         if (keyReader.CanRead == false)
             return;
 
-        _ = Task.Run(() => Listen(shutdown));
-    }
-
-    public void Listen(CancellationTokenSource shutdown)
-    {
         try
         {
-            while (shutdown.IsCancellationRequested == false)
+            while (shutdown.IsCancellationRequested == false && cancellationToken.IsCancellationRequested == false)
             {
+                if (keyReader.KeyAvailable == false)
+                {
+                    await Task.Delay(50, cancellationToken);
+                    continue;
+                }
+
                 var key = keyReader.ReadKey().Key;
                 if (ConsoleKeyCommands.IsQuit(key) == false)
                     continue;
 
-                shutdown.Cancel();
+                await shutdown.CancelAsync();
                 return;
             }
+        }
+        catch (OperationCanceledException) when (cancellationToken.IsCancellationRequested)
+        {
         }
         catch (Exception exception)
             when (exception is IOException or

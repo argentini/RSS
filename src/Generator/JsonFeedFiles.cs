@@ -168,12 +168,11 @@ public static class JsonFeedFiles
 
             var itemLink = item["url"] ?? item["external_url"] ?? item["id"];
 
-            if (configuration.ExcludedHosts is { Length: > 0 } &&
-                Uri.TryCreate(
+            if (Uri.TryCreate(
                     itemLink?.GetValue<string>(),
                     UriKind.Absolute,
                     out var url) &&
-                configuration.ExcludesHost(url))
+                configuration.ExcludesUrl(url))
                 continue;
 
             result.Add((JsonObject)item.DeepClone());
@@ -439,7 +438,12 @@ internal static class JsonFeedValidator
 
         var value = GetRequiredString(container, propertyName);
 
-        if (DateTimeOffset.TryParseExact(
+        if (TryParseDate(value, out _) == false)
+            throw new JsonException($"{propertyName} must be an RFC 3339 date.");
+    }
+
+    internal static bool TryParseDate(string? value, out DateTimeOffset date) =>
+        DateTimeOffset.TryParseExact(
             value,
             [
                 "yyyy-MM-dd'T'HH:mm:ss'Z'",
@@ -447,7 +451,7 @@ internal static class JsonFeedValidator
             ],
             CultureInfo.InvariantCulture,
             DateTimeStyles.AssumeUniversal | DateTimeStyles.AdjustToUniversal,
-            out _) == false &&
+            out date) ||
             DateTimeOffset.TryParseExact(
                 value,
                 [
@@ -456,9 +460,7 @@ internal static class JsonFeedValidator
                 ],
                 CultureInfo.InvariantCulture,
                 DateTimeStyles.None,
-                out _) == false)
-            throw new JsonException($"{propertyName} must be an RFC 3339 date.");
-    }
+                out date);
 
     private static void ValidateOptionalBoolean(
         JsonObject container,

@@ -6,6 +6,18 @@ namespace Generator.Tests;
 public sealed class ConfigurationLoaderTests
 {
     [TestMethod]
+    [DataRow("/topic", true, DisplayName = "Topic root excluded")]
+    [DataRow("/TOPIC/Powermat?sort=new", true, DisplayName = "Case insensitive descendants excluded")]
+    [DataRow("/topical-report", false, DisplayName = "Adjacent prefix article preserved")]
+    [DataRow("/articles/topic/report", false, DisplayName = "Nested topic word preserved")]
+    public void ExcludesUrl_TopicPrefix_RespectsPathBoundaries(string path, bool expected)
+    {
+        var configuration = new FeedConfiguration { ExcludedPathPrefixes = ["/topic/"] };
+
+        Assert.AreEqual(expected, configuration.ExcludesUrl(new Uri("https://source.test" + path)));
+    }
+
+    [TestMethod]
     public void Load_IndexMode_RequiresOnlyIndexSource()
     {
         using var workspace = new TestWorkspace();

@@ -6,8 +6,10 @@ public static class HydrationPrompt
     {
         return """
 Extract the primary written article from the supplied HTML into one JSON Feed item.
-Return title, date_published, and content_html as nonempty strings. Dates must use
-the source article's ISO timestamps. Include date_modified when available.
+Return title, date_published, and content_html as nonempty strings. Use source ISO
+timestamps, or convert the article's readable date and explicit timezone to ISO.
+Use supplied feed metadata only when the article lacks that field. Never invent
+a date or timezone. Include date_modified when available. Tags must be strings.
 
 The reader must be able to read the entire article in content_html. Preserve every
 paragraph of the main reporting in source order, including quotes, names, numbers,

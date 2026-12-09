@@ -74,7 +74,7 @@ internal sealed record IndexPageContent(string Html, IReadOnlyList<Uri> Links)
                     url.Scheme != Uri.UriSchemeHttp && url.Scheme != Uri.UriSchemeHttps ||
                     url.UserInfo.Length > 0 ||
                     IsSameSite(pageUrl, url) == false ||
-                    configuration.ExcludesHost(url))
+                    configuration.ExcludesUrl(url))
                 {
                     anchor.Attributes.Remove("href");
                     continue;

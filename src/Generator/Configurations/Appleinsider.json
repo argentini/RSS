@@ -2,6 +2,7 @@
     "GoogleNewsUrl": "https://news.google.com/rss/search?q=site%3Aappleinsider.com&hl=en-US&gl=US&ceid=US%3Aen",
     "LatestCount": 15,
     "ExcludedHosts": ["forums.appleinsider.com"],
+    "ExcludedPathPrefixes": ["/topic/"],
     "DestinationRssFilePath": "../../feeds/AppleInsider.json",
     "FeedName": "AppleInsider",
     "FeedHomePageUrl": "https://appleinsider.com/",

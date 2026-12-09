@@ -28,12 +28,19 @@ public sealed class FeedConfiguration
     public bool UseIndexPage { get; init; }
     public int LatestCount { get; init; }
     public string[]? ExcludedHosts { get; init; }
+    public string[]? ExcludedPathPrefixes { get; init; }
     public string DestinationRssFilePath { get; init; } = "";
     public string FeedName { get; init; } = "";
     public string FeedHomePageUrl { get; init; } = "";
     public string FeedUrl { get; init; } = "";
     public string FeedIconUrl { get; init; } = "";
     public string FeedFaviconUrl { get; init; } = "";
+
+    internal bool ExcludesUrl(Uri url) =>
+        ExcludesHost(url) || ExcludedPathPrefixes is { Length: > 0 } prefixes &&
+        Array.Exists(prefixes, prefix => string.IsNullOrWhiteSpace(prefix) == false &&
+            (url.AbsolutePath.Equals(prefix.TrimEnd('/'), StringComparison.OrdinalIgnoreCase) ||
+             url.AbsolutePath.StartsWith(prefix.TrimEnd('/') + "/", StringComparison.OrdinalIgnoreCase)));
 
     internal bool ExcludesHost(Uri url)
     {
@@ -54,7 +61,12 @@ public sealed record ConfigurationLoadResult(
 
 public sealed record NumberedArticle(
     string Number,
-    Uri Url);
+    Uri Url,
+    FeedArticle? Source = null);
+
+public sealed record FeedArticle(Uri Url, string? Title = null, DateTimeOffset? Published = null);
+
+public sealed record ArticleHydrationContext(string FailurePathPrefix, int Attempt);
 
 public sealed record RunSummary(
     int FeedCount,
@@ -86,6 +98,13 @@ public interface IArticleHydrator
         string html,
         Uri sourceUrl,
         CancellationToken cancellationToken);
+
+    Task<JsonObject> HydrateAsync(
+        string html,
+        Uri sourceUrl,
+        ArticleHydrationContext context,
+        CancellationToken cancellationToken) =>
+        HydrateAsync(html, sourceUrl, cancellationToken);
 }
 
 public interface IIndexPageParser

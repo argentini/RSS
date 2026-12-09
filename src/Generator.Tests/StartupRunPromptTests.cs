@@ -6,6 +6,20 @@ namespace Generator.Tests;
 public sealed class StartupRunPromptTests
 {
     [TestMethod]
+    public void Ask_CancelledWhileWaitingForKey_QuitsWithoutReading()
+    {
+        using var output = new StringWriter();
+        using var shutdown = new CancellationTokenSource();
+        var reader = new QueueConsoleKeyReader { BeforeAvailabilityCheck = shutdown.Cancel };
+
+        var choice = StartupRunPrompt.Ask(reader, CreatePlainConsole(output), shutdown.Token);
+
+        Assert.AreEqual(StartupRunChoice.Quit, choice);
+        Assert.AreEqual(0, reader.ReadCount);
+        Assert.IsTrue(shutdown.IsCancellationRequested);
+    }
+
+    [TestMethod]
     [DataRow('1', ConsoleKey.D1, StartupRunChoice.RunOnce, DisplayName = "Run once")]
     [DataRow('2', ConsoleKey.D2, StartupRunChoice.RunOnSchedule, DisplayName = "Run on schedule")]
     [DataRow('3', ConsoleKey.D3, StartupRunChoice.PrepareHtml, DisplayName = "HTML prep")]
@@ -118,8 +132,17 @@ public sealed class StartupRunPromptTests
         params ConsoleKeyInfo[] keys) : IConsoleKeyReader
     {
         public bool CanRead { get; init; } = true;
+        public bool KeyAvailable
+        {
+            get
+            {
+                BeforeAvailabilityCheck?.Invoke();
+                return ReadCount < keys.Length;
+            }
+        }
         public int ReadCount { get; private set; }
         public Action? BeforeRead { get; set; }
+        public Action? BeforeAvailabilityCheck { get; init; }
 
         public ConsoleKeyInfo ReadKey()
         {

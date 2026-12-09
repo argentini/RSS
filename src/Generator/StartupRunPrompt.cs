@@ -43,6 +43,10 @@ public static class StartupRunPrompt
         if (cancellationToken.IsCancellationRequested)
             return StartupRunChoice.Quit;
 
+        while (keyReader.KeyAvailable == false)
+            if (cancellationToken.WaitHandle.WaitOne(50))
+                return StartupRunChoice.Quit;
+
         var key = keyReader.ReadKey();
         output.WriteLine();
 

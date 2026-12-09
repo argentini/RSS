@@ -6,6 +6,28 @@ namespace Generator.Tests;
 public sealed class GoogleNewsParserTests
 {
     [TestMethod]
+    public void ParseLatestArticles_SortedFeed_RetainsMatchingHeadlineAndDate()
+    {
+        const string xml = """
+            <rss><channel>
+              <item><link>https://news.test/older</link><title>Older report</title></item>
+              <item><link>https://news.test/latest</link><title>R&amp;D report - Publisher</title>
+              <source url="https://publisher.test">Publisher</source>
+              <pubDate>Wed, 09 Dec 2026 15:55:00 GMT</pubDate></item>
+            </channel></rss>
+            """;
+
+        var articles = GoogleNewsParser.ParseLatestArticles(xml, 2);
+
+        CollectionAssert.AreEqual(new[]
+        {
+            new FeedArticle(new Uri("https://news.test/latest"), "R&D report",
+                new DateTimeOffset(2026, 12, 9, 15, 55, 0, TimeSpan.Zero)),
+            new FeedArticle(new Uri("https://news.test/older"), "Older report")
+        }, articles.ToArray());
+    }
+
+    [TestMethod]
     public void ParseLatestLinks_ExtraItems_ReturnsLimitedFeedOrder()
     {
         const string xml = """

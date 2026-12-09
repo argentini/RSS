@@ -239,22 +239,22 @@ public sealed class GeneratorRunner(
             latestCount,
             async progress =>
             {
-                var feedLinks = settings.UseIndexPage
-                    ? await indexPageParser.ParseAsync(
+                var feedArticles = settings.UseIndexPage
+                    ? (await indexPageParser.ParseAsync(
                         sourceContent,
                         settings,
-                        cancellationToken)
-                    : GoogleNewsParser.ParseLatestLinks(
+                        cancellationToken)).Select(url => new FeedArticle(url)).ToArray()
+                    : GoogleNewsParser.ParseLatestArticles(
                         sourceContent,
-                        settings.ExcludedHosts is { Length: > 0 }
+                        settings.ExcludedHosts is { Length: > 0 } || settings.ExcludedPathPrefixes is { Length: > 0 }
                             ? int.MaxValue
                             : latestCount);
-                var articles = new List<NumberedArticle>(Math.Min(feedLinks.Count, latestCount));
+                var articles = new List<NumberedArticle>(Math.Min(feedArticles.Count, latestCount));
                 var skipped = 0;
                 var candidateNumber = 1;
 
                 for (var index = 0;
-                    index < feedLinks.Count && candidateNumber <= latestCount;
+                    index < feedArticles.Count && candidateNumber <= latestCount;
                     index++)
                 {
                     var number = NumberedFiles.Format(
@@ -264,15 +264,15 @@ public sealed class GeneratorRunner(
                     try
                     {
                         var resolvedUrl = settings.UseIndexPage
-                            ? feedLinks[index]
+                            ? feedArticles[index].Url
                             : await feedClient.ResolveAsync(
-                                feedLinks[index],
+                                feedArticles[index].Url,
                                 cancellationToken);
 
-                        if (settings.ExcludesHost(resolvedUrl))
+                        if (settings.ExcludesUrl(resolvedUrl))
                             continue;
 
-                        articles.Add(new NumberedArticle(number, resolvedUrl));
+                        articles.Add(new NumberedArticle(number, resolvedUrl, feedArticles[index]));
                     }
                     catch (OperationCanceledException)
                     {
@@ -322,6 +322,7 @@ public sealed class GeneratorRunner(
                             await pageScraper.GetContentAsync(
                                 article.Url,
                                 cancellationToken));
+                        html = ArticleMetadata.IncludeFeed(html, article.Source);
                         await File.WriteAllTextAsync(
                             Path.Combine(
                                 workingDirectory,
@@ -389,7 +390,7 @@ public sealed class GeneratorRunner(
                         url.Scheme is not ("http" or "https"))
                         throw new JsonException("Saved URLs contain an invalid article.");
 
-                    if (configuration.Settings.ExcludesHost(url) == false)
+                    if (configuration.Settings.ExcludesUrl(url) == false)
                         savedArticles.Add(new NumberedArticle(entry.Key, url));
                 }
 
@@ -414,6 +415,10 @@ public sealed class GeneratorRunner(
         bool reuseSavedItems,
         CancellationToken cancellationToken)
     {
+        var failureDirectory = Path.Combine(
+            Path.GetDirectoryName(workingDirectory) ?? throw new InvalidOperationException("Workspace has no parent."),
+            "failures", configuration.Name,
+            $"{timeProvider.GetUtcNow():yyyyMMddTHHmmssfffZ}-{Guid.NewGuid():N}");
         var hydrated = await console.RunPhaseAsync(
             GenerationPhase.Hydrate,
             configuration.Name,
@@ -447,6 +452,7 @@ public sealed class GeneratorRunner(
                             item = await HydrateWithRetryAsync(
                                 article,
                                 html,
+                                failureDirectory,
                                 progress,
                                 index,
                                 cancellationToken);
@@ -550,6 +556,7 @@ public sealed class GeneratorRunner(
     private async Task<JsonObject> HydrateWithRetryAsync(
         NumberedArticle article,
         string html,
+        string failureDirectory,
         IPhaseProgress progress,
         int completed,
         CancellationToken cancellationToken)
@@ -567,6 +574,7 @@ public sealed class GeneratorRunner(
                 return await articleHydrator.HydrateAsync(
                     html,
                     article.Url,
+                    new ArticleHydrationContext(Path.Combine(failureDirectory, article.Number), attempt),
                     cancellationToken);
             }
             catch (OperationCanceledException)

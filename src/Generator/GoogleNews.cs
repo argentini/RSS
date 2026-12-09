@@ -286,6 +286,19 @@ public static class GoogleNewsParser
         string xml,
         int latestCount)
     {
+        var articles = ParseLatestArticles(xml, latestCount);
+        var links = new List<Uri>(articles.Count);
+
+        for (var index = 0; index < articles.Count; index++)
+            links.Add(articles[index].Url);
+
+        return links;
+    }
+
+    public static IReadOnlyList<FeedArticle> ParseLatestArticles(
+        string xml,
+        int latestCount)
+    {
         if (latestCount <= 0)
             throw new ArgumentOutOfRangeException(nameof(latestCount));
 
@@ -309,6 +322,8 @@ public static class GoogleNewsParser
 
             using var itemReader = reader.ReadSubtree();
             Uri? link = null;
+            string? title = null;
+            string? source = null;
             DateTimeOffset? published = null;
 
             while (itemReader.EOF == false)
@@ -333,6 +348,10 @@ public static class GoogleNewsParser
                         candidate.Scheme == Uri.UriSchemeHttps))
                         link = candidate;
                 }
+                else if (itemReader.LocalName == "title")
+                    title = itemReader.ReadElementContentAsString().Trim();
+                else if (itemReader.LocalName == "source")
+                    source = itemReader.ReadElementContentAsString().Trim();
                 else if (itemReader.LocalName == "pubDate")
                 {
                     var value = itemReader
@@ -353,7 +372,13 @@ public static class GoogleNewsParser
             }
 
             if (link is not null)
-                items.Add(new FeedItem(link, published, index));
+            {
+                if (string.IsNullOrWhiteSpace(source) == false &&
+                    title?.EndsWith(" - " + source, StringComparison.OrdinalIgnoreCase) == true)
+                    title = title[..^(source.Length + 3)].TrimEnd();
+
+                items.Add(new FeedItem(link, title, published, index));
+            }
 
             index++;
         }
@@ -380,16 +405,17 @@ public static class GoogleNewsParser
         });
 
         var count = Math.Min(latestCount, items.Count);
-        var links = new List<Uri>(count);
+        var articles = new List<FeedArticle>(count);
 
         for (var itemIndex = 0; itemIndex < count; itemIndex++)
-            links.Add(items[itemIndex].Link);
+            articles.Add(new FeedArticle(items[itemIndex].Link, items[itemIndex].Title, items[itemIndex].Published));
 
-        return links;
+        return articles;
     }
 
     private sealed record FeedItem(
         Uri Link,
+        string? Title,
         DateTimeOffset? Published,
         int Index);
 }

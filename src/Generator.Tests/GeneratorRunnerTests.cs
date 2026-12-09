@@ -7,6 +7,149 @@ namespace Generator.Tests;
 public sealed class GeneratorRunnerTests
 {
     [TestMethod]
+    public async Task RunAsync_ExcludedPaths_RefillsSlotsAndRemovesPriorTopics()
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("News");
+        var settings = JsonNode.Parse(File.ReadAllText(configuration.Path))!.AsObject();
+        settings["ExcludedPathPrefixes"] = new JsonArray("/topic/");
+        File.WriteAllText(configuration.Path, settings.ToJsonString());
+        configuration = ConfigurationLoader.Load(configuration.Path, workspace.Context);
+        WriteExistingFeed(configuration, CreateItem(new Uri("https://source.test/topic/old")),
+            CreateItem(new Uri("https://source.test/older")));
+        var scraped = new List<string>();
+        var runner = CreateRunner(CreateFeedClient("topic/Powermat", "first", "second"),
+            new DelegatePageScraper(url =>
+            {
+                scraped.Add(url.AbsolutePath);
+                return "<article>Full reporting.</article>";
+            }), new RecordingGitPublisher(), new RecordingGeneratorConsole());
+
+        var summary = await runner.RunAsync(workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(1, 2, 0, 0), summary);
+        CollectionAssert.AreEqual(new[] { "/first", "/second" }, scraped);
+        var feed = JsonNode.Parse(File.ReadAllText(configuration.DestinationPath));
+        CollectionAssert.AreEqual(new[] { "https://source.test/first", "https://source.test/second" },
+            feed?["items"]?.AsArray().Select(item => item?["id"]?.GetValue<string>()).ToArray());
+        var urls = JsonNode.Parse(File.ReadAllText(Path.Combine(workspace.TempRoot, "News", "URLs.json")));
+        Assert.AreEqual("https://source.test/first", urls?["01"]?.GetValue<string>());
+        Assert.AreEqual("https://source.test/second", urls?["02"]?.GetValue<string>());
+    }
+
+    [TestMethod]
+    public async Task BuildFeedsAsync_ExcludedPaths_DoesNotReuseCachedTopic()
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("News", latestCount: 1);
+        var settings = JsonNode.Parse(File.ReadAllText(configuration.Path))!.AsObject();
+        settings["ExcludedPathPrefixes"] = new JsonArray("/topic/");
+        File.WriteAllText(configuration.Path, settings.ToJsonString());
+        configuration = ConfigurationLoader.Load(configuration.Path, workspace.Context);
+        var directory = Path.Combine(workspace.TempRoot, "News");
+        Directory.CreateDirectory(directory);
+        File.WriteAllText(Path.Combine(directory, "URLs.json"), """
+            {"01":"https://source.test/topic/Powermat","02":"https://source.test/report"}
+            """);
+        File.WriteAllText(Path.Combine(directory, "01.json"), CreateItem(new Uri("https://source.test/topic/Powermat")).ToJsonString());
+        File.WriteAllText(Path.Combine(directory, "02.json"), CreateItem(new Uri("https://source.test/report")).ToJsonString());
+        var hydrator = new DelegateArticleHydrator((_, _) => throw new AssertFailedException("Cached topic was processed."));
+        var runner = CreateRunner(new FakeFeedClient("unused"),
+            new DelegatePageScraper(_ => throw new AssertFailedException("Unexpected browser access.")),
+            new RecordingGitPublisher(), new RecordingGeneratorConsole(), hydrator);
+
+        var summary = await runner.BuildFeedsAsync(workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(1, 1, 0, 0), summary);
+        Assert.AreEqual(0, hydrator.CallCount);
+        var feed = JsonNode.Parse(File.ReadAllText(configuration.DestinationPath));
+        Assert.AreEqual("https://source.test/report", feed?["items"]?[0]?["id"]?.GetValue<string>());
+    }
+
+    [TestMethod]
+    public async Task PrepareHtmlAsync_ThenBuildFeedsAsync_RetainsFeedMetadataBackups()
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("News", latestCount: 1);
+        const string xml = """
+            <rss><channel><item><link>https://news.test/report</link><title>Feed &amp; headline - Publisher</title>
+            <source>Publisher</source><pubDate>Wed, 09 Dec 2026 15:55:00 GMT</pubDate></item></channel></rss>
+            """;
+        var hydrator = new DelegateArticleHydrator((html, url) => ArticleItemParser.ParseWithFallbacks(
+            "{\"content_html\":\"<p>Full reporting.</p>\"}", url, html));
+        var runner = CreateRunner(new FakeFeedClient(xml),
+            new DelegatePageScraper(_ => "<article><p>Full reporting.</p></article>"),
+            new RecordingGitPublisher(), new RecordingGeneratorConsole(), hydrator);
+
+        await runner.PrepareHtmlAsync(workspace.Context, [configuration], CancellationToken.None);
+        var summary = await runner.BuildFeedsAsync(workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(1, 1, 0, 0), summary);
+        var feed = JsonNode.Parse(File.ReadAllText(configuration.DestinationPath));
+        Assert.AreEqual("Feed & headline", feed?["items"]?[0]?["title"]?.GetValue<string>());
+        Assert.AreEqual("2026-12-09T15:55:00.0000000+00:00", feed?["items"]?[0]?["date_published"]?.GetValue<string>());
+    }
+
+    [TestMethod]
+    public async Task RunAsync_RepeatedFailures_PreservesEveryReplyAcrossRuns()
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("News", latestCount: 1);
+        WriteExistingFeed(configuration, CreateItem(new Uri("https://source.test/prior")));
+        var previousFeed = File.ReadAllText(configuration.DestinationPath);
+        const string reply = "{\"title\":\"Failed report\",\"date_published\":\"2026-12-09T15:55:00Z\",\"content_html\":\"<div>Unclosed\"}";
+        var handler = new ReplyModelHandler(reply);
+        using var client = new HttpClient(handler) { BaseAddress = new Uri("http://127.0.0.1:1235/") };
+        var hydrator = new LMStudioArticleHydrator(client, new GeneratorSettings { BaseUrl = client.BaseAddress, Model = "test-model", TimeoutMinutes = 1, Schedule = [] });
+        var runner = CreateRunner(CreateFeedClient("report"),
+            new DelegatePageScraper(_ => "<article>Full reporting.</article>"),
+            new RecordingGitPublisher(), new RecordingGeneratorConsole(), hydrator);
+
+        var first = await runner.RunAsync(workspace.Context, [configuration], CancellationToken.None);
+        var second = await runner.RunAsync(workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(0, 0, 1, 1), first);
+        Assert.AreEqual(first, second);
+        Assert.AreEqual(previousFeed, File.ReadAllText(configuration.DestinationPath));
+        Assert.AreEqual(8, handler.RequestCount);
+        var failureRoot = Path.Combine(workspace.TempRoot, "failures", "News");
+        var runs = Directory.GetDirectories(failureRoot);
+        Assert.HasCount(2, runs);
+
+        foreach (var run in runs)
+        {
+            Assert.HasCount(8, Directory.GetFiles(run));
+
+            for (var attempt = 1; attempt <= 2; attempt++)
+                foreach (var mode in new[] { "schema", "fallback" })
+                {
+                    var prefix = Path.Combine(run, $"01-attempt{attempt}-{mode}");
+                    Assert.AreEqual(reply, File.ReadAllText(prefix + ".response.txt"));
+                    var details = JsonNode.Parse(File.ReadAllText(prefix + ".error.json"));
+                    Assert.AreEqual("https://source.test/report", details?["source_url"]?.GetValue<string>());
+                    Assert.AreEqual(attempt, details?["attempt"]?.GetValue<int>());
+                    Assert.AreEqual(mode, details?["mode"]?.GetValue<string>());
+                    Assert.AreEqual("content_html contains an unclosed HTML container.", details?["error"]?.GetValue<string>());
+                }
+        }
+    }
+
+    private sealed class ReplyModelHandler(string reply) : HttpMessageHandler
+    {
+        public int RequestCount { get; private set; }
+
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+        {
+            RequestCount++;
+            var chunk = JsonSerializer.Serialize(new { choices = new[] { new { delta = new { content = reply } } } });
+            return Task.FromResult(new HttpResponseMessage(System.Net.HttpStatusCode.OK)
+            {
+                Content = new StringContent("data: " + chunk + "\n\ndata: [DONE]\n\n", System.Text.Encoding.UTF8, "text/event-stream")
+            });
+        }
+    }
+
+    [TestMethod]
     [DataRow(1, DisplayName = "Index exceeds requested count")]
     [DataRow(2, DisplayName = "Index matches requested count")]
     [DataRow(5, DisplayName = "Index has fewer than requested")]

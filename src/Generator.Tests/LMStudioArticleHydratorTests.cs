@@ -9,6 +9,56 @@ namespace Generator.Tests;
 public sealed class LMStudioArticleHydratorTests
 {
     [TestMethod]
+    public async Task HydrateAsync_FallbackSuccess_KeepsFailedSchemaReply()
+    {
+        using var workspace = new TestWorkspace();
+        const string reply = "{\"title\":\"Report\",\"date_published\":\"2026-12-09T15:55:00Z\",\"content_html\":\"<div>Unclosed\"}";
+        var handler = new SequenceResponseHandler(CreateEvent("content", reply) + "data: [DONE]\n\n",
+            CreateArticleResponse("<p>Complete reporting.</p>"));
+        using var client = new HttpClient(handler) { BaseAddress = new Uri("http://127.0.0.1:1235/") };
+        var hydrator = new LMStudioArticleHydrator(client, new GeneratorSettings
+        {
+            BaseUrl = client.BaseAddress, Model = "test-model", TimeoutMinutes = 1, Schedule = []
+        });
+        var prefix = Path.Combine(workspace.TempRoot, "failures", "01");
+
+        var item = await hydrator.HydrateAsync("<article>Source reporting.</article>",
+            new Uri("https://source.test/report"), new ArticleHydrationContext(prefix, 1), CancellationToken.None);
+
+        Assert.HasCount(2, handler.Requests);
+        Assert.AreEqual("<p>Complete reporting.</p>", item["content_html"]?.GetValue<string>());
+        Assert.AreEqual(reply, File.ReadAllText(prefix + "-attempt1-schema.response.txt"));
+        Assert.HasCount(2, Directory.GetFiles(Path.GetDirectoryName(prefix)!));
+    }
+
+    [TestMethod]
+    public async Task HydrateAsync_RepairedReply_SavesOriginalFailureBeforeReturning()
+    {
+        using var workspace = new TestWorkspace();
+        const string reply = "{\"title\":null,\"content_html\":\"<p>Full reporting.</p>\"}";
+        var handler = new SequenceResponseHandler(CreateEvent("content", reply) + "data: [DONE]\n\n");
+        using var client = new HttpClient(handler) { BaseAddress = new Uri("http://127.0.0.1:1235/") };
+        var hydrator = new LMStudioArticleHydrator(client, new GeneratorSettings { BaseUrl = client.BaseAddress, Model = "test-model", TimeoutMinutes = 1, Schedule = [] });
+        var prefix = Path.Combine(workspace.TempRoot, "failures", "Feed", "run", "01");
+        var source = new Uri("https://source.test/report");
+
+        var item = await hydrator.HydrateAsync(
+            "<article><h1>Source headline</h1><time>Wed Dec 09 2026, 10:55 AM EST</time></article>",
+            source, new ArticleHydrationContext(prefix, 1), CancellationToken.None);
+
+        Assert.HasCount(1, handler.Requests);
+        Assert.AreEqual("Source headline", item["title"]?.GetValue<string>());
+        Assert.AreEqual("2026-12-09T10:55:00.0000000-05:00", item["date_published"]?.GetValue<string>());
+        Assert.AreEqual(reply, File.ReadAllText(prefix + "-attempt1-schema.response.txt"));
+        var details = JsonNode.Parse(File.ReadAllText(prefix + "-attempt1-schema.error.json"));
+        Assert.AreEqual(source.AbsoluteUri, details?["source_url"]?.GetValue<string>());
+        Assert.AreEqual(1, details?["attempt"]?.GetValue<int>());
+        Assert.AreEqual("schema", details?["mode"]?.GetValue<string>());
+        Assert.AreEqual("Model response requires title.", details?["error"]?.GetValue<string>());
+        Assert.HasCount(2, Directory.GetFiles(Path.GetDirectoryName(prefix)!));
+    }
+
+    [TestMethod]
     [DataRow("<p><img src=... /></p>...", DisplayName = "Placeholder triggers fallback")]
     [DataRow("<div>The council approved the", DisplayName = "Truncation triggers fallback")]
     public async Task HydrateAsync_InvalidContent_RetriesWithoutSchemaAndRecoversPreview(string invalidContent)

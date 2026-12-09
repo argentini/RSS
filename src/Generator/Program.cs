@@ -26,13 +26,6 @@ var choice = StartupRunPrompt.Ask(
 if (choice == StartupRunChoice.Quit)
     return Volatile.Read(ref exitCode);
 
-var mode = choice switch
-{
-    StartupRunChoice.PrepareHtml => GenerationMode.HtmlPrep,
-    StartupRunChoice.BuildRssFeed => GenerationMode.FeedBuild,
-    _ => GenerationMode.Full
-};
-
 var context = ProjectPaths.CreateContext(ProjectPaths.FindGeneratorRoot());
 var settings = GeneratorSettings.Load(
     Path.Combine(context.GeneratorRoot, "appsettings.json"));
@@ -104,9 +97,7 @@ try
         return Volatile.Read(ref exitCode);
     }
 
-    new ConsoleExitMonitor(keyReader).Start(shutdown);
-
-    async Task RunAsync(CancellationToken cancellationToken)
+    async Task RunAsync(GenerationMode mode, CancellationToken cancellationToken)
     {
         if (mode != GenerationMode.FeedBuild)
             await appConsole.RunActivityAsync(
@@ -136,29 +127,41 @@ try
         appConsole.CompleteScheduleItem(summary, failures);
     }
 
-    if (choice == StartupRunChoice.RunOnSchedule)
+    async Task RunChoiceAsync(StartupRunChoice selected, CancellationToken cancellationToken)
     {
-        var now = TimeProvider.System.GetUtcNow();
-        var nextRun = GeneratorScheduler.GetNextOccurrence(
-            settings.Schedule,
-            now,
-            TimeProvider.System.LocalTimeZone);
-        appConsole.ShowNextRun(
-            TimeZoneInfo.ConvertTime(
-                nextRun,
-                TimeProvider.System.LocalTimeZone),
-            nextRun > now ? nextRun - now : TimeSpan.Zero);
-        var scheduler = new GeneratorScheduler(
-            TimeProvider.System,
-            appConsole);
-        await scheduler.RunAsync(
-            settings.Schedule,
-            RunAsync,
-            false,
-            shutdown.Token);
+        var mode = selected switch
+        {
+            StartupRunChoice.PrepareHtml => GenerationMode.HtmlPrep,
+            StartupRunChoice.BuildRssFeed => GenerationMode.FeedBuild,
+            _ => GenerationMode.Full
+        };
+
+        if (selected == StartupRunChoice.RunOnSchedule)
+        {
+            var now = TimeProvider.System.GetUtcNow();
+            var nextRun = GeneratorScheduler.GetNextOccurrence(
+                settings.Schedule,
+                now,
+                TimeProvider.System.LocalTimeZone);
+            appConsole.ShowNextRun(
+                TimeZoneInfo.ConvertTime(
+                    nextRun,
+                    TimeProvider.System.LocalTimeZone),
+                nextRun > now ? nextRun - now : TimeSpan.Zero);
+            var scheduler = new GeneratorScheduler(
+                TimeProvider.System,
+                appConsole);
+            await scheduler.RunAsync(
+                settings.Schedule,
+                token => RunAsync(mode, token),
+                false,
+                cancellationToken);
+        }
+        else
+            await RunAsync(mode, cancellationToken);
     }
-    else
-        await RunAsync(shutdown.Token);
+
+    await new GeneratorMenu(keyReader, AnsiConsole.Console).RunAsync(choice, RunChoiceAsync, shutdown);
 
     appConsole.ApplicationStopped();
     return Volatile.Read(ref exitCode);
