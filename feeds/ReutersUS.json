@@ -2,7 +2,7 @@
   "version": "https://jsonfeed.org/version/1.1",
   "title": "Reuters US",
   "home_page_url": "https://www.reuters.com/",
-  "feed_url": "https://raw.githubusercontent.com/argentini/RSS/refs/heads/main/ReutersUS.json",
+  "feed_url": "https://raw.githubusercontent.com/argentini/RSS/refs/heads/main/feeds/ReutersUS.json",
   "icon": "https://www.reuters.com/pf/resources/images/reuters/favicon/tr_fvcn_kinesis_180x180_v2.png?d=393&mxId=00000000",
   "favicon": "https://www.reuters.com/pf/resources/images/reuters/favicon/tr_fvcn_kinesis_32x32_v2.ico?d=393&mxId=00000000",
   "items": [

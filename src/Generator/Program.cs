@@ -17,18 +17,27 @@ if (args.Length != 0)
     return 2;
 }
 
-var generatorRoot = ProjectPaths.FindGeneratorRoot();
-var projectRoot = Directory.GetParent(generatorRoot)?.FullName
-    ?? throw new InvalidOperationException("RSS project root was not found.");
-var context = new GeneratorContext(
-    generatorRoot,
-    projectRoot,
-    Path.Combine(generatorRoot, "Configurations"),
-    Path.Combine(projectRoot, ".temp"));
+var keyReader = new SystemConsoleKeyReader();
+var choice = StartupRunPrompt.Ask(
+    keyReader,
+    AnsiConsole.Console,
+    shutdown.Token);
+
+if (choice == StartupRunChoice.Quit)
+    return Volatile.Read(ref exitCode);
+
+var mode = choice switch
+{
+    StartupRunChoice.PrepareHtml => GenerationMode.HtmlPrep,
+    StartupRunChoice.BuildRssFeed => GenerationMode.FeedBuild,
+    _ => GenerationMode.Full
+};
+
+var context = ProjectPaths.CreateContext(ProjectPaths.FindGeneratorRoot());
 var settings = GeneratorSettings.Load(
-    Path.Combine(generatorRoot, "appsettings.json"));
+    Path.Combine(context.GeneratorRoot, "appsettings.json"));
 var gitHubCredentials = GitHubCredentialsLoader.Load(
-    Path.Combine(projectRoot, "Credentials.json"));
+    Path.Combine(context.ProjectRoot, "Credentials.json"));
 using var configurationErrors = new StringWriter();
 var configurationResult = ConfigurationLoader.LoadAll(
     context,
@@ -89,23 +98,6 @@ var runner = new GeneratorRunner(
 
 try
 {
-    var keyReader = new SystemConsoleKeyReader();
-    var now = TimeProvider.System.GetUtcNow();
-    var nextRun = GeneratorScheduler.GetNextOccurrence(
-        settings.Schedule,
-        now,
-        TimeProvider.System.LocalTimeZone);
-    var nextRunLocal = TimeZoneInfo.ConvertTime(
-        nextRun,
-        TimeProvider.System.LocalTimeZone);
-    var runImmediately = StartupRunPrompt.Ask(
-        keyReader,
-        Console.Out,
-        () => appConsole.ShowNextRun(
-            nextRunLocal,
-            nextRun > now ? nextRun - now : TimeSpan.Zero),
-        shutdown);
-
     if (shutdown.IsCancellationRequested)
     {
         appConsole.ApplicationStopped();
@@ -113,29 +105,60 @@ try
     }
 
     new ConsoleExitMonitor(keyReader).Start(shutdown);
-    await appConsole.RunActivityAsync(
-        "Connect browser automation",
-        () => scraper.StartAsync(shutdown.Token));
-    var scheduler = new GeneratorScheduler(
-        TimeProvider.System,
-        appConsole);
 
-    await scheduler.RunAsync(
-        settings.Schedule,
-        async cancellationToken =>
+    async Task RunAsync(CancellationToken cancellationToken)
+    {
+        if (mode != GenerationMode.FeedBuild)
+            await appConsole.RunActivityAsync(
+                "Connect browser automation",
+                () => scraper.StartAsync(cancellationToken));
+
+        appConsole.BeginScheduleItem(
+            configurationResult.Configurations,
+            mode);
+        var summary = await modelCleanup.RunAsync(() => mode switch
         {
-            appConsole.BeginScheduleItem(
-                configurationResult.Configurations);
-            var summary = await modelCleanup.RunAsync(() => runner.RunAsync(
+            GenerationMode.HtmlPrep => runner.PrepareHtmlAsync(
                 context,
                 configurationResult.Configurations,
-                cancellationToken));
-            var failures = configurationResult.Failures +
-                summary.ConfigurationFailures;
-            appConsole.CompleteScheduleItem(summary, failures);
-        },
-        runImmediately,
-        shutdown.Token);
+                cancellationToken),
+            GenerationMode.FeedBuild => runner.BuildFeedsAsync(
+                context,
+                configurationResult.Configurations,
+                cancellationToken),
+            _ => runner.RunAsync(
+                context,
+                configurationResult.Configurations,
+                cancellationToken)
+        });
+        var failures = configurationResult.Failures +
+            summary.ConfigurationFailures;
+        appConsole.CompleteScheduleItem(summary, failures);
+    }
+
+    if (choice == StartupRunChoice.RunOnSchedule)
+    {
+        var now = TimeProvider.System.GetUtcNow();
+        var nextRun = GeneratorScheduler.GetNextOccurrence(
+            settings.Schedule,
+            now,
+            TimeProvider.System.LocalTimeZone);
+        appConsole.ShowNextRun(
+            TimeZoneInfo.ConvertTime(
+                nextRun,
+                TimeProvider.System.LocalTimeZone),
+            nextRun > now ? nextRun - now : TimeSpan.Zero);
+        var scheduler = new GeneratorScheduler(
+            TimeProvider.System,
+            appConsole);
+        await scheduler.RunAsync(
+            settings.Schedule,
+            RunAsync,
+            false,
+            shutdown.Token);
+    }
+    else
+        await RunAsync(shutdown.Token);
 
     appConsole.ApplicationStopped();
     return Volatile.Read(ref exitCode);

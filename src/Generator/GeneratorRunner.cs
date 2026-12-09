@@ -1,3 +1,5 @@
+using System.Globalization;
+using System.Text.Json;
 using System.Text.Json.Nodes;
 
 namespace Generator;
@@ -11,17 +13,37 @@ public sealed class GeneratorRunner(
     TimeProvider timeProvider,
     IGeneratorConsole console)
 {
-    public async Task<RunSummary> RunAsync(
+    public Task<RunSummary> RunAsync(
         GeneratorContext context,
         IReadOnlyList<ConfigurationFile> configurations,
+        CancellationToken cancellationToken) =>
+        RunAsync(context, configurations, GenerationMode.Full, cancellationToken);
+
+    public Task<RunSummary> PrepareHtmlAsync(
+        GeneratorContext context,
+        IReadOnlyList<ConfigurationFile> configurations,
+        CancellationToken cancellationToken) =>
+        RunAsync(context, configurations, GenerationMode.HtmlPrep, cancellationToken);
+
+    public Task<RunSummary> BuildFeedsAsync(
+        GeneratorContext context,
+        IReadOnlyList<ConfigurationFile> configurations,
+        CancellationToken cancellationToken) =>
+        RunAsync(context, configurations, GenerationMode.FeedBuild, cancellationToken);
+
+    private async Task<RunSummary> RunAsync(
+        GeneratorContext context,
+        IReadOnlyList<ConfigurationFile> configurations,
+        GenerationMode mode,
         CancellationToken cancellationToken)
     {
+        cancellationToken.ThrowIfCancellationRequested();
         var destinations = new List<string>(configurations.Count);
 
         for (var index = 0; index < configurations.Count; index++)
             destinations.Add(configurations[index].DestinationPath);
 
-        if (destinations.Count > 0)
+        if (mode != GenerationMode.HtmlPrep && destinations.Count > 0)
             await gitPublisher.RestorePendingAsync(
                 context.ProjectRoot,
                 destinations,
@@ -31,9 +53,61 @@ public sealed class GeneratorRunner(
         var itemCount = 0;
         var skippedArticles = 0;
         var configurationFailures = 0;
+        var downloads = new DownloadedConfiguration?[configurations.Count];
+
+        if (mode != GenerationMode.FeedBuild)
+        {
+            console.BeginPass(GenerationPass.Download);
+
+            for (var index = 0; index < configurations.Count; index++)
+            {
+                cancellationToken.ThrowIfCancellationRequested();
+                var configuration = configurations[index];
+                console.BeginFeed(configuration.Name, index + 1, configurations.Count);
+
+                try
+                {
+                    var download = await DownloadConfigurationAsync(
+                        context,
+                        configuration,
+                        cancellationToken);
+                    downloads[index] = download;
+                    skippedArticles += download.Skipped;
+                    console.FeedDownloadCompleted(configuration.Name, download.Articles.Count);
+
+                    if (mode == GenerationMode.HtmlPrep)
+                    {
+                        feedCount++;
+                        itemCount += download.Articles.Count;
+                    }
+                }
+                catch (OperationCanceledException)
+                {
+                    throw;
+                }
+                catch (Exception exception)
+                {
+                    configurationFailures++;
+                    console.FeedFailed(configuration.Name, exception.Message);
+                }
+            }
+        }
+
+        cancellationToken.ThrowIfCancellationRequested();
+
+        if (mode == GenerationMode.HtmlPrep)
+            return new RunSummary(feedCount, itemCount, skippedArticles, configurationFailures);
+
+        console.BeginPass(GenerationPass.Process);
 
         for (var index = 0; index < configurations.Count; index++)
         {
+            cancellationToken.ThrowIfCancellationRequested();
+            var download = downloads[index];
+
+            if (mode == GenerationMode.Full && download is null)
+                continue;
+
             var configuration = configurations[index];
             console.BeginFeed(
                 configuration.Name,
@@ -42,10 +116,22 @@ public sealed class GeneratorRunner(
 
             try
             {
-                var result = await ProcessConfigurationAsync(
-                    context,
-                    configuration,
-                    cancellationToken);
+                ConfigurationResult result;
+
+                if (mode == GenerationMode.FeedBuild)
+                    result = await BuildSavedConfigurationAsync(
+                        context,
+                        configuration,
+                        cancellationToken);
+                else if (download is not null)
+                    result = await CompleteConfigurationAsync(
+                        configuration,
+                        download.WorkingDirectory,
+                        download.Articles,
+                        false,
+                        cancellationToken);
+                else
+                    throw new InvalidOperationException("Downloaded workspace is missing.");
 
                 skippedArticles += result.Skipped;
 
@@ -71,6 +157,7 @@ public sealed class GeneratorRunner(
             }
         }
 
+        cancellationToken.ThrowIfCancellationRequested();
         await console.RunPhaseAsync(
             GenerationPhase.Publish,
             "",
@@ -103,7 +190,7 @@ public sealed class GeneratorRunner(
             configurationFailures);
     }
 
-    private async Task<ConfigurationResult> ProcessConfigurationAsync(
+    private async Task<DownloadedConfiguration> DownloadConfigurationAsync(
         GeneratorContext context,
         ConfigurationFile configuration,
         CancellationToken cancellationToken)
@@ -262,39 +349,114 @@ public sealed class GeneratorRunner(
 
                 return new ArticlePhaseResult(articles, skipped);
             });
+
+        return new DownloadedConfiguration(
+            workingDirectory,
+            rendered.Articles,
+            resolved.Skipped + rendered.Skipped);
+    }
+
+    private async Task<ConfigurationResult> BuildSavedConfigurationAsync(
+        GeneratorContext context,
+        ConfigurationFile configuration,
+        CancellationToken cancellationToken)
+    {
+        var workingDirectory = GetWorkingDirectory(
+            context.TempRoot,
+            configuration.Name);
+        var articles = await console.RunPhaseAsync(
+            GenerationPhase.Prepare,
+            configuration.Name,
+            1,
+            async progress =>
+            {
+                var urls = JsonNode.Parse(await File.ReadAllTextAsync(
+                    Path.Combine(workingDirectory, "URLs.json"),
+                    cancellationToken)) as JsonObject
+                    ?? throw new JsonException("Saved URLs must be a JSON object.");
+                var savedArticles = new List<NumberedArticle>(urls.Count);
+
+                foreach (var entry in urls)
+                {
+                    if (int.TryParse(
+                        entry.Key,
+                        NumberStyles.None,
+                        CultureInfo.InvariantCulture,
+                        out var number) == false || number <= 0 ||
+                        entry.Value is not JsonValue value ||
+                        value.TryGetValue<string>(out var address) == false ||
+                        Uri.TryCreate(address, UriKind.Absolute, out var url) == false ||
+                        url.Scheme is not ("http" or "https"))
+                        throw new JsonException("Saved URLs contain an invalid article.");
+
+                    if (configuration.Settings.ExcludesHost(url) == false)
+                        savedArticles.Add(new NumberedArticle(entry.Key, url));
+                }
+
+                savedArticles.Sort(static (left, right) =>
+                    StringComparer.Ordinal.Compare(left.Number, right.Number));
+                progress.Report(1, "saved workspace ready");
+                return savedArticles;
+            });
+
+        return await CompleteConfigurationAsync(
+            configuration,
+            workingDirectory,
+            articles,
+            true,
+            cancellationToken);
+    }
+
+    private async Task<ConfigurationResult> CompleteConfigurationAsync(
+        ConfigurationFile configuration,
+        string workingDirectory,
+        IReadOnlyList<NumberedArticle> articles,
+        bool reuseSavedItems,
+        CancellationToken cancellationToken)
+    {
         var hydrated = await console.RunPhaseAsync(
             GenerationPhase.Hydrate,
             configuration.Name,
-            rendered.Articles.Count,
+            articles.Count,
             async progress =>
             {
-                var items = new List<JsonObject>(rendered.Articles.Count);
+                var items = new List<JsonObject>(articles.Count);
                 var skipped = 0;
 
-                for (var index = 0; index < rendered.Articles.Count; index++)
+                for (var index = 0; index < articles.Count; index++)
                 {
-                    var article = rendered.Articles[index];
-                    var html = await File.ReadAllTextAsync(
-                        Path.Combine(
-                            workingDirectory,
-                            article.Number + ".html"),
-                        cancellationToken);
+                    cancellationToken.ThrowIfCancellationRequested();
+                    var article = articles[index];
+                    var itemPath = Path.Combine(
+                        workingDirectory,
+                        article.Number + ".json");
 
                     try
                     {
-                        var item = await HydrateWithRetryAsync(
-                            article,
-                            html,
-                            progress,
-                            index,
-                            cancellationToken);
-                        ArticleHtmlLayout.Apply(item);
-                        await JsonFeedFiles.WriteAsync(
-                            Path.Combine(
-                                workingDirectory,
-                                article.Number + ".json"),
-                            item,
-                            cancellationToken);
+                        var item = reuseSavedItems
+                            ? await LoadSavedItemAsync(itemPath, progress, cancellationToken)
+                            : null;
+
+                        if (item is null)
+                        {
+                            var html = await File.ReadAllTextAsync(
+                                Path.Combine(
+                                    workingDirectory,
+                                    article.Number + ".html"),
+                                cancellationToken);
+                            item = await HydrateWithRetryAsync(
+                                article,
+                                html,
+                                progress,
+                                index,
+                                cancellationToken);
+                            ArticleHtmlLayout.Apply(item);
+                            await JsonFeedFiles.WriteAsync(
+                                itemPath,
+                                item,
+                                cancellationToken);
+                        }
+
                         items.Add(item);
                     }
                     catch (OperationCanceledException)
@@ -316,9 +478,6 @@ public sealed class GeneratorRunner(
 
                 return new HydrationPhaseResult(items, skipped);
             });
-        var skippedArticles = resolved.Skipped +
-            rendered.Skipped + hydrated.Skipped;
-
         var feedResult = await console.RunPhaseAsync(
             GenerationPhase.Write,
             configuration.Name,
@@ -358,7 +517,34 @@ public sealed class GeneratorRunner(
         return new ConfigurationResult(
             feedResult.Success,
             feedResult.ItemCount,
-            skippedArticles);
+            hydrated.Skipped);
+    }
+
+    private static async Task<JsonObject?> LoadSavedItemAsync(
+        string path,
+        IPhaseProgress progress,
+        CancellationToken cancellationToken)
+    {
+        if (File.Exists(path) == false)
+            return null;
+
+        try
+        {
+            var item = JsonNode.Parse(await File.ReadAllTextAsync(
+                path,
+                cancellationToken)) as JsonObject
+                ?? throw new JsonException("Saved article must be a JSON object.");
+            JsonFeedValidator.ValidateItem(item);
+            return item;
+        }
+        catch (Exception exception)
+            when (exception is IOException or UnauthorizedAccessException or JsonException)
+        {
+            progress.Warn(
+                $"Saved article {Path.GetFileName(path)} rejected; " +
+                "retrying saved HTML: " + exception.Message);
+            return null;
+        }
     }
 
     private async Task<JsonObject> HydrateWithRetryAsync(
@@ -401,6 +587,19 @@ public sealed class GeneratorRunner(
         string tempRoot,
         string configurationName)
     {
+        var workingDirectory = GetWorkingDirectory(tempRoot, configurationName);
+
+        if (Directory.Exists(workingDirectory))
+            Directory.Delete(workingDirectory, true);
+
+        Directory.CreateDirectory(workingDirectory);
+        return workingDirectory;
+    }
+
+    private static string GetWorkingDirectory(
+        string tempRoot,
+        string configurationName)
+    {
         var root = Path.GetFullPath(tempRoot);
         var workingDirectory = Path.GetFullPath(
             Path.Combine(root, configurationName));
@@ -414,16 +613,15 @@ public sealed class GeneratorRunner(
             throw new InvalidOperationException(
                 "Working directory escaped the temporary root.");
 
-        Directory.CreateDirectory(root);
-
-        if (Directory.Exists(workingDirectory))
-            Directory.Delete(workingDirectory, true);
-
-        Directory.CreateDirectory(workingDirectory);
         return workingDirectory;
     }
 
     private sealed record ArticlePhaseResult(
+        IReadOnlyList<NumberedArticle> Articles,
+        int Skipped);
+
+    private sealed record DownloadedConfiguration(
+        string WorkingDirectory,
         IReadOnlyList<NumberedArticle> Articles,
         int Skipped);
 

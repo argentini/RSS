@@ -6,7 +6,9 @@ namespace Generator.Tests;
 public sealed class GitPublisherTests
 {
     [TestMethod]
-    public async Task PublishAsync_RemoteCodeAndLocalFeedChanges_BothAuthoritiesWin()
+    [DataRow("feed.json", DisplayName = "Repository root feed")]
+    [DataRow("feeds/feed.json", DisplayName = "Feed directory feed")]
+    public async Task PublishAsync_RemoteCodeAndLocalFeedChanges_BothAuthoritiesWin(string feedPath)
     {
         using var workspace = new TestWorkspace();
         var remote = Path.Combine(workspace.Root, "remote.git");
@@ -17,9 +19,10 @@ public sealed class GitPublisherTests
         Directory.CreateDirectory(seed);
         RunGit(seed, "init", "--initial-branch=main");
         ConfigureIdentity(seed);
+        Directory.CreateDirectory(Path.Combine(seed, Path.GetDirectoryName(feedPath) ?? ""));
         File.WriteAllText(Path.Combine(seed, "code.txt"), "base code");
-        File.WriteAllText(Path.Combine(seed, "feed.json"), "base feed");
-        RunGit(seed, "add", "--", "code.txt", "feed.json");
+        File.WriteAllText(Path.Combine(seed, feedPath), "base feed");
+        RunGit(seed, "add", "--", "code.txt", feedPath);
         RunGit(seed, "commit", "-m", "base");
         RunGit(seed, "remote", "add", "origin", remote);
         RunGit(seed, "push", "--set-upstream", "origin", "main");
@@ -32,15 +35,15 @@ public sealed class GitPublisherTests
             Path.Combine(collaborator, "code.txt"),
             "remote code");
         File.WriteAllText(
-            Path.Combine(collaborator, "feed.json"),
+            Path.Combine(collaborator, feedPath),
             "remote feed");
-        RunGit(collaborator, "add", "--", "code.txt", "feed.json");
+        RunGit(collaborator, "add", "--", "code.txt", feedPath);
         RunGit(collaborator, "commit", "-m", "remote changes");
         RunGit(collaborator, "push");
         File.WriteAllText(Path.Combine(local, "code.txt"), "local code");
         RunGit(local, "add", "--", "code.txt");
         RunGit(local, "commit", "-m", "local code change");
-        File.WriteAllText(Path.Combine(local, "feed.json"), "local feed");
+        File.WriteAllText(Path.Combine(local, feedPath), "local feed");
         File.WriteAllText(Path.Combine(local, "notes.txt"), "untracked");
         var publisher = new GitPublisher(
             new ProcessCommandRunner(),
@@ -48,7 +51,7 @@ public sealed class GitPublisherTests
 
         var published = await publisher.PublishAsync(
             local,
-            [Path.Combine(local, "feed.json")],
+            [Path.Combine(local, feedPath)],
             new DateTimeOffset(
                 2026,
                 10,
@@ -63,7 +66,7 @@ public sealed class GitPublisherTests
         Assert.AreEqual("remote code", File.ReadAllText(
             Path.Combine(local, "code.txt")));
         Assert.AreEqual("local feed", File.ReadAllText(
-            Path.Combine(local, "feed.json")));
+            Path.Combine(local, feedPath)));
         Assert.AreEqual("untracked", File.ReadAllText(
             Path.Combine(local, "notes.txt")));
         Assert.AreEqual(
@@ -71,14 +74,14 @@ public sealed class GitPublisherTests
             RunGit(remote, "show", "refs/heads/main:code.txt"));
         Assert.AreEqual(
             "local feed",
-            RunGit(remote, "show", "refs/heads/main:feed.json"));
+            RunGit(remote, "show", "refs/heads/main:" + feedPath));
         Assert.AreEqual("?? notes.txt", RunGit(local, "status", "--short"));
         Assert.IsFalse(File.Exists(Path.Combine(
             local,
             ".git",
             "generator-pending",
             "files",
-            "feed.json")));
+            feedPath)));
     }
 
     [TestMethod]

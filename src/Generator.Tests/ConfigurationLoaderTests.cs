@@ -110,7 +110,13 @@ public sealed class ConfigurationLoaderTests
     }
 
     [TestMethod]
-    public void Load_DestinationOutsideRoot_ThrowsInvalidOperationException()
+    [DataRow("../../escaped.json", DisplayName = "Repository root destination")]
+    [DataRow("../escaped.json", DisplayName = "Source directory destination")]
+    [DataRow("../../feeds/../escaped.json", DisplayName = "Feed directory traversal")]
+    [DataRow("../../feeds/nested/feed.json", DisplayName = "Nested feed destination")]
+    [DataRow("../../../escaped.json", DisplayName = "Outside repository destination")]
+    [DataRow("../../feeds-copy/feed.json", DisplayName = "Sibling directory with matching prefix")]
+    public void Load_DestinationOutsideFeeds_ThrowsInvalidOperationException(string destination)
     {
         using var workspace = new TestWorkspace();
         var settings = workspace.CreateSettings();
@@ -118,7 +124,7 @@ public sealed class ConfigurationLoaderTests
         {
             GoogleNewsUrl = settings.GoogleNewsUrl,
             LatestCount = settings.LatestCount,
-            DestinationRssFilePath = "../../escaped.json",
+            DestinationRssFilePath = destination,
             FeedName = settings.FeedName,
             FeedHomePageUrl = settings.FeedHomePageUrl,
             FeedUrl = settings.FeedUrl,
@@ -132,6 +138,25 @@ public sealed class ConfigurationLoaderTests
 
         StringAssert.Contains(
             exception.Message,
-            "repository root");
+            "repository feeds folder");
+    }
+
+    [TestMethod]
+    [DataRow(false, DisplayName = "Relative feed destination")]
+    [DataRow(true, DisplayName = "Absolute feed destination")]
+    public void Load_FeedDestination_ResolvesIntoRepositoryFeeds(bool absolute)
+    {
+        using var workspace = new TestWorkspace();
+        var destination = Path.Combine(workspace.Root, "feeds", "feed.json");
+        var settings = JsonSerializer.SerializeToNode(workspace.CreateSettings());
+        Assert.IsNotNull(settings);
+        if (absolute)
+            settings["DestinationRssFilePath"] = destination;
+        var path = Path.Combine(workspace.ConfigurationRoot, "Feed.json");
+        File.WriteAllText(path, settings.ToJsonString());
+
+        var configuration = ConfigurationLoader.Load(path, workspace.Context);
+
+        Assert.AreEqual(destination, configuration.DestinationPath);
     }
 }

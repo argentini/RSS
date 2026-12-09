@@ -126,6 +126,11 @@ public static class JsonFeedFiles
         JsonNode json,
         CancellationToken cancellationToken)
     {
+        var directory = Path.GetDirectoryName(path);
+
+        if (string.IsNullOrEmpty(directory) == false)
+            Directory.CreateDirectory(directory);
+
         var temporaryPath = path + "." + Guid.NewGuid().ToString("N") + ".tmp";
 
         try

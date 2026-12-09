@@ -2,6 +2,12 @@ using System.Text.Json;
 
 namespace Generator;
 
+public enum GenerationPass
+{
+    Download,
+    Process
+}
+
 public enum GenerationPhase
 {
     Prepare,

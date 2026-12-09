@@ -2,6 +2,13 @@ using System.Text.Json.Nodes;
 
 namespace Generator;
 
+public enum GenerationMode
+{
+    Full,
+    HtmlPrep,
+    FeedBuild
+}
+
 public sealed record GeneratorContext(
     string GeneratorRoot,
     string ProjectRoot,

@@ -32,8 +32,12 @@ public interface IGeneratorConsole
     void ApplicationStopped();
     void FatalError(string message);
     void Warning(string message);
-    void BeginScheduleItem(IReadOnlyList<ConfigurationFile> configurations);
+    void BeginScheduleItem(
+        IReadOnlyList<ConfigurationFile> configurations,
+        GenerationMode mode = GenerationMode.Full);
+    void BeginPass(GenerationPass pass);
     void BeginFeed(string name, int index, int total);
+    void FeedDownloadCompleted(string name, int articleCount);
 
     Task<T> RunPhaseAsync<T>(
         GenerationPhase phase,
@@ -53,8 +57,9 @@ public sealed class GeneratorConsole(
     TimingHistory timingHistory,
     TimeProvider timeProvider) : IGeneratorConsole
 {
-    private const int FeedPhaseCount = (int)GenerationPhase.Write + 1;
     private RunEtaPlan? runPlan;
+    private GenerationPass? currentPass;
+    private GenerationMode currentMode;
     private long feedStarted;
     private long runStarted;
 
@@ -67,7 +72,7 @@ public sealed class GeneratorConsole(
         int feedCount,
         string model)
     {
-        console.Write(new Rule("[bold deepskyblue1]RSS Generator[/]")
+        console.Write(new Rule("[bold deepskyblue1]Run settings[/]")
             .RuleStyle("grey"));
         console.MarkupLine(
             $"[grey]Feeds[/] [white]{feedCount}[/]   " +
@@ -204,18 +209,51 @@ public sealed class GeneratorConsole(
     }
 
     public void BeginScheduleItem(
-        IReadOnlyList<ConfigurationFile> configurations)
+        IReadOnlyList<ConfigurationFile> configurations,
+        GenerationMode mode = GenerationMode.Full)
     {
-        runPlan = new RunEtaPlan(configurations, timingHistory);
+        runPlan = new RunEtaPlan(configurations, timingHistory, mode);
+        currentPass = null;
+        currentMode = mode;
         runStarted = timeProvider.GetTimestamp();
+    }
+
+    public void BeginPass(GenerationPass pass)
+    {
+        var resuming = pass == GenerationPass.Process && currentPass is null;
+
+        if (resuming)
+            runPlan?.SkipDownloads();
+
+        currentPass = pass;
+        var title = pass == GenerationPass.Download
+            ? "Step 1/2 • HTML prep"
+            : "Step 2/2 • Build RSS feed";
+        console.WriteLine();
+        console.Write(new Rule($"[bold deepskyblue1]{title}[/]").RuleStyle("grey"));
+        if (pass == GenerationPass.Process)
+            console.MarkupLine(resuming
+                ? "[grey]Download step skipped; using saved files.[/]"
+                : "[grey]HTML prep finished; using saved files.[/]");
+        console.WriteLine();
     }
 
     public void BeginFeed(string name, int index, int total)
     {
         feedStarted = timeProvider.GetTimestamp();
         console.MarkupLine(
-            $"[bold deepskyblue1]{Markup.Escape(name)}[/] " +
-            $"[grey]({index}/{total})[/]");
+            $"[grey]Feed {index}/{total}[/]  " +
+            $"[bold deepskyblue1]{Markup.Escape(name)}[/]");
+    }
+
+    public void FeedDownloadCompleted(string name, int articleCount)
+    {
+        if (currentMode != GenerationMode.HtmlPrep)
+            runPlan?.SetActualUnits(name, GenerationPhase.Hydrate, articleCount);
+        console.MarkupLine(
+            $"[green]✓ HTML ready[/] [grey]• {articleCount} articles saved • " +
+            $"{FormatDuration(timeProvider.GetElapsedTime(feedStarted))}[/]");
+        console.WriteLine();
     }
 
     public async Task<T> RunPhaseAsync<T>(
@@ -227,6 +265,7 @@ public sealed class GeneratorConsole(
         runPlan?.SetActualUnits(scope, phase, units);
         var started = timeProvider.GetTimestamp();
         var warnings = new List<string>();
+        ConsolePhaseProgress? phaseProgress = null;
         T result;
 
         try
@@ -256,7 +295,7 @@ public sealed class GeneratorConsole(
                                 null,
                                 started),
                             maxValue: Math.Max(units, 1));
-                        var progress = new ConsolePhaseProgress(
+                        var progress = phaseProgress = new ConsolePhaseProgress(
                             units,
                             warnings,
                             (completed, detail) =>
@@ -278,7 +317,7 @@ public sealed class GeneratorConsole(
             {
                 console.MarkupLine(
                     $"[blue]→[/] {BuildDescription(phase, units, 0, null, started)}");
-                var progress = new ConsolePhaseProgress(
+                var progress = phaseProgress = new ConsolePhaseProgress(
                     units,
                     warnings,
                     (_, _) => { });
@@ -289,7 +328,7 @@ public sealed class GeneratorConsole(
         catch
         {
             console.MarkupLine(
-                $"[red]✗[/] {GetPhaseLabel(phase)}");
+                $"[red]✗[/] {GetPhaseTitle(phase)}");
             throw;
         }
 
@@ -297,13 +336,19 @@ public sealed class GeneratorConsole(
         timingHistory.Record(phase, elapsed, units);
         timingHistory.Save();
         runPlan?.Complete(scope, phase, units);
+        var detail = string.IsNullOrWhiteSpace(phaseProgress?.Detail)
+            ? ""
+            : $" [grey]• {Markup.Escape(phaseProgress.Detail)}[/]";
+        var count = phase is GenerationPhase.Resolve or GenerationPhase.Render or GenerationPhase.Hydrate
+            ? $" [grey]• {units}/{units} articles[/]"
+            : "";
         console.MarkupLine(
-            $"[green]✓[/] {GetPhaseLabel(phase)} " +
+            $"[green]✓[/] {GetPhaseTitle(phase)}{count}{detail} " +
             $"[grey]• {FormatDuration(elapsed)}[/]");
 
         if (phase == GenerationPhase.Write)
             console.MarkupLine(
-                $"[green]✓[/] Feed complete [grey]• " +
+                $"[green]✓[/] Feed processed [grey]• " +
                 $"{FormatDuration(timeProvider.GetElapsedTime(feedStarted))}[/]");
 
         for (var index = 0; index < warnings.Count; index++)
@@ -333,14 +378,17 @@ public sealed class GeneratorConsole(
             .HideHeaders()
             .AddColumn("")
             .AddColumn("")
-            .AddRow("Feeds", summary.FeedCount.ToString())
-            .AddRow("Items", summary.ItemCount.ToString())
+            .AddRow(currentMode == GenerationMode.HtmlPrep ? "Feeds prepared" : "Feeds", summary.FeedCount.ToString())
+            .AddRow(currentMode == GenerationMode.HtmlPrep ? "HTML files" : "Items", summary.ItemCount.ToString())
             .AddRow("Skipped", summary.SkippedArticles.ToString())
             .AddRow("Failures", failures.ToString())
             .AddRow("Elapsed", FormatDuration(elapsed));
         console.Write(new Panel(table)
-            .Header($"[{color}]Run complete[/]")
+            .Header($"[{color}]" +
+                (currentMode == GenerationMode.HtmlPrep ? "HTML prep complete" : "Run complete") + "[/]")
             .BorderColor(failures == 0 ? Color.Green : Color.Yellow));
+        if (currentMode == GenerationMode.HtmlPrep)
+            console.MarkupLine("[grey]Choose option 4 to build RSS feeds.[/]");
         console.WriteLine();
         runPlan = null;
     }
@@ -384,19 +432,14 @@ public sealed class GeneratorConsole(
             phase,
             completed,
             elapsed);
-        var count = units > 1
-            ? $" {completed}/{units}"
+        var count = phase is GenerationPhase.Resolve or GenerationPhase.Render or GenerationPhase.Hydrate
+            ? $" • articles {completed}/{units}"
             : "";
         var detailText = string.IsNullOrWhiteSpace(detail)
             ? ""
             : $" [grey]• {Markup.Escape(detail)}[/]";
 
-        var marker = phase == GenerationPhase.Publish
-            ? ""
-            : $"[deepskyblue1]{GetPhaseNumber(phase)}/{FeedPhaseCount}[/] ";
-
-        return marker +
-            $"[white]{GetPhaseTitle(phase)}{count}[/]{detailText} " +
+        return $"[white]{GetPhaseTitle(phase)}{count}[/]{detailText} " +
             $"[grey]• step ETA {FormatEta(stepEta)} " +
             $"• run ETA {FormatEta(runEta)}[/]";
     }
@@ -426,30 +469,19 @@ public sealed class GeneratorConsole(
             : FormatDuration(eta.Value);
     }
 
-    private static int GetPhaseNumber(GenerationPhase phase)
-    {
-        return (int)phase + 1;
-    }
-
-    private static string GetPhaseLabel(GenerationPhase phase)
-    {
-        return phase == GenerationPhase.Publish
-            ? GetPhaseTitle(phase)
-            : $"{GetPhaseNumber(phase)}/{FeedPhaseCount} " +
-                GetPhaseTitle(phase);
-    }
-
-    private static string GetPhaseTitle(GenerationPhase phase)
+    private string GetPhaseTitle(GenerationPhase phase)
     {
         return phase switch
         {
-            GenerationPhase.Prepare => "Prepare workspace",
+            GenerationPhase.Prepare => currentPass == GenerationPass.Process
+                ? "Load saved articles"
+                : "Prepare workspace",
             GenerationPhase.Download => "Load source page or feed",
             GenerationPhase.Resolve => "Resolve article URLs",
-            GenerationPhase.Render => "Render article pages",
-            GenerationPhase.Hydrate => "Generate RSS items",
+            GenerationPhase.Render => "Download and clean HTML",
+            GenerationPhase.Hydrate => "Parse saved HTML to JSON",
             GenerationPhase.Write => "Write feed",
-            GenerationPhase.Publish => "Publish changes",
+            GenerationPhase.Publish => "Publish feeds",
             _ => throw new ArgumentOutOfRangeException(nameof(phase))
         };
     }
@@ -460,10 +492,12 @@ public sealed class GeneratorConsole(
         Action<int, string?> update) : IPhaseProgress
     {
         private int completed;
+        public string? Detail { get; private set; }
 
         public void Report(int completed, string? detail = null)
         {
             this.completed = Math.Clamp(completed, 0, total);
+            Detail = detail;
             update(this.completed, detail);
         }
 
@@ -474,7 +508,7 @@ public sealed class GeneratorConsole(
 
         public void Complete()
         {
-            Report(total);
+            Report(total, Detail);
         }
     }
 
@@ -490,7 +524,8 @@ public sealed class GeneratorConsole(
 
         public RunEtaPlan(
             IReadOnlyList<ConfigurationFile> configurations,
-            TimingHistory history)
+            TimingHistory history,
+            GenerationMode mode)
         {
             this.history = history;
 
@@ -498,23 +533,30 @@ public sealed class GeneratorConsole(
             {
                 var configuration = configurations[index];
                 Add(configuration.Name, GenerationPhase.Prepare, 1);
-                Add(configuration.Name, GenerationPhase.Download, 1);
-                Add(
-                    configuration.Name,
-                    GenerationPhase.Resolve,
-                    configuration.Settings.LatestCount);
-                Add(
-                    configuration.Name,
-                    GenerationPhase.Render,
-                    configuration.Settings.LatestCount);
-                Add(
-                    configuration.Name,
-                    GenerationPhase.Hydrate,
-                    configuration.Settings.LatestCount);
-                Add(configuration.Name, GenerationPhase.Write, 1);
+                if (mode != GenerationMode.FeedBuild)
+                {
+                    Add(configuration.Name, GenerationPhase.Download, 1);
+                    Add(
+                        configuration.Name,
+                        GenerationPhase.Resolve,
+                        configuration.Settings.LatestCount);
+                    Add(
+                        configuration.Name,
+                        GenerationPhase.Render,
+                        configuration.Settings.LatestCount);
+                }
+                if (mode != GenerationMode.HtmlPrep)
+                {
+                    Add(
+                        configuration.Name,
+                        GenerationPhase.Hydrate,
+                        configuration.Settings.LatestCount);
+                    Add(configuration.Name, GenerationPhase.Write, 1);
+                }
             }
 
-            Add("", GenerationPhase.Publish, 1);
+            if (mode != GenerationMode.HtmlPrep)
+                Add("", GenerationPhase.Publish, 1);
         }
 
         public void SetActualUnits(
@@ -546,6 +588,19 @@ public sealed class GeneratorConsole(
             foreach (var pair in occurrences)
             {
                 if (pair.Key.Scope != scope || finished.Contains(pair.Key))
+                    continue;
+
+                totals[pair.Key.Phase] -= pair.Value;
+                finished.Add(pair.Key);
+            }
+        }
+
+        public void SkipDownloads()
+        {
+            foreach (var pair in occurrences)
+            {
+                if (pair.Key.Phase is not (GenerationPhase.Download or
+                    GenerationPhase.Resolve or GenerationPhase.Render))
                     continue;
 
                 totals[pair.Key.Phase] -= pair.Value;

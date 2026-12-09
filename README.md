@@ -2,22 +2,21 @@
 
 This repository contains a scheduled .NET console application that builds and publishes JSON Feed 1.1 files from Google News search feeds or publisher index pages. The included configurations generate feeds for Reuters US and AppleInsider.
 
-For each configured feed, the application:
+Fresh runs process configurations in two passes:
 
-1. Downloads the configured Google News RSS search, or captures the configured publisher index page through the same Agent360 browser path used for articles.
-2. Resolves Google News links to their source articles, or asks the local model to select written article links from the index DOM.
-3. Opens each article in Google Chrome through Agent360 Browser MCP and captures its rendered HTML.
-4. Sends the cleaned HTML to a local LM Studio model, which extracts a structured JSON Feed item.
-5. Merges new items with the existing feed while removing duplicates and preserving the configured feed depth.
-6. Validates and atomically writes the JSON Feed file in the repository root.
-7. Synchronizes tracked files from upstream, restores local feed changes, commits those feeds, and pushes them.
+1. **Download and clean HTML.** For every configuration, load the Google News RSS feed or publisher index, discover article URLs, and capture and clean the article HTML through Agent360. Save the source page, `URLs.json`, and numbered HTML files under `src/.temp/<configuration-name>`. Index link discovery still uses the local model during this pass.
+2. **Parse saved articles and build feeds.** After the download pass finishes across all configurations, read the cleaned HTML from disk, extract article JSON through LM Studio, and merge and validate each final feed in repository `feeds/`. A failed configuration does not prevent the remaining configurations from running.
 
-The process runs on the local schedule in `Generator/appsettings.json`. At startup, an interactive prompt also offers to run immediately.
+The application then synchronizes tracked files from upstream, restores local feed changes, commits the feeds, and publishes them once after all configurations have been processed. Cancellation stops before publishing and leaves downloaded files available to finish later.
+
+The console shows separate pass headings, the current feed and article counts, saved-HTML status, elapsed times, and estimated remaining times. Interactive terminals show spinners and progress bars while work is running. Finishing a saved run skips the download pass and excludes that work from its time estimate.
+
+At startup, a menu lets you run once, run on the local schedule in `src/Generator/appsettings.json`, or run either step separately.
 
 ## Requirements
 
 - **macOS.** Automatic Chrome startup currently uses `/usr/bin/open`, so the application will reject other operating systems.
-- **.NET 10 SDK.** Both the application and test project target `net10.0`.
+- **.NET 11 SDK.** Both the application and test project target `net11.0`; `Generator.slnx` includes both projects.
 - **Google Chrome.** Chrome renders source articles before their content is sent to the model.
 - **Node.js and npm.** The application starts Agent360 with `npx --yes @agent360/browser-mcp@1.31.0`. The first run may download that package.
 - **LM Studio.** A loaded model and a running local, OpenAI-compatible chat-completions server are required.
@@ -56,7 +55,7 @@ Install LM Studio, download and load the configured model, then start its local 
 - Endpoint: `POST /v1/chat/completions`
 - Streaming responses enabled
 
-Edit the `LMStudio` section in `Generator/appsettings.json` when using another model, port, or timeout:
+Edit the `LMStudio` section in `src/Generator/appsettings.json` when using another model, port, or timeout:
 
 ```json
 {
@@ -102,13 +101,13 @@ The file must be named exactly `Credentials.json` and placed directly in the rep
 | `Github.UserName` | String | Yes | Must contain a non-whitespace GitHub username. |
 | `Github.PersonalAccessToken` | String | Yes | Must contain a non-whitespace token permitting pushes to this repository. |
 
-The application reads this file during startup. Startup fails when the file is missing, empty, invalid JSON, missing the `Github` object, or contains blank required values. Environment variables are not supported as a replacement.
+The application reads this file after you select a run mode. The run fails when the file is missing, empty, invalid JSON, missing the `Github` object, or contains blank required values. Environment variables are not supported as a replacement.
 
 Credentials are supplied to the non-interactive `git push` process through a temporary credential helper restricted to `github.com`. They are not written into generated feeds. Keep the token out of terminal output, logs, issue reports, and committed files.
 
 ### 4. Review feed configurations
 
-Feed definitions live in `Generator/Configurations`. Every top-level `.json` file in that directory is loaded at startup. Invalid files are skipped and reported.
+Feed definitions live in `src/Generator/Configurations`. Every top-level `.json` file in that directory is loaded at startup. Invalid files are skipped and reported.
 
 Each configuration supports these fields:
 
@@ -119,14 +118,14 @@ Each configuration supports these fields:
 | `UseIndexPage` | Uses the publisher index instead of Google News for this configuration. Defaults to false. |
 | `LatestCount` | Maximum article URLs to process. Must exceed zero. Index mode uses page order and processes all qualifying links if fewer are available. |
 | `ExcludedHosts` | Optional host names to exclude from discovery and generated feeds. |
-| `DestinationRssFilePath` | Output path. It must resolve directly into the repository root. |
+| `DestinationRssFilePath` | Output path relative to `src/Generator`, or absolute. It must resolve directly inside the repository `feeds/` folder; for example, `../../feeds/ReutersUS.json`. |
 | `FeedName` | JSON Feed title. |
 | `FeedHomePageUrl` | Public home page for the source. |
 | `FeedUrl` | Public URL of the generated feed. |
 | `FeedIconUrl` | Absolute feed icon URL. |
 | `FeedFaviconUrl` | Absolute feed favicon URL. |
 
-To add another feed, copy an existing configuration, give it a unique filename, and update every field. Place its destination file directly in the repository root.
+To add another feed, copy an existing configuration, give it a unique filename, and update every field. Place its destination file directly inside the repository `feeds/` folder, and include `/feeds/` in its public `FeedUrl`.
 
 In index mode, the browser captures the rendered DOM without injecting page scripts. The index parser preserves all article cards and their surrounding labels, rather than applying the single-article content cleanup. The local model uses that context to exclude ads, sponsored promotions, social posts, community discussions, podcasts, standalone audio/video, navigation, and other non-article content. It can select only IDs assigned to actual HTTP(S) anchors on the publisher's host or its subdomains; relative URLs are resolved, fragments and duplicate URLs are removed, and `ExcludedHosts` still applies. The parser reads the first page only and does not follow pagination.
 
@@ -134,7 +133,7 @@ The working directory contains `Index.html` instead of `GoogleNews.xml`, followe
 
 ### 5. Review the schedule
 
-The `Schedule` array in `Generator/appsettings.json` controls recurring runs. Times use the computer's local time zone and the 24-hour `HH:mm` format:
+The `Schedule` array in `src/Generator/appsettings.json` controls recurring runs. Times use the computer's local time zone and the 24-hour `HH:mm` format:
 
 ```json
 {
@@ -148,9 +147,9 @@ At least one schedule item is required. Duplicate entries and invalid day or tim
 ### 6. Restore, build, and test
 
 ```shell
-dotnet restore Generator/Generator.csproj
-dotnet build Generator/Generator.csproj
-dotnet test Generator.Tests/Generator.Tests.csproj
+dotnet restore Generator.slnx
+dotnet build Generator.slnx
+dotnet test Generator.slnx
 ```
 
 ## Run
@@ -158,20 +157,26 @@ dotnet test Generator.Tests/Generator.Tests.csproj
 Start LM Studio's local server, then run:
 
 ```shell
-dotnet run --project Generator/Generator.csproj
+dotnet run --project src/Generator/Generator.csproj
 ```
 
-The application displays the next scheduled run and asks:
+The application first displays a framed **RSS Generator v1.2** title, followed by the menu. The version comes from the application assembly metadata generated by the project file's `Version` setting.
 
 ```text
-Run immediately? [Y/N]
+1. Run once
+2. Run on schedule
+3. Run step 1: HTML prep
+4. Run step 2: Build RSS feed
+Any other key quits.
 ```
 
-- Press `Y` to generate and publish immediately.
-- Press `N` to wait for the next scheduled time.
-- Press `Q`, `Escape`, or `Ctrl+C` to stop.
+- Press `1` to generate and publish once, then quit.
+- Press `2` to wait for the next configured time and keep running on schedule.
+- Press `3` to run step 1 across all configurations, then quit. This discovers article URLs, downloads and cleans their HTML, and saves the source pages, `URLs.json`, and numbered HTML files under `src/.temp/<configuration-name>`. It recreates each working directory, performs no article JSON extraction or feed building, and makes no Git calls. The status summary reports prepared feeds and saved HTML files; its ETA includes only HTML prep. Publisher index discovery still uses the local model to select article links.
+- Press `4` to run step 2 and publish the resulting feeds, then quit. This reads `src/.temp/<configuration-name>/URLs.json`, reuses valid numbered article JSON files, and converts the remaining numbered HTML files into JSON before building the final feeds. It preserves the working files and starts no browser or downloads. Missing or invalid article JSON is retried from saved HTML; missing HTML is reported and skipped. Missing or invalid saved URL files are reported per configuration. Existing feed validation and merge rules still apply.
+- Press any other key at the menu to quit. During a run or while waiting, press `Q`, `Escape`, or `Ctrl+C` to stop.
 
-When input is redirected, the application skips the prompt and waits for the next scheduled run.
+When input is redirected, the application displays the menu and quits without starting work.
 
 ## Publishing warning
 
@@ -193,17 +198,17 @@ Run the application only from the intended repository, branch, and remote.
 
 ## Generated data
 
-- Final JSON Feed files are written in the repository root.
-- Per-run working files are recreated under `.temp/<configuration-name>`.
-- Timing history is stored at `.temp/timings.json`.
-- `.temp` is ignored by Git.
+- Final JSON Feed files are written in the repository `feeds/` folder; the folder is created when needed.
+- Full runs and step 1 recreate working files under `src/.temp/<configuration-name>`; step 2 preserves and reuses them.
+- Timing history is stored at `src/.temp/timings.json`.
+- `src/.temp` is ignored by Git.
 - Existing feeds are preserved when no articles succeed or a candidate feed fails validation.
 
 ## Troubleshooting
 
 ### LM Studio connection failures
 
-Confirm that LM Studio is running, the configured model is loaded, and `Generator/appsettings.json` uses the same loopback port. The service must support streamed OpenAI-compatible chat completions.
+Confirm that LM Studio is running, the configured model is loaded, and `src/Generator/appsettings.json` uses the same loopback port. The service must support streamed OpenAI-compatible chat completions.
 
 ### Chrome or Agent360 failures
 
@@ -215,4 +220,4 @@ Check `git remote -v`, `git branch -vv`, the token's repository permissions, and
 
 ### Feed files remain unchanged
 
-The application preserves the existing feed when every article fails, the generated items are invalid, or the merged feed would contain fewer items than the existing feed depth. Review the console warnings and `.temp` working files for the affected configuration.
+The application preserves the existing feed when every article fails, the generated items are invalid, or the merged feed would contain fewer items than the existing feed depth. Review the console warnings and `src/.temp` working files for the affected configuration.

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Generator/Generator.csproj" />
+  <Project Path="src/Generator.Tests/Generator.Tests.csproj" />
+</Solution>

@@ -613,6 +613,488 @@ public sealed class GeneratorRunnerTests
         Assert.IsFalse(savedHtml.Contains("<script", StringComparison.OrdinalIgnoreCase));
     }
 
+    [TestMethod]
+    [DataRow(false, DisplayName = "Saved Google News run")]
+    [DataRow(true, DisplayName = "Saved index page run")]
+    public async Task BuildFeedsAsync_MixedSavedArticles_ReusesJsonFinishesHtmlAndPublishes(bool useIndexPage)
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = useIndexPage
+            ? CreateIndexConfiguration(workspace, 2)
+            : workspace.CreateConfiguration("News");
+        var directory = Path.Combine(workspace.TempRoot, configuration.Name);
+        Directory.CreateDirectory(directory);
+        const string urls = """
+            {"02":"https://source.test/pending","01":"https://source.test/cached"}
+            """;
+        const string html = "<article>Saved reporting awaiting extraction.</article>";
+        var cached = CreateItem(new Uri("https://source.test/cached")).ToJsonString();
+        File.WriteAllText(Path.Combine(directory, "URLs.json"), urls);
+        File.WriteAllText(Path.Combine(directory, "01.json"), cached);
+        File.WriteAllText(Path.Combine(directory, "02.html"), html);
+        File.WriteAllText(Path.Combine(directory, "Index.html"), "saved index");
+        var feedClient = new FakeFeedClient("unused");
+        var hydrator = new DelegateArticleHydrator((content, url) =>
+        {
+            Assert.AreEqual(html, content);
+            Assert.AreEqual("https://source.test/pending", url.AbsoluteUri);
+            return CreateItem(url);
+        });
+        var publisher = new RecordingGitPublisher
+        {
+            BeforePublish = _ => Assert.IsTrue(File.Exists(configuration.DestinationPath))
+        };
+        var console = new RecordingGeneratorConsole();
+        var runner = CreateRunner(feedClient,
+            new DelegatePageScraper(_ => throw new AssertFailedException("Unexpected browser access.")),
+            publisher, console, hydrator);
+
+        var summary = await runner.BuildFeedsAsync(
+            workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(1, 2, 0, 0), summary);
+        Assert.AreEqual(0, feedClient.DownloadCount);
+        Assert.AreEqual(0, feedClient.ResolveCount);
+        Assert.AreEqual(1, hydrator.CallCount);
+        Assert.AreEqual(1, publisher.RestoreCount);
+        Assert.AreEqual(1, publisher.CallCount);
+        CollectionAssert.AreEqual(new[] { configuration.DestinationPath }, publisher.Destinations.ToArray());
+        Assert.AreEqual(urls, File.ReadAllText(Path.Combine(directory, "URLs.json")));
+        Assert.AreEqual(cached, File.ReadAllText(Path.Combine(directory, "01.json")));
+        Assert.AreEqual(html, File.ReadAllText(Path.Combine(directory, "02.html")));
+        Assert.AreEqual("saved index", File.ReadAllText(Path.Combine(directory, "Index.html")));
+        var generated = JsonNode.Parse(File.ReadAllText(Path.Combine(directory, "02.json")));
+        Assert.AreEqual("https://source.test/pending", generated?["id"]?.GetValue<string>());
+        var feed = JsonNode.Parse(File.ReadAllText(configuration.DestinationPath));
+        CollectionAssert.AreEqual(new[] { "https://source.test/cached", "https://source.test/pending" },
+            feed?["items"]?.AsArray().Select(item => item?["id"]?.GetValue<string>()).ToArray());
+        CollectionAssert.AreEqual(new[]
+        {
+            GenerationPhase.Prepare, GenerationPhase.Hydrate,
+            GenerationPhase.Write, GenerationPhase.Publish
+        }, console.Phases);
+    }
+
+    [TestMethod]
+    [DataRow("{", DisplayName = "Interrupted JSON write")]
+    [DataRow("[]", DisplayName = "Wrong JSON shape")]
+    [DataRow("{\"id\":\"saved\"}", DisplayName = "Invalid feed item")]
+    public async Task BuildFeedsAsync_InvalidSavedJson_RetriesSavedHtml(string invalidJson)
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("News", latestCount: 1);
+        var directory = Path.Combine(workspace.TempRoot, configuration.Name);
+        Directory.CreateDirectory(directory);
+        File.WriteAllText(Path.Combine(directory, "URLs.json"), """
+            {"01":"https://source.test/recovered"}
+            """);
+        File.WriteAllText(Path.Combine(directory, "01.json"), invalidJson);
+        File.WriteAllText(Path.Combine(directory, "01.html"), "<article>Saved article.</article>");
+        var hydrator = new DelegateArticleHydrator((_, url) => CreateItem(url));
+        var console = new RecordingGeneratorConsole();
+        var publisher = new RecordingGitPublisher();
+        var runner = CreateRunner(new FakeFeedClient("unused"),
+            new DelegatePageScraper(_ => throw new AssertFailedException("Unexpected browser access.")),
+            publisher, console, hydrator);
+
+        var summary = await runner.BuildFeedsAsync(
+            workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(1, 1, 0, 0), summary);
+        Assert.AreEqual(1, hydrator.CallCount);
+        Assert.AreEqual(1, publisher.CallCount);
+        Assert.HasCount(1, console.Warnings);
+        StringAssert.Contains(console.Warnings[0], "retrying saved HTML");
+        var item = JsonNode.Parse(File.ReadAllText(Path.Combine(directory, "01.json")));
+        Assert.AreEqual("https://source.test/recovered", item?["id"]?.GetValue<string>());
+    }
+
+    [TestMethod]
+    [DataRow(null, DisplayName = "Missing workspace")]
+    [DataRow("", DisplayName = "Missing URL manifest")]
+    [DataRow("{", DisplayName = "Malformed URL manifest")]
+    [DataRow("[]", DisplayName = "Non-object URL manifest")]
+    [DataRow("{\"../outside\":\"https://source.test/article\"}", DisplayName = "Invalid saved filename")]
+    [DataRow("{\"01\":\"file:///outside\"}", DisplayName = "Invalid article URL")]
+    public async Task BuildFeedsAsync_UnusableWorkspace_PreservesFeed(string? manifest)
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("News");
+        const string existing = "existing feed stays untouched";
+        File.WriteAllText(configuration.DestinationPath, existing);
+        var directory = Path.Combine(workspace.TempRoot, configuration.Name);
+        if (manifest is not null)
+        {
+            Directory.CreateDirectory(directory);
+            File.WriteAllText(Path.Combine(directory, "01.html"), "saved HTML");
+            if (manifest.Length > 0)
+                File.WriteAllText(Path.Combine(directory, "URLs.json"), manifest);
+        }
+        var hydrator = new DelegateArticleHydrator((_, url) => CreateItem(url));
+        var console = new RecordingGeneratorConsole();
+        var runner = CreateRunner(new FakeFeedClient("unused"),
+            new DelegatePageScraper(_ => throw new AssertFailedException("Unexpected browser access.")),
+            new RecordingGitPublisher(), console, hydrator);
+
+        var summary = await runner.BuildFeedsAsync(
+            workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(0, 0, 0, 1), summary);
+        Assert.AreEqual(0, hydrator.CallCount);
+        Assert.AreEqual(existing, File.ReadAllText(configuration.DestinationPath));
+        Assert.IsTrue(console.Events.Any(value => value.StartsWith("feed-failed:News:", StringComparison.Ordinal)));
+        if (manifest is null)
+            Assert.IsFalse(Directory.Exists(directory));
+        else
+            Assert.AreEqual("saved HTML", File.ReadAllText(Path.Combine(directory, "01.html")));
+    }
+
+    [TestMethod]
+    public async Task BuildFeedsAsync_MissingArticle_MergesSavedItemWithPriorFeed()
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("News");
+        WriteExistingFeed(configuration,
+            CreateItem(new Uri("https://source.test/prior-one")),
+            CreateItem(new Uri("https://source.test/prior-two")));
+        var directory = Path.Combine(workspace.TempRoot, configuration.Name);
+        Directory.CreateDirectory(directory);
+        File.WriteAllText(Path.Combine(directory, "URLs.json"), """
+            {"01":"https://source.test/cached","02":"https://source.test/missing"}
+            """);
+        File.WriteAllText(Path.Combine(directory, "01.json"),
+            CreateItem(new Uri("https://source.test/cached")).ToJsonString());
+        var publisher = new RecordingGitPublisher();
+        var hydrator = new DelegateArticleHydrator((_, url) => CreateItem(url));
+        var runner = CreateRunner(new FakeFeedClient("unused"),
+            new DelegatePageScraper(_ => throw new AssertFailedException("Unexpected browser access.")),
+            publisher, new RecordingGeneratorConsole(), hydrator);
+
+        var summary = await runner.BuildFeedsAsync(
+            workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(1, 2, 1, 0), summary);
+        Assert.AreEqual(0, hydrator.CallCount);
+        Assert.AreEqual(1, publisher.CallCount);
+        var feed = JsonNode.Parse(File.ReadAllText(configuration.DestinationPath));
+        CollectionAssert.AreEqual(new[] { "https://source.test/cached", "https://source.test/prior-one" },
+            feed?["items"]?.AsArray().Select(item => item?["id"]?.GetValue<string>()).ToArray());
+    }
+
+    [TestMethod]
+    public async Task BuildFeedsAsync_CancelledHydration_PreservesArtifactsAndSkipsPublishing()
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("News", latestCount: 1);
+        var directory = Path.Combine(workspace.TempRoot, configuration.Name);
+        Directory.CreateDirectory(directory);
+        const string urls = "{\"01\":\"https://source.test/pending\"}";
+        const string html = "<article>Pending article.</article>";
+        File.WriteAllText(Path.Combine(directory, "URLs.json"), urls);
+        File.WriteAllText(Path.Combine(directory, "01.html"), html);
+        using var cancellation = new CancellationTokenSource();
+        var publisher = new RecordingGitPublisher();
+        var runner = CreateRunner(new FakeFeedClient("unused"),
+            new DelegatePageScraper(_ => throw new AssertFailedException("Unexpected browser access.")),
+            publisher, new RecordingGeneratorConsole(), new DelegateArticleHydrator((_, _) =>
+            {
+                cancellation.Cancel();
+                throw new OperationCanceledException(cancellation.Token);
+            }));
+
+        await Assert.ThrowsExactlyAsync<OperationCanceledException>(() =>
+            runner.BuildFeedsAsync(workspace.Context, [configuration], cancellation.Token));
+
+        Assert.AreEqual(0, publisher.CallCount);
+        Assert.AreEqual(urls, File.ReadAllText(Path.Combine(directory, "URLs.json")));
+        Assert.AreEqual(html, File.ReadAllText(Path.Combine(directory, "01.html")));
+        Assert.IsFalse(File.Exists(configuration.DestinationPath));
+    }
+
+    [TestMethod]
+    public async Task BuildFeedsAsync_CompletedConfigurations_PublishesOnceAfterBothFeeds()
+    {
+        using var workspace = new TestWorkspace();
+        var configurations = new[]
+        {
+            workspace.CreateConfiguration("First", "first.json", 1),
+            workspace.CreateConfiguration("Second", "second.json", 1)
+        };
+        for (var index = 0; index < configurations.Length; index++)
+        {
+            var directory = Path.Combine(workspace.TempRoot, configurations[index].Name);
+            Directory.CreateDirectory(directory);
+            var url = new Uri("https://source.test/" + configurations[index].Name);
+            File.WriteAllText(Path.Combine(directory, "URLs.json"),
+                new JsonObject { ["01"] = url.AbsoluteUri }.ToJsonString());
+            File.WriteAllText(Path.Combine(directory, "01.json"), CreateItem(url).ToJsonString());
+        }
+        var publisher = new RecordingGitPublisher
+        {
+            BeforePublish = paths =>
+            {
+                Assert.HasCount(2, paths);
+                for (var index = 0; index < configurations.Length; index++)
+                {
+                    var feed = JsonNode.Parse(File.ReadAllText(configurations[index].DestinationPath));
+                    Assert.AreEqual("https://source.test/" + configurations[index].Name,
+                        feed?["items"]?[0]?["id"]?.GetValue<string>());
+                }
+            }
+        };
+        var hydrator = new DelegateArticleHydrator((_, _) =>
+            throw new AssertFailedException("Completed articles must be reused."));
+        var runner = CreateRunner(new FakeFeedClient("unused"),
+            new DelegatePageScraper(_ => throw new AssertFailedException("Unexpected browser access.")),
+            publisher, new RecordingGeneratorConsole(), hydrator);
+
+        var summary = await runner.BuildFeedsAsync(
+            workspace.Context, configurations, CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(2, 2, 0, 0), summary);
+        Assert.AreEqual(0, hydrator.CallCount);
+        Assert.AreEqual(1, publisher.CallCount);
+    }
+
+    [TestMethod]
+    public async Task BuildFeedsAsync_EmptySavedUrls_PreservesFeed()
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("News");
+        const string existing = "existing feed stays untouched";
+        File.WriteAllText(configuration.DestinationPath, existing);
+        var directory = Path.Combine(workspace.TempRoot, configuration.Name);
+        Directory.CreateDirectory(directory);
+        File.WriteAllText(Path.Combine(directory, "URLs.json"), "{}");
+        var hydrator = new DelegateArticleHydrator((_, url) => CreateItem(url));
+        var runner = CreateRunner(new FakeFeedClient("unused"),
+            new DelegatePageScraper(_ => throw new AssertFailedException("Unexpected browser access.")),
+            new RecordingGitPublisher(), new RecordingGeneratorConsole(), hydrator);
+
+        var summary = await runner.BuildFeedsAsync(
+            workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(0, 0, 0, 1), summary);
+        Assert.AreEqual(0, hydrator.CallCount);
+        Assert.AreEqual(existing, File.ReadAllText(configuration.DestinationPath));
+        Assert.AreEqual("{}", File.ReadAllText(Path.Combine(directory, "URLs.json")));
+    }
+
+    [TestMethod]
+    public async Task RunAsync_MixedConfigurations_DownloadsAndCleansAllHtmlBeforeParsing()
+    {
+        using var workspace = new TestWorkspace();
+        var first = workspace.CreateConfiguration("First", "first.json", 1);
+        var second = CreateIndexConfiguration(workspace, 1);
+        var events = new List<string>();
+        var console = new RecordingGeneratorConsole();
+        var firstHtml = Path.Combine(workspace.TempRoot, first.Name, "01.html");
+        var secondHtml = Path.Combine(workspace.TempRoot, second.Name, "01.html");
+        var publisher = new RecordingGitPublisher
+        {
+            BeforePublish = _ =>
+            {
+                events.Add("publish");
+                Assert.IsTrue(File.Exists(first.DestinationPath));
+                Assert.IsTrue(File.Exists(second.DestinationPath));
+            }
+        };
+        var runner = CreateRunner(CreateFeedClient("first"), new DelegatePageScraper(url =>
+        {
+            events.Add("download:" + url.AbsolutePath);
+            return "<html><body><nav>Ignore navigation</nav><article>Saved reporting." +
+                "<script>Ignore scripts</script></article></body></html>";
+        }), publisher, console, new DelegateArticleHydrator((html, url) =>
+        {
+            events.Add("parse:" + url.AbsolutePath);
+            Assert.AreEqual("<article>Saved reporting.</article>", html);
+            Assert.AreEqual("<article>Saved reporting.</article>", File.ReadAllText(firstHtml));
+            Assert.AreEqual("<article>Saved reporting.</article>", File.ReadAllText(secondHtml));
+            return CreateItem(url);
+        }), new DelegateIndexPageParser((_, _) => [new Uri("https://source.test/second")]));
+
+        var summary = await runner.RunAsync(workspace.Context, [first, second], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(2, 2, 0, 0), summary);
+        CollectionAssert.AreEqual(new[]
+        {
+            "download:/first", "download:/news/", "download:/second",
+            "parse:/first", "parse:/second", "publish"
+        }, events);
+        CollectionAssert.AreEqual(new[]
+        {
+            "pass:Download", "feed:First", "html-ready:First:1", "feed:Index", "html-ready:Index:1",
+            "pass:Process", "feed:First", "feed:Index"
+        }, console.Events);
+        Assert.AreEqual(1, publisher.CallCount);
+    }
+
+    [TestMethod]
+    [DataRow(GenerationMode.Full, DisplayName = "Full run continues after download failure")]
+    [DataRow(GenerationMode.HtmlPrep, DisplayName = "HTML prep continues after download failure")]
+    public async Task DownloadPass_ConfigurationFails_ContinuesOtherFeeds(GenerationMode mode)
+    {
+        using var workspace = new TestWorkspace();
+        var failed = CreateIndexConfiguration(workspace, 1);
+        var ready = workspace.CreateConfiguration("Ready", "ready.json", 1);
+        const string existing = "preserve failed feed";
+        File.WriteAllText(failed.DestinationPath, existing);
+        var events = new List<string>();
+        var publisher = new RecordingGitPublisher();
+        var runner = CreateRunner(CreateFeedClient("ready"), new DelegatePageScraper(url =>
+        {
+            events.Add("download:" + url.AbsolutePath);
+            if (url.AbsolutePath == "/news/")
+                throw new HttpRequestException("Index download failed");
+            return "<article>Ready reporting.</article>";
+        }), publisher, new RecordingGeneratorConsole(), new DelegateArticleHydrator((_, url) =>
+        {
+            events.Add("parse:" + url.AbsolutePath);
+            return CreateItem(url);
+        }));
+
+        var summary = mode == GenerationMode.HtmlPrep
+            ? await runner.PrepareHtmlAsync(workspace.Context, [failed, ready], CancellationToken.None)
+            : await runner.RunAsync(workspace.Context, [failed, ready], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(1, 1, 0, 1), summary);
+        CollectionAssert.AreEqual(mode == GenerationMode.HtmlPrep
+            ? new[] { "download:/news/", "download:/ready" }
+            : new[] { "download:/news/", "download:/ready", "parse:/ready" }, events);
+        Assert.AreEqual(existing, File.ReadAllText(failed.DestinationPath));
+        if (mode == GenerationMode.HtmlPrep)
+        {
+            Assert.IsFalse(File.Exists(ready.DestinationPath));
+            Assert.AreEqual(0, publisher.CallCount);
+            Assert.AreEqual(0, publisher.RestoreCount);
+        }
+        else
+        {
+            var feed = JsonNode.Parse(File.ReadAllText(ready.DestinationPath));
+            Assert.AreEqual("https://source.test/ready", feed?["items"]?[0]?["id"]?.GetValue<string>());
+            Assert.AreEqual(1, publisher.CallCount);
+        }
+    }
+
+    [TestMethod]
+    [DataRow(GenerationMode.Full, DisplayName = "Cancelled full run leaves saved HTML")]
+    [DataRow(GenerationMode.HtmlPrep, DisplayName = "Cancelled HTML prep leaves saved HTML")]
+    public async Task DownloadPass_Cancelled_LeavesHtmlForBuildWithoutParsing(GenerationMode mode)
+    {
+        using var workspace = new TestWorkspace();
+        var first = workspace.CreateConfiguration("First", "first.json", 1);
+        var second = workspace.CreateConfiguration("Second", "second.json", 1);
+        using var cancellation = new CancellationTokenSource();
+        var downloads = 0;
+        var hydrator = new DelegateArticleHydrator((_, url) => CreateItem(url));
+        var publisher = new RecordingGitPublisher();
+        var console = new RecordingGeneratorConsole();
+        var runner = CreateRunner(CreateFeedClient("article"), new DelegatePageScraper(_ =>
+        {
+            if (++downloads == 2)
+            {
+                cancellation.Cancel();
+                throw new OperationCanceledException(cancellation.Token);
+            }
+            return "<article>Saved before cancellation.</article>";
+        }), publisher, console, hydrator);
+
+        await Assert.ThrowsExactlyAsync<OperationCanceledException>(() =>
+            mode == GenerationMode.HtmlPrep
+                ? runner.PrepareHtmlAsync(workspace.Context, [first, second], cancellation.Token)
+                : runner.RunAsync(workspace.Context, [first, second], cancellation.Token));
+
+        Assert.AreEqual(0, hydrator.CallCount);
+        Assert.AreEqual(0, publisher.CallCount);
+        Assert.AreEqual(mode == GenerationMode.HtmlPrep ? 0 : 1, publisher.RestoreCount);
+        Assert.IsFalse(File.Exists(first.DestinationPath));
+        Assert.IsFalse(File.Exists(Path.Combine(workspace.TempRoot, first.Name, "01.json")));
+        CollectionAssert.AreEqual(new[] { "pass:Download" },
+            console.Events.Where(value => value.StartsWith("pass:", StringComparison.Ordinal)).ToArray());
+        var htmlPath = Path.Combine(workspace.TempRoot, first.Name, "01.html");
+        Assert.AreEqual("<article>Saved before cancellation.</article>", File.ReadAllText(htmlPath));
+
+        var summary = await runner.BuildFeedsAsync(workspace.Context, [first, second], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(1, 1, 1, 1), summary);
+        Assert.AreEqual(2, downloads);
+        Assert.AreEqual(1, hydrator.CallCount);
+        Assert.AreEqual(1, publisher.CallCount);
+        Assert.AreEqual("<article>Saved before cancellation.</article>", File.ReadAllText(htmlPath));
+        CollectionAssert.AreEqual(new[] { "pass:Download", "pass:Process" },
+            console.Events.Where(value => value.StartsWith("pass:", StringComparison.Ordinal)).ToArray());
+    }
+
+    [TestMethod]
+    public async Task PrepareHtmlAsync_ThenBuildFeedsAsync_RunsSeparateSteps()
+    {
+        using var workspace = new TestWorkspace();
+        var first = workspace.CreateConfiguration("First", "first.json", 1);
+        var second = CreateIndexConfiguration(workspace, 1);
+        WriteExistingFeed(first, CreateItem(new Uri("https://source.test/prior-first")));
+        WriteExistingFeed(second, CreateItem(new Uri("https://source.test/prior-second")));
+        var priorFirst = File.ReadAllText(first.DestinationPath);
+        var priorSecond = File.ReadAllText(second.DestinationPath);
+        var firstDirectory = Path.Combine(workspace.TempRoot, first.Name);
+        var secondDirectory = Path.Combine(workspace.TempRoot, second.Name);
+        Directory.CreateDirectory(firstDirectory);
+        File.WriteAllText(Path.Combine(firstDirectory, "01.json"), "stale article JSON");
+        var captures = 0;
+        var feedClient = new FakeFeedClient("""
+            <rss><channel><item><link>https://news.test/first</link></item></channel></rss>
+            """);
+        var hydrator = new DelegateArticleHydrator((html, url) =>
+        {
+            Assert.AreEqual("<article>Saved reporting.</article>", html);
+            return CreateItem(url);
+        });
+        var publisher = new RecordingGitPublisher();
+        var console = new RecordingGeneratorConsole();
+        var runner = CreateRunner(feedClient, new DelegatePageScraper(_ =>
+        {
+            captures++;
+            return "<html><body><nav>Navigation</nav><article>Saved reporting." +
+                "<script>Unneeded script</script></article></body></html>";
+        }), publisher, console, hydrator,
+            new DelegateIndexPageParser((_, _) => [new Uri("https://source.test/second")]));
+
+        var prep = await runner.PrepareHtmlAsync(workspace.Context, [first, second], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(2, 2, 0, 0), prep);
+        Assert.AreEqual(3, captures);
+        Assert.AreEqual(0, hydrator.CallCount);
+        Assert.AreEqual(0, publisher.RestoreCount);
+        Assert.AreEqual(0, publisher.CallCount);
+        Assert.AreEqual(priorFirst, File.ReadAllText(first.DestinationPath));
+        Assert.AreEqual(priorSecond, File.ReadAllText(second.DestinationPath));
+        Assert.AreEqual("<article>Saved reporting.</article>", File.ReadAllText(Path.Combine(firstDirectory, "01.html")));
+        Assert.AreEqual("<article>Saved reporting.</article>", File.ReadAllText(Path.Combine(secondDirectory, "01.html")));
+        Assert.IsFalse(File.Exists(Path.Combine(firstDirectory, "01.json")));
+        Assert.IsFalse(File.Exists(Path.Combine(secondDirectory, "01.json")));
+        var firstUrls = JsonNode.Parse(File.ReadAllText(Path.Combine(firstDirectory, "URLs.json")));
+        var secondUrls = JsonNode.Parse(File.ReadAllText(Path.Combine(secondDirectory, "URLs.json")));
+        Assert.AreEqual("https://source.test/first", firstUrls?["01"]?.GetValue<string>());
+        Assert.AreEqual("https://source.test/second", secondUrls?["01"]?.GetValue<string>());
+        CollectionAssert.AreEqual(new[] { "pass:Download" },
+            console.Events.Where(value => value.StartsWith("pass:", StringComparison.Ordinal)).ToArray());
+
+        var built = await runner.BuildFeedsAsync(workspace.Context, [first, second], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(2, 2, 0, 0), built);
+        Assert.AreEqual(3, captures);
+        Assert.AreEqual(1, feedClient.DownloadCount);
+        Assert.AreEqual(1, feedClient.ResolveCount);
+        Assert.AreEqual(2, hydrator.CallCount);
+        Assert.AreEqual(1, publisher.RestoreCount);
+        Assert.AreEqual(1, publisher.CallCount);
+        var firstFeed = JsonNode.Parse(File.ReadAllText(first.DestinationPath));
+        var secondFeed = JsonNode.Parse(File.ReadAllText(second.DestinationPath));
+        Assert.AreEqual("https://source.test/first", firstFeed?["items"]?[0]?["id"]?.GetValue<string>());
+        Assert.AreEqual("https://source.test/second", secondFeed?["items"]?[0]?["id"]?.GetValue<string>());
+        CollectionAssert.AreEqual(new[] { "pass:Download", "pass:Process" },
+            console.Events.Where(value => value.StartsWith("pass:", StringComparison.Ordinal)).ToArray());
+    }
+
     private static GeneratorRunner CreateRunner(
         IFeedClient feedClient,
         IPageScraper scraper,

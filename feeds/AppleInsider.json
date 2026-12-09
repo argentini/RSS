@@ -2,7 +2,7 @@
   "version": "https://jsonfeed.org/version/1.1",
   "title": "AppleInsider",
   "home_page_url": "https://appleinsider.com/",
-  "feed_url": "https://raw.githubusercontent.com/argentini/RSS/refs/heads/main/AppleInsider.json",
+  "feed_url": "https://raw.githubusercontent.com/argentini/RSS/refs/heads/main/feeds/AppleInsider.json",
   "icon": "https://media.appleinsider.com/v11/icon-512.png",
   "favicon": "https://media.appleinsider.com/v11/favicon.ico",
   "items": [

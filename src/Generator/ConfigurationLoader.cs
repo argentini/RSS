@@ -63,11 +63,11 @@ public static class ConfigurationLoader
                     settings.DestinationRssFilePath));
         var destinationDirectory = Path.GetDirectoryName(destinationPath);
         var root = Path.TrimEndingDirectorySeparator(
-            Path.GetFullPath(context.ProjectRoot));
+            Path.GetFullPath(Path.Combine(context.ProjectRoot, "feeds")));
 
         if (PathEquals(destinationDirectory, root) == false)
             throw new InvalidOperationException(
-                "DestinationRssFilePath must target the repository root.");
+                "DestinationRssFilePath must target the repository feeds folder.");
 
         return new ConfigurationFile(
             Path.GetFileNameWithoutExtension(path),

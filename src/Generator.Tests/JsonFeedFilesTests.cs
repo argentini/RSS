@@ -10,7 +10,7 @@ public sealed class JsonFeedFilesTests
     public async Task WriteFeedAtomicAsync_InvalidFeed_PreservesDestination()
     {
         using var workspace = new TestWorkspace();
-        var path = Path.Combine(workspace.Root, "feed.json");
+        var path = Path.Combine(workspace.Root, "feeds", "feed.json");
         const string existing = "existing destination bytes";
         File.WriteAllText(path, existing);
         var invalidItem = CreateItem("one");
@@ -27,14 +27,14 @@ public sealed class JsonFeedFilesTests
 
         StringAssert.Contains(exception.Message, "Author 0 must be an object");
         Assert.AreEqual(existing, File.ReadAllText(path));
-        Assert.IsEmpty(Directory.GetFiles(workspace.Root, "*.tmp"));
+        Assert.IsEmpty(Directory.GetFiles(Path.Combine(workspace.Root, "feeds"), "*.tmp"));
     }
 
     [TestMethod]
     public async Task WriteFeedAtomicAsync_MissingTitle_PreservesDestination()
     {
         using var workspace = new TestWorkspace();
-        var path = Path.Combine(workspace.Root, "feed.json");
+        var path = Path.Combine(workspace.Root, "feeds", "feed.json");
         const string existing = "existing destination bytes";
         File.WriteAllText(path, existing);
         var feed = JsonFeedFiles.CreateFeed(
@@ -50,7 +50,7 @@ public sealed class JsonFeedFilesTests
 
         StringAssert.Contains(exception.Message, "title requires");
         Assert.AreEqual(existing, File.ReadAllText(path));
-        Assert.IsEmpty(Directory.GetFiles(workspace.Root, "*.tmp"));
+        Assert.IsEmpty(Directory.GetFiles(Path.Combine(workspace.Root, "feeds"), "*.tmp"));
     }
 
     [TestMethod]
@@ -149,7 +149,7 @@ public sealed class JsonFeedFilesTests
     public async Task BuildFeed_LegacyImageObject_NormalizesUrlAndMergesItems()
     {
         using var workspace = new TestWorkspace();
-        var path = Path.Combine(workspace.Root, "feed.json");
+        var path = Path.Combine(workspace.Root, "feeds", "feed.json");
         var settings = workspace.CreateSettings();
         var legacyItem = CreateItem("legacy");
         legacyItem["image"] = new JsonObject
@@ -177,6 +177,23 @@ public sealed class JsonFeedFilesTests
         Assert.AreEqual(
             "https://source.test/legacy.jpg",
             items[1]?["image"]?.GetValue<string>());
+    }
+
+    [TestMethod]
+    public async Task WriteFeedAtomicAsync_MissingFeedsDirectory_CreatesAndWritesFeed()
+    {
+        using var workspace = new TestWorkspace();
+        var directory = Path.Combine(workspace.Root, "feeds");
+        Directory.Delete(directory);
+        var path = Path.Combine(directory, "feed.json");
+        var feed = JsonFeedFiles.CreateFeed(workspace.CreateSettings(), [CreateItem("saved")]);
+
+        await JsonFeedFiles.WriteFeedAtomicAsync(path, feed, CancellationToken.None);
+
+        var written = JsonNode.Parse(await File.ReadAllTextAsync(path));
+        Assert.AreEqual("https://source.test/saved", written?["items"]?[0]?["id"]?.GetValue<string>());
+        Assert.AreEqual("https://feeds.test/feeds/feed.json", written?["feed_url"]?.GetValue<string>());
+        Assert.IsEmpty(Directory.GetFiles(directory, "*.tmp"));
     }
 
     private static JsonObject CreateItem(string identifier)

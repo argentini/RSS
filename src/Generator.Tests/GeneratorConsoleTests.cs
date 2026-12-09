@@ -39,7 +39,7 @@ public sealed class GeneratorConsoleTests
             "local-model");
 
         var text = output.ToString();
-        StringAssert.Contains(text, "RSS Generator");
+        StringAssert.Contains(text, "Run settings");
         StringAssert.Contains(text, "Monday");
         StringAssert.Contains(text, "08:00");
         StringAssert.Contains(text, "19:00");
@@ -104,7 +104,7 @@ public sealed class GeneratorConsoleTests
             });
 
         var text = output.ToString();
-        StringAssert.Contains(text, "1/6 Prepare workspace");
+        StringAssert.Contains(text, "→ Prepare workspace");
         StringAssert.Contains(text, "step ETA 2s");
         StringAssert.Contains(text, "run ETA 20s");
         Assert.DoesNotContain("Schedule item", text);
@@ -144,11 +144,11 @@ public sealed class GeneratorConsoleTests
         var writeIndex = Array.FindLastIndex(
             lines,
             line => line.Contains(
-                "✓ 6/6 Write feed",
+                "✓ Write feed",
                 StringComparison.Ordinal));
         Assert.IsGreaterThan(-1, writeIndex);
-        Assert.AreEqual("✓ Feed complete • 2m", lines[writeIndex + 1]);
-        StringAssert.Contains(text, "✓ Publish changes");
+        Assert.AreEqual("✓ Feed processed • 2m", lines[writeIndex + 1]);
+        StringAssert.Contains(text, "✓ Publish feeds");
         Assert.DoesNotContain("/7", text);
         Assert.DoesNotContain("6/6 Publish changes", text);
     }
@@ -251,6 +251,102 @@ public sealed class GeneratorConsoleTests
             TimeSpan.FromSeconds(seconds));
 
         Assert.AreEqual(expected, actual);
+    }
+
+    [TestMethod]
+    public async Task BeginPass_FullRun_ShowsPassFeedArticleCountsAndSavedStatus()
+    {
+        using var workspace = new TestWorkspace();
+        using var output = new StringWriter();
+        var time = new ManualTimeProvider();
+        var generatorConsole = new GeneratorConsole(CreatePlainConsole(output),
+            TimingHistory.Load(Path.Combine(workspace.TempRoot, "timings.json")), time);
+        var configuration = workspace.CreateConfiguration("News");
+        generatorConsole.BeginScheduleItem([configuration]);
+        generatorConsole.BeginPass(GenerationPass.Download);
+        generatorConsole.BeginFeed("News", 1, 1);
+        time.Advance(TimeSpan.FromSeconds(3));
+        generatorConsole.FeedDownloadCompleted("News", 2);
+        generatorConsole.BeginPass(GenerationPass.Process);
+        generatorConsole.BeginFeed("News", 1, 1);
+
+        await generatorConsole.RunPhaseAsync(GenerationPhase.Hydrate, "News", 2, progress =>
+        {
+            progress.Report(2, "article 02 ready");
+            time.Advance(TimeSpan.FromSeconds(2));
+            return Task.FromResult(true);
+        });
+
+        var text = output.ToString();
+        var firstPass = text.IndexOf("Step 1/2", StringComparison.Ordinal);
+        Assert.IsGreaterThan(-1, firstPass);
+        var secondPass = text.IndexOf("Step 2/2", StringComparison.Ordinal);
+        Assert.IsGreaterThan(firstPass, secondPass);
+        Assert.IsGreaterThan(firstPass, text.IndexOf("HTML ready", StringComparison.Ordinal));
+        Assert.IsLessThan(secondPass, text.IndexOf("HTML ready", StringComparison.Ordinal));
+        StringAssert.Contains(text, "Feed 1/1  News");
+        StringAssert.Contains(text, "✓ HTML ready • 2 articles saved • 3s");
+        StringAssert.Contains(text, "HTML prep finished; using saved files.");
+        StringAssert.Contains(text, "Parse saved HTML to JSON • articles 0/2");
+        StringAssert.Contains(text, "✓ Parse saved HTML to JSON • 2/2 articles • article 02 ready • 2s");
+        Assert.DoesNotContain("\u001b", text);
+    }
+
+    [TestMethod]
+    [DataRow(GenerationMode.Full, DisplayName = "Resume infers saved-file mode")]
+    [DataRow(GenerationMode.FeedBuild, DisplayName = "Step two plans only feed building")]
+    public async Task BeginPass_Resume_SkipsDownloadPassAndItsEta(GenerationMode mode)
+    {
+        using var workspace = new TestWorkspace();
+        using var output = new StringWriter();
+        var history = TimingHistory.Load(Path.Combine(workspace.TempRoot, "timings.json"));
+        foreach (var phase in Enum.GetValues<GenerationPhase>())
+            history.Record(phase, TimeSpan.FromSeconds(2));
+        var generatorConsole = new GeneratorConsole(CreatePlainConsole(output), history, TimeProvider.System);
+        var configuration = workspace.CreateConfiguration("News");
+        generatorConsole.BeginScheduleItem([configuration], mode);
+        generatorConsole.BeginPass(GenerationPass.Process);
+
+        await generatorConsole.RunPhaseAsync(GenerationPhase.Prepare, "News", 1,
+            _ => Task.FromResult(true));
+
+        var text = output.ToString();
+        Assert.DoesNotContain("Step 1/2", text);
+        StringAssert.Contains(text, "Step 2/2");
+        StringAssert.Contains(text, "Download step skipped; using saved files.");
+        StringAssert.Contains(text, "→ Load saved articles • step ETA 2s • run ETA 10s");
+    }
+
+    [TestMethod]
+    public async Task BeginScheduleItem_HtmlPrep_ShowsPrepCountsAndExcludesBuildEta()
+    {
+        using var workspace = new TestWorkspace();
+        using var output = new StringWriter();
+        var history = TimingHistory.Load(Path.Combine(workspace.TempRoot, "timings.json"));
+        foreach (var phase in Enum.GetValues<GenerationPhase>())
+            history.Record(phase, TimeSpan.FromSeconds(2));
+        var generatorConsole = new GeneratorConsole(CreatePlainConsole(output), history, TimeProvider.System);
+        var configuration = workspace.CreateConfiguration("News");
+        generatorConsole.BeginScheduleItem([configuration], GenerationMode.HtmlPrep);
+        generatorConsole.BeginPass(GenerationPass.Download);
+        generatorConsole.BeginFeed("News", 1, 1);
+
+        await generatorConsole.RunPhaseAsync(GenerationPhase.Prepare, "News", 1,
+            _ => Task.FromResult(true));
+        generatorConsole.FeedDownloadCompleted("News", 1);
+        await generatorConsole.RunPhaseAsync(GenerationPhase.Download, "News", 1,
+            _ => Task.FromResult(true));
+        generatorConsole.CompleteScheduleItem(new RunSummary(1, 1, 0, 0), 0);
+
+        var text = output.ToString();
+        StringAssert.Contains(text, "→ Prepare workspace • step ETA 2s • run ETA 12s");
+        StringAssert.Contains(text, "→ Load source page or feed • step ETA 2s • run ETA 10s");
+        StringAssert.Contains(text, "HTML prep complete");
+        StringAssert.Matches(text, new System.Text.RegularExpressions.Regex(@"Feeds prepared\s+1"));
+        StringAssert.Matches(text, new System.Text.RegularExpressions.Regex(@"HTML files\s+1"));
+        StringAssert.Contains(text, "Choose option 4 to build RSS feeds.");
+        Assert.DoesNotContain("Step 2/2", text);
+        Assert.DoesNotContain("Items", text);
     }
 
     private static IAnsiConsole CreatePlainConsole(TextWriter output)

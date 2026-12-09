@@ -11,12 +11,13 @@ internal sealed class TestWorkspace : IDisposable
             Path.GetTempPath(),
             "rss-generator-tests",
             Guid.NewGuid().ToString("N"));
-        GeneratorRoot = Path.Combine(Root, "Generator");
+        GeneratorRoot = Path.Combine(Root, "src", "Generator");
         ConfigurationRoot = Path.Combine(
             GeneratorRoot,
             "Configurations");
-        TempRoot = Path.Combine(Root, ".temp");
+        TempRoot = Path.Combine(Root, "src", ".temp");
         Directory.CreateDirectory(ConfigurationRoot);
+        Directory.CreateDirectory(Path.Combine(Root, "feeds"));
     }
 
     public string Root { get; }
@@ -24,11 +25,7 @@ internal sealed class TestWorkspace : IDisposable
     public string ConfigurationRoot { get; }
     public string TempRoot { get; }
 
-    public GeneratorContext Context => new(
-        GeneratorRoot,
-        Root,
-        ConfigurationRoot,
-        TempRoot);
+    public GeneratorContext Context => ProjectPaths.CreateContext(GeneratorRoot);
 
     public FeedConfiguration CreateSettings(
         string destinationFile = "feed.json",
@@ -46,10 +43,10 @@ internal sealed class TestWorkspace : IDisposable
             UseIndexPage = useIndexPage,
             ExcludedHosts = excludedHosts,
             LatestCount = latestCount,
-            DestinationRssFilePath = "../" + destinationFile,
+            DestinationRssFilePath = "../../feeds/" + destinationFile,
             FeedName = feedName,
             FeedHomePageUrl = "https://source.test/",
-            FeedUrl = "https://feeds.test/" + destinationFile,
+            FeedUrl = "https://feeds.test/feeds/" + destinationFile,
             FeedIconUrl = "https://source.test/icon.png",
             FeedFaviconUrl = "https://source.test/favicon.ico"
         };
@@ -164,7 +161,8 @@ internal sealed class RecordingGeneratorConsole : IGeneratorConsole
     }
 
     public void BeginScheduleItem(
-        IReadOnlyList<ConfigurationFile> configurations)
+        IReadOnlyList<ConfigurationFile> configurations,
+        GenerationMode mode = GenerationMode.Full)
     {
         Events.Add("run-started");
     }
@@ -172,6 +170,16 @@ internal sealed class RecordingGeneratorConsole : IGeneratorConsole
     public void BeginFeed(string name, int index, int total)
     {
         Events.Add("feed:" + name);
+    }
+
+    public void BeginPass(GenerationPass pass)
+    {
+        Events.Add("pass:" + pass);
+    }
+
+    public void FeedDownloadCompleted(string name, int articleCount)
+    {
+        Events.Add($"html-ready:{name}:{articleCount}");
     }
 
     public async Task<T> RunPhaseAsync<T>(
