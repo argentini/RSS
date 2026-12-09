@@ -259,7 +259,7 @@ public static class ArticleItemParser
 
     private static JsonObject ParseCandidate(string candidate)
     {
-        return JsonNode.Parse(
+        var item = JsonNode.Parse(
             candidate,
             documentOptions: new JsonDocumentOptions
             {
@@ -268,6 +268,13 @@ public static class ArticleItemParser
             }) as JsonObject
             ?? throw new JsonException(
                 "Model response must contain one JSON object.");
+
+        if (item.TryGetPropertyValue("items", out var items) == false)
+            return item;
+
+        return items is JsonArray { Count: 1 } articles && articles[0] is JsonObject article
+            ? article
+            : throw new JsonException("Model response must contain exactly one article object in items.");
     }
 
     private static string GetRequiredString(

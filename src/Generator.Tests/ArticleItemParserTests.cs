@@ -6,6 +6,91 @@ namespace Generator.Tests;
 public sealed class ArticleItemParserTests
 {
     [TestMethod]
+    public void Parse_SingleItemFeedWrapper_PreservesArticle()
+    {
+        const string content = "<img src=\"https://source.test/preview.jpg\"><p>Full article reporting.</p><p>Final paragraph.</p>";
+        var response = JsonSerializer.Serialize(new
+        {
+            version = "https://jsonfeed.org/version/1.1",
+            title = "Publisher feed",
+            home_page_url = "https://source.test/",
+            items = new[]
+            {
+                new
+                {
+                    title = "Article headline",
+                    date_published = "2026-12-08T20:28:00+00:00",
+                    content_html = content,
+                    image = "https://source.test/preview.jpg",
+                    authors = new[] { new { name = "Article writer" } }
+                }
+            }
+        });
+        var sourceUrl = new Uri("https://source.test/article");
+
+        var item = ArticleItemParser.Parse(response, sourceUrl);
+
+        Assert.AreEqual("Article headline", item["title"]?.GetValue<string>());
+        Assert.AreEqual("2026-12-08T20:28:00+00:00", item["date_published"]?.GetValue<string>());
+        Assert.AreEqual(content, item["content_html"]?.GetValue<string>());
+        Assert.AreEqual("https://source.test/preview.jpg", item["image"]?.GetValue<string>());
+        Assert.AreEqual("Article writer", item["authors"]?[0]?["name"]?.GetValue<string>());
+        Assert.AreEqual(sourceUrl.AbsoluteUri, item["id"]?.GetValue<string>());
+        Assert.AreEqual(sourceUrl.AbsoluteUri, item["url"]?.GetValue<string>());
+        Assert.AreEqual(sourceUrl.AbsoluteUri, item["external_url"]?.GetValue<string>());
+        Assert.IsFalse(item.ContainsKey("items"));
+        Assert.IsFalse(item.ContainsKey("version"));
+    }
+
+    [TestMethod]
+    public void ParseWithFallbacks_SingleItemFeedWrapper_RepairsArticleMetadata()
+    {
+        const string response = """
+            {"title":"Publisher feed","items":[{"content_html":"<p>Full article reporting.</p>"}]}
+            """;
+        const string html = """
+            <article><h1>Source headline</h1><time datetime="2026-12-08T20:28:00Z"></time></article>
+            """;
+
+        var item = ArticleItemParser.ParseWithFallbacks(response, new Uri("https://source.test/article"), html);
+
+        Assert.AreEqual("Source headline", item["title"]?.GetValue<string>());
+        Assert.AreEqual("2026-12-08T20:28:00.0000000+00:00", item["date_published"]?.GetValue<string>());
+        Assert.AreEqual("<p>Full article reporting.</p>", item["content_html"]?.GetValue<string>());
+    }
+
+    [TestMethod]
+    [DataRow("<p><img src=... > ...</p>", "content_html requires readable article text.", DisplayName = "Wrapped placeholder content")]
+    [DataRow("<div>Unclosed reporting", "content_html contains an unclosed HTML container.", DisplayName = "Wrapped truncated content")]
+    [DataRow("<p>Reporting.</p><img src=...>", "Article images require actual HTTP or HTTPS source URLs.", DisplayName = "Wrapped invalid image")]
+    public void Parse_WrappedInvalidContent_StillRejectsBody(string content, string expectedError)
+    {
+        var response = JsonSerializer.Serialize(new
+        {
+            items = new[] { new { title = "Article", date_published = "2026-12-08T20:28:00Z", content_html = content } }
+        });
+
+        var exception = Assert.ThrowsExactly<JsonException>(() => ArticleItemParser.Parse(response, new Uri("https://source.test/article")));
+
+        Assert.AreEqual(expectedError, exception.Message);
+    }
+
+    [TestMethod]
+    [DataRow("[]", DisplayName = "Empty items")]
+    [DataRow("[{},{}]", DisplayName = "Multiple items")]
+    [DataRow("[null]", DisplayName = "Null article")]
+    [DataRow("{}", DisplayName = "Items object")]
+    [DataRow("null", DisplayName = "Null items")]
+    public void Parse_InvalidItemsWrapper_ThrowsJsonException(string items)
+    {
+        var response = "{\"items\":" + items + "}";
+
+        var exception = Assert.ThrowsExactly<JsonException>(() => ArticleItemParser.Parse(response, new Uri("https://source.test/article")));
+
+        Assert.AreEqual("Model response must contain exactly one article object in items.", exception.Message);
+    }
+
+    [TestMethod]
     [DataRow("<p><img src=... /></p>...", DisplayName = "Image placeholder")]
     [DataRow("<p>...</p>", DisplayName = "Punctuation only")]
     [DataRow("<script>Hidden article text</script>", DisplayName = "Script only")]
