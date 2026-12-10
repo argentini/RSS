@@ -50,7 +50,7 @@ git remote -v
 
 Install LM Studio, download and load the configured model, then start its local server. The default settings expect:
 
-- Model: `qwen3.8-27b-mlx`
+- Model: `qwen4-35b-a3b-splash`
 - Base URL: `http://127.0.0.1:1235`
 - Endpoint: `POST /v1/chat/completions`
 - Streaming responses enabled
@@ -60,10 +60,13 @@ Edit the `LMStudio` section in `src/Generator/appsettings.json` when using anoth
 ```json
 {
   "LMStudio": {
-    "Model": "qwen3.8-27b-mlx",
+    "Model": "qwen4-35b-a3b-splash",
     "BaseUrl": "http://127.0.0.1:1235",
     "UseReasoning": true,
-    "ReasoningEffort": "low",
+    "UseArticleSchema": false,
+    "UseCavemanPrompt": false,
+    "MaxOutputTokens": 4096,
+    "ReasoningEffort": "auto",
     "TimeoutMinutes": 60
   }
 }
@@ -71,6 +74,10 @@ Edit the `LMStudio` section in `src/Generator/appsettings.json` when using anoth
 
 `BaseUrl` must be an absolute loopback URL. Remote model servers are intentionally rejected.
 `UseReasoning` sends `reasoning_effort: "none"` when false, regardless of `ReasoningEffort`. When true, `ReasoningEffort` sends `low`, `medium`, or `xhigh`; setting it to `auto` omits `reasoning_effort` entirely so LM Studio uses the selected model's defaults. `auto` does not disable reasoning. Effort values are case-insensitive; blank values are invalid. Missing settings still default to enabled reasoning with `low` effort.
+
+Article extraction sends numbered source blocks instead of asking the model to reproduce the article. The model returns `block_ids`; the application copies source text, links, images and captions in source order. Every required source block must be selected. Discovery uses standard article semantics, tokenized layout hints, prose density and link density rather than publisher-specific selectors. Ambiguous blocks retain headings, surrounding labels and page context for model classification. Long prose is retained even when its labels resemble boilerplate. Strong article metadata takes precedence; weak page-wide headings and unrelated dates remain context for model judgment. Standard JSON-LD article metadata is preserved before scripts are removed, including linked authors in metadata graphs. Reporting and writing credits supply writers when needed; editing credits and locations are excluded.
+
+`UseArticleSchema` controls the first article request (default `false` for the configured model). A rejected response gets one retry with the opposite schema mode and corrective instructions. `UseCavemanPrompt` controls the `/caveman` system prefix (default `false`); it does not permit shortening or rewriting article text. `MaxOutputTokens` is a positive output budget shared by article and index requests (default `4096`). Runaway repeated characters, failed finish reasons and streams lacking completion are rejected, with partial replies retained. After both article requests fail, a confidently identified article body can be copied directly when source metadata is sufficient and no ambiguous blocks remain. Other failed extractions remain skipped.
 
 After each run, Generator attempts to unload the configured model, including when the run fails or is cancelled. Cleanup uses LM Studio's native [`GET /api/v1/models`](https://lmstudio.ai/docs/developer/rest/list) and [`POST /api/v1/models/unload`](https://lmstudio.ai/docs/developer/rest/unload) endpoints and has a separate 15-second deadline. Cleanup failures produce a warning without changing the run's result.
 
@@ -174,7 +181,7 @@ Any other key quits.
 - Press `1` to generate and publish once, then return to the menu.
 - Press `2` to wait for the next configured time and keep running on schedule.
 - Press `3` to run step 1 across all configurations, then return to the menu. This discovers article URLs, downloads and cleans their HTML, and saves the source pages, `URLs.json`, and numbered HTML files under `src/.temp/<configuration-name>`. It recreates each working directory, performs no article JSON extraction or feed building, and makes no Git calls. The status summary reports prepared feeds and saved HTML files; its ETA includes only HTML prep. Publisher index discovery still uses the local model to select article links.
-- Press `4` to run step 2 and publish the resulting feeds, then return to the menu. This reads `src/.temp/<configuration-name>/URLs.json`, reuses valid numbered article JSON files, and converts the remaining numbered HTML files into JSON before building the final feeds. It preserves the working files and starts no browser or downloads. Missing or invalid article JSON is retried from saved HTML; missing HTML is reported and skipped. Missing or invalid saved URL files are reported per configuration. Existing feed validation and merge rules still apply.
+- Press `4` to run step 2 and publish the resulting feeds, then return to the menu. This reads `src/.temp/<configuration-name>/URLs.json`, checks saved JSON against available source text, writers and dates, reuses valid items, and converts the remaining numbered HTML files into JSON before building the final feeds. It preserves the working files and starts no browser or downloads. Missing or invalid article JSON is retried from saved HTML; missing HTML is reported and skipped. Missing or invalid saved URL files are reported per configuration. Existing feed validation and merge rules still apply.
 - Press any other key at the menu to quit. During a run or while waiting, press `Q`, `Escape`, or `Ctrl+C` to stop.
 
 When input is redirected, the application displays the menu and quits without starting work.
@@ -203,8 +210,10 @@ Run the application only from the intended repository, branch, and remote.
 - Full runs and step 1 recreate working files under `src/.temp/<configuration-name>`; step 2 preserves and reuses them.
 - Timing history is stored at `src/.temp/timings.json`.
 - Saved Google News article HTML includes feed headline and publication metadata as backup `<meta>` elements. The `URLs.json` format stays unchanged, and step 2 can use these backups without downloads.
-- Missing or invalid model titles fall back to the article heading, Open Graph title, document title, then feed headline. Publication dates fall back to source timestamps, readable dates with explicit timezones, then feed dates. Valid model fields are preserved; invalid optional tags are removed. Article body validation still applies.
-- Every rejected model reply is saved verbatim under `src/.temp/failures/<configuration>/<run>/`, alongside JSON recording its URL, attempt, schema mode, and validation error. This includes replies repaired from source metadata and failed intermediate retries. Full runs and step 1 preserve these logs; remove old run folders when no longer needed.
+- Each downloaded article has `NN.raw.html` for its rendered capture and `NN.html` for cleaned HTML. Existing saved runs remain usable without raw captures. Cleanup removes related-story cards, promotions, hidden labels and page attributes while preserving bylines, timestamps and captions; retained links and image URLs are resolved against the article URL.
+- Strong source metadata supplies titles, dates and writers before model values. Feed titles/dates remain backups when article fields are missing. Dates without explicit timezones are not guessed. Invalid optional tags are removed.
+- `NN.cache.json` records the source hash, extraction version and selected block IDs. This preserves semantic decisions when unfamiliar layouts contain both reporting and ancillary content. Saved items are checked for canonical URLs, ordered source content, known writers and source dates. Changed hashes, old rules or failed checks trigger extraction from saved HTML. Legacy cached JSON is checked before receiving a stamp. A valid cached item without source HTML remains usable with a warning that content checks are unavailable.
+- Every rejected model reply is saved under `src/.temp/failures/<configuration>/<run>/`, with its URL, attempt, mode, validation error, finish reason, source hash and model settings. Failure snapshots include the exact saved source HTML and its raw capture when available. `NN.outcome.json` distinguishes saved, recovered, reused and skipped articles; an extraction used outside the runner can also record `extracted` before persistence. Rejected replies can precede successful recovery. Full runs and step 1 preserve these logs; remove old run folders when no longer needed.
 - `src/.temp` is ignored by Git.
 - Existing feeds are preserved when no articles succeed or a candidate feed fails validation.
 

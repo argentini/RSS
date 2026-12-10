@@ -4,6 +4,38 @@ namespace Generator.Tests;
 public sealed class GeneratorSettingsTests
 {
     [TestMethod]
+    [DataRow("", false, false, 4096, DisplayName = "Extraction defaults")]
+    [DataRow(",\"UseArticleSchema\":true,\"UseCavemanPrompt\":false,\"MaxOutputTokens\":2048", true, false, 2048, DisplayName = "Explicit extraction settings")]
+    public void Load_ExtractionOptions_UsesConfiguredModes(string extra, bool schema, bool caveman, int tokens)
+    {
+        using var workspace = new TestWorkspace();
+        var path = Path.Combine(workspace.Root, "settings.json");
+        File.WriteAllText(path, "{\"LMStudio\":{\"Model\":\"local\",\"BaseUrl\":\"http://127.0.0.1:1235\"" + extra +
+            "},\"Schedule\":[{\"DayOfWeek\":\"Monday\",\"TimeOfDay\":\"08:00\"}]}");
+        var settings = GeneratorSettings.Load(path);
+
+        Assert.AreEqual(schema, settings.UseArticleSchema);
+        Assert.AreEqual(caveman, settings.UseCavemanPrompt);
+        Assert.AreEqual(tokens, settings.MaxOutputTokens);
+    }
+
+    [TestMethod]
+    [DataRow("\"UseArticleSchema\":1", DisplayName = "Schema mode must be boolean")]
+    [DataRow("\"UseCavemanPrompt\":\"yes\"", DisplayName = "Prompt mode must be boolean")]
+    [DataRow("\"MaxOutputTokens\":0", DisplayName = "Zero token limit")]
+    [DataRow("\"MaxOutputTokens\":-1", DisplayName = "Negative token limit")]
+    [DataRow("\"MaxOutputTokens\":\"4096\"", DisplayName = "String token limit")]
+    public void Load_InvalidExtractionOptions_RejectsSettings(string extra)
+    {
+        using var workspace = new TestWorkspace();
+        var path = Path.Combine(workspace.Root, "settings.json");
+        File.WriteAllText(path, "{\"LMStudio\":{\"Model\":\"local\",\"BaseUrl\":\"http://127.0.0.1:1235\"," + extra +
+            "},\"Schedule\":[{\"DayOfWeek\":\"Monday\",\"TimeOfDay\":\"08:00\"}]}");
+
+        Assert.ThrowsExactly<InvalidOperationException>(() => GeneratorSettings.Load(path));
+    }
+
+    [TestMethod]
     [DataRow(true, "medium", "medium", DisplayName = "Configured explicit effort")]
     [DataRow(true, "auto", "auto", DisplayName = "Configured auto effort")]
     [DataRow(true, "AUTO", "auto", DisplayName = "Uppercase auto effort")]

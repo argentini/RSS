@@ -8,6 +8,9 @@ public sealed class GeneratorSettings
     public required Uri BaseUrl { get; init; }
     public required string Model { get; init; }
     public bool UseReasoning { get; init; } = true;
+    public bool UseArticleSchema { get; init; }
+    public bool UseCavemanPrompt { get; init; }
+    public int MaxOutputTokens { get; init; } = 4096;
     public string ReasoningEffort { get; init; } = "low";
     public required int TimeoutMinutes { get; init; }
     public required IReadOnlyList<ScheduleItem> Schedule { get; init; }
@@ -76,10 +79,32 @@ public sealed class GeneratorSettings
             BaseUrl = new Uri(baseUrl.ToString().TrimEnd('/') + "/"),
             Model = GetRequiredString(section, "Model", "LMStudio"),
             UseReasoning = useReasoning,
+            UseArticleSchema = ReadBoolean(section, "UseArticleSchema", false),
+            UseCavemanPrompt = ReadBoolean(section, "UseCavemanPrompt", false),
+            MaxOutputTokens = ReadOutputTokens(section),
             ReasoningEffort = reasoningEffort,
             TimeoutMinutes = timeoutMinutes,
             Schedule = LoadSchedule(root)
         };
+    }
+
+    private static bool ReadBoolean(JsonElement section, string name, bool fallback) =>
+        section.TryGetProperty(name, out var value) == false ? fallback : value.ValueKind switch
+        {
+            JsonValueKind.True => true,
+            JsonValueKind.False => false,
+            _ => throw new InvalidOperationException($"LMStudio:{name} must be a boolean.")
+        };
+
+    private static int ReadOutputTokens(JsonElement section)
+    {
+        if (section.TryGetProperty("MaxOutputTokens", out var value) == false)
+            return 4096;
+
+        if (value.ValueKind != JsonValueKind.Number || value.TryGetInt32(out var tokens) == false || tokens <= 0)
+            throw new InvalidOperationException("LMStudio:MaxOutputTokens must be a positive integer.");
+
+        return tokens;
     }
 
     private static IReadOnlyList<ScheduleItem> LoadSchedule(

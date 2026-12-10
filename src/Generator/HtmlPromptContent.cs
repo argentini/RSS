@@ -46,12 +46,23 @@ public static class HtmlPromptContent
         "alertdialog"
     };
 
-    public static string Prepare(string html)
+    private static readonly HashSet<string> KeptAttributes = new(StringComparer.OrdinalIgnoreCase)
+    {
+        "href", "src", "alt", "title", "class", "id", "role", "datetime",
+        "itemprop", "itemtype", "rel", "name", "property", "content", "data-testid",
+        "colspan", "rowspan", "lang", "data-component", "aria-label"
+    };
+
+    public static string Prepare(string html) => Prepare(html, null);
+
+    public static string Prepare(string html, Uri? sourceUrl)
     {
         ArgumentException.ThrowIfNullOrWhiteSpace(html);
         var document = new HtmlDocument();
         document.LoadHtml(html);
+        ArticleStructuredMetadata.Preserve(document, sourceUrl);
         Clean(document.DocumentNode);
+        NormalizeAttributes(document.DocumentNode, sourceUrl);
         var article = FindLargest(document.DocumentNode, "article");
         var main = article is null
             ? FindLargest(document.DocumentNode, "main")
@@ -124,7 +135,11 @@ public static class HtmlPromptContent
         if (HasRemovedRole(node))
             return true;
 
-        return HasSidebarMarker(node);
+        return node.Attributes["hidden"] is not null ||
+            IsVisuallyHidden(node) ||
+            node.GetAttributeValue("aria-hidden", "").Equals("true", StringComparison.OrdinalIgnoreCase) &&
+                node.Name != "img" && node.SelectSingleNode(".//img[@src or @data-src]") is null ||
+            HtmlSemantics.IsNoise(node);
     }
 
     private static bool HasRemovedRole(HtmlNode node)
@@ -140,14 +155,13 @@ public static class HtmlPromptContent
         return false;
     }
 
-    private static bool HasSidebarMarker(HtmlNode node)
+    private static bool IsVisuallyHidden(HtmlNode node)
     {
-        return node
-                .GetAttributeValue("class", string.Empty)
-                .Contains("sidebar", StringComparison.OrdinalIgnoreCase)
-            || node
-                .GetAttributeValue("id", string.Empty)
-                .Contains("sidebar", StringComparison.OrdinalIgnoreCase);
+        var style = node.GetAttributeValue("style", "").Replace(" ", "");
+        return style.Contains("display:none", StringComparison.OrdinalIgnoreCase) ||
+            style.Contains("visibility:hidden", StringComparison.OrdinalIgnoreCase) ||
+            style.Contains("clip:rect(", StringComparison.OrdinalIgnoreCase) ||
+            style.Contains("clip-path:inset(", StringComparison.OrdinalIgnoreCase);
     }
 
     private static bool ContainsVisibleText(HtmlNode root)
@@ -179,11 +193,11 @@ public static class HtmlPromptContent
             return null;
 
         HtmlNode? result = null;
-        var largestLength = 0;
+        var largestLength = 0.0;
 
         for (var index = 0; index < nodes.Count; index++)
         {
-            var length = nodes[index].OuterHtml.Length;
+            var length = HtmlEntity.DeEntitize(nodes[index].InnerText).Length * (1 - HtmlSemantics.LinkDensity(nodes[index]));
 
             if (length <= largestLength)
                 continue;
@@ -194,4 +208,66 @@ public static class HtmlPromptContent
 
         return result;
     }
+    private static void NormalizeAttributes(HtmlNode root, Uri? sourceUrl)
+    {
+        var nodes = root.SelectNodes(".//*");
+
+        if (nodes is null)
+            return;
+
+        for (var index = 0; index < nodes.Count; index++)
+        {
+            var node = nodes[index];
+
+            if (node.Name is not ("article" or "main" or "body" or "figure") &&
+                HtmlSemantics.HasAny(node, "gallery", "carousel", "media", "figure") &&
+                node.SelectSingleNode(".//img") is not null && node.SelectSingleNode(".//h1 | .//h2 | .//h3") is null &&
+                (node.SelectNodes(".//p")?.Count ?? 0) <= 1)
+                node.Name = "figure";
+            else if (HtmlSemantics.HasAny(node, "caption") && node.Name is not ("figure" or "img" or "figcaption") &&
+                node.Ancestors("figure").Any())
+                node.Name = "figcaption";
+
+            if (node.Name == "img" && string.IsNullOrWhiteSpace(node.GetAttributeValue("src", "")))
+                node.SetAttributeValue("src", node.GetAttributeValue("data-src", ""));
+
+            for (var attribute = node.Attributes.Count - 1; attribute >= 0; attribute--)
+                if (KeptAttributes.Contains(node.Attributes[attribute].Name) == false)
+                    node.Attributes.RemoveAt(attribute);
+
+            if (sourceUrl is null)
+                continue;
+
+            foreach (var name in new[] { "href", "src" })
+            {
+                if (node.Attributes[name] is not { } value)
+                    continue;
+
+                if (TryResolveUrl(sourceUrl, value.Value ?? "", out var url))
+                    value.Value = url;
+                else
+                    node.Attributes.Remove(name);
+            }
+        }
+    }
+
+    internal static bool TryResolveUrl(Uri sourceUrl, string value, out string url)
+    {
+        value = HtmlEntity.DeEntitize(value).Trim();
+        url = "";
+
+        if (value.Length == 0 || value == "..." || value.StartsWith("data:", StringComparison.OrdinalIgnoreCase))
+            return false;
+
+        if (value.StartsWith(sourceUrl.Host + "/", StringComparison.OrdinalIgnoreCase))
+            value = sourceUrl.Scheme + "://" + value;
+
+        if (Uri.TryCreate(sourceUrl, value, out var resolved) == false ||
+            resolved.Scheme is not ("http" or "https") || resolved.UserInfo.Length > 0)
+            return false;
+
+        url = resolved.AbsoluteUri;
+        return true;
+    }
+
 }

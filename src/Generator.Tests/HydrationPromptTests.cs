@@ -23,6 +23,8 @@ public sealed class HydrationPromptTests
         Assert.Contains("Preserve every", prompt);
         Assert.Contains("Do not summarize", prompt);
         Assert.Contains("actual full image URL", prompt);
+        Assert.Contains("never return content_html", prompt);
+        Assert.Contains("block_ids", prompt);
         Assert.Contains(html, prompt);
         Assert.DoesNotContain("sample RSS item", prompt);
     }

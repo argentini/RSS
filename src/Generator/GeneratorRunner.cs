@@ -302,6 +302,7 @@ public sealed class GeneratorRunner(
                     cancellationToken);
                 return new ArticlePhaseResult(articles, skipped);
             });
+        var captureFailureDirectory = GetFailureDirectory(workingDirectory, configuration.Name);
         var rendered = await console.RunPhaseAsync(
             GenerationPhase.Render,
             configuration.Name,
@@ -318,10 +319,10 @@ public sealed class GeneratorRunner(
 
                     try
                     {
-                        var html = HtmlPromptContent.Prepare(
-                            await pageScraper.GetContentAsync(
-                                article.Url,
-                                cancellationToken));
+                        var rawHtml = await pageScraper.GetContentAsync(article.Url, cancellationToken);
+                        await File.WriteAllTextAsync(Path.Combine(workingDirectory, article.Number + ".raw.html"),
+                            rawHtml, cancellationToken);
+                        var html = HtmlPromptContent.Prepare(rawHtml, article.Url);
                         html = ArticleMetadata.IncludeFeed(html, article.Source);
                         await File.WriteAllTextAsync(
                             Path.Combine(
@@ -338,6 +339,11 @@ public sealed class GeneratorRunner(
                     catch (Exception exception)
                     {
                         skipped++;
+                        var failureContext = new ArticleHydrationContext(Path.Combine(captureFailureDirectory, article.Number), 1,
+                            Path.Combine(workingDirectory, article.Number + ".raw.html"));
+                        await FailedModelResponses.SaveSourceAsync(failureContext, null, cancellationToken);
+                        await FailedModelResponses.RecordOutcomeAsync(failureContext, article.Url, "skipped",
+                            cancellationToken, error: exception.Message, mode: "capture");
                         progress.Warn(
                             $"Article {article.Number} render skipped: " +
                             exception.Message);
@@ -415,10 +421,7 @@ public sealed class GeneratorRunner(
         bool reuseSavedItems,
         CancellationToken cancellationToken)
     {
-        var failureDirectory = Path.Combine(
-            Path.GetDirectoryName(workingDirectory) ?? throw new InvalidOperationException("Workspace has no parent."),
-            "failures", configuration.Name,
-            $"{timeProvider.GetUtcNow():yyyyMMddTHHmmssfffZ}-{Guid.NewGuid():N}");
+        var failureDirectory = GetFailureDirectory(workingDirectory, configuration.Name);
         var hydrated = await console.RunPhaseAsync(
             GenerationPhase.Hydrate,
             configuration.Name,
@@ -436,33 +439,45 @@ public sealed class GeneratorRunner(
                         workingDirectory,
                         article.Number + ".json");
 
+                    string? html = null;
+                    var hydrationContext = new ArticleHydrationContext(Path.Combine(failureDirectory, article.Number), 1,
+                        Path.Combine(workingDirectory, article.Number + ".raw.html"));
+
                     try
                     {
+                        var htmlPath = Path.Combine(workingDirectory, article.Number + ".html");
+                        html = File.Exists(htmlPath) ? await File.ReadAllTextAsync(htmlPath, cancellationToken) : null;
                         var item = reuseSavedItems
-                            ? await LoadSavedItemAsync(itemPath, progress, cancellationToken)
+                            ? await LoadSavedItemAsync(itemPath, article.Url, html, progress, cancellationToken)
                             : null;
+
+                        var reused = item is not null;
 
                         if (item is null)
                         {
-                            var html = await File.ReadAllTextAsync(
-                                Path.Combine(
-                                    workingDirectory,
-                                    article.Number + ".html"),
-                                cancellationToken);
+                            html ??= await File.ReadAllTextAsync(htmlPath, cancellationToken);
                             item = await HydrateWithRetryAsync(
                                 article,
                                 html,
                                 failureDirectory,
+                                workingDirectory,
                                 progress,
                                 index,
                                 cancellationToken);
                             ArticleHtmlLayout.Apply(item);
-                            await JsonFeedFiles.WriteAsync(
-                                itemPath,
-                                item,
-                                cancellationToken);
+                            await JsonFeedFiles.WriteAsync(itemPath, item, cancellationToken);
+                            var extractionPath = hydrationContext.FailurePathPrefix + ".outcome.json";
+                            var extraction = File.Exists(extractionPath)
+                                ? JsonNode.Parse(await File.ReadAllTextAsync(extractionPath, cancellationToken)) as JsonObject : null;
+                            await WriteCacheStampAsync(itemPath, html, cancellationToken, ReadBlockIds(extraction?["block_ids"]));
                         }
 
+                        var outcomePath = hydrationContext.FailurePathPrefix + ".outcome.json";
+                        var recovered = File.Exists(outcomePath) &&
+                            (JsonNode.Parse(await File.ReadAllTextAsync(outcomePath, cancellationToken)) as JsonObject)
+                                ?["status"]?.GetValue<string>() == "recovered";
+                        await FailedModelResponses.RecordOutcomeAsync(hydrationContext, article.Url,
+                            reused ? "reused" : recovered ? "recovered" : "saved", cancellationToken, html);
                         items.Add(item);
                     }
                     catch (OperationCanceledException)
@@ -472,6 +487,9 @@ public sealed class GeneratorRunner(
                     catch (Exception exception)
                     {
                         skipped++;
+                        await FailedModelResponses.SaveSourceAsync(hydrationContext, html, cancellationToken);
+                        await FailedModelResponses.RecordOutcomeAsync(hydrationContext, article.Url, "skipped",
+                            cancellationToken, html, exception.Message);
                         progress.Warn(
                             $"Article {article.Number} generation skipped: " +
                             exception.Message);
@@ -526,8 +544,42 @@ public sealed class GeneratorRunner(
             hydrated.Skipped);
     }
 
+    private const int CacheVersion = 3;
+
+    private string GetFailureDirectory(string workingDirectory, string configurationName) => Path.Combine(
+        Path.GetDirectoryName(workingDirectory) ?? throw new InvalidOperationException("Workspace has no parent."),
+        "failures", configurationName, $"{timeProvider.GetUtcNow():yyyyMMddTHHmmssfffZ}-{Guid.NewGuid():N}");
+
+    private static Task WriteCacheStampAsync(string path, string html, CancellationToken cancellationToken,
+        IReadOnlyList<int>? blockIds = null) =>
+        JsonFeedFiles.WriteAsync(Path.ChangeExtension(path, ".cache.json"), new JsonObject
+        {
+            ["source_hash"] = FailedModelResponses.Hash(html),
+            ["version"] = CacheVersion,
+            ["block_ids"] = blockIds is null ? null : JsonSerializer.SerializeToNode(blockIds)
+        }, cancellationToken);
+
+    private static IReadOnlyList<int>? ReadBlockIds(JsonNode? value)
+    {
+        if (value is null)
+            return null;
+
+        if (value is not JsonArray array)
+            throw new JsonException("Saved block IDs must be an array.");
+
+        var ids = new int[array.Count];
+
+        for (var index = 0; index < array.Count; index++)
+            if (array[index] is not JsonValue id || id.TryGetValue<int>(out ids[index]) == false)
+                throw new JsonException("Saved block IDs must be integers.");
+
+        return ids;
+    }
+
     private static async Task<JsonObject?> LoadSavedItemAsync(
         string path,
+        Uri sourceUrl,
+        string? html,
         IPhaseProgress progress,
         CancellationToken cancellationToken)
     {
@@ -541,6 +593,31 @@ public sealed class GeneratorRunner(
                 cancellationToken)) as JsonObject
                 ?? throw new JsonException("Saved article must be a JSON object.");
             JsonFeedValidator.ValidateItem(item);
+
+            if (html is not null)
+            {
+                var source = ArticleSourceContent.Create(html, sourceUrl);
+                var stampPath = Path.ChangeExtension(path, ".cache.json");
+                IReadOnlyList<int>? blockIds = null;
+
+                if (File.Exists(stampPath))
+                {
+                    var stamp = JsonNode.Parse(await File.ReadAllTextAsync(stampPath, cancellationToken)) as JsonObject;
+
+                    if (stamp?["source_hash"] is not JsonValue hash || hash.TryGetValue<string>(out var savedHash) == false ||
+                        savedHash != source.SourceHash || stamp["version"] is not JsonValue version ||
+                        version.TryGetValue<int>(out var savedVersion) == false || savedVersion != CacheVersion)
+                        throw new JsonException("Saved article source or extraction version changed.");
+
+                    blockIds = ReadBlockIds(stamp["block_ids"]);
+                }
+
+                source.ValidateCached(item, blockIds);
+                await WriteCacheStampAsync(path, html, cancellationToken, source.SelectedBlockIds);
+            }
+            else
+                progress.Warn($"Saved article {Path.GetFileName(path)} has no source HTML; content checks unavailable.");
+
             return item;
         }
         catch (Exception exception)
@@ -557,6 +634,7 @@ public sealed class GeneratorRunner(
         NumberedArticle article,
         string html,
         string failureDirectory,
+        string workingDirectory,
         IPhaseProgress progress,
         int completed,
         CancellationToken cancellationToken)
@@ -574,10 +652,15 @@ public sealed class GeneratorRunner(
                 return await articleHydrator.HydrateAsync(
                     html,
                     article.Url,
-                    new ArticleHydrationContext(Path.Combine(failureDirectory, article.Number), attempt),
+                    new ArticleHydrationContext(Path.Combine(failureDirectory, article.Number), attempt,
+                        Path.Combine(workingDirectory, article.Number + ".raw.html")),
                     cancellationToken);
             }
             catch (OperationCanceledException)
+            {
+                throw;
+            }
+            catch (ArticleHydrationException)
             {
                 throw;
             }

@@ -4,6 +4,67 @@ namespace Generator.Tests;
 public sealed class HtmlPromptContentTests
 {
     [TestMethod]
+    public void Prepare_GalleryAccessibilityMarkup_KeepsImageAndOneCaption()
+    {
+        var clean = HtmlPromptContent.Prepare("""
+            <article><div data-testid="primary-gallery">
+            <div aria-hidden="true"><img src="/lead.jpg" alt="Lead photo"></div>
+            <div style="clip:rect(0px, 0px, 0px, 0px);position:absolute">Duplicate caption</div>
+            <div class="primary-gallery-module__caption__hash"><b class="primary-gallery-module__pagination__hash">1/3</b>
+            Real photo caption.<a class="collapsible-caption-module__license__hash" href="/license">License action</a></div>
+            </div><p>Article reporting.<span style="clip-path:inset(50%)">Hidden link label</span></p>
+            <div class="license-content-button-module__button">Buy rights</div></article>
+            """, new Uri("https://source.test/story"));
+
+        Assert.Contains("<figure", clean);
+        Assert.Contains("<figcaption", clean);
+        Assert.Contains("src=\"https://source.test/lead.jpg\"", clean);
+        Assert.Contains("Real photo caption.", clean);
+        Assert.Contains("Article reporting.", clean);
+        Assert.DoesNotContain("Duplicate caption", clean);
+        Assert.DoesNotContain("Hidden link label", clean);
+        Assert.DoesNotContain("License action", clean);
+        Assert.DoesNotContain("Buy rights", clean);
+        Assert.DoesNotContain("1/3", clean);
+    }
+
+    [TestMethod]
+    public void Prepare_ArticleNoiseAndRelativeLinks_KeepsReportingAndCaptions()
+    {
+        const string html = """
+            <article><h1>Report</h1><a class="byline" href="/writers/ada">Ada Gray</a>
+            <p style="color:red" onclick="bad()">Real <a href="source.test/facts">facts</a>.</p>
+            <figure><img data-src="/photo.jpg" alt="Photo"><figcaption>Real caption.</figcaption></figure>
+            <div class="read-next-module__container">Related story</div>
+            <p data-testid="promo-box">Signup prompt</p><div class="context-widget-module__container">Share prices</div>
+            <span aria-hidden="true">Hidden label</span></article>
+            """;
+        var clean = HtmlPromptContent.Prepare(html, new Uri("https://source.test/report"));
+
+        Assert.Contains("Real <a href=\"https://source.test/facts\">facts</a>.", clean);
+        Assert.Contains("<figcaption>Real caption.</figcaption>", clean);
+        Assert.Contains("src=\"https://source.test/photo.jpg\"", clean);
+        Assert.Contains("Ada Gray", clean);
+        Assert.DoesNotContain("Signup prompt", clean);
+        Assert.DoesNotContain("Related story", clean);
+        Assert.DoesNotContain("Share prices", clean);
+        Assert.DoesNotContain("Hidden label", clean);
+        Assert.DoesNotContain("onclick", clean);
+        Assert.DoesNotContain("style=", clean);
+    }
+
+    [TestMethod]
+    public void Prepare_LargeMarkupCard_PrefersReportingText()
+    {
+        var html = "<article><img alt='" + new string('x', 1000) + "'>Card</article>" +
+            "<article><h1>Report</h1><p>Actual reporting with enough readable text.</p></article>";
+        var clean = HtmlPromptContent.Prepare(html);
+
+        Assert.Contains("Actual reporting", clean);
+        Assert.DoesNotContain("Card", clean);
+    }
+
+    [TestMethod]
     public void Prepare_ScriptsAndStyles_RemovesNodesAndContent()
     {
         const string html = """

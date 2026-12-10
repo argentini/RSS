@@ -6,6 +6,36 @@ namespace Generator.Tests;
 [TestClass]
 public sealed class ArticleMetadataTests
 {
+    [TestMethod]
+    public void ApplySource_ValidModelReply_UsesKnownWriterAndSourceDates()
+    {
+        var item = new JsonObject { ["title"] = "Model title", ["date_published"] = "2026-12-01T00:00:00Z" };
+        ArticleMetadata.ApplySource(item, """
+            <meta property="article:published_time" content="2026-12-10T14:00:00Z">
+            <meta property="article:modified_time" content="2026-12-10T15:00:00Z">
+            <article><h1>Source title</h1><a class="byline" href="/writer">Ada Gray</a></article>
+            """, Source);
+
+        Assert.AreEqual("Source title", item["title"]!.GetValue<string>());
+        Assert.AreEqual("2026-12-10T14:00:00.0000000+00:00", item["date_published"]!.GetValue<string>());
+        Assert.AreEqual("2026-12-10T15:00:00.0000000+00:00", item["date_modified"]!.GetValue<string>());
+        Assert.AreEqual("Ada Gray", item["authors"]![0]!["name"]!.GetValue<string>());
+        Assert.AreEqual("https://appleinsider.com/writer", item["authors"]![0]!["url"]!.GetValue<string>());
+    }
+
+    [TestMethod]
+    public void ReadSource_ReportingCredits_ExcludesEditorsAndLocations()
+    {
+        var item = ArticleMetadata.ReadSource("""
+            <meta property="og:site_name" content="Publisher"><meta name="article:author" content="Daniel Trotta">
+            <article><div data-testid="AuthorName">By Publisher</div>
+            <p data-testid="SignOff">Reporting by Daniel Trotta in Carlsbad, California; editing by Donna Bryson</p></article>
+            """, Source);
+
+        Assert.HasCount(1, item["authors"]!.AsArray());
+        Assert.AreEqual("Daniel Trotta", item["authors"]![0]!["name"]!.GetValue<string>());
+    }
+
     private static readonly Uri Source = new("https://appleinsider.com/articles/26/12/09/report");
 
     [TestMethod]

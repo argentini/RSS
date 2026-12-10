@@ -66,7 +66,7 @@ public sealed record NumberedArticle(
 
 public sealed record FeedArticle(Uri Url, string? Title = null, DateTimeOffset? Published = null);
 
-public sealed record ArticleHydrationContext(string FailurePathPrefix, int Attempt);
+public sealed record ArticleHydrationContext(string FailurePathPrefix, int Attempt, string? RawHtmlPath = null);
 
 public sealed record RunSummary(
     int FeedCount,

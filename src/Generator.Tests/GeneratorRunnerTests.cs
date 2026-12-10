@@ -7,6 +7,116 @@ namespace Generator.Tests;
 public sealed class GeneratorRunnerTests
 {
     [TestMethod]
+    public async Task BuildFeedsAsync_UnknownLayout_PreservesSemanticSelectionAcrossCacheReuse()
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("Unknown", latestCount: 1);
+        var directory = Path.Combine(workspace.TempRoot, configuration.Name);
+        Directory.CreateDirectory(directory);
+        File.WriteAllText(Path.Combine(directory, "URLs.json"), "{\"01\":\"https://source.test/report\"}");
+        File.WriteAllText(Path.Combine(directory, "01.html"), HtmlSemanticsTests.AmbiguousHtml);
+        var handler = new ModelTestHandler(ModelTestHandler.Complete("{\"block_ids\":[0,1]}"));
+        using var client = new HttpClient(handler) { BaseAddress = ModelTestHandler.Settings().BaseUrl };
+        var runner = CreateRunner(new FakeFeedClient("unused"),
+            new DelegatePageScraper(_ => throw new AssertFailedException("Unexpected download.")),
+            new RecordingGitPublisher(), new RecordingGeneratorConsole(),
+            new LMStudioArticleHydrator(client, ModelTestHandler.Settings()));
+
+        var first = await runner.BuildFeedsAsync(workspace.Context, [configuration], CancellationToken.None);
+        var second = await runner.BuildFeedsAsync(workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(1, 1, 0, 0), first);
+        Assert.AreEqual(first, second);
+        Assert.HasCount(1, handler.Requests);
+        var stamp = JsonNode.Parse(File.ReadAllText(Path.Combine(directory, "01.cache.json")))!;
+        CollectionAssert.AreEqual(new[] { 0, 1 }, stamp["block_ids"]!.AsArray().Select(id => id!.GetValue<int>()).ToArray());
+        var item = JsonNode.Parse(File.ReadAllText(Path.Combine(directory, "01.json")))!;
+        Assert.DoesNotContain("Join our updates", item["content_html"]!.GetValue<string>());
+    }
+
+    [TestMethod]
+    [DataRow("writer", DisplayName = "Cache lacks known writer")]
+    [DataRow("content", DisplayName = "Cache lacks source paragraphs")]
+    [DataRow("hash", DisplayName = "Cache source changed")]
+    [DataRow("version", DisplayName = "Cache rules changed")]
+    [DataRow("stamp", DisplayName = "Cache stamp is invalid")]
+    [DataRow("date", DisplayName = "Cache has guessed source date")]
+    public async Task BuildFeedsAsync_StaleOrIncompleteCache_RebuildsFromSavedHtml(string defect)
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("Saved", latestCount: 1);
+        var directory = Path.Combine(workspace.TempRoot, configuration.Name);
+        Directory.CreateDirectory(directory);
+        var source = ArticleSourceContent.Create(ArticleSourceContentTests.SourceHtml, ArticleSourceContentTests.SourceUrl);
+        var item = source.RecoverFromSource();
+
+        if (defect == "writer")
+            item.Remove("authors");
+        else if (defect == "content")
+            item["content_html"] = "<p>First fact.</p>";
+        else if (defect == "date")
+            item["date_published"] = "2026-12-01T00:00:00Z";
+
+        File.WriteAllText(Path.Combine(directory, "URLs.json"), "{\"01\":\"https://source.test/report\"}");
+        File.WriteAllText(Path.Combine(directory, "01.html"), ArticleSourceContentTests.SourceHtml);
+        File.WriteAllText(Path.Combine(directory, "01.json"), item.ToJsonString());
+
+        if (defect is "hash" or "version" or "stamp")
+            File.WriteAllText(Path.Combine(directory, "01.cache.json"), defect == "stamp" ? "{\"version\":null}" :
+                new JsonObject
+                {
+                    ["source_hash"] = defect == "hash" ? "old-source" : source.SourceHash,
+                    ["version"] = defect == "version" ? 2 : 3
+                }.ToJsonString());
+
+        var hydrator = new DelegateArticleHydrator((_, _) => source.RecoverFromSource());
+        var console = new RecordingGeneratorConsole();
+        var runner = CreateRunner(new FakeFeedClient("unused"),
+            new DelegatePageScraper(_ => throw new AssertFailedException("Saved build must avoid downloads.")),
+            new RecordingGitPublisher(), console, hydrator);
+
+        var result = await runner.BuildFeedsAsync(workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(1, 1, 0, 0), result);
+        Assert.AreEqual(1, hydrator.CallCount);
+        Assert.HasCount(1, console.Warnings);
+        var saved = JsonNode.Parse(File.ReadAllText(Path.Combine(directory, "01.json")))!.AsObject();
+        source.ValidateCached(saved);
+        var stamp = JsonNode.Parse(File.ReadAllText(Path.Combine(directory, "01.cache.json")));
+        Assert.AreEqual(source.SourceHash, stamp!["source_hash"]!.GetValue<string>());
+        Assert.AreEqual(3, stamp["version"]!.GetValue<int>());
+        var outcomePath = Directory.GetFiles(Path.Combine(workspace.TempRoot, "failures"), "01.outcome.json", SearchOption.AllDirectories).Single();
+        Assert.AreEqual("saved", JsonNode.Parse(File.ReadAllText(outcomePath))!["status"]!.GetValue<string>());
+    }
+
+    [TestMethod]
+    public async Task BuildFeedsAsync_ValidSourceCache_ReusesWithoutModelCalls()
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("Saved", latestCount: 1);
+        var directory = Path.Combine(workspace.TempRoot, configuration.Name);
+        Directory.CreateDirectory(directory);
+        var source = ArticleSourceContent.Create(ArticleSourceContentTests.SourceHtml, ArticleSourceContentTests.SourceUrl);
+        var cached = source.RecoverFromSource().ToJsonString();
+        File.WriteAllText(Path.Combine(directory, "URLs.json"), "{\"01\":\"https://source.test/report\"}");
+        File.WriteAllText(Path.Combine(directory, "01.html"), ArticleSourceContentTests.SourceHtml);
+        File.WriteAllText(Path.Combine(directory, "01.json"), cached);
+        var hydrator = new DelegateArticleHydrator((_, _) => throw new AssertFailedException("Valid cache must be reused."));
+        var runner = CreateRunner(new FakeFeedClient("unused"),
+            new DelegatePageScraper(_ => throw new AssertFailedException("Unexpected download.")),
+            new RecordingGitPublisher(), new RecordingGeneratorConsole(), hydrator);
+
+        var result = await runner.BuildFeedsAsync(workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(1, 1, 0, 0), result);
+        Assert.AreEqual(0, hydrator.CallCount);
+        Assert.AreEqual(cached, File.ReadAllText(Path.Combine(directory, "01.json")));
+        Assert.IsTrue(File.Exists(Path.Combine(directory, "01.cache.json")));
+        var outcomePath = Directory.GetFiles(Path.Combine(workspace.TempRoot, "failures"), "01.outcome.json", SearchOption.AllDirectories).Single();
+        Assert.AreEqual("reused", JsonNode.Parse(File.ReadAllText(outcomePath))!["status"]!.GetValue<string>());
+    }
+
+    [TestMethod]
     public async Task RunAsync_ExcludedPaths_RefillsSlotsAndRemovesPriorTopics()
     {
         using var workspace = new TestWorkspace();
@@ -111,16 +221,17 @@ public sealed class GeneratorRunnerTests
         Assert.AreEqual(new RunSummary(0, 0, 1, 1), first);
         Assert.AreEqual(first, second);
         Assert.AreEqual(previousFeed, File.ReadAllText(configuration.DestinationPath));
-        Assert.AreEqual(8, handler.RequestCount);
+        Assert.AreEqual(4, handler.RequestCount);
         var failureRoot = Path.Combine(workspace.TempRoot, "failures", "News");
         var runs = Directory.GetDirectories(failureRoot);
         Assert.HasCount(2, runs);
 
         foreach (var run in runs)
         {
-            Assert.HasCount(8, Directory.GetFiles(run));
+            Assert.HasCount(2, Directory.GetFiles(run, "*.error.json"));
+            Assert.AreEqual("skipped", JsonNode.Parse(File.ReadAllText(Path.Combine(run, "01.outcome.json")))!["status"]!.GetValue<string>());
 
-            for (var attempt = 1; attempt <= 2; attempt++)
+            for (var attempt = 1; attempt <= 1; attempt++)
                 foreach (var mode in new[] { "schema", "fallback" })
                 {
                     var prefix = Path.Combine(run, $"01-attempt{attempt}-{mode}");
@@ -129,7 +240,7 @@ public sealed class GeneratorRunnerTests
                     Assert.AreEqual("https://source.test/report", details?["source_url"]?.GetValue<string>());
                     Assert.AreEqual(attempt, details?["attempt"]?.GetValue<int>());
                     Assert.AreEqual(mode, details?["mode"]?.GetValue<string>());
-                    Assert.AreEqual("content_html contains an unclosed HTML container.", details?["error"]?.GetValue<string>());
+                    Assert.AreEqual("Model response requires nonempty block_ids.", details?["error"]?.GetValue<string>());
                 }
         }
     }
@@ -343,8 +454,10 @@ public sealed class GeneratorRunnerTests
         CollectionAssert.AreEqual(
             new[]
             {
+                "01.cache.json",
                 "01.html",
                 "01.json",
+                "01.raw.html",
                 "GoogleNews.xml",
                 "URLs.json"
             },
@@ -712,6 +825,11 @@ public sealed class GeneratorRunnerTests
 
         Assert.AreEqual(0, hydrator.CallCount);
         Assert.AreEqual(1, summary.SkippedArticles);
+        var captureOutcome = Directory.GetFiles(Path.Combine(workspace.TempRoot, "failures"), "01.outcome.json", SearchOption.AllDirectories).Single();
+        var capture = JsonNode.Parse(File.ReadAllText(captureOutcome));
+        Assert.AreEqual("capture", capture!["mode"]!.GetValue<string>());
+        Assert.AreEqual("skipped", capture["status"]!.GetValue<string>());
+        Assert.IsTrue(File.Exists(captureOutcome.Replace(".outcome.json", ".raw.html")));
         Assert.AreEqual(
             existingFeed,
             File.ReadAllText(configuration.DestinationPath));
