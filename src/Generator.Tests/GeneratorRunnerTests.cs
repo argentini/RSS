@@ -7,6 +7,109 @@ namespace Generator.Tests;
 public sealed class GeneratorRunnerTests
 {
     [TestMethod]
+    [DataRow(false, DisplayName = "Successful article capture delays the next article")]
+    [DataRow(true, DisplayName = "Failed article capture delays the next article")]
+    public async Task PrepareHtmlAsync_ArticleCaptures_WaitsFiveSecondsAfterCompletion(bool failFirst)
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("FeedOne");
+        var clock = new FixedTimeProvider(DateTimeOffset.UnixEpoch, autoAdvance: false);
+        var captured = new List<string>();
+        var runner = CreateRunner(CreateFeedClient("first", "second"), new DelegatePageScraper(url =>
+        {
+            captured.Add(url.AbsolutePath);
+
+            if (captured.Count == 1)
+            {
+                Assert.IsEmpty(clock.Delays);
+                clock.Advance(TimeSpan.FromSeconds(10));
+
+                if (failFirst)
+                    throw new HttpRequestException("blocked");
+            }
+
+            return "<article>Full reporting.</article>";
+        }), new RecordingGitPublisher(), new RecordingGeneratorConsole(), timeProvider: clock);
+
+        var operation = runner.PrepareHtmlAsync(workspace.Context, [configuration], CancellationToken.None);
+        await clock.DelayStarted.Task.WaitAsync(TimeSpan.FromSeconds(5));
+
+        CollectionAssert.AreEqual(new[] { "/first" }, captured);
+        CollectionAssert.AreEqual(new[] { TimeSpan.FromSeconds(5) }, clock.Delays);
+        clock.Advance(TimeSpan.FromSeconds(4));
+        CollectionAssert.AreEqual(new[] { "/first" }, captured);
+        Assert.IsFalse(operation.IsCompleted);
+
+        clock.Advance(TimeSpan.FromSeconds(1));
+        var summary = await operation.WaitAsync(TimeSpan.FromSeconds(5));
+
+        CollectionAssert.AreEqual(new[] { "/first", "/second" }, captured);
+        Assert.AreEqual(new RunSummary(1, failFirst ? 1 : 2, failFirst ? 1 : 0, 0), summary);
+        Assert.HasCount(1, clock.Delays);
+    }
+
+    [TestMethod]
+    [DataRow(0, 5, DisplayName = "No elapsed gap waits five seconds across feeds")]
+    [DataRow(3, 2, DisplayName = "Partial elapsed gap waits only the remainder")]
+    [DataRow(5, 0, DisplayName = "Exact elapsed gap needs no extra wait")]
+    [DataRow(8, 0, DisplayName = "Long elapsed gap needs no extra wait")]
+    public async Task PrepareHtmlAsync_MultipleConfigurations_DelaysOnlyArticleCaptures(
+        int elapsedSeconds, int remainingSeconds)
+    {
+        using var workspace = new TestWorkspace();
+        var first = workspace.CreateConfiguration("First", "first.json", 1);
+        var second = CreateIndexConfiguration(workspace, 1);
+        var clock = new FixedTimeProvider(DateTimeOffset.UnixEpoch);
+        var captured = new List<string>();
+        var runner = CreateRunner(CreateFeedClient("first"), new DelegatePageScraper(url =>
+        {
+            captured.Add(url.AbsolutePath);
+
+            if (url.AbsolutePath == "/news/")
+            {
+                Assert.IsEmpty(clock.Delays);
+                clock.Advance(TimeSpan.FromSeconds(elapsedSeconds));
+            }
+
+            return "<article>Full reporting.</article>";
+        }), new RecordingGitPublisher(), new RecordingGeneratorConsole(),
+            indexPageParser: new DelegateIndexPageParser((_, _) => [new Uri("https://source.test/second")]),
+            timeProvider: clock);
+
+        var summary = await runner.PrepareHtmlAsync(workspace.Context, [first, second], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(2, 2, 0, 0), summary);
+        CollectionAssert.AreEqual(new[] { "/first", "/news/", "/second" }, captured);
+        CollectionAssert.AreEqual(remainingSeconds > 0
+            ? new[] { TimeSpan.FromSeconds(remainingSeconds) }
+            : Array.Empty<TimeSpan>(), clock.Delays);
+    }
+
+    [TestMethod]
+    public async Task PrepareHtmlAsync_CancelledArticleDelay_StopsBeforeNextCapture()
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("FeedOne");
+        using var cancellation = new CancellationTokenSource();
+        var clock = new FixedTimeProvider(DateTimeOffset.UnixEpoch, autoAdvance: false);
+        var captured = new List<string>();
+        var publisher = new RecordingGitPublisher();
+        var runner = CreateRunner(CreateFeedClient("first", "second"), new DelegatePageScraper(url =>
+        {
+            captured.Add(url.AbsolutePath);
+            return "<article>Full reporting.</article>";
+        }), publisher, new RecordingGeneratorConsole(), timeProvider: clock);
+        var operation = runner.PrepareHtmlAsync(workspace.Context, [configuration], cancellation.Token);
+        await clock.DelayStarted.Task.WaitAsync(TimeSpan.FromSeconds(5));
+
+        cancellation.Cancel();
+
+        await Assert.ThrowsAsync<OperationCanceledException>(() => operation.WaitAsync(TimeSpan.FromSeconds(5)));
+        CollectionAssert.AreEqual(new[] { "/first" }, captured);
+        Assert.AreEqual(0, publisher.CallCount);
+    }
+
+    [TestMethod]
     public async Task BuildFeedsAsync_UnknownLayout_PreservesSemanticSelectionAcrossCacheReuse()
     {
         using var workspace = new TestWorkspace();
@@ -1362,7 +1465,8 @@ public sealed class GeneratorRunnerTests
         IGitPublisher publisher,
         IGeneratorConsole console,
         IArticleHydrator? articleHydrator = null,
-        IIndexPageParser? indexPageParser = null)
+        IIndexPageParser? indexPageParser = null,
+        TimeProvider? timeProvider = null)
     {
         return new GeneratorRunner(
             feedClient,
@@ -1372,7 +1476,7 @@ public sealed class GeneratorRunnerTests
             indexPageParser ?? new DelegateIndexPageParser(
                 (_, _) => throw new AssertFailedException("Unexpected index parsing.")),
             publisher,
-            new FixedTimeProvider(
+            timeProvider ?? new FixedTimeProvider(
                 new DateTimeOffset(
                     2026,
                     10,
@@ -1526,12 +1630,48 @@ public sealed class GeneratorRunnerTests
         }
     }
 
-    private sealed class FixedTimeProvider(DateTimeOffset timestamp)
+    private sealed class FixedTimeProvider(DateTimeOffset timestamp, bool autoAdvance = true)
         : TimeProvider
     {
+        private long _elapsedTicks;
+        private ITimer? _pendingTimer;
+        private long _timerExpiresAt;
+
+        public List<TimeSpan> Delays { get; } = [];
+        public TaskCompletionSource DelayStarted { get; } = new(TaskCreationOptions.RunContinuationsAsynchronously);
+        public override long TimestampFrequency => TimeSpan.TicksPerSecond;
+
         public override DateTimeOffset GetUtcNow()
         {
             return timestamp;
+        }
+
+        public override long GetTimestamp() => Interlocked.Read(ref _elapsedTicks);
+
+        public override ITimer CreateTimer(TimerCallback callback, object? state, TimeSpan dueTime, TimeSpan period)
+        {
+            var timer = TimeProvider.System.CreateTimer(callback, state, Timeout.InfiniteTimeSpan, period);
+            _pendingTimer = timer;
+            _timerExpiresAt = GetTimestamp() + dueTime.Ticks;
+            Delays.Add(dueTime);
+            DelayStarted.TrySetResult();
+
+            if (autoAdvance)
+                Advance(dueTime);
+
+            return timer;
+        }
+
+        public void Advance(TimeSpan elapsed)
+        {
+            Interlocked.Add(ref _elapsedTicks, elapsed.Ticks);
+
+            if (_pendingTimer is not null && GetTimestamp() >= _timerExpiresAt)
+            {
+                var timer = _pendingTimer;
+                _pendingTimer = null;
+                timer.Change(TimeSpan.Zero, Timeout.InfiniteTimeSpan);
+            }
         }
     }
 }

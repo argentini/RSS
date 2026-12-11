@@ -137,6 +137,8 @@ To add another feed, copy an existing configuration, give it a unique filename, 
 
 In index mode, the browser captures the rendered DOM without injecting page scripts. The index parser preserves all article cards and their surrounding labels, rather than applying the single-article content cleanup. The local model uses that context to exclude ads, sponsored promotions, social posts, community discussions, podcasts, standalone audio/video, navigation, and other non-article content. It can select only IDs assigned to actual HTTP(S) anchors on the publisher's host or its subdomains; relative URLs are resolved, fragments and duplicate URLs are removed, and `ExcludedHosts` still applies. The parser reads the first page only and does not follow pagination.
 
+Article captures have a minimum five-second gap after the previous article capture completes or fails, including across configurations. The first article loads immediately; waiting is cancellable. Index-page captures have no added delay.
+
 The working directory contains `Index.html` instead of `GoogleNews.xml`, followed by the same numbered `URLs.json` and article files. Index mode makes no Google News requests. Empty selections write an empty `URLs.json` and preserve the existing feed. Model or page-capture failures are reported for that configuration. Article merging and the existing minimum feed-depth validation still apply when fewer URLs are found.
 
 ### 5. Review the schedule

@@ -13,6 +13,8 @@ public sealed class GeneratorRunner(
     TimeProvider timeProvider,
     IGeneratorConsole console)
 {
+    private long? _lastArticleLoadCompletedTimestamp;
+
     public Task<RunSummary> RunAsync(
         GeneratorContext context,
         IReadOnlyList<ConfigurationFile> configurations,
@@ -319,7 +321,7 @@ public sealed class GeneratorRunner(
 
                     try
                     {
-                        var rawHtml = await pageScraper.GetContentAsync(article.Url, cancellationToken);
+                        var rawHtml = await LoadArticleAsync(article.Url, cancellationToken);
                         await File.WriteAllTextAsync(Path.Combine(workingDirectory, article.Number + ".raw.html"),
                             rawHtml, cancellationToken);
                         var html = HtmlPromptContent.Prepare(rawHtml, article.Url);
@@ -361,6 +363,26 @@ public sealed class GeneratorRunner(
             workingDirectory,
             rendered.Articles,
             resolved.Skipped + rendered.Skipped);
+    }
+
+    private async Task<string> LoadArticleAsync(Uri url, CancellationToken cancellationToken)
+    {
+        if (_lastArticleLoadCompletedTimestamp is long timestamp)
+        {
+            var delay = TimeSpan.FromSeconds(5) - timeProvider.GetElapsedTime(timestamp);
+
+            if (delay > TimeSpan.Zero)
+                await Task.Delay(delay, timeProvider, cancellationToken);
+        }
+
+        try
+        {
+            return await pageScraper.GetContentAsync(url, cancellationToken);
+        }
+        finally
+        {
+            _lastArticleLoadCompletedTimestamp = timeProvider.GetTimestamp();
+        }
     }
 
     private async Task<ConfigurationResult> BuildSavedConfigurationAsync(
