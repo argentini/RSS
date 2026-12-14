@@ -229,6 +229,8 @@ Confirm that LM Studio is running, the configured model is loaded, and `src/Gene
 
 Confirm that Google Chrome is installed in `/Applications`, and that `node`, `npm`, and `npx` are available on `PATH`. The first Agent360 launch may require npm registry access.
 
+Before and after each run, Generator closes the tabs owned by its browser MCP session, removing their Chrome control group when its last tab closes. A new connection also clears any tabs the MCP session recovered before downloading pages. Cleanup also runs after errors and cancellation, with separate 10-second deadlines for closing tabs and disconnecting the session. Failures produce warnings without changing the run's result. Feed-only runs do not start a browser session. Other sessions' groups are left alone; old groups that MCP cannot identify as owned by Generator require manual cleanup. Forced process termination cannot run cleanup.
+
 ### Git push failures
 
 Check `git remote -v`, `git branch -vv`, the token's repository permissions, and the configured Git username and email. The application disables interactive Git credential prompts and retries publishing three times. If all attempts fail, the local feed copies remain under `.git/generator-pending` for the next run.

@@ -73,7 +73,7 @@ var modelCleanup = new LMStudioRunCleanup(
     settings,
     appConsole,
     TimeProvider.System);
-await using var scraper = new Agent360PageScraper();
+await using var scraper = new Agent360PageScraper(appConsole.Warning);
 var runner = new GeneratorRunner(
     new WebFeedClient(webClient),
     scraper,
@@ -97,34 +97,37 @@ try
         return Volatile.Read(ref exitCode);
     }
 
-    async Task RunAsync(GenerationMode mode, CancellationToken cancellationToken)
+    Task RunAsync(GenerationMode mode, CancellationToken cancellationToken)
     {
-        if (mode != GenerationMode.FeedBuild)
-            await appConsole.RunActivityAsync(
-                "Connect browser automation",
-                () => scraper.StartAsync(cancellationToken));
-
-        appConsole.BeginScheduleItem(
-            configurationResult.Configurations,
-            mode);
-        var summary = await modelCleanup.RunAsync(() => mode switch
+        return scraper.RunWithCleanupAsync(async () =>
         {
-            GenerationMode.HtmlPrep => runner.PrepareHtmlAsync(
-                context,
+            if (mode != GenerationMode.FeedBuild)
+                await appConsole.RunActivityAsync(
+                    "Connect browser automation",
+                    () => scraper.StartAsync(cancellationToken));
+
+            appConsole.BeginScheduleItem(
                 configurationResult.Configurations,
-                cancellationToken),
-            GenerationMode.FeedBuild => runner.BuildFeedsAsync(
-                context,
-                configurationResult.Configurations,
-                cancellationToken),
-            _ => runner.RunAsync(
-                context,
-                configurationResult.Configurations,
-                cancellationToken)
+                mode);
+            var summary = await modelCleanup.RunAsync(() => mode switch
+            {
+                GenerationMode.HtmlPrep => runner.PrepareHtmlAsync(
+                    context,
+                    configurationResult.Configurations,
+                    cancellationToken),
+                GenerationMode.FeedBuild => runner.BuildFeedsAsync(
+                    context,
+                    configurationResult.Configurations,
+                    cancellationToken),
+                _ => runner.RunAsync(
+                    context,
+                    configurationResult.Configurations,
+                    cancellationToken)
+            });
+            var failures = configurationResult.Failures +
+                summary.ConfigurationFailures;
+            appConsole.CompleteScheduleItem(summary, failures);
         });
-        var failures = configurationResult.Failures +
-            summary.ConfigurationFailures;
-        appConsole.CompleteScheduleItem(summary, failures);
     }
 
     async Task RunChoiceAsync(StartupRunChoice selected, CancellationToken cancellationToken)

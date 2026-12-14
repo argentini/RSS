@@ -20,6 +20,7 @@ public sealed class Agent360PageScraperTests
         await scraper.StartAsync(CancellationToken.None);
 
         Assert.AreEqual(2, factory.CreateCount);
+        Assert.AreEqual(1, session.CloseCount);
         Assert.AreEqual(0, session.DisposeCount);
     }
 
@@ -48,7 +49,7 @@ public sealed class Agent360PageScraperTests
 
         Assert.AreEqual("<html>Article</html>", html);
         Assert.AreEqual(2, factory.CreateCount);
-        Assert.AreEqual(1, failedSession.CloseCount);
+        Assert.AreEqual(2, failedSession.CloseCount);
         Assert.AreEqual(1, failedSession.DisposeCount);
         Assert.AreEqual(1, successfulSession.NavigateCount);
         Assert.AreEqual(1, successfulSession.CaptureCount);
@@ -118,7 +119,7 @@ public sealed class Agent360PageScraperTests
         Assert.AreEqual("<html>Article</html>", html);
         Assert.AreEqual(2, factory.CreateCount);
         Assert.AreEqual(10, shallowSession.CaptureCount);
-        Assert.AreEqual(1, shallowSession.CloseCount);
+        Assert.AreEqual(2, shallowSession.CloseCount);
         Assert.AreEqual(1, shallowSession.DisposeCount);
         Assert.AreEqual(1, successfulSession.CaptureCount);
     }
@@ -176,13 +177,14 @@ public sealed class Agent360PageScraperTests
 
         await Assert.ThrowsAsync<OperationCanceledException>(() => operation);
         Assert.AreEqual(1, factory.CreateCount);
-        Assert.AreEqual(1, session.CloseCount);
+        Assert.AreEqual(2, session.CloseCount);
         Assert.AreEqual(1, session.DisposeCount);
     }
 
     [TestMethod]
     public async Task GetContentAsync_FailedCleanupHangs_StillReconnectsOnce()
     {
+        var warnings = new List<string>();
         var neverClosed = new TaskCompletionSource(
             TaskCreationOptions.RunContinuationsAsynchronously);
         var neverDisposed = new TaskCompletionSource(
@@ -203,7 +205,8 @@ public sealed class Agent360PageScraperTests
         await using var scraper = new Agent360PageScraper(
             factory,
             TimeSpan.FromMilliseconds(30),
-            TimeSpan.Zero);
+            TimeSpan.Zero,
+            warnings.Add);
 
         var html = await scraper.GetContentAsync(
                 new Uri("https://source.test/article"),
@@ -212,8 +215,160 @@ public sealed class Agent360PageScraperTests
 
         Assert.AreEqual("<html>Article</html>", html);
         Assert.AreEqual(2, factory.CreateCount);
-        Assert.AreEqual(1, failedSession.CloseCount);
+        Assert.AreEqual(2, failedSession.CloseCount);
         Assert.AreEqual(1, failedSession.DisposeCount);
+        Assert.HasCount(3, warnings);
+        Assert.AreEqual("Browser tab cleanup exceeded 0.03 seconds.", warnings[0]);
+        Assert.AreEqual("Browser tab cleanup exceeded 0.03 seconds.", warnings[1]);
+        Assert.StartsWith("Browser session shutdown failed:", warnings[2]);
+    }
+
+    [TestMethod]
+    public async Task RunWithCleanupAsync_PreviousSession_ClosesBeforeRunAndAfterRun()
+    {
+        var previous = CreateSuccessfulSession();
+        var current = CreateSuccessfulSession();
+        var factory = new FakeSessionFactory(
+            _ => Task.FromResult<IAgent360BrowserSession>(previous),
+            _ => Task.FromResult<IAgent360BrowserSession>(current));
+        await using var scraper = new Agent360PageScraper(
+            factory,
+            TimeSpan.FromSeconds(1),
+            TimeSpan.Zero);
+        await scraper.StartAsync(CancellationToken.None);
+
+        await scraper.RunWithCleanupAsync(async () =>
+        {
+            Assert.AreEqual(2, previous.CloseCount);
+            Assert.AreEqual(1, previous.DisposeCount);
+            await scraper.StartAsync(CancellationToken.None);
+            Assert.AreEqual(1, current.CloseCount);
+            Assert.AreEqual(0, current.DisposeCount);
+        });
+
+        Assert.AreEqual(2, current.CloseCount);
+        Assert.AreEqual(1, current.DisposeCount);
+        Assert.AreEqual(2, factory.CreateCount);
+    }
+
+    [TestMethod]
+    public async Task RunWithCleanupAsync_RepeatedRuns_CleansEachSession()
+    {
+        var first = CreateSuccessfulSession();
+        var second = CreateSuccessfulSession();
+        var factory = new FakeSessionFactory(
+            _ => Task.FromResult<IAgent360BrowserSession>(first),
+            _ => Task.FromResult<IAgent360BrowserSession>(second));
+        await using var scraper = new Agent360PageScraper(
+            factory,
+            TimeSpan.FromSeconds(1),
+            TimeSpan.Zero);
+
+        for (var run = 0; run < 2; run++)
+            await scraper.RunWithCleanupAsync(
+                () => scraper.StartAsync(CancellationToken.None));
+
+        Assert.AreEqual(2, factory.CreateCount);
+        Assert.AreEqual(2, first.CloseCount);
+        Assert.AreEqual(1, first.DisposeCount);
+        Assert.AreEqual(2, second.CloseCount);
+        Assert.AreEqual(1, second.DisposeCount);
+    }
+
+    [TestMethod]
+    [DataRow(false, false, DisplayName = "Run failure still closes session")]
+    [DataRow(true, false, DisplayName = "Run cancellation still closes session")]
+    [DataRow(false, true, DisplayName = "Cleanup failure preserves run failure")]
+    [DataRow(true, true, DisplayName = "Cleanup failure preserves run cancellation")]
+    public async Task RunWithCleanupAsync_RunThrows_CleansAndPreservesException(
+        bool cancelled,
+        bool cleanupFails)
+    {
+        var warnings = new List<string>();
+        var session = new FakeSession(
+            (_, _) => throw new AssertFailedException("Unexpected navigation."),
+            (_, _) => throw new AssertFailedException("Unexpected capture."),
+            _ => cleanupFails
+                ? throw new IOException("tabs unavailable")
+                : Task.CompletedTask);
+        var factory = new FakeSessionFactory(
+            _ => Task.FromResult<IAgent360BrowserSession>(session));
+        await using var scraper = new Agent360PageScraper(
+            factory,
+            TimeSpan.FromSeconds(1),
+            TimeSpan.Zero,
+            warnings.Add);
+        Exception failure = cancelled
+            ? new OperationCanceledException(new CancellationToken(true))
+            : new IOException("run failed");
+
+        var exception = await Assert.ThrowsAsync<Exception>(
+            () => scraper.RunWithCleanupAsync(async () =>
+            {
+                await scraper.StartAsync(CancellationToken.None);
+                throw failure;
+            }));
+
+        Assert.AreSame(failure, exception);
+        Assert.AreEqual(2, session.CloseCount);
+        Assert.AreEqual(1, session.DisposeCount);
+        Assert.HasCount(cleanupFails ? 2 : 0, warnings);
+    }
+
+    [TestMethod]
+    public async Task RunWithCleanupAsync_NoBrowserWork_DoesNotConnect()
+    {
+        var factory = new FakeSessionFactory(
+            _ => throw new AssertFailedException("Unexpected browser access."));
+        await using var scraper = new Agent360PageScraper(
+            factory,
+            TimeSpan.FromSeconds(1),
+            TimeSpan.Zero);
+        var ran = false;
+
+        await scraper.RunWithCleanupAsync(() =>
+        {
+            ran = true;
+            return Task.CompletedTask;
+        });
+
+        Assert.IsTrue(ran);
+        Assert.AreEqual(0, factory.CreateCount);
+    }
+
+    [TestMethod]
+    public async Task RunWithCleanupAsync_CleanupFails_WarnsAndContinues()
+    {
+        var warnings = new List<string>();
+        var session = new FakeSession(
+            (_, _) => Task.FromResult(new JsonObject { ["ok"] = true }),
+            (_, _) => Task.FromResult(new JsonObject { ["content"] = "<html>Article</html>" }),
+            _ => throw new IOException("tabs unavailable"),
+            () => throw new IOException("transport unavailable"));
+        var factory = new FakeSessionFactory(
+            _ => Task.FromResult<IAgent360BrowserSession>(session));
+        await using var scraper = new Agent360PageScraper(
+            factory,
+            TimeSpan.FromSeconds(1),
+            TimeSpan.Zero,
+            warnings.Add);
+        string? html = null;
+
+        await scraper.RunWithCleanupAsync(async () =>
+            html = await scraper.GetContentAsync(
+                new Uri("https://source.test/article"),
+                CancellationToken.None));
+
+        Assert.AreEqual("<html>Article</html>", html);
+        CollectionAssert.AreEqual(new[]
+        {
+            "Browser tab cleanup failed: tabs unavailable",
+            "Browser tab cleanup failed: tabs unavailable",
+            "Browser session shutdown failed: transport unavailable"
+        }, warnings);
+        Assert.AreEqual(1, factory.CreateCount);
+        Assert.AreEqual(1, session.NavigateCount);
+        Assert.AreEqual(1, session.DisposeCount);
     }
 
     private static FakeSession CreateSuccessfulSession()

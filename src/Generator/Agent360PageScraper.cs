@@ -37,21 +37,29 @@ public sealed class Agent360PageScraper : IPageScraper, IAsyncDisposable
     private readonly TimeSpan _operationTimeout;
     private readonly TimeSpan _cleanupTimeout;
     private readonly TimeSpan _pageSettleDelay;
+    private readonly Action<string> _warning;
     private readonly SemaphoreSlim _lock = new(1, 1);
     private IAgent360BrowserSession? _session;
 
     public Agent360PageScraper()
+        : this(Console.Error.WriteLine)
+    {
+    }
+
+    public Agent360PageScraper(Action<string>? warning)
         : this(
             new Agent360BrowserSessionFactory(),
             DefaultOperationTimeout,
-            TimeSpan.FromSeconds(1))
+            TimeSpan.FromSeconds(1),
+            warning)
     {
     }
 
     internal Agent360PageScraper(
         IAgent360BrowserSessionFactory sessionFactory,
         TimeSpan operationTimeout,
-        TimeSpan pageSettleDelay)
+        TimeSpan pageSettleDelay,
+        Action<string>? warning = null)
     {
         if (operationTimeout <= TimeSpan.Zero)
             throw new ArgumentOutOfRangeException(nameof(operationTimeout));
@@ -62,9 +70,24 @@ public sealed class Agent360PageScraper : IPageScraper, IAsyncDisposable
         _sessionFactory = sessionFactory;
         _operationTimeout = operationTimeout;
         _pageSettleDelay = pageSettleDelay;
+        _warning = warning ?? Console.Error.WriteLine;
         _cleanupTimeout = operationTimeout < MaximumCleanupTimeout
             ? operationTimeout
             : MaximumCleanupTimeout;
+    }
+
+    public async Task RunWithCleanupAsync(Func<Task> run)
+    {
+        await CleanupAsync();
+
+        try
+        {
+            await run();
+        }
+        finally
+        {
+            await CleanupAsync();
+        }
     }
 
     public async Task StartAsync(CancellationToken cancellationToken)
@@ -137,6 +160,12 @@ public sealed class Agent360PageScraper : IPageScraper, IAsyncDisposable
 
     public async ValueTask DisposeAsync()
     {
+        await CleanupAsync();
+        _lock.Dispose();
+    }
+
+    private async Task CleanupAsync()
+    {
         await _lock.WaitAsync();
 
         try
@@ -146,7 +175,6 @@ public sealed class Agent360PageScraper : IPageScraper, IAsyncDisposable
         finally
         {
             _lock.Release();
-            _lock.Dispose();
         }
     }
 
@@ -189,6 +217,8 @@ public sealed class Agent360PageScraper : IPageScraper, IAsyncDisposable
             _sessionFactory.CreateAsync,
             "connection",
             cancellationToken);
+        await CloseSessionTabsAsync(_session);
+        cancellationToken.ThrowIfCancellationRequested();
         return _session;
     }
 
@@ -222,22 +252,33 @@ public sealed class Agent360PageScraper : IPageScraper, IAsyncDisposable
         if (session is null)
             return;
 
-        using var cleanup = new CancellationTokenSource(_cleanupTimeout);
-
-        try
-        {
-            await session.CloseAsync(cleanup.Token).WaitAsync(_cleanupTimeout);
-        }
-        catch
-        {
-        }
+        await CloseSessionTabsAsync(session);
 
         try
         {
             await session.DisposeAsync().AsTask().WaitAsync(_cleanupTimeout);
         }
-        catch
+        catch (Exception exception)
         {
+            _warning("Browser session shutdown failed: " + exception.Message);
+        }
+    }
+
+    private async Task CloseSessionTabsAsync(IAgent360BrowserSession session)
+    {
+        using var cleanup = new CancellationTokenSource(_cleanupTimeout);
+
+        try
+        {
+            await session.CloseAsync(cleanup.Token).WaitAsync(cleanup.Token);
+        }
+        catch (OperationCanceledException) when (cleanup.IsCancellationRequested)
+        {
+            _warning($"Browser tab cleanup exceeded {_cleanupTimeout.TotalSeconds:g} seconds.");
+        }
+        catch (Exception exception)
+        {
+            _warning("Browser tab cleanup failed: " + exception.Message);
         }
     }
 
@@ -289,6 +330,7 @@ internal sealed class Agent360BrowserSessionFactory
                 client,
                 GetRequiredTool(tools, "browser_navigate"),
                 GetRequiredTool(tools, "browser_get_page_content"),
+                GetRequiredTool(tools, "browser_list_tabs"),
                 GetRequiredTool(tools, "browser_close_tab"));
         }
         catch
@@ -349,6 +391,7 @@ internal sealed class Agent360BrowserSession(
     McpClient client,
     McpClientTool navigate,
     McpClientTool getPageContent,
+    McpClientTool listTabs,
     McpClientTool closeTab) : IAgent360BrowserSession
 {
     public Task<JsonObject> NavigateAsync(
@@ -383,7 +426,46 @@ internal sealed class Agent360BrowserSession(
 
     public async Task CloseAsync(CancellationToken cancellationToken)
     {
-        await closeTab.CallAsync(cancellationToken: cancellationToken);
+        var response = await CallAsync(
+            listTabs,
+            null,
+            "tab listing",
+            cancellationToken);
+        var tabs = response["tabs"]?.AsArray()
+            ?? throw new InvalidOperationException(
+                "Agent360 tab listing returned no tabs array.");
+        List<Exception>? failures = null;
+
+        for (var index = 0; index < tabs.Count; index++)
+        {
+            cancellationToken.ThrowIfCancellationRequested();
+
+            try
+            {
+                var tabId = tabs[index]?["id"]?.GetValue<int>()
+                    ?? throw new InvalidOperationException(
+                        "Agent360 tab listing returned no tab ID.");
+                var result = await CallAsync(
+                    closeTab,
+                    new Dictionary<string, object?> { ["tab_id"] = tabId },
+                    "tab cleanup",
+                    cancellationToken);
+
+                if (result["ok"]?.GetValue<bool>() is not true)
+                    throw new HttpRequestException(
+                        "Agent360 tab cleanup failed: " + result.ToJsonString());
+            }
+            catch (Exception exception)
+                when (cancellationToken.IsCancellationRequested == false)
+            {
+                (failures ??= []).Add(exception);
+            }
+        }
+
+        if (failures is not null)
+            throw new AggregateException(
+                "Could not close all Generator browser tabs.",
+                failures);
     }
 
     public ValueTask DisposeAsync()
