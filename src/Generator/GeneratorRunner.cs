@@ -288,7 +288,7 @@ public sealed class GeneratorRunner(
                             exception.Message);
                     }
 
-                    progress.Report(candidateNumber, $"article {number}");
+                    progress.Report(candidateNumber);
                     candidateNumber++;
                 }
 
