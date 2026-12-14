@@ -339,7 +339,7 @@ public sealed class GeneratorConsole(
         var detail = string.IsNullOrWhiteSpace(phaseProgress?.Detail)
             ? ""
             : $" [grey]• {Markup.Escape(phaseProgress.Detail)}[/]";
-        var count = phase is GenerationPhase.Resolve or GenerationPhase.Render or GenerationPhase.Hydrate
+        var count = units > 0 && phase is GenerationPhase.Resolve or GenerationPhase.Render or GenerationPhase.Hydrate
             ? $" [grey]• {units}/{units} articles[/]"
             : "";
         console.MarkupLine(
@@ -432,8 +432,8 @@ public sealed class GeneratorConsole(
             phase,
             completed,
             elapsed);
-        var displayedCount = phase == GenerationPhase.Hydrate ? Math.Min(completed + 1, units) : completed;
-        var count = phase is GenerationPhase.Resolve or GenerationPhase.Render or GenerationPhase.Hydrate
+        var displayedCount = Math.Min(completed + 1, units);
+        var count = units > 0 && phase is GenerationPhase.Resolve or GenerationPhase.Render or GenerationPhase.Hydrate
             ? $" • articles {displayedCount}/{units}"
             : "";
         var detailText = string.IsNullOrWhiteSpace(detail)
