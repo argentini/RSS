@@ -432,8 +432,9 @@ public sealed class GeneratorConsole(
             phase,
             completed,
             elapsed);
+        var displayedCount = phase == GenerationPhase.Hydrate ? Math.Min(completed + 1, units) : completed;
         var count = phase is GenerationPhase.Resolve or GenerationPhase.Render or GenerationPhase.Hydrate
-            ? $" • articles {completed}/{units}"
+            ? $" • articles {displayedCount}/{units}"
             : "";
         var detailText = string.IsNullOrWhiteSpace(detail)
             ? ""

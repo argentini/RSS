@@ -287,7 +287,7 @@ public sealed class GeneratorConsoleTests
         StringAssert.Contains(text, "Feed 1/1  News");
         StringAssert.Contains(text, "✓ HTML ready • 2 articles saved • 3s");
         StringAssert.Contains(text, "HTML prep finished; using saved files.");
-        StringAssert.Contains(text, "Parse saved HTML to JSON • articles 0/2");
+        StringAssert.Contains(text, "Parse saved HTML to JSON • articles 1/2");
         StringAssert.Contains(text, "✓ Parse saved HTML to JSON • 2/2 articles • article 02 ready • 2s");
         Assert.DoesNotContain("\u001b", text);
     }

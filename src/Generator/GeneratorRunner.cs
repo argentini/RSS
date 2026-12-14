@@ -351,9 +351,7 @@ public sealed class GeneratorRunner(
                             exception.Message);
                     }
 
-                    progress.Report(
-                        index + 1,
-                        $"article {article.Number}");
+                    progress.Report(index + 1);
                 }
 
                 return new ArticlePhaseResult(articles, skipped);
@@ -517,9 +515,7 @@ public sealed class GeneratorRunner(
                             exception.Message);
                     }
 
-                    progress.Report(
-                        index + 1,
-                        $"article {article.Number}");
+                    progress.Report(index + 1);
                 }
 
                 return new HydrationPhaseResult(items, skipped);
@@ -667,7 +663,7 @@ public sealed class GeneratorRunner(
         {
             progress.Report(
                 completed,
-                $"article {article.Number}, attempt {attempt}/2");
+                $"attempt {attempt}/2");
 
             try
             {
