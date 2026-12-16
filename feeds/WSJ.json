@@ -1,0 +1,359 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "WSJ",
+  "home_page_url": "https://www.wsj.com/",
+  "feed_url": "https://raw.githubusercontent.com/argentini/RSS/refs/heads/main/feeds/WSJ.json",
+  "icon": "https://s.wsj.net/media/wsj_apple-touch-icon-180x180.png",
+  "favicon": "https://www.wsj.com/favicon.ico",
+  "items": [
+    {
+      "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
+      "date_published": "2026-12-16T18:09:00.0000000+00:00",
+      "date_modified": "2026-12-16T18:59:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Georgia Wells",
+          "url": "https://www.wsj.com/news/author/georgia-wells"
+        },
+        {
+          "name": "Shalini Ramachandran",
+          "url": "https://www.wsj.com/news/author/shalini-ramachandran"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Google headquarters in Mountain View, California.\" src=\"https://images.wsj.net/im-46518239?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>David Paul Morris/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/subject/google\">Google</a> has agreed to restrict artificial-intelligence features for children in a sweeping $1 billion settlement with the Federal Trade Commission over the role of the new technology in classrooms.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The online advertising giant will let schools and parents use a version of its search engine without AI overviews or AI mode, as a part of the agreement with the U.S. regulator.</p>",
+      "id": "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=hp_lead_pos1",
+      "url": "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=hp_lead_pos1",
+      "external_url": "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92?mod=hp_lead_pos1",
+      "image": "https://images.wsj.net/im-46518239?width=700&height=466"
+    },
+    {
+      "title": "Google Pushed AI Into Schools—and Even Students Say It’s Gone Too Far",
+      "date_published": "2026-10-01T01:00:00.0000000+00:00",
+      "date_modified": "2026-10-01T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Shalini Ramachandran",
+          "url": "https://www.wsj.com/news/author/shalini-ramachandran"
+        },
+        {
+          "name": "Georgia Wells",
+          "url": "https://www.wsj.com/news/author/georgia-wells"
+        },
+        {
+          "name": "Molly Reinmann",
+          "url": "https://www.wsj.com/news/author/molly-reinmann"
+        }
+      ],
+      "tags": [],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Faced with quadratic equations, Richard Scott couldn’t resist the temptation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Pennsylvania eighth-grader knew that the Google search box on his school laptop was essentially an AI chatbot that would helpfully spit out answers. He started popping algebra questions into the search bar to quickly finish off his daily schoolwork.&nbsp;</p><p style=\"margin-top:0;margin-bottom:1.25em;\">By the end of the school year, Scott’s grades were tanking. He had started leaning on Google’s AI-assisted search for other classes, like when he needed to label the parts of a volcano or write an essay about Edgar Allan Poe’s “The Raven.” His grades in math—a subject he’d done well at previously—suffered the worst. Even though he got mostly B’s in the quarterly marking periods, according to his transcript, he failed the final.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It slowed my thinking down,” the now-15-year-old said. “When I was in a test and I couldn’t use AI, it was hard to think.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">No tech giant has been more aggressive in putting AI in front of schoolchildren than Google. The search engine juggernaut’s ubiquitous presence in American classrooms through Chromebooks and its software partnerships with schools have provided a critical launchpad for its AI tools to reach kids. But the rollout has helped push many students to become academically and emotionally dependent on AI, according to interviews with more than 60 teachers, school officials, parents, children and clinicians.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Google’s own researchers have written that the technology can pose elevated risks to children, who struggle to distinguish chatbots from human interaction, and has potential for cognitive and emotional harm, according to interviews with current and former Google employees and a review of more than a dozen Google research papers.</p>",
+      "id": "https://www.wsj.com/tech/ai/google-ai-gemini-education-schools-1ec0972a",
+      "url": "https://www.wsj.com/tech/ai/google-ai-gemini-education-schools-1ec0972a",
+      "external_url": "https://www.wsj.com/tech/ai/google-ai-gemini-education-schools-1ec0972a"
+    },
+    {
+      "title": "Exclusive | Uber Is Planning to Launch a Credit Card for Loyal Members Again",
+      "date_published": "2026-12-16T20:46:00.0000000+00:00",
+      "date_modified": "2026-12-16T20:46:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Ben Glickman",
+          "url": "https://www.wsj.com/news/author/ben-glickman"
+        },
+        {
+          "name": "AnnaMaria Andriotis",
+          "url": "https://www.wsj.com/news/author/annamaria-andriotis"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A traveler walks into the Uber pick-up zone at the airport's LAX-it terminal.\" src=\"https://images.wsj.net/im-29121612?width=700&height=467\"></picture></figure><figcaption><figcaption>An Uber pick up zone at the Los Angeles International Airport.</figcaption> <span>Caroline Brehman/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/uber?mod=article_chiclet\">Uber Technologies</a> <a href=\"https://www.wsj.com/market-data/stock/uber?mod=article_chiclet\">UBER <span>1.20%</span><span><span>increase; up pointing triangle</span></span></a></span> is getting back into the credit-card game. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">The company is in talks with banks to launch a new Uber-branded credit card in the near future, according to documents viewed by The Wall Street Journal and people familiar with the matter. That would return Uber to the consumer card space that has proven a difficult route for ride-sharing companies. </p>",
+      "id": "https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?mod=hp_lead_pos2",
+      "url": "https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?mod=hp_lead_pos2",
+      "external_url": "https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?mod=hp_lead_pos2",
+      "image": "https://images.wsj.net/im-29121612?width=700&height=467"
+    },
+    {
+      "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
+      "date_published": "2026-12-16T21:50:00.0000000+00:00",
+      "date_modified": "2026-12-16T21:50:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Dylan Tokar",
+          "url": "https://www.wsj.com/news/author/dylan-tokar"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"U.S. Attorney Jeanine Pirro speaks at a press conference regarding alleged debanking practices.\" src=\"https://images.wsj.net/im-87604495?width=700&height=439\"></picture></figure><figcaption><figcaption>U.S. Attorney Jeanine Pirro at a news conference in Washington on Wednesday. </figcaption> <span>Kevin Lamarque/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/jpm?mod=article_chiclet\">JPMorgan Chase</a> <a href=\"https://www.wsj.com/market-data/stock/jpm?mod=article_chiclet\">JPM <span>0.55%</span><span><span>increase; up pointing triangle</span></span></a></span>, <span><a href=\"https://www.wsj.com/market-data/stock/cof?mod=article_chiclet\">Capital One</a> <a href=\"https://www.wsj.com/market-data/stock/cof?mod=article_chiclet\">COF <span>-0.27%</span><span><span>decrease; down pointing triangle</span></span></a></span> and other big banks discriminated against President Trump and other Americans but didn’t violate any laws by cutting them off from their services, U.S. Attorney Jeanine Pirro said Wednesday.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A report released by Pirro, the top federal prosecutor in Washington, D.C. and a former Fox News commentator, is the latest shot across the bow of America’s biggest banks but also appears to signal an end to investigations that have rattled Wall Street since Trump retook the White House.</p>",
+      "id": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=hp_lead_pos3",
+      "url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=hp_lead_pos3",
+      "external_url": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=hp_lead_pos3",
+      "image": "https://images.wsj.net/im-87604495?width=700&height=439"
+    },
+    {
+      "title": "Canada Says Shooting on U.S. Consulate Bears ‘Hallmarks of Iranian Tradecraft’",
+      "date_published": "2026-12-16T21:57:00.0000000+00:00",
+      "date_modified": "2026-12-16T21:57:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Amanda Coletta",
+          "url": "https://www.wsj.com/news/author/amanda-coletta"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Police tape blocks University Avenue as Toronto police investigate a shooting scene in front of the Ontario Legislative Building.\" src=\"https://images.wsj.net/im-28407279?width=700&height=466\"></picture></figure><figcaption><figcaption>Police in July worked at the scene of a shooting at the U.S. Consulate in Toronto. </figcaption> <span>Arlyn McAdorey/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">TORONTO—A spate of drive-by shootings that targeted the U.S. consulate in Toronto, Jewish storefronts and places of worship in <a href=\"https://www.wsj.com/topics/place/canada\">Canada</a>’s largest city, “bear the hallmarks of Iranian tradecraft,” the director of the Canadian Security Intelligence Service said Wednesday.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The remarks in Ottawa by Dan Rogers, which marked the first time that a Canadian security official has linked the shootings and the Iranian government, came during an annual speech on threats to Canada. He said authorities “continue to investigate,” but provided few details about the claim.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9?mod=hp_lead_pos4",
+      "url": "https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9?mod=hp_lead_pos4",
+      "external_url": "https://www.wsj.com/world/americas/canada-says-shooting-on-u-s-consulate-bears-hallmarks-of-iranian-tradecraft-2fc2e7e9?mod=hp_lead_pos4",
+      "image": "https://images.wsj.net/im-28407279?width=700&height=466"
+    },
+    {
+      "title": "House Democrats Target AI With New Taxes and Regulations",
+      "date_published": "2026-12-16T21:10:00.0000000+00:00",
+      "date_modified": "2026-12-16T21:10:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Amrith Ramkumar",
+          "url": "https://www.wsj.com/news/author/amrith-ramkumar"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US House Minority Leader Hakeem Jeffries speaks at a podium in front of American flags during a statue dedication ceremony.\" src=\"https://images.wsj.net/im-02743555?width=700&height=467\"></picture></figure><figcaption><figcaption>Incoming House Speaker Hakeem Jeffries is making AI one of his priorities.</figcaption> <span>Kylie Cooper/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—House Democrats unveiled a suite of policy proposals for artificial intelligence that they hope to pursue when they take control of the chamber next month, offering a preview of the regulatory onslaught AI companies will confront in 2027.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The proposals range from requiring disclosures of AI use in housing, credit and employment decisions to new taxes on AI services that could help fund Social Security.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250?mod=hp_lead_pos5",
+      "url": "https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250?mod=hp_lead_pos5",
+      "external_url": "https://www.wsj.com/tech/ai/house-democrats-target-ai-with-new-taxes-and-regulations-425a3250?mod=hp_lead_pos5",
+      "image": "https://images.wsj.net/im-02743555?width=700&height=467"
+    },
+    {
+      "title": "Prosecutors Bring Federal Charges in Two New York Subway Attacks",
+      "date_published": "2026-12-16T21:08:00.0000000+00:00",
+      "date_modified": "2026-12-16T21:08:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jack Morphet",
+          "url": "https://www.wsj.com/news/author/jack-morphet"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-66642333/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>NYPD Commissioner Jessica Tisch said the FBI would be involved in policing and surveilling the city’s subway system as part of a crackdown on repeat offenders. <span> Photo: Jeenah Moon/Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Two men accused in separate <a href=\"https://www.wsj.com/topics/place/new-york-city\">New York City</a> subway attacks, one involving a gun and the other a hammer, will face federal charges in a new effort to prosecute repeat offenders, authorities said Wednesday.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Suspect Daniel Evans, 35 years old, hit a commuter on the head with a hammer in the subway station at Rockefeller Center in Midtown this week, then exited the subway to hit a second person with the hammer, <a href=\"https://www.wsj.com/topics/place/new-york\">New York</a> Police Commissioner Jessica Tisch said. He has been charged with violence on a mass-transportation system, which carries a maximum sentence of 20 years in prison.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/us-news/prosecutors-bring-federal-charges-in-two-new-york-subway-attacks-8014c4a6?mod=hp_lead_pos6",
+      "url": "https://www.wsj.com/us-news/prosecutors-bring-federal-charges-in-two-new-york-subway-attacks-8014c4a6?mod=hp_lead_pos6",
+      "external_url": "https://www.wsj.com/us-news/prosecutors-bring-federal-charges-in-two-new-york-subway-attacks-8014c4a6?mod=hp_lead_pos6",
+      "image": "https://images.wsj.net/im-66642333/social"
+    },
+    {
+      "title": "‘We’re Dead Persons Walking’: The Age of the Tenured Professor Is Ending",
+      "date_published": "2026-12-16T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-16T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Douglas Belkin",
+          "url": "https://www.wsj.com/news/author/douglas-belkin"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Sociologist Tricia McTague spent much of her <a href=\"https://www.wsj.com/rankings/college-rankings/best-colleges-2026?mod=article_inline\">academic</a> career at Eastern Michigan University studying displaced manufacturing workers. Now, her own profession is in the crosshairs.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">McTague received her tenured professorship in 2018, essentially a job for life with enough financial security to raise children. This fall, her school asked her to decide between leaving her post with severance pay—or staying and risking a layoff without a financial parachute.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The 49-year-old professor was torn by her disastrous change in fortune. “If I don’t leave now, will I regret it later?” she recalled thinking.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Tenure-track careers at U.S. colleges and universities grew alongside lifetime employment at such companies as <span><a href=\"https://www.wsj.com/market-data/stock/gm?mod=article_chiclet\">General Motors</a></span>, Bethlehem Steel and <span><a href=\"https://www.wsj.com/market-data/stock/kodk?mod=article_chiclet\">Eastman Kodak</a></span> in the postwar era. The decline of private-sector job protections that began in the 1980s is now hitting campuses nationwide.</p>",
+      "id": "https://www.wsj.com/us-news/education/us-college-university-tenure-track-8c029ef2?mod=hp_lead_pos7",
+      "url": "https://www.wsj.com/us-news/education/us-college-university-tenure-track-8c029ef2?mod=hp_lead_pos7",
+      "external_url": "https://www.wsj.com/us-news/education/us-college-university-tenure-track-8c029ef2?mod=hp_lead_pos7"
+    },
+    {
+      "title": "See the Relentless Rise of America’s Healthcare Spending",
+      "date_published": "2026-12-16T21:14:00.0000000+00:00",
+      "date_modified": "2026-12-16T21:14:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jeanne Whalen",
+          "url": "https://www.wsj.com/news/author/jeanne-whalen"
+        },
+        {
+          "name": "Anna Wilde Mathews",
+          "url": "https://www.wsj.com/news/author/anna-wilde-mathews"
+        }
+      ],
+      "tags": [],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Healthcare is becoming an ever larger part of the U.S. economy, powered by rapidly rising spending on hospitals and drugs.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Total healthcare spending by the U.S. government, individuals and businesses grew to $5.7 trillion in 2025, or $16,667 for each person, according to new federal data published in Health Affairs. That is up 7.6% from the year before. Spending has risen every year since the federal government started releasing the figures in 1960.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/health/healthcare/see-the-relentless-rise-of-americas-healthcare-spending-6d9839f2?mod=hp_lead_pos9",
+      "url": "https://www.wsj.com/health/healthcare/see-the-relentless-rise-of-americas-healthcare-spending-6d9839f2?mod=hp_lead_pos9",
+      "external_url": "https://www.wsj.com/health/healthcare/see-the-relentless-rise-of-americas-healthcare-spending-6d9839f2?mod=hp_lead_pos9"
+    },
+    {
+      "title": "ABC Renews Jimmy Kimmel Late Night Deal for Another Year",
+      "date_published": "2026-12-16T21:12:00.0000000+00:00",
+      "date_modified": "2026-12-16T21:12:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Joe Flint",
+          "url": "https://www.wsj.com/news/author/joe-flint"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Jimmy Kimmel\" src=\"https://images.wsj.net/im-10354621?width=700&height=518\"></picture></figure><figcaption><figcaption>Jimmy Kimmel has been ABC’s late night host since 2003.</figcaption> <span>Chris Pizzello/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">ABC has signed late-night host <a href=\"https://www.wsj.com/topics/person/jimmy-kimmel\">Jimmy Kimmel</a> to a new one-year deal that runs through May 2028, a person familiar with the matter said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As part of the agreement, the show’s costs will be reduced by eliminating new episodes in the summer and reducing Kimmel’s salary, the person said. Summer episodes typically used guest hosts.</p>",
+      "id": "https://www.wsj.com/business/media/abc-renews-jimmy-kimmel-late-night-deal-for-another-year-8ccbae5b?mod=hp_lead_pos10",
+      "url": "https://www.wsj.com/business/media/abc-renews-jimmy-kimmel-late-night-deal-for-another-year-8ccbae5b?mod=hp_lead_pos10",
+      "external_url": "https://www.wsj.com/business/media/abc-renews-jimmy-kimmel-late-night-deal-for-another-year-8ccbae5b?mod=hp_lead_pos10",
+      "image": "https://images.wsj.net/im-10354621?width=700&height=518"
+    },
+    {
+      "title": "The ‘French Milei’ Disrupting the Two-Horse Presidential Race",
+      "date_published": "2026-12-16T17:06:00.0000000+00:00",
+      "date_modified": "2026-12-16T17:06:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Noemie Bisserbe",
+          "url": "https://www.wsj.com/news/author/noemie-bisserbe"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"David Lisnard speaks during a political rally in Lyon.\" src=\"https://images.wsj.net/im-91932517?width=700&height=466\"></picture></figure><figcaption><figcaption>Cannes Mayor David Lisnard has emerged as a genuine contender in next April’s French presidential race.</figcaption> <span>Manon Cruz/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">PARIS—The camera-friendly Cannes mayor took to the stage armed with a stack of papers labeled “Labor Code,” “Environmental Code” and “Urban Planning Code.” Over a soundtrack of pounding techno, he fed the documents into a shredder.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Voilà!” David Lisnard shouted to the crowd. “Vive la liberté!”</p>",
+      "id": "https://www.wsj.com/world/europe/the-french-milei-disrupting-the-two-horse-presidential-race-877479d3?mod=hp_lead_pos11",
+      "url": "https://www.wsj.com/world/europe/the-french-milei-disrupting-the-two-horse-presidential-race-877479d3?mod=hp_lead_pos11",
+      "external_url": "https://www.wsj.com/world/europe/the-french-milei-disrupting-the-two-horse-presidential-race-877479d3?mod=hp_lead_pos11",
+      "image": "https://images.wsj.net/im-91932517?width=700&height=466"
+    },
+    {
+      "title": "Exclusive | A New York Condo Fetches $73 Million in One of the Year’s Priciest Deals",
+      "date_published": "2026-12-16T21:00:00.0000000+00:00",
+      "date_modified": "2026-12-16T21:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "E.B. Solomont",
+          "url": "https://www.wsj.com/news/author/eb-solomont"
+        }
+      ],
+      "tags": [
+        "New York City"
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">A full-floor unit at Extell Development’s new condominium tower in Manhattan’s Lincoln Square has sold for $73 million—one of the priciest residential deals in <a href=\"https://www.wsj.com/topics/place/new-york-city\">New York City</a> this year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The asking price for the 62nd-floor unit was $85 million, according to developer Gary Barnett. He declined to identify the buyers, but said they were New Yorkers “living here full time” who “were looking for years.” The deal closed a day after it went into contract.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/real-estate/luxury-homes/extell-upper-west-side-condo-996b9922?mod=hp_featst_pos3",
+      "url": "https://www.wsj.com/real-estate/luxury-homes/extell-upper-west-side-condo-996b9922?mod=hp_featst_pos3",
+      "external_url": "https://www.wsj.com/real-estate/luxury-homes/extell-upper-west-side-condo-996b9922?mod=hp_featst_pos3"
+    },
+    {
+      "title": "A Shortage of Radiologists Is Why You’re Waiting So Long for Your Scan Results",
+      "date_published": "2026-12-16T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-16T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Peter Loftus",
+          "url": "https://www.wsj.com/news/author/peter-loftus"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A doctor studying CT scans displayed on illuminated panels.\" src=\"https://images.wsj.net/im-17703839?width=700&height=698\"></picture></figure><figcaption><figcaption>The replacement rate for radiologists leaving the field isn’t keeping up.</figcaption> <span>COLIN CUTHBERT/<wbr>SCIENCE PHOTO LIBRARY</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Feel like you’ve been waiting a long time to get your medical results back? Get used to it. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">America has a shortage of radiologists. That, combined with an increase in scans, means wait times are getting longer.</p>",
+      "id": "https://www.wsj.com/health/healthcare/radiologist-shortage-scan-results-ee7099ff?mod=hp_featst_pos4",
+      "url": "https://www.wsj.com/health/healthcare/radiologist-shortage-scan-results-ee7099ff?mod=hp_featst_pos4",
+      "external_url": "https://www.wsj.com/health/healthcare/radiologist-shortage-scan-results-ee7099ff?mod=hp_featst_pos4",
+      "image": "https://images.wsj.net/im-17703839?width=700&height=698"
+    },
+    {
+      "title": "Dinnertime Is Hard Enough. Second Dinner Is Driving Parents to Despair.",
+      "date_published": "2026-12-16T00:00:00.0000000+00:00",
+      "date_modified": "2026-12-16T00:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jesse Newman",
+          "url": "https://www.wsj.com/news/author/jesse-newman"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Photo of a large meal-delivery salad in a foil pan, featuring tomatoes, chickpeas, banana peppers, red onion, cheese, pepperoni strips, salami strips, and a cup of dressing.\" src=\"https://images.wsj.net/im-60685521?width=700&height=896\"></picture></figure><figcaption><figcaption>Libby Mehaffey’s meal-delivery clients have been asking for second dinner options that kids can dish out themselves.</figcaption> <span>Libby Mehaffey</span></figcaption></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">More often than not, Libby Mehaffey cooks dinner in the evening for her husband and three children. Then, her 10-year-old son leaves for hockey practice and her teenage daughters head off to volleyball or lacrosse.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“After practice, guess what,” she said. “They’re starving again.”</p>",
+      "id": "https://www.wsj.com/lifestyle/dinnertime-is-hard-enough-second-dinner-is-driving-parents-to-despair-fe7c28b6?mod=hp_featst_pos5",
+      "url": "https://www.wsj.com/lifestyle/dinnertime-is-hard-enough-second-dinner-is-driving-parents-to-despair-fe7c28b6?mod=hp_featst_pos5",
+      "external_url": "https://www.wsj.com/lifestyle/dinnertime-is-hard-enough-second-dinner-is-driving-parents-to-despair-fe7c28b6?mod=hp_featst_pos5",
+      "image": "https://images.wsj.net/im-60685521?width=700&height=896"
+    },
+    {
+      "title": "A $10 Billion Bet on the Shale Boom’s Plumbing Is Paying Off Big Time",
+      "date_published": "2026-12-16T17:35:00.0000000+00:00",
+      "date_modified": "2026-12-16T18:34:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Ryan Dezember",
+          "url": "https://www.wsj.com/news/author/ryan-dezember"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Glowing hot steel pipes manufactured at the Tenaris Koppel Tubulars plant.\" src=\"https://images.wsj.net/im-55106993?width=1280&height=853\"></picture></figure><figcaption><figcaption>Pipe used by oil-and-gas producers is made at Tenaris’s plant in Koppel, Pa.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">KOPPEL, Pa.—One of the hottest stocks in the oil patch is a Luxembourg-based steelmaker that placed a prescient bet on U.S. energy production and made-in-America metal.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/ts?mod=article_chiclet\">Tenaris</a> <a href=\"https://www.wsj.com/market-data/stock/ts?mod=article_chiclet\">TS <span>0.28%</span><span><span>increase; up pointing triangle</span></span></a></span>, whose roots trace back 117 years to a pipe mill near Milan, makes the miles of pipe that oil-and-gas producers need for each well they drill.</p>",
+      "id": "https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531?mod=WSJ_home_feature_1_pos_1",
+      "url": "https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531?mod=WSJ_home_feature_1_pos_1",
+      "external_url": "https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531?mod=WSJ_home_feature_1_pos_1",
+      "image": "https://images.wsj.net/im-55106993?width=1280&height=853"
+    },
+    {
+      "title": "A $10 Billion Bet on the Shale Boom’s Plumbing Is Paying Off Big Time",
+      "date_published": "2026-12-16T17:35:00.0000000+00:00",
+      "date_modified": "2026-12-16T18:34:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Ryan Dezember",
+          "url": "https://www.wsj.com/news/author/ryan-dezember"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Glowing hot steel pipes manufactured at the Tenaris Koppel Tubulars plant.\" src=\"https://images.wsj.net/im-55106993?width=1280&height=853\"></picture></figure><figcaption><figcaption>Pipe used by oil-and-gas producers is made at Tenaris’s plant in Koppel, Pa.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">KOPPEL, Pa.—One of the hottest stocks in the oil patch is a Luxembourg-based steelmaker that placed a prescient bet on U.S. energy production and made-in-America metal.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/ts?mod=article_chiclet\">Tenaris</a> <a href=\"https://www.wsj.com/market-data/stock/ts?mod=article_chiclet\">TS <span>0.28%</span><span><span>increase; up pointing triangle</span></span></a></span>, whose roots trace back 117 years to a pipe mill near Milan, makes the miles of pipe that oil-and-gas producers need for each well they drill.</p>",
+      "id": "https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531",
+      "url": "https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531",
+      "external_url": "https://www.wsj.com/business/energy-oil/a-10-billion-bet-on-the-shale-booms-plumbing-is-paying-off-big-time-4e31f531",
+      "image": "https://images.wsj.net/im-55106993?width=1280&height=853"
+    },
+    {
+      "title": "Cost of Sentinel Nuclear-Armed Missile Has More Than Doubled, Air Force Says",
+      "date_published": "2026-12-16T20:54:00.0000000+00:00",
+      "date_modified": "2026-12-16T20:54:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Marcus Weisgerber",
+          "url": "https://www.wsj.com/news/author/marcus-weisgerber"
+        },
+        {
+          "name": "Michael R. Gordon",
+          "url": "https://www.wsj.com/news/author/michael-r-gordon"
+        }
+      ],
+      "tags": [
+        "Air Force",
+        "Northrop Grumman"
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of the Pentagon building in Washington.\" src=\"https://images.wsj.net/im-07672279?width=700&height=466\"></picture></figure><figcaption><figcaption>The Pentagon has embarked on a program to modernize U.S. air-, land- and sea-based nuclear forces. </figcaption> <span>Carolyn Kaster/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The estimated cost of fielding the next-generation Sentinel nuclear-armed intercontinental ballistic missile has more than doubled since the <a href=\"https://www.wsj.com/topics/subject/air-force\">Air Force</a> selected defense contractor <span><a href=\"https://www.wsj.com/market-data/stock/noc?mod=article_chiclet\">Northrop Grumman</a></span> in 2020, the service said Wednesday.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">After a two-year review, Air Force officials estimate it will cost roughly $185 billion to manufacture 659 missiles and construct 450 underground silos over the coming decades.</p>",
+      "id": "https://www.wsj.com/politics/national-security/cost-of-sentinel-nuclear-armed-missile-has-more-than-doubled-air-force-says-056f828b?mod=WSJ_home_feature_1_pos_2",
+      "url": "https://www.wsj.com/politics/national-security/cost-of-sentinel-nuclear-armed-missile-has-more-than-doubled-air-force-says-056f828b?mod=WSJ_home_feature_1_pos_2",
+      "external_url": "https://www.wsj.com/politics/national-security/cost-of-sentinel-nuclear-armed-missile-has-more-than-doubled-air-force-says-056f828b?mod=WSJ_home_feature_1_pos_2",
+      "image": "https://images.wsj.net/im-07672279?width=700&height=466"
+    },
+    {
+      "title": "Exclusive | Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
+      "date_published": "2026-12-16T16:16:00.0000000+00:00",
+      "date_modified": "2026-12-16T17:08:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Justin Baer",
+          "url": "https://www.wsj.com/news/author/justin-baer"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Los Angeles Dodgers chairman Mark Walter at a press conference.\" src=\"https://images.wsj.net/im-68083599?width=700&height=544\"></picture></figure><figcaption><figcaption>Mark Walter, who owns the Los Angeles Dodgers as well as other businesses. </figcaption> <span>Keith Birmingham/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Mark Walter and his holding company are in talks with U.S. authorities to resolve a criminal-<a href=\"https://www.wsj.com/topics/subject/fraud\">fraud</a> probe into his business empire and avoid federal indictments, people familiar with the matter said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The U.S. attorney’s office in Manhattan and the Securities and Exchange Commission <a href=\"https://www.wsj.com/finance/regulation/federal-probe-into-dodgers-owners-financial-empire-was-sparked-by-whistleblower-013b0053?mod=article_inline\">have been investigating</a> whether Walter, who owns the Los Angeles Dodgers and various other businesses, or his companies committed fraud by concealing financial connections while borrowing billions of dollars from insurers he controls, The Wall Street Journal previously reported.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=WSJ_home_feature_1_pos_3",
+      "url": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=WSJ_home_feature_1_pos_3",
+      "external_url": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=WSJ_home_feature_1_pos_3",
+      "image": "https://images.wsj.net/im-68083599?width=700&height=544"
+    },
+    {
+      "title": "Democrats Prepare to Target Trump’s Personal Lawyer, Boris Epshteyn",
+      "date_published": "2026-12-16T18:13:00.0000000+00:00",
+      "date_modified": "2026-12-16T19:55:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Reese Gorman",
+          "url": "https://www.wsj.com/news/author/reese-gorman"
+        },
+        {
+          "name": "Josh Dawsey",
+          "url": "https://www.wsj.com/news/author/josh-dawsey"
+        },
+        {
+          "name": "C. Ryan Barber",
+          "url": "https://www.wsj.com/news/author/cryan-barber"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Boris Epshteyn in a suit walking up the steps of the New York State Supreme Court Appellate Division.\" src=\"https://images.wsj.net/im-42952928?width=700&height=466\"></picture></figure><figcaption><figcaption>Boris Epshteyn in New York last month.</figcaption> <span>Yuki Iwamura/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Democrats in Congress are homing in on President Trump’s personal lawyer Boris Epshteyn as a top target in the new year, according to congressional officials, as investigators prepare to examine his unprecedented role as an outside enforcer for the administration.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The House and Senate judiciary panels are seeking documents and testimony from law firms and others with knowledge of Epshteyn’s efforts <a href=\"https://www.wsj.com/us-news/law/trumps-1-billion-law-firm-deals-are-the-work-of-his-personal-lawyer-77bd7b8c?mod=article_inline\">to broker deals</a> between the president and law firms, media companies and other perceived adversaries, the officials said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/politics/policy/democrats-prepare-to-target-trumps-personal-lawyer-boris-epshteyn-371df489?mod=WSJ_home_feature_1_pos_4",
+      "url": "https://www.wsj.com/politics/policy/democrats-prepare-to-target-trumps-personal-lawyer-boris-epshteyn-371df489?mod=WSJ_home_feature_1_pos_4",
+      "external_url": "https://www.wsj.com/politics/policy/democrats-prepare-to-target-trumps-personal-lawyer-boris-epshteyn-371df489?mod=WSJ_home_feature_1_pos_4",
+      "image": "https://images.wsj.net/im-42952928?width=700&height=466"
+    }
+  ]
+}
