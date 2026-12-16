@@ -1,0 +1,12 @@
+{
+    "GoogleNewsUrl": "https://news.google.com/rss/search?q=site%3Awww.wsj.com%2Fworld%2Fus%2F&hl=en-US&gl=US&ceid=US%3Aen",
+    "LatestCount": 20,
+    "DestinationRssFilePath": "../../feeds/WSJ.json",
+    "FeedName": "WSJ",
+    "FeedHomePageUrl": "https://www.wsj.com/",
+    "FeedUrl": "https://raw.githubusercontent.com/argentini/RSS/refs/heads/main/feeds/WSJ.json",
+    "FeedIconUrl": "https://s.wsj.net/media/wsj_apple-touch-icon-180x180.png",
+    "FeedFaviconUrl": "https://www.wsj.com/favicon.ico",
+    "BasePageUrl": "https://www.wsj.com/",
+    "UseIndexPage": true
+}
