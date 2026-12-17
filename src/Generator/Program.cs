@@ -18,19 +18,7 @@ if (args.Length != 0)
 }
 
 var keyReader = new SystemConsoleKeyReader();
-var choice = StartupRunPrompt.Ask(
-    keyReader,
-    AnsiConsole.Console,
-    shutdown.Token);
-
-if (choice == StartupRunChoice.Quit)
-    return Volatile.Read(ref exitCode);
-
 var context = ProjectPaths.CreateContext(ProjectPaths.FindGeneratorRoot());
-var settings = GeneratorSettings.Load(
-    Path.Combine(context.GeneratorRoot, "appsettings.json"));
-var gitHubCredentials = GitHubCredentialsLoader.Load(
-    Path.Combine(context.ProjectRoot, "Credentials.json"));
 using var configurationErrors = new StringWriter();
 var configurationResult = ConfigurationLoader.LoadAll(
     context,
@@ -39,14 +27,39 @@ var appConsole = new GeneratorConsole(
     AnsiConsole.Console,
     TimingHistory.Load(Path.Combine(context.TempRoot, "timings.json")),
     TimeProvider.System);
+
+if (configurationResult.Failures > 0)
+    appConsole.Warning(configurationErrors.ToString().Trim());
+
+var configurations = ConfigurationSelectionPrompt.Ask(
+    configurationResult.Configurations,
+    keyReader,
+    AnsiConsole.Console,
+    shutdown.Token);
+
+if (configurations.Count == 0)
+    return Volatile.Read(ref exitCode);
+
+var choice = StartupRunPrompt.Ask(
+    keyReader,
+    AnsiConsole.Console,
+    shutdown.Token);
+
+if (choice == StartupRunChoice.Quit)
+    return Volatile.Read(ref exitCode);
+
+var settings = GeneratorSettings.Load(
+    Path.Combine(context.GeneratorRoot, "appsettings.json"));
+var gitHubCredentials = GitHubCredentialsLoader.Load(
+    Path.Combine(context.ProjectRoot, "Credentials.json"));
+var configurationLoadFailures = ReferenceEquals(configurations, configurationResult.Configurations)
+    ? configurationResult.Failures
+    : 0;
 appConsole.ShowStartup(
     settings.Schedule,
     TimeProvider.System.LocalTimeZone,
-    configurationResult.Configurations.Count,
+    configurations.Count,
     settings.Model);
-
-if (string.IsNullOrWhiteSpace(configurationErrors.ToString()) == false)
-    appConsole.Warning(configurationErrors.ToString().Trim());
 
 using var webHandler = new SocketsHttpHandler
 {
@@ -107,24 +120,24 @@ try
                     () => scraper.StartAsync(cancellationToken));
 
             appConsole.BeginScheduleItem(
-                configurationResult.Configurations,
+                configurations,
                 mode);
             var summary = await modelCleanup.RunAsync(() => mode switch
             {
                 GenerationMode.HtmlPrep => runner.PrepareHtmlAsync(
                     context,
-                    configurationResult.Configurations,
+                    configurations,
                     cancellationToken),
                 GenerationMode.FeedBuild => runner.BuildFeedsAsync(
                     context,
-                    configurationResult.Configurations,
+                    configurations,
                     cancellationToken),
                 _ => runner.RunAsync(
                     context,
-                    configurationResult.Configurations,
+                    configurations,
                     cancellationToken)
             });
-            var failures = configurationResult.Failures +
+            var failures = configurationLoadFailures +
                 summary.ConfigurationFailures;
             appConsole.CompleteScheduleItem(summary, failures);
         });
