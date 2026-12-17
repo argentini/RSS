@@ -59,39 +59,46 @@ public sealed class GeneratorRunner(
 
         if (mode != GenerationMode.FeedBuild)
         {
-            console.BeginPass(GenerationPass.Download);
-
-            for (var index = 0; index < configurations.Count; index++)
+            try
             {
-                cancellationToken.ThrowIfCancellationRequested();
-                var configuration = configurations[index];
-                console.BeginFeed(configuration.Name, index + 1, configurations.Count);
+                console.BeginPass(GenerationPass.Download);
 
-                try
+                for (var index = 0; index < configurations.Count; index++)
                 {
-                    var download = await DownloadConfigurationAsync(
-                        context,
-                        configuration,
-                        cancellationToken);
-                    downloads[index] = download;
-                    skippedArticles += download.Skipped;
-                    console.FeedDownloadCompleted(configuration.Name, download.Articles.Count);
+                    cancellationToken.ThrowIfCancellationRequested();
+                    var configuration = configurations[index];
+                    console.BeginFeed(configuration.Name, index + 1, configurations.Count);
 
-                    if (mode == GenerationMode.HtmlPrep)
+                    try
                     {
-                        feedCount++;
-                        itemCount += download.Articles.Count;
+                        var download = await DownloadConfigurationAsync(
+                            context,
+                            configuration,
+                            cancellationToken);
+                        downloads[index] = download;
+                        skippedArticles += download.Skipped;
+                        console.FeedDownloadCompleted(configuration.Name, download.Articles.Count);
+
+                        if (mode == GenerationMode.HtmlPrep)
+                        {
+                            feedCount++;
+                            itemCount += download.Articles.Count;
+                        }
+                    }
+                    catch (OperationCanceledException)
+                    {
+                        throw;
+                    }
+                    catch (Exception exception)
+                    {
+                        configurationFailures++;
+                        console.FeedFailed(configuration.Name, exception.Message);
                     }
                 }
-                catch (OperationCanceledException)
-                {
-                    throw;
-                }
-                catch (Exception exception)
-                {
-                    configurationFailures++;
-                    console.FeedFailed(configuration.Name, exception.Message);
-                }
+            }
+            finally
+            {
+                await pageScraper.CleanupAsync();
             }
         }
 

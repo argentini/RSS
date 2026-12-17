@@ -164,7 +164,7 @@ public sealed class Agent360PageScraper : IPageScraper, IAsyncDisposable
         _lock.Dispose();
     }
 
-    private async Task CleanupAsync()
+    public async Task CleanupAsync()
     {
         await _lock.WaitAsync();
 

@@ -1252,6 +1252,8 @@ public sealed class GeneratorRunnerTests
         var second = CreateIndexConfiguration(workspace, 1);
         var events = new List<string>();
         var console = new RecordingGeneratorConsole();
+        var cleanupStarted = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
+        var finishCleanup = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);
         var firstHtml = Path.Combine(workspace.TempRoot, first.Name, "01.html");
         var secondHtml = Path.Combine(workspace.TempRoot, second.Name, "01.html");
         var publisher = new RecordingGitPublisher
@@ -1268,6 +1270,11 @@ public sealed class GeneratorRunnerTests
             events.Add("download:" + url.AbsolutePath);
             return "<html><body><nav>Ignore navigation</nav><article>Saved reporting." +
                 "<script>Ignore scripts</script></article></body></html>";
+        }, async () =>
+        {
+            events.Add("cleanup");
+            cleanupStarted.SetResult();
+            await finishCleanup.Task;
         }), publisher, console, new DelegateArticleHydrator((html, url) =>
         {
             events.Add("parse:" + url.AbsolutePath);
@@ -1277,12 +1284,24 @@ public sealed class GeneratorRunnerTests
             return CreateItem(url);
         }), new DelegateIndexPageParser((_, _) => [new Uri("https://source.test/second")]));
 
-        var summary = await runner.RunAsync(workspace.Context, [first, second], CancellationToken.None);
+        var run = runner.RunAsync(workspace.Context, [first, second], CancellationToken.None);
+
+        try
+        {
+            await cleanupStarted.Task.WaitAsync(TimeSpan.FromSeconds(5));
+            Assert.DoesNotContain("pass:Process", console.Events);
+        }
+        finally
+        {
+            finishCleanup.SetResult();
+        }
+
+        var summary = await run;
 
         Assert.AreEqual(new RunSummary(2, 2, 0, 0), summary);
         CollectionAssert.AreEqual(new[]
         {
-            "download:/first", "download:/news/", "download:/second",
+            "download:/first", "download:/news/", "download:/second", "cleanup",
             "parse:/first", "parse:/second", "publish"
         }, events);
         CollectionAssert.AreEqual(new[]
@@ -1311,6 +1330,10 @@ public sealed class GeneratorRunnerTests
             if (url.AbsolutePath == "/news/")
                 throw new HttpRequestException("Index download failed");
             return "<article>Ready reporting.</article>";
+        }, () =>
+        {
+            events.Add("cleanup");
+            return Task.CompletedTask;
         }), publisher, new RecordingGeneratorConsole(), new DelegateArticleHydrator((_, url) =>
         {
             events.Add("parse:" + url.AbsolutePath);
@@ -1323,8 +1346,8 @@ public sealed class GeneratorRunnerTests
 
         Assert.AreEqual(new RunSummary(1, 1, 0, 1), summary);
         CollectionAssert.AreEqual(mode == GenerationMode.HtmlPrep
-            ? new[] { "download:/news/", "download:/ready" }
-            : new[] { "download:/news/", "download:/ready", "parse:/ready" }, events);
+            ? new[] { "download:/news/", "download:/ready", "cleanup" }
+            : new[] { "download:/news/", "download:/ready", "cleanup", "parse:/ready" }, events);
         Assert.AreEqual(existing, File.ReadAllText(failed.DestinationPath));
         if (mode == GenerationMode.HtmlPrep)
         {
@@ -1353,7 +1376,7 @@ public sealed class GeneratorRunnerTests
         var hydrator = new DelegateArticleHydrator((_, url) => CreateItem(url));
         var publisher = new RecordingGitPublisher();
         var console = new RecordingGeneratorConsole();
-        var runner = CreateRunner(CreateFeedClient("article"), new DelegatePageScraper(_ =>
+        var scraper = new DelegatePageScraper(_ =>
         {
             if (++downloads == 2)
             {
@@ -1361,13 +1384,15 @@ public sealed class GeneratorRunnerTests
                 throw new OperationCanceledException(cancellation.Token);
             }
             return "<article>Saved before cancellation.</article>";
-        }), publisher, console, hydrator);
+        });
+        var runner = CreateRunner(CreateFeedClient("article"), scraper, publisher, console, hydrator);
 
         await Assert.ThrowsExactlyAsync<OperationCanceledException>(() =>
             mode == GenerationMode.HtmlPrep
                 ? runner.PrepareHtmlAsync(workspace.Context, [first, second], cancellation.Token)
                 : runner.RunAsync(workspace.Context, [first, second], cancellation.Token));
 
+        Assert.AreEqual(1, scraper.CleanupCount);
         Assert.AreEqual(0, hydrator.CallCount);
         Assert.AreEqual(0, publisher.CallCount);
         Assert.AreEqual(mode == GenerationMode.HtmlPrep ? 0 : 1, publisher.RestoreCount);
@@ -1382,6 +1407,7 @@ public sealed class GeneratorRunnerTests
 
         Assert.AreEqual(new RunSummary(1, 1, 1, 1), summary);
         Assert.AreEqual(2, downloads);
+        Assert.AreEqual(1, scraper.CleanupCount);
         Assert.AreEqual(1, hydrator.CallCount);
         Assert.AreEqual(1, publisher.CallCount);
         Assert.AreEqual("<article>Saved before cancellation.</article>", File.ReadAllText(htmlPath));
@@ -1414,18 +1440,20 @@ public sealed class GeneratorRunnerTests
         });
         var publisher = new RecordingGitPublisher();
         var console = new RecordingGeneratorConsole();
-        var runner = CreateRunner(feedClient, new DelegatePageScraper(_ =>
+        var scraper = new DelegatePageScraper(_ =>
         {
             captures++;
             return "<html><body><nav>Navigation</nav><article>Saved reporting." +
                 "<script>Unneeded script</script></article></body></html>";
-        }), publisher, console, hydrator,
+        });
+        var runner = CreateRunner(feedClient, scraper, publisher, console, hydrator,
             new DelegateIndexPageParser((_, _) => [new Uri("https://source.test/second")]));
 
         var prep = await runner.PrepareHtmlAsync(workspace.Context, [first, second], CancellationToken.None);
 
         Assert.AreEqual(new RunSummary(2, 2, 0, 0), prep);
         Assert.AreEqual(3, captures);
+        Assert.AreEqual(1, scraper.CleanupCount);
         Assert.AreEqual(0, hydrator.CallCount);
         Assert.AreEqual(0, publisher.RestoreCount);
         Assert.AreEqual(0, publisher.CallCount);
@@ -1446,6 +1474,7 @@ public sealed class GeneratorRunnerTests
 
         Assert.AreEqual(new RunSummary(2, 2, 0, 0), built);
         Assert.AreEqual(3, captures);
+        Assert.AreEqual(1, scraper.CleanupCount);
         Assert.AreEqual(1, feedClient.DownloadCount);
         Assert.AreEqual(1, feedClient.ResolveCount);
         Assert.AreEqual(2, hydrator.CallCount);
@@ -1564,13 +1593,22 @@ public sealed class GeneratorRunnerTests
     }
 
     private sealed class DelegatePageScraper(
-        Func<Uri, string> scrape) : IPageScraper
+        Func<Uri, string> scrape,
+        Func<Task>? cleanup = null) : IPageScraper
     {
+        public int CleanupCount { get; private set; }
+
         public Task<string> GetContentAsync(
             Uri url,
             CancellationToken cancellationToken)
         {
             return Task.FromResult(scrape(url));
+        }
+
+        public Task CleanupAsync()
+        {
+            CleanupCount++;
+            return cleanup?.Invoke() ?? Task.CompletedTask;
         }
     }
 

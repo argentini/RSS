@@ -90,6 +90,8 @@ public interface IPageScraper
     Task<string> GetContentAsync(
         Uri url,
         CancellationToken cancellationToken);
+
+    Task CleanupAsync() => Task.CompletedTask;
 }
 
 public interface IArticleHydrator
