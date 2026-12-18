@@ -7,7 +7,7 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
-      "title": "White House Blame Game Shows China’s Strong Hand in Chip Export Fight",
+      "title": "Lutnick Reveals an Uncomfortable Truth: China Holds Strong Hand in Chip Fight",
       "date_published": "2026-12-18T02:00:00.0000000+00:00",
       "date_modified": "2026-12-18T04:05:00.0000000+00:00",
       "authors": [
@@ -24,12 +24,309 @@
           "url": "https://www.wsj.com/news/author/brian-schwartz"
         }
       ],
-      "tags": [],
-      "content_html": "<img src=\"https://images.wsj.net/im-11478155/social\" alt=\"U.S. Ambassador to India Sergio Gor, Commerce Secretary Howard Lutnick, and Secretary of the Treasury Scott Bessent stand together during a trade deal signing ceremony.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>Howard Lutnick deflected blame during his hours-long grilling from senators on both sides of the aisle. WSJ’s Amrith Ramkumar explains what’s next for the commerce secretary, <span> Photo: Win McNamee/Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/person/howard-lutnick\">Howard Lutnick</a> spoke <a href=\"https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7?mod=article_inline\">an uncomfortable truth</a> to the Senate Banking Committee Thursday: When it comes to policing exports of powerful artificial-intelligence technology, China has the U.S. over a barrel.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The commerce secretary repeatedly deflected blame to other Trump cabinet members during a three-hour grilling by Republicans and Democrats about the administration’s role in allowing China to access <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia’s</a></span> advanced chips. He belittled media reports documenting government inaction as “fake news” and at times offered explanations that conflicted with public claims by other administration officials. The performance drew praise from his boss in a sign that he avoided severe damage to his political standing.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "content_html": "<img src=\"https://images.wsj.net/im-11478155/social\" alt=\"U.S. Ambassador to India Sergio Gor, Commerce Secretary Howard Lutnick, and Secretary of the Treasury Scott Bessent stand together during a trade deal signing ceremony.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>WSJ’s Amrith Ramkumar explains what’s next for Howard Lutnick. <span> Photo: Win McNamee/Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/person/howard-lutnick\">Howard Lutnick</a> spoke <a href=\"https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7?mod=article_inline\">an uncomfortable truth</a> to the Senate Banking Committee Thursday: When it comes to policing exports of powerful artificial-intelligence technology, China has the U.S. over a barrel.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The commerce secretary repeatedly deflected blame to other Trump cabinet members during a three-hour questioning by Republicans and Democrats about the administration’s role in allowing China to access <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia’s</a></span> advanced chips. He belittled media reports documenting government inaction as “fake news” and at times offered explanations that conflicted with public claims by other administration officials. The performance drew praise from his boss in a sign that he avoided severe damage to his political standing.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
       "id": "https://www.wsj.com/politics/policy/white-house-blame-game-shows-chinas-strong-hand-in-chip-export-fight-cfff23f5?mod=hp_lead_pos1",
       "url": "https://www.wsj.com/politics/policy/white-house-blame-game-shows-chinas-strong-hand-in-chip-export-fight-cfff23f5?mod=hp_lead_pos1",
       "external_url": "https://www.wsj.com/politics/policy/white-house-blame-game-shows-chinas-strong-hand-in-chip-export-fight-cfff23f5?mod=hp_lead_pos1",
       "image": "https://images.wsj.net/im-11478155/social"
+    },
+    {
+      "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
+      "date_published": "2026-12-18T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-18T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jonathan Weil",
+          "url": "https://www.wsj.com/news/author/jonathan-weil"
+        },
+        {
+          "name": "Anissa Gardizy",
+          "url": "https://www.wsj.com/news/author/anissa-gardizy"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Nvidia CEO Jensen Huang holds up the Blackwell platform on stage.\" src=\"https://images.wsj.net/im-71587120?width=700&height=466\"></picture></figure><figcaption><figcaption>Nvidia CEO Jensen Huang</figcaption> <span>Ann Wang/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For most of the artificial-intelligence boom, <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a> <a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">NVDA <span>0.39%</span><span><span>increase; green up pointing triangle</span></span></a></span> shareholders largely took the company’s earnings at face value. Amid the scandals swirling around Chief Executive <a href=\"https://www.wsj.com/topics/person/jensen-huang\">Jensen Huang</a>, investors have reason to question every line of its financial statements, including its remarkably smooth gross margins.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In its delayed quarterly report last week, Nvidia described breakdowns in its accounting processes, although it said they didn’t result in any errors in its numbers. The company also disclosed investigations by several federal and state authorities, including the Securities and Exchange Commission, which <a href=\"https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/-flash-herd-five-takeaways-from-the-nvidia-filing-eOF8YS1GoDiV7B0IJjvT?mod=article_inline\">is examining Nvidia’s accounting</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+      "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+      "external_url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+      "image": "https://images.wsj.net/im-71587120?width=700&height=466"
+    },
+    {
+      "title": "How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker",
+      "date_published": "2026-12-18T02:08:00.0000000+00:00",
+      "date_modified": "2026-12-18T02:08:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "David Uberti",
+          "url": "https://www.wsj.com/news/author/david-uberti"
+        },
+        {
+          "name": "Ben Glickman",
+          "url": "https://www.wsj.com/news/author/ben-glickman"
+        },
+        {
+          "name": "Vicky Ge Huang",
+          "url": "https://www.wsj.com/news/author/vicky-ge-huang"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-84554640/social\" alt=\"Commerce Secretary Howard Lutnick arrives to testify before the Senate Banking Committee.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>Sen. Raphael Warnock (D., Ga.) questioned the commerce secretary about his former firm Cantor Fitzgerald’s investment in Nvidia. <span> Photo: Allison Robbert/Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For years, Cantor Fitzgerald under <a href=\"https://www.wsj.com/topics/person/howard-lutnick\">Howard Lutnick</a> was known primarily for the dry but crucial art of bond trading, struggling to compete for deals with the likes of <span><a href=\"https://www.wsj.com/market-data/stock/gs?mod=article_chiclet\">Goldman Sachs</a></span> and <span><a href=\"https://www.wsj.com/market-data/stock/ms?mod=article_chiclet\">Morgan Stanley</a></span>. Looking for growth, the scrappy firm embraced markets those Wall Street titans largely avoided, like mining firms and cryptocurrencies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Ever since President Trump returned to the White House on a campaign promising to boost some of those very industries, and brought Lutnick along with him as his commerce secretary, Cantor has found itself a player in areas key to U.S. policy, a stunning rise for a middle-market investment bank.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=hp_lead_pos2",
+      "url": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=hp_lead_pos2",
+      "external_url": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=hp_lead_pos2",
+      "image": "https://images.wsj.net/im-84554640/social"
+    },
+    {
+      "title": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
+      "date_published": "2026-12-18T14:00:00.0000000+00:00",
+      "date_modified": "2026-12-18T14:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jason Zweig",
+          "url": "https://www.wsj.com/news/author/jason-zweig"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/jason-zweig\"><img alt=\"Jason Zweig\" src=\"https://images.wsj.net/im-73757924\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of an investor riding a pogo stick along a zigzag market chart.\" src=\"https://images.wsj.net/im-23852280?width=700&height=481\"></picture></figure><figcaption><figcaption></figcaption> <span>Sam Island for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">As 2026 winds down, Mr. Market is all wound up.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">He’s <a href=\"https://www.wsj.com/articles/SB122609665696209643?mod=article_inline\">the mythical, moody character</a> invented by the great investor Benjamin Graham to explain why stock prices bounce around so wildly. Most of the time, Mr. Market is pretty sensible. But he often gets euphoric or turns miserable—and, in the past few weeks, his mood swings have been fast and furious.</p>",
+      "id": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=hp_lead_pos3",
+      "url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=hp_lead_pos3",
+      "external_url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=hp_lead_pos3",
+      "image": "https://images.wsj.net/im-73757924"
+    },
+    {
+      "title": "House Panel Says GOP Lawmaker Received $450,000 in Mystery Cash",
+      "date_published": "2026-12-18T16:01:00.0000000+00:00",
+      "date_modified": "2026-12-18T16:01:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Reese Gorman",
+          "url": "https://www.wsj.com/news/author/reese-gorman"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Rep. Cory Mills during a House Armed Services Committee hearing.\" src=\"https://images.wsj.net/im-80952201?width=700&height=467\"></picture></figure><figcaption><figcaption>Rep. Cory Mills, a Republican from Florida</figcaption> <span>Daniel Heuer/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—The House Ethics Committee voted to refer outgoing Rep. Cory Mills (R., Fla.) to the Justice Department for criminal investigation after uncovering that he received $450,000 from an unknown source during his time in Congress.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A <a href=\"https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-cory-mills/\">report from the ethics panel</a> also alleged that Mills had a “disturbing pattern” of conduct toward women that “does not reflect creditably upon the House.”</p>",
+      "id": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=hp_lead_pos5",
+      "url": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=hp_lead_pos5",
+      "external_url": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=hp_lead_pos5",
+      "image": "https://images.wsj.net/im-80952201?width=700&height=467"
+    },
+    {
+      "title": "The Farm Bill Just Passed. Here’s What’s in It.",
+      "date_published": "2026-12-18T15:51:00.0000000+00:00",
+      "date_modified": "2026-12-18T16:50:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Patrick Thomas",
+          "url": "https://www.wsj.com/news/author/patrick-thomas"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A customer shops for produce at a grocery store.\" src=\"https://images.wsj.net/im-14196034?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>Stephanie Scarbrough/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The Senate passed a new farm bill, sending the pivotal agriculture package to President Trump’s desk.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">​The farm bill is a series of agriculture policies that Congress has typically renewed every five years since 1933. The wide-reaching legislation sets spending plans for crop insurance for farmers, farmland conservation and food stamps for millions of low-income Americans. It also introduces new agriculture policies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/politics/policy/the-farm-bill-just-passed-heres-whats-in-it-11819e02?mod=hp_lead_pos6",
+      "url": "https://www.wsj.com/politics/policy/the-farm-bill-just-passed-heres-whats-in-it-11819e02?mod=hp_lead_pos6",
+      "external_url": "https://www.wsj.com/politics/policy/the-farm-bill-just-passed-heres-whats-in-it-11819e02?mod=hp_lead_pos6",
+      "image": "https://images.wsj.net/im-14196034?width=700&height=466"
+    },
+    {
+      "title": "He Has 50 Vans, 100 Drivers and One Giant Headache Over Mamdani’s Amazon Bill",
+      "date_published": "2026-12-18T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-18T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Isabella Simonetti",
+          "url": "https://www.wsj.com/news/author/isabella-simonetti"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Tybrey Barnes, owner of Northstar Logistics, stands among packages in an Amazon warehouse.\" src=\"https://images.wsj.net/im-00500710?width=1280&height=854\"></picture></figure><figcaption><figcaption>Tybrey Barnes, owner of Amazon delivery partner NorthStar Logistics, at a warehouse in the Bronx, N.Y. </figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For Tybrey Barnes, whose company delivers as many as 15,000 <a href=\"http://amazon.com/\">Amazon.com</a> packages a day, the run-up to the holidays is his busiest time.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">He has no idea what it will look like next year.</p>",
+      "id": "https://www.wsj.com/business/retail/he-has-50-vans-100-drivers-and-one-giant-headache-over-mamdanis-amazon-bill-d43d484e",
+      "url": "https://www.wsj.com/business/retail/he-has-50-vans-100-drivers-and-one-giant-headache-over-mamdanis-amazon-bill-d43d484e",
+      "external_url": "https://www.wsj.com/business/retail/he-has-50-vans-100-drivers-and-one-giant-headache-over-mamdanis-amazon-bill-d43d484e",
+      "image": "https://images.wsj.net/im-00500710?width=1280&height=854"
+    },
+    {
+      "title": "He Has 50 Vans, 100 Drivers and One Giant Headache Over Mamdani’s Amazon Bill",
+      "date_published": "2026-12-18T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-18T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Isabella Simonetti",
+          "url": "https://www.wsj.com/news/author/isabella-simonetti"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Tybrey Barnes, owner of Northstar Logistics, stands among packages in an Amazon warehouse.\" src=\"https://images.wsj.net/im-00500710?width=1280&height=854\"></picture></figure><figcaption><figcaption>Tybrey Barnes, owner of Amazon delivery partner NorthStar Logistics, at a warehouse in the Bronx, N.Y. </figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For Tybrey Barnes, whose company delivers as many as 15,000 <a href=\"http://amazon.com/\">Amazon.com</a> packages a day, the run-up to the holidays is his busiest time.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">He has no idea what it will look like next year.</p>",
+      "id": "https://www.wsj.com/business/retail/he-has-50-vans-100-drivers-and-one-giant-headache-over-mamdanis-amazon-bill-d43d484e?mod=hp_lead_pos7",
+      "url": "https://www.wsj.com/business/retail/he-has-50-vans-100-drivers-and-one-giant-headache-over-mamdanis-amazon-bill-d43d484e?mod=hp_lead_pos7",
+      "external_url": "https://www.wsj.com/business/retail/he-has-50-vans-100-drivers-and-one-giant-headache-over-mamdanis-amazon-bill-d43d484e?mod=hp_lead_pos7",
+      "image": "https://images.wsj.net/im-00500710?width=1280&height=854"
+    },
+    {
+      "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
+      "date_published": "2026-12-17T21:20:00.0000000+00:00",
+      "date_modified": "2026-12-17T22:19:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Isabella Simonetti",
+          "url": "https://www.wsj.com/news/author/isabella-simonetti"
+        },
+        {
+          "name": "James Fanelli",
+          "url": "https://www.wsj.com/news/author/james-fanelli"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"New York City Mayor Zohran Mamdani waves to a crowd at a rally.\" src=\"https://images.wsj.net/im-78048137?width=700&height=466\"></picture></figure><figcaption><figcaption>New York City Mayor Zohran Mamdani at a rally this month.</figcaption> <span>Ryan Murphy/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The New York City Council approved a landmark bill Thursday that will change the way <span><a href=\"https://www.wsj.com/market-data/stock/amzn?mod=article_chiclet\">Amazon.com</a></span> works with the couriers who deliver its packages.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The legislation, dubbed the Delivery Protection Act, <a href=\"https://www.wsj.com/us-news/showdown-between-mamdani-and-amazon-over-deliveries-coming-to-a-head-f1b339c0?mod=article_inline\">has been the subject of a heated battle</a> between the City Council and the e-commerce giant since Mayor <a href=\"https://www.wsj.com/topics/person/zohran-mamdani\">Zohran Mamdani</a> announced his support for it over the summer.</p>",
+      "id": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80",
+      "url": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80",
+      "external_url": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80",
+      "image": "https://images.wsj.net/im-78048137?width=700&height=466"
+    },
+    {
+      "title": "Exclusive | The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
+      "date_published": "2026-12-18T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-18T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Nick Kostov",
+          "url": "https://www.wsj.com/news/author/nick-kostov"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of Ursula Andress and Eric Freymond with a snake and a luxury handbag against a cityscape.\" src=\"https://images.wsj.net/im-39553251?width=1280&height=899\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">GENEVA—In their yearslong efforts to unravel one of the most epic and baffling financial sagas of the century, authorities in <a href=\"https://www.wsj.com/topics/place/switzerland\">Switzerland</a> and France have been tracing the dealings of Eric Freymond, the late Swiss wealth manager who handled the fortunes of some of Europe’s richest people.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Now another of Freymond’s clients is providing investigators with fresh leads: Ursula Andress, the Swiss actress who emerged from the sea in a white bikini in 1962 in “Dr. No” to become the world’s first Bond girl.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Andress, 90, says some 18 million Swiss francs, or $21 million, of her personal fortune is gone.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">How a fiercely private woman who took pride in her financial savvy lost much of her life savings is a tale of shadowy bank transfers, fine art and obscure African ventures. It involves the missing fortune of an heir to a luxury giant, a suicide and opulent settings from Italian palazzos to Alpine chalets.</p>",
+      "id": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=hp_lead_pos8",
+      "url": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=hp_lead_pos8",
+      "external_url": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=hp_lead_pos8",
+      "image": "https://images.wsj.net/im-39553251?width=1280&height=899"
+    },
+    {
+      "title": "They Promised to Get a Million Migrants to Self-Deport. It Was a $1.4 Billion Bust.",
+      "date_published": "2026-12-18T00:00:00.0000000+00:00",
+      "date_modified": "2026-12-18T00:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Shane Shifflett",
+          "url": "https://www.wsj.com/news/author/shane-shifflett"
+        },
+        {
+          "name": "Michelle Hackman",
+          "url": "https://www.wsj.com/news/author/michelle-hackman"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Hours before Donald Trump took office at noon on Jan. 20, 2025, the Department of Homeland Security received what appeared to be a generic email to a generic inbox.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Dear Sir or Madam,” William Walters, a former State Department physician, wrote. “Please find attached our unsolicited proposal.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">It was a pitch to run a new program to help the incoming president meet his goal of deporting millions of immigrants illegally in the country, by persuading one million of them to voluntarily depart. The immigrants would receive transportation and a $1,000 exit bonus in exchange, saving the government from having to pay the much greater expenses of arresting and detaining them, according to the email and U.S. officials familiar with the proposal.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The government ultimately took Walters up on it, and from May 2025 through last month, has shelled out nearly $1.4 billion to the companies of the Trump ally.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Despite the program’s goals, just 83,000 people self-deported as of November 2026. An additional 89,000 people, who were already held in detention and therefore didn’t save on the costs the program was designed to avoid, were given the payout to leave the country. The contract is scheduled to end Jan. 29.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The contract grew to include a plan to buy planes DHS said would be used for deportations—although they haven’t so far been used in that way. It was forged outside the competitive contracting process and is now one of several under investigation by both the Justice Department and congressional Democrats. The Democrats have promised to escalate inquiries into DHS spending and management when they take power in January.</p>",
+      "id": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?mod=hp_lead_pos9",
+      "url": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?mod=hp_lead_pos9",
+      "external_url": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?mod=hp_lead_pos9"
+    },
+    {
+      "title": "What Tucker Carlson’s Absence From This Event Says About MAGA’s Problems",
+      "date_published": "2026-12-18T12:00:00.0000000+00:00",
+      "date_modified": "2026-12-18T12:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Aaron Zitner",
+          "url": "https://www.wsj.com/news/author/aaron-zitner"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Tucker Carlson speaks into a microphone on stage at a conference.\" src=\"https://images.wsj.net/im-29604554?width=780&height=520\"></picture></figure><figcaption><figcaption></figcaption> <span>cheney orr/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Good morning.</strong>&nbsp;<em>This is Aaron Zitner, politics reporter in our Washington Bureau, filling in for Damian Paletta.</em></p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s another sign of the challenges the MAGA movement faces in rebounding from its midterm drubbing: <a href=\"https://www.wsj.com/topics/person/tucker-carlson\">Tucker Carlson</a>, the most significant voice in conservative media, won’t be heard this week at one of the most significant events on the MAGA calendar.</p>",
+      "id": "https://www.wsj.com/politics/what-tucker-carlsons-absence-from-this-event-says-about-magas-problems-1510d2fb?mod=hp_lead_pos10",
+      "url": "https://www.wsj.com/politics/what-tucker-carlsons-absence-from-this-event-says-about-magas-problems-1510d2fb?mod=hp_lead_pos10",
+      "external_url": "https://www.wsj.com/politics/what-tucker-carlsons-absence-from-this-event-says-about-magas-problems-1510d2fb?mod=hp_lead_pos10",
+      "image": "https://images.wsj.net/im-29604554?width=780&height=520"
+    },
+    {
+      "title": "He Was Barred From College Football on Tuesday. Now He’ll Play on Saturday.",
+      "date_published": "2026-12-18T12:00:00.0000000+00:00",
+      "date_modified": "2026-12-18T12:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Robert O’Connell",
+          "url": "https://www.wsj.com/news/author/robert-oconnell"
+        },
+        {
+          "name": "Amanda Christovich",
+          "url": "https://www.wsj.com/news/author/amanda-christovich"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Texas Tech quarterback Thomas Castellanos is now set to suit up against Miami on Saturday.\" src=\"https://images.wsj.net/im-93649584?width=700&height=466\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">In a courtroom in Lubbock County, Texas, Castellanos scored a last-minute restraining order against the NCAA that will allow him to suit up against Miami on Saturday night after all.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In a hearing quickly convened on Thursday evening, lawyers for the fifth-year quarterback argued that his being barred for the upcoming playoff amounted to “imminent and irreparable harm.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“The opportunity to compete in the College Football Playoff and receive the exposure and benefits of those games cannot be repaid or returned once the games are played,” Castellanos’s complaint read.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Thursday’s ruling caps 48 tense hours that threatened to turn college football’s signature event into a never-before-seen circus. On Tuesday, a judge in Kentucky dissolved a temporary injunction that had allowed Castellanos to play this season—essentially barring the quarterback from the most important games of the year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Immediately, the Red Raiders launched an all-out war of words against the NCAA. Texas Tech board chairman Cody Campbell insisted that, if the decision wasn’t reversed by kickoff on Saturday, the Red Raiders had a straightforward fix: play Castellanos anyway and dare college sports’ governing bodies to do something about it.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“The frustration has reached a boiling point with the NCAA and Texas Tech,” Campbell said. “These people need to be put in check, and the only way to do it is by openly defying them.”</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Texas Tech fans hold a sign supporting Castellanos during a basketball game between Texas Tech and Incarnate Word on Dec. 15. \" src=\"https://images.wsj.net/im-16900375?width=700&height=466\"></picture></figure><figcaption><figcaption>Texas Tech fans hold a sign supporting Castellanos during a basketball game between Texas Tech and Incarnate Word on Dec. 15. </figcaption> <span>Justin Rex/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The College Football Playoff management committee, in turn, prepared its own drastic measures. The committee announced that No. 10 Texas Tech would forfeit its game against No. 7 Miami the instant Castellanos stepped on the field.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“If an institution knowingly uses an ineligible student-athlete in a CFP game and he takes a snap in that game,” the committee wrote in a statement, “the institution will forfeit the game.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Thursday’s ruling pre-empted the need for such an unprecedented showdown.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The central issue surrounding Castellanos’s eligibility is that athletes under current NCAA rules have five calendar years to play five seasons. But Castellanos and other athletes in his class aged out of <a href=\"https://www.wsj.com/topics/subject/college-sports\">college sports</a> just before these rules went into effect.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Before the fall college season, hundreds of affected athletes sued, claiming they were unfairly barred from playing. The various cases have stoked controversy across sports, and sparked lawsuits across the country.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Castellanos’s strategy for reinstatement hinged on a new judge—and a new argument. When the quarterback’s lawyers filed their case in Lubbock County, they argued that they weren’t judge-shopping. Instead, the case brought different claims than those considered in the earlier lawsuit, including an antitrust claim under Texas state law. Castellanos also argued he would lose valuable name, image, and likeness opportunities without eligibility, and asked for monetary damages over $1 million.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“If I am not allowed to play, I will lose the NIL compensation tied to my eligibility and the national exposure that comes only from competing in nationally televised Playoff games,” Castellanos said in a sworn affidavit. “Each day without relief also keeps me from the practice and preparation I need to compete in those games. Once the Playoff is over, that opportunity cannot be given back to me.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The NCAA, meanwhile, argued during Thursday’s hearing that if Castellanos should earn the right to play college football this weekend, so should Kansas City Chiefs quarterback—and Red Raiders alum—Patrick Mahomes.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Castellanos’s strategy for reinstatement hinged on a new judge—and a new argument.\" src=\"https://images.wsj.net/im-57705992?width=700&height=466\"></picture></figure><figcaption><figcaption>Castellanos’s strategy for reinstatement hinged on a new judge—and a new argument.</figcaption> <span>John E. Moore Iii/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">But Judge John Grace sided with Castellanos, granting him the temporary restraining order—his gridiron golden ticket.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“The NCAA continues to defend its eligibility rules from legal challenges, and the NCAA has consistently made clear that all schools rostering players who are eligible only by temporary court order do so at their own risk as the legal processes plays out,” the governing body said in a statement Thursday after the ruling.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For the Red Raiders, Castellanos’s last-second return to eligibility means that the team should be at full strength in pursuit of their first playoff win in school history.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Now,” Campbell wrote on social media minutes after the ruling, “let’s SPOT THE BALL!!!”</p>",
+      "id": "https://www.wsj.com/sports/football/thomas-castellanos-texas-tech-playoff-2f0cfab8?mod=hp_lead_pos11",
+      "url": "https://www.wsj.com/sports/football/thomas-castellanos-texas-tech-playoff-2f0cfab8?mod=hp_lead_pos11",
+      "external_url": "https://www.wsj.com/sports/football/thomas-castellanos-texas-tech-playoff-2f0cfab8?mod=hp_lead_pos11",
+      "image": "https://images.wsj.net/im-93649584?width=700&height=466"
+    },
+    {
+      "title": "The Senate Will Vote on the College Sports Bill—Again. Here’s What to Know.",
+      "date_published": "2026-12-18T15:00:00.0000000+00:00",
+      "date_modified": "2026-12-18T15:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Amanda Christovich",
+          "url": "https://www.wsj.com/news/author/amanda-christovich"
+        }
+      ],
+      "tags": [
+        "college sports"
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Indiana and Miami played in the College Football Playoff title game at Hard Rock Stadium in Miami last season. \" src=\"https://images.wsj.net/im-44349841?width=700&height=466\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Trump, a longtime proponent of the legislation, is expected to sign it into law shortly after receiving it. Bill supporters have suggested that Trump sign the legislation at a College Football Playoff game.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s what to know about the legislation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>What is in the bill? </strong></p><p style=\"margin-top:0;margin-bottom:1.25em;\">At its core, the bill seeks to end what many consider a system of runaway player movement and compensation that has accelerated in recent years. To do so, the PCSA grants the NCAA federal pre-emption of disparate state laws, and offers limited antitrust protections.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The PCSA would cap at around $50 million the amount that each Division I school can share directly with players across all sports. It also seeks to prevent NIL deals from being used to circumvent that threshold, allows players one opportunity to transfer schools without penalty, and gives them five years to complete five seasons of eligibility (with an age limit of 24). </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Coaches will face new limitations, as well. Under the “Lane Kiffin” provision, coaches would be required to sit out a year if they jump from one team to another during the season. And schools would be drastically limited in the amount of money they can pay to buy out coaching contracts. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Among its other provisions, the bill requires the wealthiest schools to maintain a certain number of women’s and Olympic sports roster spots, and it limits international athlete participation on every varsity college sports roster to 20%. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">The bill also offers guidelines for the future of college sports. Schools could pool and sell media rights as one entity, rather than conference-by-conference. But at the same time, they face new restrictions on conference realignment.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">One NCAA priority that didn’t make it into the bill: a clause preventing players from being deemed employees. </p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Why is Congress legislating college sports?</strong></p><p style=\"margin-top:0;margin-bottom:1.25em;\">For several years, the NCAA and power conferences—the Big Ten, Southeastern Conference, Big 12, Atlantic Coast Conference, and previously the Pac-12—have spent millions of dollars lobbying Congress for legislation that would restore their ability to enforce rules in college sports after court decisions stripped their ability to do so.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A major inflection point came with the 2021 Supreme Court decision that weakened the NCAA’s ability to set and enforce rules without antitrust challenges. That paved the way for the NCAA to allow players to earn NIL (name, image, and likeness) compensation. Other lawsuits allowed direct revenue-sharing payments from schools to players, led to the creation of an unrestricted transfer portal and effectively made the NCAA’s eligibility rules unenforceable.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Sen. Ted Cruz (R.,Texas) speaks as Sen. Maria Cantwell (D.,Wash.) listens during a news conference about the Protect College Sports Act.\" src=\"https://images.wsj.net/im-72513198?width=700&height=466\"></picture></figure><figcaption><figcaption>Sen. Ted Cruz (R.,Texas) speaks as Sen. Maria Cantwell (D.,Wash.) listens during a news conference about the Protect College Sports Act.</figcaption> <span>Mariam Zuhaib/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>How did the bill get to this point? </strong></p><p style=\"margin-top:0;margin-bottom:1.25em;\">Despite the introduction of several bills, the NCAA and power-conference lobbying efforts had little success in advancing legislation until this spring. In May, after months of bipartisan negotiations, Republican Sens. Eric Schmitt of Missouri and Ted Cruz of Texas, along with Democratic Sens. Maria Cantwell of Washington and Chris Coons of Delaware, introduced the PCSA. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">In September, the chamber passed the bill with a sweeping bipartisan vote of 77-22. But by that point, the House had left for its election recess—and after Democrats swept the midterm elections, chances of passage lowered. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">By mid-November, the bill appeared dead in the water. But bill authors and the White House, with the help of Trump’s liaisons on the issue in Texas Tech board chairman Cody Campbell and New York Yankees president Randy Levine, kept pushing. “I was never going to give up on it,” Schmitt said. “That’s just the God’s honest truth.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Senate’s version of the bill without amendments recently stalled in the House. In response, House leadership cooked up several new provisions—including the coaching buyout and international athlete limit—to bring together a winning coalition. They were successful, sending a new version of the PCSA back to the Senate on Tuesday night after a 218-205 vote.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Is everyone on board with this bill?</strong></p><p style=\"margin-top:0;margin-bottom:1.25em;\">Many Democrats oppose the legislation, as do some prominent labor and civil rights groups, including the NAACP and AFL-CIO. They see the bill as an infringement upon the rights of college athletes, given that professional sports allow many of these issues—from player pay to movement—to be negotiated through collective bargaining. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I urge [senators] to reject this legislation and start over next year with athletes at the table,” Rep. Lori Trahan (D., Mass.), said in a statement Tuesday night. “The young men and women who put their bodies on the line for their schools every day deserve better, and we can deliver it.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Plus, the latest version of the bill has created some new detractors. While coaches associations like the American Football Coaches Association originally supported the bill, they have now taken a strong stance against the coaching buyout limit. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">And Olympic sports groups, like the Intercollegiate Tennis Association, have voiced concerns about the international athlete restrictions. Some hockey teams are up in arms over the potential loss of Canadian players, and coaches in other sports like basketball have voiced concerns. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">“This can only be interpreted as an act of discrimination toward a class of student-athletes that have done nothing wrong and have added tremendous value to the NCAA for nearly as long as it has existed,” Arizona men’s basketball coach Tommy Lloyd said Thursday. “There should be no world where U.S. immigration policy should overlap with college athletics.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><em>This explanatory article may be periodically updated.</em></p>",
+      "id": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-6d506cb5",
+      "url": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-6d506cb5",
+      "external_url": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-6d506cb5",
+      "image": "https://images.wsj.net/im-44349841?width=700&height=466"
+    },
+    {
+      "title": "How a Top CNBC Anchor Wound Up in Warren Buffett’s Will",
+      "date_published": "2026-12-18T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-18T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Krystal Hur",
+          "url": "https://www.wsj.com/news/author/krystal-hur"
+        },
+        {
+          "name": "Alexandra Bruell",
+          "url": "https://www.wsj.com/news/author/alexandra-bruell"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Warren Buffett being interviewed by reporters with Fox Business and CNBC microphones.\" src=\"https://images.wsj.net/im-63771438?width=700&height=700\"></picture></figure><figcaption><figcaption>Warren Buffett spoke with Becky Quick of CNBC during the Berkshire Hathaway shareholders meeting in 2018.</figcaption> <span>Brendan Sullivan/<wbr>Omaha World-Herald/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">It started with a photo.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">CNBC reporter Becky Quick was moving up the line of journalists to get her allotted five minutes with Warren Buffett at the 2005 <span><a href=\"https://www.wsj.com/market-data/stock/brk.b?mod=article_chiclet\">Berkshire Hathaway</a> <a href=\"https://www.wsj.com/market-data/stock/brk.b?mod=article_chiclet\">BRK.B <span>1.81%</span><span><span>increase; green up pointing triangle</span></span></a></span> annual meeting, weighing potential questions. She went with: Could they get a picture together?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Nearly two decades later, the Oracle of Omaha recommended Quick as a backup executor for his estate and named her as one of the beneficiaries of a $20 million trust for medical and financial emergencies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Along the way, Quick forged a close working relationship—and, ultimately, friendship—with the billionaire, helping propel her rise at CNBC. As she became the go-to interviewer and unofficial Warren Whisperer, CNBC landed hours of new, exclusive content that attracted Buffett-obsessed viewers, turning the connection into a strategic imperative. There were corporate ties between CNBC and Buffett as well, courtesy of a Berkshire board member who became NBCUniversal’s CEO in 2011.</p>",
+      "id": "https://www.wsj.com/business/media/warren-buffett-will-becky-quick-cnbc-702e0c44?mod=hp_featst_pos3",
+      "url": "https://www.wsj.com/business/media/warren-buffett-will-becky-quick-cnbc-702e0c44?mod=hp_featst_pos3",
+      "external_url": "https://www.wsj.com/business/media/warren-buffett-will-becky-quick-cnbc-702e0c44?mod=hp_featst_pos3",
+      "image": "https://images.wsj.net/im-63771438?width=700&height=700"
+    },
+    {
+      "title": "Dan Carney, Pizza Hut Co-Founder Who Pioneered Fast-Food Franchising, Dies at 95",
+      "date_published": "2026-12-18T15:00:00.0000000+00:00",
+      "date_modified": "2026-12-18T15:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jon Mooallem",
+          "url": "https://www.wsj.com/news/author/jon-mooallem"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Pizza Hut co-founder Dan Carney sits in front of a U.S. map showing store locations marked with pushpins.\" src=\"https://images.wsj.net/im-11908463?width=700&height=762\"></picture></figure><figcaption><figcaption>Dan Carney with a map showing Pizza Hut store locations.</figcaption> <span>Wichita State University</span></figcaption></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">In November 1957, a Saturday Evening Post article described a downtrodden <a href=\"https://www.wsj.com/topics/place/new-jersey\">New Jersey</a> truck driver who, having grown sick of “smoke, traffic jams, rude cops and ruder drivers,” had settled out West, opened his own restaurant and achieved a kind of bucolic, entrepreneurial bliss.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The man was capitalizing on a new food craze—something called “pizza,” the magazine wrote: “a delectable pungent Italian concoction [that] is giving the hot dog a run for the money as the favorite American snack!”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Dan Carney had just turned 26 and was helping run his family’s grocery store in Wichita, Kan., when the market’s landlady, Molly Mollohan, handed him that article and pitched him an idea. Mollohan owned the squat, 500-square-foot brick building next to the Carneys’ market as well, and was trying to rid herself of its current occupant. She wanted Carney to take over the space and become a pizza guy, too.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I didn’t know anything at the time about pizzas,” Carney later told the Wichita Eagle. Nor did he have any money. But, like the truck driver in the magazine, Carney was looking for something of his own—a better life. So he borrowed $600 from his mother and enlisted his 19-year-old brother Frank as a partner. A third partner, John Bender—a neighbor of one of the Carneys’ sisters—was also brought on initially, because he knew how to make sauce.</p>",
+      "id": "https://www.wsj.com/business/hospitality/dan-carney-pizza-hut-founder-dies-a4908a58?mod=hp_featst_pos4",
+      "url": "https://www.wsj.com/business/hospitality/dan-carney-pizza-hut-founder-dies-a4908a58?mod=hp_featst_pos4",
+      "external_url": "https://www.wsj.com/business/hospitality/dan-carney-pizza-hut-founder-dies-a4908a58?mod=hp_featst_pos4",
+      "image": "https://images.wsj.net/im-11908463?width=700&height=762"
+    },
+    {
+      "title": "See How the Massive Population Slowdown Played Out Across America",
+      "date_published": "2026-12-18T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-18T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Paul Overberg",
+          "url": "https://www.wsj.com/news/author/paul-overberg"
+        },
+        {
+          "name": "Rachel Wolfe",
+          "url": "https://www.wsj.com/news/author/rachel-wolfe"
+        },
+        {
+          "name": "Brian McGill",
+          "url": "https://www.wsj.com/news/author/brian-mcgill"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-60216035/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">The immigration drop-off that <a href=\"https://www.wsj.com/economy/u-s-population-growth-stalls-as-more-people-leave-nation-than-arrive-0c872eb0?mod=article_inline\">brought the U.S. population to a near standstill</a> is playing out differently across the country.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">U.S. immigration went negative in the year ended June 30, a sharp swing from a gain of nearly 1.3 million the prior year, <a href=\"https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html\">new Census Bureau estimates show</a>. Just three states—Texas, California and Florida—accounted for 41% of the drop and, together with New York and North Carolina, made up half.</p>",
+      "id": "https://www.wsj.com/us-news/see-how-the-massive-population-slowdown-played-out-across-america-c435d19f?mod=WSJ_home_feature_1_pos_1",
+      "url": "https://www.wsj.com/us-news/see-how-the-massive-population-slowdown-played-out-across-america-c435d19f?mod=WSJ_home_feature_1_pos_1",
+      "external_url": "https://www.wsj.com/us-news/see-how-the-massive-population-slowdown-played-out-across-america-c435d19f?mod=WSJ_home_feature_1_pos_1",
+      "image": "https://images.wsj.net/im-60216035/social"
     },
     {
       "title": "Five Key Takeaways From Lutnick’s Fiery Senate Hearing",
@@ -90,314 +387,6 @@
       "url": "https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1?mod=hp_lead_pos5",
       "external_url": "https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1?mod=hp_lead_pos5",
       "image": "https://images.wsj.net/im-30304601?width=700&height=466"
-    },
-    {
-      "title": "What’s Next for the Epstein Files After Congress Overrides Trump’s Veto",
-      "date_published": "2026-12-17T19:36:00.0000000+00:00",
-      "date_modified": "2026-12-17T19:36:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Maya Davis",
-          "url": "https://www.wsj.com/news/author/maya-davis"
-        },
-        {
-          "name": "Sadie Gurman",
-          "url": "https://www.wsj.com/news/author/sadie-gurman"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"An undated photograph of Jeffrey Epstein seated at a table.\" src=\"https://images.wsj.net/im-97890401?width=700&height=536\"></picture></figure><figcaption><figcaption>An undated photograph of Jeffrey Epstein in an unidentified location released by the Justice Department.</figcaption> <span>U.S. Justice Department/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The Justice Department faces renewed pressure to release more records tied to <a href=\"https://www.wsj.com/topics/person/jeffrey-epstein\">Jeffrey Epstein</a> after Congress <a href=\"https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1?mod=article_inline\">voted to override a veto</a> by President Trump.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Congress passed the Epstein Files Transparency Act II, a bill that allows litigation against the DOJ that could result in the release of more records tied to the late sex offender and his accomplice Ghislaine Maxwell.</p>",
-      "id": "https://www.wsj.com/politics/policy/whats-next-for-the-epstein-files-after-congress-overrides-trumps-veto-efd613c0",
-      "url": "https://www.wsj.com/politics/policy/whats-next-for-the-epstein-files-after-congress-overrides-trumps-veto-efd613c0",
-      "external_url": "https://www.wsj.com/politics/policy/whats-next-for-the-epstein-files-after-congress-overrides-trumps-veto-efd613c0",
-      "image": "https://images.wsj.net/im-97890401?width=700&height=536"
-    },
-    {
-      "title": "Cyberattacks Affect Nearly 40 State Unemployment Offices",
-      "date_published": "2026-12-18T02:12:00.0000000+00:00",
-      "date_modified": "2026-12-18T02:12:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Dan Frosch",
-          "url": "https://www.wsj.com/news/author/dan-frosch"
-        },
-        {
-          "name": "Paul Kiernan",
-          "url": "https://www.wsj.com/news/author/paul-kiernan"
-        },
-        {
-          "name": "Shradha Dinesh",
-          "url": "https://www.wsj.com/news/author/shradha-dinesh"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A person rides a bicycle past the Frances Perkins Department of Labor Building in Washington, DC.\" src=\"https://images.wsj.net/im-92571730?width=700&height=466\"></picture></figure><figcaption><figcaption>The U.S. Department of Labor headquarters in Washington, D.C. </figcaption> <span>Anna Moneymaker/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A wave of cyberattacks has affected close to 40 state unemployment-insurance systems, a federal official with knowledge of the matter said Thursday.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The figure is far higher than previously reported about the scope of the attacks. Not all of the attempted incursions were successful. But they forced several states to suspend unemployment checks to tens of thousands of unemployed Americans. Some states’ systems were breached, according to state officials, while others fended off attacks. A number of states temporarily took their unemployment systems offline to implement security updates and have since restored them.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
-      "id": "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f?mod=hp_lead_pos6",
-      "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f?mod=hp_lead_pos6",
-      "external_url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f?mod=hp_lead_pos6",
-      "image": "https://images.wsj.net/im-92571730?width=700&height=466"
-    },
-    {
-      "title": "They Promised to Get a Million Migrants to Self-Deport. It Was a $1.4 Billion Bust.",
-      "date_published": "2026-12-18T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-18T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Shane Shifflett",
-          "url": "https://www.wsj.com/news/author/shane-shifflett"
-        },
-        {
-          "name": "Michelle Hackman",
-          "url": "https://www.wsj.com/news/author/michelle-hackman"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Hours before Donald Trump took office at noon on Jan. 20, 2025, the Department of Homeland Security received what appeared to be a generic email to a generic inbox.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Dear Sir or Madam,” William Walters, a former State Department physician, wrote. “Please find attached our unsolicited proposal.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">It was a pitch to run a new program to help the incoming president meet his goal of deporting millions of immigrants illegally in the country, by persuading one million of them to voluntarily depart. The immigrants would receive transportation and a $1,000 exit bonus in exchange, saving the government from having to pay the much greater expenses of arresting and detaining them, according to the email and U.S. officials familiar with the proposal.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The government ultimately took Walters up on it, and from May 2025 through last month, has shelled out nearly $1.4 billion to the companies of the Trump ally.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Despite the program’s goals, just 83,000 people self-deported as of November 2026. An additional 89,000 people, who were already held in detention and therefore didn’t save on the costs the program was designed to avoid, were given the payout to leave the country. The contract is scheduled to end Jan. 29.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The contract grew to include a plan to buy planes DHS said would be used for deportations—although they haven’t so far been used in that way. It was forged outside the competitive contracting process and is now one of several under investigation by both the Justice Department and congressional Democrats. The Democrats have promised to escalate inquiries into DHS spending and management when they take power in January.</p>",
-      "id": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?mod=hp_lead_pos7",
-      "url": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?mod=hp_lead_pos7",
-      "external_url": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?mod=hp_lead_pos7"
-    },
-    {
-      "title": "Exclusive | The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
-      "date_published": "2026-12-18T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-18T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Nick Kostov",
-          "url": "https://www.wsj.com/news/author/nick-kostov"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of Ursula Andress and Eric Freymond with a snake and a luxury handbag against a cityscape.\" src=\"https://images.wsj.net/im-39553251?width=1280&height=899\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">GENEVA—In their yearslong efforts to unravel one of the most epic and baffling financial sagas of the century, authorities in <a href=\"https://www.wsj.com/topics/place/switzerland\">Switzerland</a> and France have been tracing the dealings of Eric Freymond, the late Swiss wealth manager who handled the fortunes of some of Europe’s richest people.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Now another of Freymond’s clients is providing investigators with fresh leads: Ursula Andress, the Swiss actress who emerged from the sea in a white bikini in 1962 in “Dr. No” to become the world’s first Bond girl.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Andress, 90, says some 18 million Swiss francs, or $21 million, of her personal fortune is gone.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">How a fiercely private woman who took pride in her financial savvy lost much of her life savings is a tale of shadowy bank transfers, fine art and obscure African ventures. It involves the missing fortune of an heir to a luxury giant, a suicide and opulent settings from Italian palazzos to Alpine chalets.</p>",
-      "id": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=hp_lead_pos8",
-      "url": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=hp_lead_pos8",
-      "external_url": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=hp_lead_pos8",
-      "image": "https://images.wsj.net/im-39553251?width=1280&height=899"
-    },
-    {
-      "title": "A Gas Crisis Is Keeping Schools Closed and Turning Lights Out in Iran",
-      "date_published": "2026-12-18T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-18T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Benoit Faucon",
-          "url": "https://www.wsj.com/news/author/benoit-faucon"
-        },
-        {
-          "name": "Hamraz Bayan",
-          "url": "https://www.wsj.com/news/author/hamraz-bayan"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A woman walks down the stairs of a building using her mobile phone for light during a power outage in Tehran.\" src=\"https://images.wsj.net/im-19105085?width=700&height=466\"></picture></figure><figcaption><figcaption>A woman walks down the stairs of a building using the light from her mobile phone during a power outage in Tehran.</figcaption> <span>Atta Kenare/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">In an office illuminated by a single desk lamp, Iranian President Masoud Pezeshkian worked in front of a state television crew while wearing a coat, a sweater and a button-up shirt. His visual and verbal message: Even he had cut back on energy use amid a growing natural-gas crisis.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“You don’t need to turn all of this on to get your work done,” he said, gesturing to the light fittings around him. “There is enough light.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
-      "id": "https://www.wsj.com/world/middle-east/a-gas-crisis-is-keeping-schools-closed-and-turning-lights-out-in-iran-94d11ddd?mod=hp_lead_pos10",
-      "url": "https://www.wsj.com/world/middle-east/a-gas-crisis-is-keeping-schools-closed-and-turning-lights-out-in-iran-94d11ddd?mod=hp_lead_pos10",
-      "external_url": "https://www.wsj.com/world/middle-east/a-gas-crisis-is-keeping-schools-closed-and-turning-lights-out-in-iran-94d11ddd?mod=hp_lead_pos10",
-      "image": "https://images.wsj.net/im-19105085?width=700&height=466"
-    },
-    {
-      "title": "Exclusive | Designer Behind Trump’s Washington Golf Course Renovation Cuts Ties With Project",
-      "date_published": "2026-12-18T00:48:00.0000000+00:00",
-      "date_modified": "2026-12-18T00:48:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Reese Gorman",
-          "url": "https://www.wsj.com/news/author/reese-gorman"
-        },
-        {
-          "name": "Meridith McGraw",
-          "url": "https://www.wsj.com/news/author/meridith-mcgraw"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A golfer walks toward the putting green at the East Potomac Park Golf Center.\" src=\"https://images.wsj.net/im-27223661?width=700&height=466\"></picture></figure><figcaption><figcaption>A golfer walked toward the putting green at the East Potomac Park Golf Center earlier this week.</figcaption> <span>Andrew Harnik/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—Renowned golf course architect Tom Fazio is no longer involved in President Trump’s expansive overhaul of a public golf course in Washington, according to people with knowledge of the matter.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">One of the people said Fazio’s firm, Fazio Design, stopped working on the redesign of East Potomac Golf Course earlier this year, citing scheduling conflicts.</p>",
-      "id": "https://www.wsj.com/politics/policy/designer-behind-trumps-washington-golf-course-renovation-cuts-ties-with-project-40b6fd9d?mod=hp_lead_pos11",
-      "url": "https://www.wsj.com/politics/policy/designer-behind-trumps-washington-golf-course-renovation-cuts-ties-with-project-40b6fd9d?mod=hp_lead_pos11",
-      "external_url": "https://www.wsj.com/politics/policy/designer-behind-trumps-washington-golf-course-renovation-cuts-ties-with-project-40b6fd9d?mod=hp_lead_pos11",
-      "image": "https://images.wsj.net/im-27223661?width=700&height=466"
-    },
-    {
-      "title": "Essay | The Gentle Parenting Backlash Has Arrived",
-      "date_published": "2026-12-17T18:00:00.0000000+00:00",
-      "date_modified": "2026-12-17T18:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Emma Rosenblum",
-          "url": "https://www.wsj.com/news/author/emma-rosenblum"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"\" src=\"https://images.wsj.net/im-05646591?width=700&height=697\"></picture></figure><figcaption><figcaption></figcaption> <span>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">This fall, Alex Cooper’s popular celebrity interview podcast, Call Her Daddy, <a href=\"https://www.youtube.com/watch?v=xzqhunEabs0\">featured an unexpected guest</a>: Dr. Becky Kennedy, a clinical psychologist who rose to prominence by offering <a href=\"https://www.wsj.com/topics/subject/parenting\">parenting</a> advice on Instagram during the pandemic. Cooper, then pregnant with her first child, immediately launched into the topic that Dr. Becky had helped popularize: gentle parenting, a child-rearing philosophy that emphasizes emotional validation and empathy over traditional authority.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I was so excited to ask you about this because I know it’s very buzzy. It’s very controversial,” Cooper said. “Where do you stand?”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Kennedy waffled a bit before landing the plane. “The term gentle parenting, what can I say, has never appealed to me…Gentle is just so far down the list of how I would describe myself,” she said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For parents listening to the interview, Kennedy’s remarks were eye-opening. <em>The gentle parenting lady is saying no to gentle parenting?</em> But Kennedy, whose parenting-advice company, Good Inside, has grown into a mini empire, <a href=\"https://fortune.com/2026/02/27/dr-becky-kennedy-good-inside-revenue-leadership-playbook-for-parenting-34-million-a-year-business/\">with $34 million in revenue in 2025 and more than 100,000 paying subscribers</a>, has a knack for reading the room. And her evolution—from videos of herself hiding from her children in the closet to proselytizing firm boundary-setting—is particularly attuned to our current moment. (“Dr. Becky’s core philosophy hasn’t changed since she published her book in 2022—she advocates for sturdy parenting, not gentle,” says a Good Inside spokesperson.)</p>",
-      "id": "https://www.wsj.com/lifestyle/relationships/gentle-parenting-backlash-discipline-b8f097fc?mod=hp_featst_pos4",
-      "url": "https://www.wsj.com/lifestyle/relationships/gentle-parenting-backlash-discipline-b8f097fc?mod=hp_featst_pos4",
-      "external_url": "https://www.wsj.com/lifestyle/relationships/gentle-parenting-backlash-discipline-b8f097fc?mod=hp_featst_pos4",
-      "image": "https://images.wsj.net/im-05646591?width=700&height=697"
-    },
-    {
-      "title": "‘Dune’ Was Supposed to Flop. Instead It’s Turned Into a $1 Billion Franchise.",
-      "date_published": "2026-12-18T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-18T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Esther Zuckerman",
-          "url": "https://www.wsj.com/news/author/esther-zuckerman"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Timothée Chalamet with a shaved head and blue eyes, wearing a brown robe and holding a sword, with guards standing behind him in a scene from Dune: Part Three.\" src=\"https://images.wsj.net/im-61636153?width=700&height=317\"></picture></figure><figcaption><figcaption></figcaption> <span>Everett Collection</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">It was never guaranteed to be a billion-dollar franchise.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Nobody thought ‘Dune’ could be conquered,” said Paul Dergarabedian, head of marketplace trends at Rentrak, a company that tracks box-office data. “On paper you would have said you’re insane to throw hundreds of millions of dollars at this.”</p>",
-      "id": "https://www.wsj.com/arts-culture/film/dune-was-supposed-to-flop-instead-its-turned-into-a-1-billion-franchise-bdd3e5ee?mod=hp_featst_pos5",
-      "url": "https://www.wsj.com/arts-culture/film/dune-was-supposed-to-flop-instead-its-turned-into-a-1-billion-franchise-bdd3e5ee?mod=hp_featst_pos5",
-      "external_url": "https://www.wsj.com/arts-culture/film/dune-was-supposed-to-flop-instead-its-turned-into-a-1-billion-franchise-bdd3e5ee?mod=hp_featst_pos5",
-      "image": "https://images.wsj.net/im-61636153?width=700&height=317"
-    },
-    {
-      "title": "U.S. Population Growth Stalls as More People Leave Nation Than Arrive",
-      "date_published": "2026-12-17T15:25:00.0000000+00:00",
-      "date_modified": "2026-12-17T18:06:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Rachel Wolfe",
-          "url": "https://www.wsj.com/news/author/rachel-wolfe"
-        },
-        {
-          "name": "Paul Overberg",
-          "url": "https://www.wsj.com/news/author/paul-overberg"
-        },
-        {
-          "name": "Alana Pipe",
-          "url": "https://www.wsj.com/news/author/alana-pipe"
-        }
-      ],
-      "tags": [],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">The U.S. population just grew at the slowest pace in more than a century.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The reason: More people left the country in the year ended June 30 than arrived, as international migration hit its lowest point in 72 years, <a href=\"https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html\">the Census Bureau said</a> Thursday. That left births outnumbering deaths as the sole engine keeping the U.S. growing, though at a slow pace because Americans are having fewer babies.</p>",
-      "id": "https://www.wsj.com/economy/u-s-population-growth-stalls-as-more-people-leave-nation-than-arrive-0c872eb0?mod=WSJ_home_feature_1_pos_1",
-      "url": "https://www.wsj.com/economy/u-s-population-growth-stalls-as-more-people-leave-nation-than-arrive-0c872eb0?mod=WSJ_home_feature_1_pos_1",
-      "external_url": "https://www.wsj.com/economy/u-s-population-growth-stalls-as-more-people-leave-nation-than-arrive-0c872eb0?mod=WSJ_home_feature_1_pos_1"
-    },
-    {
-      "title": "Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
-      "date_published": "2026-12-18T00:16:00.0000000+00:00",
-      "date_modified": "2026-12-18T00:16:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Gina Heeb",
-          "url": "https://www.wsj.com/news/author/gina-heeb"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A man in a suit uses an ATM at a Chase Bank branch in New York City.\" src=\"https://images.wsj.net/im-43843574?width=700&height=466\"></picture></figure><figcaption><figcaption>A man using an ATM at a bank branch near Grand Central Terminal in New York City.</figcaption> <span>Timothy Mulcare for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">American banks tasked with the protection of trillions of dollars and troves of data suddenly find themselves up against unprecedented cybersecurity threats.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Bank executives have been rattled by recent waves of cyberattacks with AI-supercharged speed and sophistication, according to people familiar with the matter. Several megabanks have internally assessed with high probability that China and other state actors are behind a significant portion of these attacks, the people said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
-      "id": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=WSJ_home_feature_1_pos_2",
-      "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=WSJ_home_feature_1_pos_2",
-      "external_url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=WSJ_home_feature_1_pos_2",
-      "image": "https://images.wsj.net/im-43843574?width=700&height=466"
-    },
-    {
-      "title": "GOP-Led House Votes to Override Trump’s Veto of Epstein Files Bill",
-      "date_published": "2026-12-17T05:00:00.0000000+00:00",
-      "date_modified": "2026-12-17T15:51:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ken Thomas",
-          "url": "https://www.wsj.com/news/author/ken-thomas"
-        },
-        {
-          "name": "Maya Davis",
-          "url": "https://www.wsj.com/news/author/maya-davis"
-        },
-        {
-          "name": "Natalie Andrews",
-          "url": "https://www.wsj.com/news/author/natalie-andrews"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"President Donald Trump arrives for a news conference.\" src=\"https://images.wsj.net/im-30304601?width=700&height=466\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The bill, called the Epstein Files Transparency Act II, would allow state prosecutors and survivors of Epstein’s crimes to sue the Justice Department over records related to the convicted sex offender that it has withheld or redacted. The legislation would also let members of Congress request full, unredacted access to the files.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The House veto override vote represented a fierce condemnation of Trump in the aftermath of November’s midterm drubbing of Republicans and was among the final legislative actions taken by the House before Democrats take control of both chambers next month. Rank-and-file Republicans noted that they had previously approved the legislation with more than 400 votes—and expressed shock that the president would veto it.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“We can’t get that kind of vote on naming a post office in this body. We can’t get that kind of vote to agree the sun’s coming up today. So it’s shocking that he would do this,” said departing Rep. Ralph Norman (R., S.C.). “This is a moral issue. It’s evil what happened with <a href=\"https://www.wsj.com/topics/person/jeffrey-epstein\">Jeffrey Epstein</a>.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Trump had <a href=\"https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1?mod=article_inline\">issued the veto</a> late Wednesday just ahead of a midnight deadline. In a message read on the floor of the House by a clerk, he called the legislation unconstitutional and repeated his past complaints about the Epstein files, calling it “yesterday’s news.” He called it a diversion by Democrats and said the bill wouldn’t “result in any additional public transparency.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Instead, Trump said, the measure would harm Epstein’s victims and innocent witnesses. Trump said lawmakers were aware of the bill’s flaws but “are petrified of standing up against it because they may be wrongly accused of aiding and abetting Epstein. They have the ‘Epstein Yips.’ I have never had the yips.” In a Truth Social post Thursday morning, Trump warned lawmakers against overturning his “rather courageous” veto.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"U.S. Rep. Thomas Massie speaks at a press conference outside the U.S. Capitol.\" src=\"https://images.wsj.net/im-50723978?width=700&height=466\"></picture></figure><figcaption><figcaption>Rep. Thomas Massie (R-KY) speaks during a press conference calling for the passage of the Epstein Files Transparency Act II.</figcaption> <span>Finn Gomez/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Both Republicans and Democrats had called to override the president.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“We have shrunken. Our powers have atrophied. We are supposed to be a coequal branch,” said departing Rep. Thomas Massie (R., Ky.), who has led the push to release more files tied to the disgraced financier. Massie helped spearhead the initial release of Epstein documents last year, and Trump later engineered Massie’s ouster from the House.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“He is calling us cowards. He is daring us to refute his veto, to override it. We are not cowards. We are not mice. We are men and women and let’s show him that,” Massie said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“President Trump wouldn’t sign the bill to release the full Epstein files, but he did sign Jeffrey Epstein’s birthday card,” said Rep. James Walkinshaw (D., Va.), holding up an image of the letter bearing Trump’s signature that contained typewritten text framed by the outline of a naked woman. “He’s done everything in his power to prevent the truth from coming out. Enough is enough.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Trump and Epstein socialized in the 1990s. When Epstein was arrested a second time in 2019, Trump said he hadn’t talked to Epstein in about 15 years. Epstein associate Ghislaine Maxwell collected letters from Trump and dozens of Epstein’s other associates for a 2003 birthday album, according to documents <a href=\"https://www.wsj.com/us-news/law/epstein-birthday-book-congress-9d79ab34?mod=article_inline\">reviewed by The Wall Street Journal</a>. Trump has called it fake.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Senators have also criticized the veto.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“This is one of the most pathetic presidential vetoes of all time,” said Democratic Senate Leader Chuck Schumer of New York.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I urge the House to override the president’s veto immediately so the Senate can do the same and enact this bill into law,” said Sen. Tom Cotton (R., Ark.).</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Earlier this month, the bill passed 419-4 in the House and then cleared the Senate through unanimous consent. It was presented to the White House on Dec. 4, and under the Constitution the president had 10 days—excluding Sundays—to act.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A Justice Department representative called the bill unconstitutional. “The Department shares the goal of securing justice for victims. But legislation must not conflict with existing federal law, including statutes that protect victims and privacy, and it must not compromise ongoing investigations or impair DOJ’s ability to carry out its mission,” the spokesperson said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The override vote came about a year after Congress first passed legislation to make public a trove of government files related to Epstein. That prompted the release of millions of pages of documents. Trump had initially objected to the effort, but later relented and <a href=\"https://www.wsj.com/politics/policy/trump-signs-bill-authorizing-release-of-epstein-files-34d1a7a8?mod=article_inline\">signed the measure</a> into law.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In November, Massie and Rep. Ro Khanna (D., Calif.)—the duo who also drove last year’s Epstein vote—gathered the 218 signatures needed to force a vote on the new legislation. All House Democrats signed the petition, along with Massie and three other departing Republicans.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Democrats have vowed to impose more scrutiny of Epstein in the new Congress. Rep. Robert Garcia (D., Calif.) has pledged to lead Epstein investigations when he takes over the Oversight Committee in January.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">This is the third veto of Trump’s term. The <a href=\"https://www.wsj.com/politics/policy/trump-veto-lauren-boebert-colorado-water-project-f1888c08?mod=article_inline\">two prior vetoes</a> centered on noncontroversial bills related to a Colorado water pipeline project and land use in Florida, seen as efforts by Trump to punish wayward Republicans. Neither of those vetoes was overridden.</p>",
-      "id": "https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1?mod=hp_lead_pos1",
-      "url": "https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1?mod=hp_lead_pos1",
-      "external_url": "https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1?mod=hp_lead_pos1",
-      "image": "https://images.wsj.net/im-30304601?width=700&height=466"
-    },
-    {
-      "title": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
-      "date_published": "2026-12-17T12:26:00.0000000+00:00",
-      "date_modified": "2026-12-17T15:35:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Max Colchester",
-          "url": "https://www.wsj.com/news/author/max-colchester"
-        },
-        {
-          "name": "David Luhnow",
-          "url": "https://www.wsj.com/news/author/david-luhnow"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Screen grab of the chamber of peers in the House of Lords during a debate\" src=\"https://images.wsj.net/im-30207159?width=700&height=394\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">“This should no longer be part of our democracy. We have to rewire the country, top to bottom,” Burnham’s government said on Thursday in a document called “Hope for Britain” that lays out a 10-year plan for governing.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Lords is made up of around 800 lifelong lawmakers, a combination of British grandees and political appointments, ranging from eminent scientists to retired cricket players, the archbishop of Canterbury and cronies of former prime ministers. It is the largest such body in the world, according to <a href=\"https://lordslibrary.parliament.uk/second-chambers-around-the-world-size-and-membership/\">a study by the House of Lords</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The prospect of a full overhaul of a major and longstanding institution sets the scene for months of political wrangling at a time when the government is already confronting myriad other crises, from sclerotic economic growth to the wars in Ukraine and Iran.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The proposal is also likely to face opposition from the House of Lords itself, which may be asked to vote itself out of existence. Even Buckingham Palace is weighing in, with King Charles III’s spokesman saying discussions are under way with Downing Street about what the overhaul would mean in practice.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“You may have to go through the House of Lords to abolish the House of Lords. If they are being abolished, there’s nothing to stop them being as difficult as they want,” said Tony Travers, an expert in politics at the London School of Economics.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Many Brits have a love-hate relationship with the Lords, which is decried as anachronistic but also lauded as a necessary check on the power of the lower house, the Commons. Its ermine-clad members have long been seen as a quaint reminder of a bygone age.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The body is an anomaly among Western democracies because its members are all appointed. Partly as a result of that, it has far weaker powers than similar bodies like the U.S. Senate. It cannot, for instance, legislate on matters related to the budget or taxes.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Britain's Prime Minister Andy Burnham delivering a speech in Parliament.\" src=\"https://images.wsj.net/im-21701906?width=700&height=468\"></picture></figure><figcaption><figcaption>Prime Minister Andy Burnham spoke in the House of Commons on Thursday.</figcaption> <span>PRU/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">But supporters of the Lords say the body draws on its members’ expertise to provide healthy oversight of legislation and avoids the partisan infighting that plagues the lower house.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The government said the new upper chamber would be called the “Senate of the Nations and Regions” but little detail was given on when and how the members would be chosen or how long their terms would last.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The plan said the makeup of the body would be derived from votes cast at the next general election, suggesting each party would get a percentage of seats according to the overall votes for the lower house. Analysts said members would likely be picked by political parties themselves and published in lists ahead of elections.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Since Britain doesn’t have a written constitution, there are no clear-cut rules for political overhauls like this. Much of how Britain’s political system works is due to convention and pragmatic compromise across the centuries. Any reform of the Lords would also need the blessing of the monarch.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Under U.K. legislation, the government can force laws past the House of Lords, as it did when it banned fox-hunting in the early 2000s. And there is a general convention that the House of Lords doesn’t stand in the way of an explicit commitment in a party’s pre-election manifesto, which voters use as a guide to vote.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But there is debate about whether the Labour Party did that in this case. In its 2024 pre-election manifesto, it dedicated only a few lines to the issue, vaguely promising to modernize the House of Lords and saying it was committed to eventually replacing it with “an alternative second chamber,” after a national consultation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The issue wasn’t a prominent part of the party’s pitch to voters, and that means it is unlikely to be seen as a strong enough promise to prevent the Lords from protesting, said Jill Rutter, a senior fellow at the Institute for Government, a think tank.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">While the Labour Party has a majority in the House of Commons, it is the Conservatives who form the largest group in the Lords. And some Lords are already up in arms.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“If implemented as proposed, it risks dangerously flawed legislation and U.S.-style gridlock between two elected chambers competing against one another for supremacy. That would be catastrophic for everyone,” the speaker of the House of Lords, Michael Forsyth, Baron Forsyth of Drumlean, said. He questioned whether the issue should be a government priority at a time when AI poses massive uncertainty and there is growing conflict around the world.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Another peer, Toby Young, Baron Young of Acton, said he thought a healthy majority would oppose the change. “They don’t have the constitutional authority to do this—there is no proper mandate from voters. That means it is going to cause an almighty row.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">There have already been efforts to update the Lords, which has long been criticized for being both bloated and too old, with the average age now hitting 70. Its oldest current member is the 97-year-old Baron Craig of Radley. The job is for life and members can claim £390 for each day they turn up, regardless of whether they do any work or not. There is usually a minor scandal every time a prime minister leaves office and doles out life peerages to old allies as part of a process called “resignation honors.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Some of its older traditions have been criticized as out of step with modern Britain. The U.K. and Iran are among the only countries in the world where clerics automatically get seats in the national legislature. In the Lords up to 26 Church of <a href=\"https://www.wsj.com/topics/place/england\">England</a> bishops, known as the “Lords Spiritual,” automatically have seats in the chamber and can vote on legislation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Until recently, the House of Lords and the African nation of Lesotho’s Senate were the only legislative bodies containing a hereditary element. Earlier this year, legislation was passed to fully abolish U.K. hereditary peerages, the number of which has declined steadily over the years. The Lords’ Retirement and Participation Committee recently suggested a plan for the phased retirement of older members.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">It isn’t the first time that the nation has called time on its unelected peers. The Lords was briefly abolished in 1649 after the execution of King Charles I, but was reinstated when the monarchy was re-established.</p>",
-      "id": "https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=hp_lead_pos2",
-      "url": "https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=hp_lead_pos2",
-      "external_url": "https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=hp_lead_pos2",
-      "image": "https://images.wsj.net/im-30207159?width=700&height=394"
-    },
-    {
-      "title": "The Search for Value in the Stock Market Has Become Really Weird",
-      "date_published": "2026-12-17T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-17T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "James Mackintosh",
-          "url": "https://www.wsj.com/news/author/james-mackintosh"
-        }
-      ],
-      "content_html": "<img alt=\"James Mackintosh\" src=\"https://images.wsj.net/im-66905517\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">This is one of those moments that makes Wall Street pay attention: It is only the second time that value has been recorded as more expensive than growth, and the last time was one of the best times in history to buy growth stocks. If this is a repeat, big tech and artificial intelligence stocks that have been crushed recently would be screaming buys.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Start with the measures. The S&amp;P 500 value index is at 17.5 times estimated earnings over the next 12 months, while the growth index is at 17.4 times. Weird. Usually investors pay significantly more for growth stocks, since their earnings are expected to, well, grow.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The wider Russell 1000 version of value is still a little cheaper than its growth measure, but the gap is the narrowest since 2009—and has inverted for the index’s large-company gauge, the top 200. Also weird.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Working more normally are MSCI’s U.S. indexes, although the huge gap in valuations between cheap value and expensive growth that opened up after the pandemic has reversed. Something similar applies for “pure” growth and value indexes from S&amp;P, for which fewer stocks qualify.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Two important distortions are in play. The value indexes aren’t in fact measuring value very well, on any measure. On top of that, <a href=\"https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=article_inline\">forward PE is less useful as a valuation tool</a>, because temporarily outsize profits make many of the hottest stocks look artificially cheap when they’re probably not.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The first distortion is that many of these indexes <a href=\"https://www.wsj.com/finance/investing/the-stock-markets-bargain-bin-is-secretly-stuffed-with-ai-stocks-8fa3edbe?mod=article_inline\">include stocks few would think cheap</a>. <span><a href=\"https://www.wsj.com/market-data/stock/aapl?mod=article_chiclet\">Apple</a></span>, which trades at 35 times forward earnings, and <span><a href=\"https://www.wsj.com/market-data/stock/amzn?mod=article_chiclet\">Amazon</a></span>, at 23 times, are the biggest stocks in both the S&amp;P and Russell value indexes, despite being much more expensive than the wider market. Both stocks also feature in their respective growth indexes, with Apple the second- or third-largest holding.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Part of the issue is that the market has moved a lot since the indexes were last reconstituted. Part of it is the use of measures that don’t really work, such as price to book, which misses intangible assets. And part of it is that earnings have increased really fast, making measures using past earnings less relevant.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">S&amp;P is about to overhaul its value and growth indexes, introducing forward earnings, free cash flow and an improved version of book value, and abandoning share price momentum in growth. Hopefully that will shift <span><a href=\"https://www.wsj.com/market-data/stock/tsla?mod=article_chiclet\">Tesla</a></span> (177 times forward earnings) completely from value to growth—it is perhaps the least value-y stock ever to feature in a value index.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The second distortion is that forward earnings are less useful as a valuation tool than they’ve perhaps ever been. Profits soaring at some of the fastest rates in history have suppressed the price to earnings ratio, while analysts continue to expect double-digit percentage gains next year and the year after.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Yet many of these gains are temporary, as the result of the heavy spending on data centers, and they are focused in the tech sector, which is more important to growth than value. Big profits are welcome to investors, but if they don’t expect them to repeat every year, they won’t put a high valuation on them.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Some of the examples are extreme: memory-chip-maker <span><a href=\"https://www.wsj.com/market-data/stock/mu?mod=article_chiclet\">Micron</a></span> (a growth stock, says S&amp;P, reasonably enough) trades at just four times forward earnings, as investors think its superhigh profit margins will return to normal in future.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A basic principle applies across almost all the stocks that have benefited from one of history’s biggest capital spending booms: Even if it doesn’t turn to bust, it will last a few years, then spending will drop to maintenance-only. No more building or equipping data centers means lower profits, while supply catching up with demand for parts and chips will mean lower margins, too.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">All this probably means that the crossover in the valuations of value and growth isn’t the indicator it was in the financial crisis of 2008-9. Back then, it came amid a meltdown in the financial system, before which value had beaten growth throughout the bull market. Recently, value has beaten growth as hot AI stocks fell, but it has barely begun to compensate for a decade and a half of lagging behind.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I don’t think the drop in AI is done, not least because hopes for earnings growth haven’t yet begun to fade. But I’m not as convinced of this as I once was, because AI-related stocks have fallen so much (<span><a href=\"https://www.wsj.com/market-data/stock/crwv?mod=article_chiclet\">Coreweave</a></span>, at the bleeding edge of data-center development, is down 70% from this year’s high).</p><p style=\"margin-top:0;margin-bottom:1.25em;\">At some point, these stocks will have fallen so much they genuinely count as cheap. But given the distortions, good luck figuring that out.</p>",
-      "id": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=hp_lead_pos3",
-      "url": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=hp_lead_pos3",
-      "external_url": "https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=hp_lead_pos3",
-      "image": "https://images.wsj.net/im-66905517"
-    },
-    {
-      "title": "We’re Watching the Wrong Stock Market Target",
-      "date_published": "2026-12-17T11:16:00.0000000+00:00",
-      "date_modified": "2026-12-17T11:16:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Spencer Jakab",
-          "url": "https://www.wsj.com/news/author/spencer-jakab"
-        }
-      ],
-      "content_html": "<img alt=\"Spencer Jakab\" src=\"https://images.wsj.net/im-96692882\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>Company</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>Last</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>Chg</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>Chg%</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>E-Mini S&amp;P 500 Future Continuous Contract</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>7,195.00</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>162.25</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>2.31%</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>E-Mini Dow Continuous Contract</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>48,957.00</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>638.00</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>1.32%</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>E-Mini Nasdaq 100 Index Continuous Contract</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>27,358.50</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>838.25</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>3.16%</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>U.S. 10 Year Treasury Note</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>4.97</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>0.07</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>1.39%</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>Crude Oil Continuous Contract</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>80.91</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>2.57</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>3.28%</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>Gold Continuous Contract</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>3,693.50</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>54.70</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span>1.50%</span></p><p style=\"margin-top:0;margin-bottom:1.25em;\">Market Data as of&nbsp;</p><h4>Great expectations</h4><p style=\"margin-top:0;margin-bottom:1.25em;\">Every year Wall Street strategists violate the first rule of forecasting—never mention a number and a date in the same sentence.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">They have no choice because year-end S&amp;P 500 price targets are an annual ritual. Strategists make it even harder on themselves by publishing the guesses well before the previous year is finished. The past several days have prompted some second thoughts.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Two investment banks, <span><a href=\"https://www.wsj.com/market-data/stock/jpm?mod=article_chiclet\">J.P. Morgan</a></span> and Jefferies, already took a mulligan and lowered their 2027 price targets this week. It’s possible that they zigged when they should have zagged. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Back at the end of 2022, on the heels of aggressive Fed rate hikes and a bear market, strategists predicted the index would fall a bit in 2023. Instead, it rallied by 23%. The average miss on consensus S&amp;P 500 price targets was a whopping 15 percentage points in the 10 years through 2025. The number has been too low in eight of them.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Strategists’ clients at big investment funds know all this and mostly take targets with a pinch of salt. But they’ll be seriously concerned if the projections underpinning them—earnings per share—are too optimistic.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Prepare for that possibility.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Forecasts for 2026, 2027 and 2028 EPS have risen throughout the year, by 18, 20 and 28 percentage points, respectively, since last December. That’s remarkable because they usually start a year too high and get trimmed by an average of 4 percentage points, <a href=\"https://am.jpmorgan.com/us/en/asset-management/adv/insights/portfolio-insights/multi-asset-solutions/research-report/charting-an-earnings-surge-powered-by-ai-capex/\">according to an analysis covering 30 years</a> by J.P. Morgan Asset Management.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">EPS forecasts are based on thousands of individual analyst projections covering every member of the index. You don’t have to look far for where most of the improvement occurred—AI-related stocks such as chip makers and hyperscalers, plus a helping hand from oil producers buoyed by the Iran war.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But earnings expansion doesn’t happen in a vacuum—it’s based on economic growth plus inflation. Get that right, estimate operating margins, and you’re most of the way to your own S&amp;P 500 profit forecast. Both growth and margins tend to revert to long-term trends.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Big bounces occur right after a recession, but EPS already has grown by 12.3% annually since 2017—nearly double the long-term average. A tax overhaul in 2017 and the temporary effects of the AI investment boom have supercharged the trend. Forecasts see it accelerating over the next two years to a pace of about 17%.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">So why are stocks flirting with losses for the year? It seems odd, but returns tend to be lackluster when long-term earnings expectations are far above normal and reality is about to set in.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Instead of price/earnings ratios suddenly becoming attractive, maybe the recent selloff is the market’s “P” having gotten way ahead of the “E.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><em>This is an edition of the Markets A.M. newsletter, preparing you for the trading day ahead with expert insight into the companies and industries set to move markets. If you’re not subscribed, <a href=\"https://www.wsj.com/newsletters/markets-am?mod=article_inline\">sign up here</a>.</em></p><h3>Stocks I’m Watching </h3><p style=\"margin-top:0;margin-bottom:1.25em;\">↗️ <a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_inline\"><strong>Nvidia</strong></a>, <a href=\"https://www.wsj.com/market-data/stock/sndk?mod=article_inline\"><strong>Sandisk</strong></a>, <a href=\"https://www.wsj.com/market-data/stock/intc?mod=article_inline\"><strong>Intel</strong></a>: Shares of the chip stocks jumped before bell, extending the tech rally into its second day.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">\uD83D\uDD0E <a href=\"https://www.wsj.com/market-data/stock/mu?mod=article_inline\"><strong>Micron</strong></a>: The memory-chip company is due to publish quarterly earnings after the closing bell. Micron is down more than a third from its record high in June, though its stock price is still more than triple where it was a year ago.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">↗️ <a href=\"https://www.wsj.com/market-data/stock/mstr?mod=article_inline\"><strong>Strategy</strong></a>: Another beneficiary of the festive cheer is bitcoin, which has given a boost to Michael Saylor’s bitcoin-buying machine.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">↘️ <a href=\"https://www.wsj.com/market-data/stock/len?mod=article_inline\"><strong>Lennar</strong></a>: The homebuilder reported <a href=\"https://www.wsj.com/business/earnings/lennar-fourth-quarter-profit-revenue-fall-on-weak-housing-market-091c5d39?mod=article_inline\">falling quarterly revenue</a>, whacking its stock price more than 6% premarket.</p><h3>One Big Chart</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">You might be worried about inflation, but the bond market isn’t. <a href=\"https://www.wsj.com/finance/investing/the-investment-bargain-for-those-who-think-the-fed-will-fail-on-inflation-cc363e22?mod=article_inline\">That creates an opportunity</a> for investors in Treasury inflation-protected securities if the Fed fails to tame rising prices.</p><h3>What I’m Reading</h3><ul><li>The stock market is getting weirder. Supposedly “cheap” stocks now fetch higher valuations than “expensive” ones. (<a href=\"https://www.wsj.com/finance/stocks/the-search-for-value-in-the-stock-market-has-become-really-weird-2cae9248?mod=article_inline\">WSJ</a>)</li><li>The dollar’s unexpected resurgence this year was driven in large part by the artificial-intelligence boom. (<a href=\"https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=article_inline\">WSJ</a>)</li><li>How Mamdani’s Amazon delivery bill could reverberate across America. (<a href=\"https://www.wsj.com/business/retail/new-york-amazon-delivery-bill-america-5c0af75b?mod=article_inline\">WSJ</a>)</li><li>Iran is widening its strikes to vessels carrying everything from gas to goats as it faces mounting economic strains from a U.S. blockade. (<a href=\"https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b?mod=article_inline\">WSJ</a>)</li><li>What will the AI trade look like in 2027? Oracle offers some clues. (<a href=\"https://www.barrons.com/articles/what-will-the-ai-trade-look-like-in-2027-oracle-offers-clues-1a76261b\">Barron’s</a>)</li></ul><h3>Today in Markets History</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">\uD83D\uDCF0 On this day in 1903, the age of airplanes began at 10:35 a.m. when Orville Wright headed into a 27-mph wind and flew about 10 feet above the sand dunes of Kitty Hawk, N.C., traveling 120 feet.</p><h3>Beyond the Newsroom</h3><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>WSJ | Buy Side:</strong> Cadence’s airtight, <a href=\"https://www.wsj.com/buyside/travel/travel-gear/cadence-holiday-small-capsule-review?mod=article_inline\">modular containers</a> will keep you or your giftee’s toiletry bag organized and spill-free.</p><h3>About Me</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">Business and finance have fascinated me for a long time. Before writing this newsletter, I edited The Wall Street Journal’s Heard on the Street team for a decade, wrote two investment books and managed a team of stock analysts at a global investment bank.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Markets A.M. newsletter prepares you for the trading day ahead, with expert insight into the companies and industries set to move markets. Send your feedback to <a>markets.am@wsj.com</a> (if you’re reading this in your inbox, you can just hit reply). For a recap of the day when the markets close, <a href=\"https://www.wsj.com/newsletters/markets-pm?mod=article_inline\">sign up for Markets P.M.</a></p>",
-      "id": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59",
-      "url": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59",
-      "external_url": "https://www.wsj.com/finance/stocks/were-watching-the-wrong-stock-market-target-b4461e59",
-      "image": "https://images.wsj.net/im-96692882"
-    },
-    {
-      "title": "U.S. Population Growth Stalls as More People Leave Nation Than Arrive",
-      "date_published": "2026-12-17T15:25:00.0000000+00:00",
-      "date_modified": "2026-12-17T16:02:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Rachel Wolfe",
-          "url": "https://www.wsj.com/news/author/rachel-wolfe"
-        },
-        {
-          "name": "Paul Overberg",
-          "url": "https://www.wsj.com/news/author/paul-overberg"
-        },
-        {
-          "name": "Alana Pipe",
-          "url": "https://www.wsj.com/news/author/alana-pipe"
-        }
-      ],
-      "tags": [],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">The U.S. had 342.3 million people on June 30, up about 508,000 or 0.15%, from the prior year, according to the Census. That was down from the 0.5% rate of growth between July 2024 and June 2025, marking an even slower pace than during the height of the Covid pandemic, when deaths surged and the southern border effectively shut out asylum seekers.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The most recent measured year was the first to entirely capture the immigration policies of President Trump’s second term. He has tightly controlled entry into the U.S. while also ramping up efforts to deport those here illegally or without permanent status.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The slight increase means the U.S. avoided its first-ever recorded population decline, aside from 1918, when soldiers overseas during World War I weren’t counted. While some other major economies of the world have contracting populations—including Japan and China—an influx of immigrants has long helped keep the U.S. squarely in the growth column.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A total of 17 states plus Washington, D.C., lost population in the most recent measured year. They were led by California and New York, two states where births outnumber deaths, but where people leaving for other states means international immigrants are also needed for growth. Other population losers include New Mexico and Illinois.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/economy/jobs/north-carolina-piedmont-triad-manufacturing-0835f741?mod=article_inline\">North Carolina</a> repeated as the state with the highest net migration from other states, meaning more people are moving there than leaving. Texas added the most people overall.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In all, 13 states saw more deaths than births. That leaves them dependent on movers—from other states or abroad—to keep growing. Nationally, births fell by 1.4% over 2025.</p>",
-      "id": "https://www.wsj.com/economy/u-s-population-growth-stalls-as-more-people-leave-nation-than-arrive-0c872eb0?mod=hp_lead_pos5",
-      "url": "https://www.wsj.com/economy/u-s-population-growth-stalls-as-more-people-leave-nation-than-arrive-0c872eb0?mod=hp_lead_pos5",
-      "external_url": "https://www.wsj.com/economy/u-s-population-growth-stalls-as-more-people-leave-nation-than-arrive-0c872eb0?mod=hp_lead_pos5"
-    },
-    {
-      "title": "China Logs 12-Hour Days While Germany Fights to Keep Its 35-Hour Week",
-      "date_published": "2026-12-17T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-17T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Stephen Wilmot",
-          "url": "https://www.wsj.com/news/author/stephen-wilmot"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Workers at a rally in Zwickau, Germany.\" src=\"https://images.wsj.net/im-64302812?width=700&height=466\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">“Volkswagen has problems. We don’t deny that. But these problems didn’t arise because you didn’t work enough or earned too much,” Gröger told the throngs of workers Tuesday outside the August Horch museum, named after the founder of Audi, who launched this town’s car industry in the early 20th century.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“We will fight!”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A signature achievement of the German labor movement, the 35-hour workweek has become a fraught emblem of the country’s fight to prevent China-driven deindustrialization at home. And it stands to become the latest casualty in a European auto industry that is upending business norms to stay competitive with cheaper, technologically advanced Chinese cars, and withstand higher tariffs in the U.S.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Thorsten Gröger of Germany’s powerful metalworkers union in Zwickau, Germany, on Tuesday.\" src=\"https://images.wsj.net/im-26674706?width=700&height=466\"></picture></figure><figcaption><figcaption>Thorsten Gröger of Germany’s powerful metalworkers union in Zwickau, Germany, on Tuesday.</figcaption> <span>Jens Schluter/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">While employees don’t necessarily work 35 hours, the number underpins contracts in a handful of industries such as autos, with additional hours of work typically associated with generous overtime pay. For the unions, adding hours to the contract would mean a pay cut as well as the unwinding of one of Germany’s hardest-won labor victories.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But for Volkswagen, additional hours for the same pay would bring savings at a particularly tough time. “We have to face reality,” said Frank Ischner, the company’s lead negotiator. “Many companies in Germany and Europe have a 40-hour working week, in some cases with significantly lower labor costs.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">China is infamous not only for low wages but for long working days known as “996”: from 9 a.m. to 9 p.m., six days a week. Daniel Wiegenstein, 66, a retiree who joined the Zwickau march in solidarity, said any comparison with China’s working hours was unrealistic. “The hours they work are extreme.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">IG Metall, Europe’s largest trade union, with roughly two million members, organized the march to put pressure on Volkswagen ahead of wage negotiations in Zwickau. The union requested the location for talks after the company this summer said it might not need its plant here.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The talks ended after about three hours Tuesday, without agreement. Another round of negotiations is scheduled for January in Hannover, where Volkswagen has another factory that it has said may not be needed.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Talks between representatives of the IG Metall union and Volkswagen in Zwickau on Tuesday.\" src=\"https://images.wsj.net/im-59273905?width=700&height=466\"></picture></figure><figcaption><figcaption>Talks in Zwickau on Tuesday included representatives from Volkswagen management, a workers' group and the IG Metall union. </figcaption> <span>Jens Schluter/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Once a no-strike clause expires at the end of this month, IG Metall is threatening to call on workers to walk out.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“If the management board wants to do this the hard way, then that’s what they’ll get,” Daniela Cavallo, Volkswagen’s top labor representative, told the workers assembled at the museum. She is leading the talks alongside Gröger for the union.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">IG Metall’s battle for the 35-hour week started in earnest in 1984 with a strike that dragged out for almost seven weeks and left half a million workers without pay. At a time of high unemployment in the country, the union presented shorter hours as a way to spread the available work across more people. Its tagline: “More time to live, love and laugh.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A deal was eventually reached to cut contracted hours to 38.5 from 40. The fight became part of union lore passed on to younger generations. A few years later, the 35-hour week was born, and it became a point of pride in Germany’s labor movement. Today, millions of skilled-trade workers are under contracts with a 35-hour week.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“All of a sudden we could have hobbies again,” said Ronja Matthes, a 23-year-old trainee technician based in nearby Dresden. “Having that taken away or threatened at least is pretty scary.”</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Union members demonstrating in Zwickau, Germany.\" src=\"https://images.wsj.net/im-06217217?width=700&height=466\"></picture></figure><figcaption><figcaption>IG Metall is threatening to call on workers to walk out once a no-strike clause expires.</figcaption> <span>Jens Schlueter/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Employees have organized their private lives around the 35-hour week, said labor representative Benjamin Stern. “The country still wants us to have children and care for the elderly. It still wants us to have time to recover. All that is bound up with the 35-hour week.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Volkswagen is the German manufacturer where IG Metall is most muscular. The state of Lower Saxony owns 20% of the company’s voting shares, tilting the balance of power toward labor on its supervisory board.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But elsewhere workers are already losing the battle. At <span><a href=\"https://www.wsj.com/market-data/quotes/XE/XETR/MBG?mod=article_chiclet\">Mercedes-Benz</a></span>, labor and union representatives earlier this month agreed with management to increase the contractual working week to 37.5 hours without additional pay as part of a deal with the company to preserve its German factories.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Mercedes agreement followed a regional bargain between employers and union bosses that allowed companies to deviate from the 35-hour week in exchange for commitments to growth investments. The deal was intended as a template for wage settlements across German industry.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A Volkswagen plant in Zwickau, Germany, with two tall smokestacks.\" src=\"https://images.wsj.net/im-89747700?width=700&height=467\"></picture></figure><figcaption><figcaption>A Volkswagen plant in Zwickau. </figcaption> <span>Axel Schmidt/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Labor costs in Germany are the highest in the world, according to a comparison by the German Association of the Automotive Industry, known as the VDA. Last year, they were almost four times as high as in Hungary—where both Mercedes-Benz and BMW have invested heavily in recent years—and roughly one-and-half times the U.S. level, the analysis shows. Germans also take more holidays and <a href=\"https://www.wsj.com/business/autos/elon-musk-german-tesla-factory-workers-0317574f?mod=article_inline\">sick days</a> than in many countries.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Reaching a level roughly comparable to that of the U.S. should be possible,” Mercedes-Benz Chief Executive Officer Ola Källenius said in October, referring to labor costs.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">German carmakers felt little urgency to address their high labor costs until around two years ago. Profit was flowing in from China and the U.S., masking inefficiency at home. And labor costs only account for around 15% for revenues at Volkswagen, according to IG Metall, much less than the cost of buying parts.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But now European carmakers are looking for savings wherever they can. Business in China is collapsing; tariffs are hitting profit from selling European luxury cars in the U.S.; European consumers are embracing electric vehicles, which typically carry low margins; and China is aggressively exporting cars to Europe.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Long hours are a particular advantage in product development, an area where Germany traditionally excelled but now struggles to compete with what is known in the industry as “China speed.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“When things are more complicated than you planned, in China people work a bit longer,” said Simon Schnurrer, head of the automotive practice at consultant Oliver Wyman. “In Europe you pay a lot of money.”</p>",
-      "id": "https://www.wsj.com/business/autos/china-logs-12-hour-days-while-germany-fights-to-keep-its-35-hour-week-413647f1?mod=hp_lead_pos6",
-      "url": "https://www.wsj.com/business/autos/china-logs-12-hour-days-while-germany-fights-to-keep-its-35-hour-week-413647f1?mod=hp_lead_pos6",
-      "external_url": "https://www.wsj.com/business/autos/china-logs-12-hour-days-while-germany-fights-to-keep-its-35-hour-week-413647f1?mod=hp_lead_pos6",
-      "image": "https://images.wsj.net/im-64302812?width=700&height=466"
     }
   ]
 }
