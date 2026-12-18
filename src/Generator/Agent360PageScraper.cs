@@ -310,7 +310,7 @@ internal sealed class Agent360BrowserSessionFactory
             {
                 Name = "Agent360 Browser MCP",
                 Command = "npx",
-                Arguments = ["--yes", "@agent360/browser-mcp@1.31.0"],
+                Arguments = ["--yes", "@agent360/browser-mcp@latest"],
                 InheritEnvironmentVariables = false,
                 EnvironmentVariables =
                     StdioClientTransportOptions.GetDefaultEnvironmentVariables(),

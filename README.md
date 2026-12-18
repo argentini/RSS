@@ -18,7 +18,7 @@ At startup, a menu lets you run once, run on the local schedule in `src/Generato
 - **macOS.** Automatic Chrome startup currently uses `/usr/bin/open`, so the application will reject other operating systems.
 - **.NET 11 SDK.** Both the application and test project target `net11.0`; `Generator.slnx` includes both projects.
 - **Google Chrome.** Chrome renders source articles before their content is sent to the model.
-- **Node.js and npm.** The application starts Agent360 with `npx --yes @agent360/browser-mcp@1.31.0`. The first run may download that package.
+- **Node.js and npm.** The application starts Agent360 with `npx --yes @agent360/browser-mcp@latest`. Starting a browser session may download a newer server compatible with the Chrome extension.
 - **LM Studio.** A loaded model and a running local, OpenAI-compatible chat-completions server are required.
 - **Git.** The current branch must have an upstream branch, push remote, and configured commit identity.
 - **GitHub credentials.** A username and personal access token with permission to push this repository are required.
