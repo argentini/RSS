@@ -7,121 +7,98 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
-      "title": "Lutnick Reveals an Uncomfortable Truth: China Holds Strong Hand in Chip Fight",
-      "date_published": "2026-12-18T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-18T04:05:00.0000000+00:00",
+      "title": "Luigi Mangione Sentenced to More Than 35 Years in Federal Case Over CEO Killing",
+      "date_published": "2026-12-18T21:31:00.0000000+00:00",
+      "date_modified": "2026-12-18T23:00:00.0000000+00:00",
       "authors": [
         {
-          "name": "Robbie Whelan",
-          "url": "https://www.wsj.com/news/author/robbie-whelan"
-        },
-        {
-          "name": "Amrith Ramkumar",
-          "url": "https://www.wsj.com/news/author/amrith-ramkumar"
-        },
-        {
-          "name": "Brian Schwartz",
-          "url": "https://www.wsj.com/news/author/brian-schwartz"
+          "name": "Corinne Ramey",
+          "url": "https://www.wsj.com/news/author/corinne-ramey"
         }
       ],
-      "content_html": "<img src=\"https://images.wsj.net/im-11478155/social\" alt=\"U.S. Ambassador to India Sergio Gor, Commerce Secretary Howard Lutnick, and Secretary of the Treasury Scott Bessent stand together during a trade deal signing ceremony.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>WSJ’s Amrith Ramkumar explains what’s next for Howard Lutnick. <span> Photo: Win McNamee/Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/person/howard-lutnick\">Howard Lutnick</a> spoke <a href=\"https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7?mod=article_inline\">an uncomfortable truth</a> to the Senate Banking Committee Thursday: When it comes to policing exports of powerful artificial-intelligence technology, China has the U.S. over a barrel.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The commerce secretary repeatedly deflected blame to other Trump cabinet members during a three-hour questioning by Republicans and Democrats about the administration’s role in allowing China to access <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia’s</a></span> advanced chips. He belittled media reports documenting government inaction as “fake news” and at times offered explanations that conflicted with public claims by other administration officials. The performance drew praise from his boss in a sign that he avoided severe damage to his political standing.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
-      "id": "https://www.wsj.com/politics/policy/white-house-blame-game-shows-chinas-strong-hand-in-chip-export-fight-cfff23f5?mod=hp_lead_pos1",
-      "url": "https://www.wsj.com/politics/policy/white-house-blame-game-shows-chinas-strong-hand-in-chip-export-fight-cfff23f5?mod=hp_lead_pos1",
-      "external_url": "https://www.wsj.com/politics/policy/white-house-blame-game-shows-chinas-strong-hand-in-chip-export-fight-cfff23f5?mod=hp_lead_pos1",
-      "image": "https://images.wsj.net/im-11478155/social"
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Luigi Mangione attending a court hearing.\" src=\"https://images.wsj.net/im-07322351?width=700&height=466\"></picture></figure><figcaption><figcaption>Luigi Mangione at a hearing in New York earlier this month.</figcaption> <span>Seth Wenig/<wbr>Press Pool</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Luigi Mangione was sentenced to more than 35 years in prison Friday over the calculated killing of a health-insurance executive that shocked Corporate America.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Mangione, 28 years old, <a href=\"https://www.wsj.com/us-news/law/luigi-mangione-pleads-guilty-to-federal-charges-in-killing-of-insurance-executive-7a7f4272?mod=article_inline\">pleaded guilty</a> to federal stalking charges earlier this year, admitting that he shot UnitedHealthcare Chief Executive Brian Thompson at close range on a Midtown Manhattan sidewalk. As the sentence was announced, he stood quietly in a crowded and tense courtroom, just feet away from his victim’s family.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/us-news/luigi-mangione-sentenced-to-more-than-35-years-in-federal-case-over-ceo-killing-739d2d93?mod=hp_lead_pos1",
+      "url": "https://www.wsj.com/us-news/luigi-mangione-sentenced-to-more-than-35-years-in-federal-case-over-ceo-killing-739d2d93?mod=hp_lead_pos1",
+      "external_url": "https://www.wsj.com/us-news/luigi-mangione-sentenced-to-more-than-35-years-in-federal-case-over-ceo-killing-739d2d93?mod=hp_lead_pos1",
+      "image": "https://images.wsj.net/im-07322351?width=700&height=466"
     },
     {
-      "title": "Nvidia’s Smooth Profit Margins Deserve More Scrutiny",
-      "date_published": "2026-12-18T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-18T10:30:00.0000000+00:00",
+      "title": "Exclusive | OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
+      "date_published": "2026-12-18T21:31:00.0000000+00:00",
+      "date_modified": "2026-12-18T21:31:00.0000000+00:00",
       "authors": [
         {
-          "name": "Jonathan Weil",
-          "url": "https://www.wsj.com/news/author/jonathan-weil"
+          "name": "Berber Jin",
+          "url": "https://www.wsj.com/news/author/berber-jin"
         },
         {
-          "name": "Anissa Gardizy",
-          "url": "https://www.wsj.com/news/author/anissa-gardizy"
+          "name": "Maxwell Zeff",
+          "url": "https://www.wsj.com/news/author/maxwell-zeff"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Nvidia CEO Jensen Huang holds up the Blackwell platform on stage.\" src=\"https://images.wsj.net/im-71587120?width=700&height=466\"></picture></figure><figcaption><figcaption>Nvidia CEO Jensen Huang</figcaption> <span>Ann Wang/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For most of the artificial-intelligence boom, <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a> <a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">NVDA <span>0.39%</span><span><span>increase; green up pointing triangle</span></span></a></span> shareholders largely took the company’s earnings at face value. Amid the scandals swirling around Chief Executive <a href=\"https://www.wsj.com/topics/person/jensen-huang\">Jensen Huang</a>, investors have reason to question every line of its financial statements, including its remarkably smooth gross margins.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In its delayed quarterly report last week, Nvidia described breakdowns in its accounting processes, although it said they didn’t result in any errors in its numbers. The company also disclosed investigations by several federal and state authorities, including the Securities and Exchange Commission, which <a href=\"https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/-flash-herd-five-takeaways-from-the-nvidia-filing-eOF8YS1GoDiV7B0IJjvT?mod=article_inline\">is examining Nvidia’s accounting</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
-      "id": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
-      "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
-      "external_url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
-      "image": "https://images.wsj.net/im-71587120?width=700&height=466"
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"OpenAI CEO Sam Altman speaks with reporters outside a building in Washington, DC.\" src=\"https://images.wsj.net/im-92625742?width=700&height=466\"></picture></figure><figcaption><figcaption>OpenAI Sam Altman </figcaption> <span>Kevin Dietsch/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a>’s research chief is reassuming direct oversight of the company’s safety teams, in the latest executive reshuffle at the ChatGPT maker as it faces growing scrutiny over how it handles novel risks from powerful AI systems.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The company in recent weeks assigned its head of safety, Saachi Jain, to report to chief research officer Mark Chen, reversing a decision made earlier in the summer to put its research and safety divisions under Mia Glaese, a more junior executive who has quickly risen inside the company. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?mod=hp_lead_pos2",
+      "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?mod=hp_lead_pos2",
+      "external_url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?mod=hp_lead_pos2",
+      "image": "https://images.wsj.net/im-92625742?width=700&height=466"
     },
     {
-      "title": "How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker",
-      "date_published": "2026-12-18T02:08:00.0000000+00:00",
-      "date_modified": "2026-12-18T02:08:00.0000000+00:00",
+      "title": "Trump Signals He Wants Lisa Cook Out Ahead of White House Panel Findings",
+      "date_published": "2026-12-18T16:22:00.0000000+00:00",
+      "date_modified": "2026-12-18T22:46:00.0000000+00:00",
       "authors": [
         {
-          "name": "David Uberti",
-          "url": "https://www.wsj.com/news/author/david-uberti"
+          "name": "Nick Timiraos",
+          "url": "https://www.wsj.com/news/author/nick-timiraos"
         },
         {
-          "name": "Ben Glickman",
-          "url": "https://www.wsj.com/news/author/ben-glickman"
+          "name": "Alex Leary",
+          "url": "https://www.wsj.com/news/author/alex-leary"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"U.S. President Donald Trump speaks in front of US and South Korean flags.\" src=\"https://images.wsj.net/im-25693077?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>Saul Loeb/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">PALM BEACH, Fla.—President Trump said Friday that he would “like to” fire <a href=\"https://www.wsj.com/topics/subject/federal-reserve\">Federal Reserve</a> governor Lisa Cook, days after a White House committee held a closed-door hearing on mortgage-fraud allegations against her that she declined to attend.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Asked what Cook had done to merit being fired, Trump said, “Well, No. 1, I believe she’s incompetent, and No. 2, I don’t believe she’s honorable, and she shouldn’t be in that position. And the Federal Reserve ought to lower the interest rates.” Pressed on whether he had seen evidence of fraud, Trump, speaking at his Mar-a-Lago club in Florida, said, “I don’t want to comment because it will be or is a legal case.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=hp_lead_pos3",
+      "url": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=hp_lead_pos3",
+      "external_url": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=hp_lead_pos3",
+      "image": "https://images.wsj.net/im-25693077?width=700&height=466"
+    },
+    {
+      "title": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme",
+      "date_published": "2026-12-18T21:32:00.0000000+00:00",
+      "date_modified": "2026-12-18T21:32:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Joe Wallace",
+          "url": "https://www.wsj.com/news/author/joe-wallace"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A glowing hot steel slab moves along a conveyor in the plate mill at the Vitkovice Steel company in Ostrava, Czech Republic, in 2024. \" src=\"https://images.wsj.net/im-41888558?width=700&height=466\"></picture></figure><figcaption><figcaption>Vitkovice Steel is based in the former coal mining city of Ostrava, Czech Republic.</figcaption> <span>martin divisek/<wbr>Shutterstock</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Just over a decade ago, two <span><a href=\"https://www.wsj.com/market-data/stock/c?mod=article_chiclet\">Citigroup</a> <a href=\"https://www.wsj.com/market-data/stock/c?mod=article_chiclet\">C <span>2.00%</span><span><span>increase; up pointing triangle</span></span></a></span> bankers in the Czech Republic pushed for the bank to lend to Vitkovice Steel, a steel mill in the east of the country that traced back to the Austrian empire.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A clutch of shell companies in Cyprus had recently taken over the cash-strapped factory near the Polish border from the steel conglomerate owned by Roman Abramovich, the Russian oligarch. So to the outside world, the firms were owned by a group of investors in Armenia.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=hp_lead_pos4",
+      "url": "https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=hp_lead_pos4",
+      "external_url": "https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=hp_lead_pos4",
+      "image": "https://images.wsj.net/im-41888558?width=700&height=466"
+    },
+    {
+      "title": "Exclusive | Kroger Hires Former Walmart Executive To Pick Products And Set Prices",
+      "date_published": "2026-12-18T21:32:00.0000000+00:00",
+      "date_modified": "2026-12-18T21:32:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Sarah Nassauer",
+          "url": "https://www.wsj.com/news/author/sarah-nassauer"
         },
-        {
-          "name": "Vicky Ge Huang",
-          "url": "https://www.wsj.com/news/author/vicky-ge-huang"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-84554640/social\" alt=\"Commerce Secretary Howard Lutnick arrives to testify before the Senate Banking Committee.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>Sen. Raphael Warnock (D., Ga.) questioned the commerce secretary about his former firm Cantor Fitzgerald’s investment in Nvidia. <span> Photo: Allison Robbert/Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For years, Cantor Fitzgerald under <a href=\"https://www.wsj.com/topics/person/howard-lutnick\">Howard Lutnick</a> was known primarily for the dry but crucial art of bond trading, struggling to compete for deals with the likes of <span><a href=\"https://www.wsj.com/market-data/stock/gs?mod=article_chiclet\">Goldman Sachs</a></span> and <span><a href=\"https://www.wsj.com/market-data/stock/ms?mod=article_chiclet\">Morgan Stanley</a></span>. Looking for growth, the scrappy firm embraced markets those Wall Street titans largely avoided, like mining firms and cryptocurrencies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Ever since President Trump returned to the White House on a campaign promising to boost some of those very industries, and brought Lutnick along with him as his commerce secretary, Cantor has found itself a player in areas key to U.S. policy, a stunning rise for a middle-market investment bank.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
-      "id": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=hp_lead_pos2",
-      "url": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=hp_lead_pos2",
-      "external_url": "https://www.wsj.com/finance/how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-3c0363ef?mod=hp_lead_pos2",
-      "image": "https://images.wsj.net/im-84554640/social"
-    },
-    {
-      "title": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
-      "date_published": "2026-12-18T14:00:00.0000000+00:00",
-      "date_modified": "2026-12-18T14:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jason Zweig",
-          "url": "https://www.wsj.com/news/author/jason-zweig"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/jason-zweig\"><img alt=\"Jason Zweig\" src=\"https://images.wsj.net/im-73757924\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of an investor riding a pogo stick along a zigzag market chart.\" src=\"https://images.wsj.net/im-23852280?width=700&height=481\"></picture></figure><figcaption><figcaption></figcaption> <span>Sam Island for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">As 2026 winds down, Mr. Market is all wound up.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">He’s <a href=\"https://www.wsj.com/articles/SB122609665696209643?mod=article_inline\">the mythical, moody character</a> invented by the great investor Benjamin Graham to explain why stock prices bounce around so wildly. Most of the time, Mr. Market is pretty sensible. But he often gets euphoric or turns miserable—and, in the past few weeks, his mood swings have been fast and furious.</p>",
-      "id": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=hp_lead_pos3",
-      "url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=hp_lead_pos3",
-      "external_url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=hp_lead_pos3",
-      "image": "https://images.wsj.net/im-73757924"
-    },
-    {
-      "title": "House Panel Says GOP Lawmaker Received $450,000 in Mystery Cash",
-      "date_published": "2026-12-18T16:01:00.0000000+00:00",
-      "date_modified": "2026-12-18T16:01:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Reese Gorman",
-          "url": "https://www.wsj.com/news/author/reese-gorman"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Rep. Cory Mills during a House Armed Services Committee hearing.\" src=\"https://images.wsj.net/im-80952201?width=700&height=467\"></picture></figure><figcaption><figcaption>Rep. Cory Mills, a Republican from Florida</figcaption> <span>Daniel Heuer/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—The House Ethics Committee voted to refer outgoing Rep. Cory Mills (R., Fla.) to the Justice Department for criminal investigation after uncovering that he received $450,000 from an unknown source during his time in Congress.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A <a href=\"https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-cory-mills/\">report from the ethics panel</a> also alleged that Mills had a “disturbing pattern” of conduct toward women that “does not reflect creditably upon the House.”</p>",
-      "id": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=hp_lead_pos5",
-      "url": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=hp_lead_pos5",
-      "external_url": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=hp_lead_pos5",
-      "image": "https://images.wsj.net/im-80952201?width=700&height=467"
-    },
-    {
-      "title": "The Farm Bill Just Passed. Here’s What’s in It.",
-      "date_published": "2026-12-18T15:51:00.0000000+00:00",
-      "date_modified": "2026-12-18T16:50:00.0000000+00:00",
-      "authors": [
         {
           "name": "Patrick Thomas",
           "url": "https://www.wsj.com/news/author/patrick-thomas"
         }
       ],
       "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A customer shops for produce at a grocery store.\" src=\"https://images.wsj.net/im-14196034?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>Stephanie Scarbrough/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The Senate passed a new farm bill, sending the pivotal agriculture package to President Trump’s desk.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">​The farm bill is a series of agriculture policies that Congress has typically renewed every five years since 1933. The wide-reaching legislation sets spending plans for crop insurance for farmers, farmland conservation and food stamps for millions of low-income Americans. It also introduces new agriculture policies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
-      "id": "https://www.wsj.com/politics/policy/the-farm-bill-just-passed-heres-whats-in-it-11819e02?mod=hp_lead_pos6",
-      "url": "https://www.wsj.com/politics/policy/the-farm-bill-just-passed-heres-whats-in-it-11819e02?mod=hp_lead_pos6",
-      "external_url": "https://www.wsj.com/politics/policy/the-farm-bill-just-passed-heres-whats-in-it-11819e02?mod=hp_lead_pos6",
-      "image": "https://images.wsj.net/im-14196034?width=700&height=466"
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Andrea Albright speaks at a summit.\" src=\"https://images.wsj.net/im-49032439?width=700&height=466\"></picture></figure><figcaption><figcaption>Andrea Albright</figcaption> <span>Ting Shen/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/kr?mod=article_chiclet\">Kroger</a> <a href=\"https://www.wsj.com/market-data/stock/kr?mod=article_chiclet\">KR <span>2.05%</span><span><span>increase; up pointing triangle</span></span></a></span> plans to hire a former <span><a href=\"https://www.wsj.com/market-data/stock/wmt?mod=article_chiclet\">Walmart</a></span> executive to oversee what its shoppers can buy and at what price, a key role as the massive grocer works to improve its business.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Cincinnati, Ohio-based grocer plans to hire Andrea Albright to serve as chief merchant officer, according to people familiar with the matter. Albright will oversee Kroger’s purchases of products and other tasks when she starts her role in January.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/business/retail/kroger-hires-former-walmart-executive-to-pick-products-and-set-prices-e0cbd95d?mod=hp_lead_pos5",
+      "url": "https://www.wsj.com/business/retail/kroger-hires-former-walmart-executive-to-pick-products-and-set-prices-e0cbd95d?mod=hp_lead_pos5",
+      "external_url": "https://www.wsj.com/business/retail/kroger-hires-former-walmart-executive-to-pick-products-and-set-prices-e0cbd95d?mod=hp_lead_pos5",
+      "image": "https://images.wsj.net/im-49032439?width=700&height=466"
     },
     {
       "title": "He Has 50 Vans, 100 Drivers and One Giant Headache Over Mamdani’s Amazon Bill",
@@ -171,6 +148,7 @@
           "url": "https://www.wsj.com/news/author/james-fanelli"
         }
       ],
+      "tags": [],
       "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"New York City Mayor Zohran Mamdani waves to a crowd at a rally.\" src=\"https://images.wsj.net/im-78048137?width=700&height=466\"></picture></figure><figcaption><figcaption>New York City Mayor Zohran Mamdani at a rally this month.</figcaption> <span>Ryan Murphy/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The New York City Council approved a landmark bill Thursday that will change the way <span><a href=\"https://www.wsj.com/market-data/stock/amzn?mod=article_chiclet\">Amazon.com</a></span> works with the couriers who deliver its packages.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The legislation, dubbed the Delivery Protection Act, <a href=\"https://www.wsj.com/us-news/showdown-between-mamdani-and-amazon-over-deliveries-coming-to-a-head-f1b339c0?mod=article_inline\">has been the subject of a heated battle</a> between the City Council and the e-commerce giant since Mayor <a href=\"https://www.wsj.com/topics/person/zohran-mamdani\">Zohran Mamdani</a> announced his support for it over the summer.</p>",
       "id": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80",
       "url": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80",
@@ -178,20 +156,121 @@
       "image": "https://images.wsj.net/im-78048137?width=700&height=466"
     },
     {
-      "title": "Exclusive | The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
-      "date_published": "2026-12-18T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-18T02:00:00.0000000+00:00",
+      "title": "New York City Says Goodbye to Liang ‘Jacky’ Jie Cai",
+      "date_published": "2026-12-18T20:29:00.0000000+00:00",
+      "date_modified": "2026-12-18T20:29:00.0000000+00:00",
       "authors": [
         {
-          "name": "Nick Kostov",
-          "url": "https://www.wsj.com/news/author/nick-kostov"
+          "name": "Jack Morphet",
+          "url": "https://www.wsj.com/news/author/jack-morphet"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of Ursula Andress and Eric Freymond with a snake and a luxury handbag against a cityscape.\" src=\"https://images.wsj.net/im-39553251?width=1280&height=899\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">GENEVA—In their yearslong efforts to unravel one of the most epic and baffling financial sagas of the century, authorities in <a href=\"https://www.wsj.com/topics/place/switzerland\">Switzerland</a> and France have been tracing the dealings of Eric Freymond, the late Swiss wealth manager who handled the fortunes of some of Europe’s richest people.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Now another of Freymond’s clients is providing investigators with fresh leads: Ursula Andress, the Swiss actress who emerged from the sea in a white bikini in 1962 in “Dr. No” to become the world’s first Bond girl.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Andress, 90, says some 18 million Swiss francs, or $21 million, of her personal fortune is gone.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">How a fiercely private woman who took pride in her financial savvy lost much of her life savings is a tale of shadowy bank transfers, fine art and obscure African ventures. It involves the missing fortune of an heir to a luxury giant, a suicide and opulent settings from Italian palazzos to Alpine chalets.</p>",
-      "id": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=hp_lead_pos8",
-      "url": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=hp_lead_pos8",
-      "external_url": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=hp_lead_pos8",
-      "image": "https://images.wsj.net/im-39553251?width=1280&height=899"
+      "content_html": "<img src=\"https://images.wsj.net/im-13831797/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>New York City Mayor Zohran Mamdani and Gov. Kathy Hochul gave remarks at ‘Jacky’ Liang’s funeral, a day after the mayor said he fully supports the push to federalize crimes of repeat offenders in the subway. <span> Photo: Eduardo Munoz/Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Family and friends laid Brooklyn chef Liang “Jacky” Jie Cai to rest on Friday, as an anxious city and its top officials continue to grapple with a recent rash of violent subway crimes.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/place/new-york\">New York</a> Gov. Kathy Hochul, speaking at the funeral, said she would continue to add law enforcement and other resources to the transit system.</p>",
+      "id": "https://www.wsj.com/us-news/new-york-city-says-goodbye-to-jie-cai-jacky-liang-6691afa5?mod=hp_lead_pos8",
+      "url": "https://www.wsj.com/us-news/new-york-city-says-goodbye-to-jie-cai-jacky-liang-6691afa5?mod=hp_lead_pos8",
+      "external_url": "https://www.wsj.com/us-news/new-york-city-says-goodbye-to-jie-cai-jacky-liang-6691afa5?mod=hp_lead_pos8",
+      "image": "https://images.wsj.net/im-13831797/social"
+    },
+    {
+      "title": "Burnham’s Plan to Abolish the House of Lords Has Run Into a Problem: King Charles",
+      "date_published": "2026-12-18T16:48:00.0000000+00:00",
+      "date_modified": "2026-12-18T16:48:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "David Luhnow",
+          "url": "https://www.wsj.com/news/author/david-luhnow"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"King Charles III wears the Imperial State Crown and ceremonial robes while reading a document on the throne in the House of Lords.\" src=\"https://images.wsj.net/im-91060571?width=700&height=466\"></picture></figure><figcaption><figcaption>King Charles III read the King's Speech during the State Opening of Parliament in the House of Lords in 2024.</figcaption> <span>Kirsty Wigglesworth/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">LONDON—In the days before Prime Minister Andy Burnham unveiled a proposal to overhaul Britain’s democracy by <a href=\"https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=article_inline\">abolishing the 700-year-old House of Lords</a>, he briefed King Charles III on the idea.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">If he sought to win the king’s blessing, it doesn’t appear to have worked.</p>",
+      "id": "https://www.wsj.com/world/uk/burnhams-plan-to-abolish-the-house-of-lords-has-run-into-a-problem-king-charles-084577f8?mod=hp_lead_pos9",
+      "url": "https://www.wsj.com/world/uk/burnhams-plan-to-abolish-the-house-of-lords-has-run-into-a-problem-king-charles-084577f8?mod=hp_lead_pos9",
+      "external_url": "https://www.wsj.com/world/uk/burnhams-plan-to-abolish-the-house-of-lords-has-run-into-a-problem-king-charles-084577f8?mod=hp_lead_pos9",
+      "image": "https://images.wsj.net/im-91060571?width=700&height=466"
+    },
+    {
+      "title": "Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony",
+      "date_published": "2026-12-18T21:41:00.0000000+00:00",
+      "date_modified": "2026-12-18T21:41:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Robbie Whelan",
+          "url": "https://www.wsj.com/news/author/robbie-whelan"
+        },
+        {
+          "name": "Gavin Bade",
+          "url": "https://www.wsj.com/news/author/gavin-bade"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee at the Capitol.\" src=\"https://images.wsj.net/im-70450023?width=700&height=466\"></picture></figure><figcaption><figcaption>Howard Lutnick said he was merely an ‘implementer’ of decisions to blacklist problematic companies.</figcaption> <span>Jose Luis Magana/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A day after Commerce Secretary <a href=\"https://www.wsj.com/topics/person/howard-lutnick\">Howard Lutnick</a> was grilled in the Senate over his agency’s failure to keep <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a>’s <a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">NVDA <span>2.50%</span><span><span>increase; up pointing triangle</span></span></a></span> advanced AI chips out of China, the agency has added 51 companies to a government trade blacklist.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The companies added on Friday to the agency’s Entity List—which makes it illegal for American companies to do business with them without a license—include a range of firms, mostly in technology.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/business/commerce-adds-chip-cloud-firms-to-blacklist-after-lutnick-testimony-9bd4435e?mod=hp_lead_pos10",
+      "url": "https://www.wsj.com/business/commerce-adds-chip-cloud-firms-to-blacklist-after-lutnick-testimony-9bd4435e?mod=hp_lead_pos10",
+      "external_url": "https://www.wsj.com/business/commerce-adds-chip-cloud-firms-to-blacklist-after-lutnick-testimony-9bd4435e?mod=hp_lead_pos10",
+      "image": "https://images.wsj.net/im-70450023?width=700&height=466"
+    },
+    {
+      "title": "The Senate Will Vote on the College Sports Bill—Again. Here’s What to Know.",
+      "date_published": "2026-12-18T15:00:00.0000000+00:00",
+      "date_modified": "2026-12-18T15:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Amanda Christovich",
+          "url": "https://www.wsj.com/news/author/amanda-christovich"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Indiana and Miami played in the College Football Playoff title game at Hard Rock Stadium in Miami last season. \" src=\"https://images.wsj.net/im-44349841?width=700&height=466\"></picture></figure><figcaption><figcaption>Indiana and Miami played in the College Football Playoff title game at Hard Rock Stadium in Miami last season. </figcaption> <span>James Lang/<wbr>Imagn Images/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The College Football Playoff kicks off Friday night. But the most consequential showdown in <a href=\"https://www.wsj.com/topics/subject/college-sports\">college sports</a> won’t be happening anywhere near a football field—it’s in the halls of Congress.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Senate is preparing to vote on the Protect College Sports Act, or PCSA, a sweeping bipartisan bill that would reshape college sports. The final vote could take place as soon as this weekend. If the chamber waves the bill through, it would go to President Trump’s desk. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-6d506cb5?mod=hp_lead_pos11",
+      "url": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-6d506cb5?mod=hp_lead_pos11",
+      "external_url": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-6d506cb5?mod=hp_lead_pos11",
+      "image": "https://images.wsj.net/im-44349841?width=700&height=466"
+    },
+    {
+      "title": "House of the Week: A 1850s Stone Mansion Built for a Wisconsin Mayor",
+      "date_published": "2026-12-18T20:03:00.0000000+00:00",
+      "date_modified": "2026-12-18T20:03:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jessica Flint",
+          "url": "https://www.wsj.com/news/author/jessica-flint"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Peggy Furlan still isn’t entirely sure why she bought the William T. Leitch House in 2011.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">When she first toured the 1850s Gothic Revival stone mansion in Madison, Wis., it was in rough shape: Overgrown vines engulfed the facade, and the front porch had sagged 6 inches—leaving minnows flopping in puddles on its sunken roof.</p>",
+      "id": "https://www.wsj.com/real-estate/luxury-homes/william-leitch-house-madison-wisconsin-e6b272f1?mod=hp_featst_pos3",
+      "url": "https://www.wsj.com/real-estate/luxury-homes/william-leitch-house-madison-wisconsin-e6b272f1?mod=hp_featst_pos3",
+      "external_url": "https://www.wsj.com/real-estate/luxury-homes/william-leitch-house-madison-wisconsin-e6b272f1?mod=hp_featst_pos3"
+    },
+    {
+      "title": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy",
+      "date_published": "2026-12-18T14:00:00.0000000+00:00",
+      "date_modified": "2026-12-18T14:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jason Zweig",
+          "url": "https://www.wsj.com/news/author/jason-zweig"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of an investor riding a pogo stick along a zigzag market chart.\" src=\"https://images.wsj.net/im-23852280?width=700&height=481\"></picture></figure><figcaption><figcaption></figcaption> <span>Sam Island for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">As 2026 winds down, Mr. Market is all wound up.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">He’s <a href=\"https://www.wsj.com/articles/SB122609665696209643?mod=article_inline\">the mythical, moody character</a> invented by the great investor Benjamin Graham to explain why stock prices bounce around so wildly. Most of the time, Mr. Market is pretty sensible. But he often gets euphoric or turns miserable—and, in the past few weeks, his mood swings have been fast and furious.</p>",
+      "id": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=hp_featst_pos4",
+      "url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=hp_featst_pos4",
+      "external_url": "https://www.wsj.com/finance/investing/up-down-up-dont-let-this-manic-stock-market-drive-you-crazy-a8692607?mod=hp_featst_pos4",
+      "image": "https://images.wsj.net/im-23852280?width=700&height=481"
+    },
+    {
+      "title": "I Survived a 4:40 a.m. Workout Class—and Earned a New Respect for Early Birds",
+      "date_published": "2026-12-18T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-18T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jamie Waters",
+          "url": "https://www.wsj.com/news/author/jamie-waters"
+        }
+      ],
+      "tags": [],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/jamie-waters\"><img alt=\"Jamie Waters\" src=\"https://images.wsj.net/im-85956091\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"It was still dark outside when Jamie Waters showed up for his Solidcore class. \" src=\"https://images.wsj.net/im-46322976?width=780&height=1040\"></picture></figure><figcaption><figcaption>It was still dark outside when Jamie Waters showed up for his Solidcore class. </figcaption> <span>Jamie Waters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">It was 4:40 a.m. and I had been instructed to get into an ab-plank position.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I wondered if I’d died and gone to hell.</p>",
+      "id": "https://www.wsj.com/lifestyle/fitness/4-40-a-m-workout-classes-0d8bd51b?mod=hp_featst_pos5",
+      "url": "https://www.wsj.com/lifestyle/fitness/4-40-a-m-workout-classes-0d8bd51b?mod=hp_featst_pos5",
+      "external_url": "https://www.wsj.com/lifestyle/fitness/4-40-a-m-workout-classes-0d8bd51b?mod=hp_featst_pos5",
+      "image": "https://images.wsj.net/im-85956091"
     },
     {
       "title": "They Promised to Get a Million Migrants to Self-Deport. It Was a $1.4 Billion Bust.",
@@ -208,101 +287,9 @@
         }
       ],
       "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Hours before Donald Trump took office at noon on Jan. 20, 2025, the Department of Homeland Security received what appeared to be a generic email to a generic inbox.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Dear Sir or Madam,” William Walters, a former State Department physician, wrote. “Please find attached our unsolicited proposal.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">It was a pitch to run a new program to help the incoming president meet his goal of deporting millions of immigrants illegally in the country, by persuading one million of them to voluntarily depart. The immigrants would receive transportation and a $1,000 exit bonus in exchange, saving the government from having to pay the much greater expenses of arresting and detaining them, according to the email and U.S. officials familiar with the proposal.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The government ultimately took Walters up on it, and from May 2025 through last month, has shelled out nearly $1.4 billion to the companies of the Trump ally.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Despite the program’s goals, just 83,000 people self-deported as of November 2026. An additional 89,000 people, who were already held in detention and therefore didn’t save on the costs the program was designed to avoid, were given the payout to leave the country. The contract is scheduled to end Jan. 29.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The contract grew to include a plan to buy planes DHS said would be used for deportations—although they haven’t so far been used in that way. It was forged outside the competitive contracting process and is now one of several under investigation by both the Justice Department and congressional Democrats. The Democrats have promised to escalate inquiries into DHS spending and management when they take power in January.</p>",
-      "id": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?mod=hp_lead_pos9",
-      "url": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?mod=hp_lead_pos9",
-      "external_url": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?mod=hp_lead_pos9"
-    },
-    {
-      "title": "What Tucker Carlson’s Absence From This Event Says About MAGA’s Problems",
-      "date_published": "2026-12-18T12:00:00.0000000+00:00",
-      "date_modified": "2026-12-18T12:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Aaron Zitner",
-          "url": "https://www.wsj.com/news/author/aaron-zitner"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Tucker Carlson speaks into a microphone on stage at a conference.\" src=\"https://images.wsj.net/im-29604554?width=780&height=520\"></picture></figure><figcaption><figcaption></figcaption> <span>cheney orr/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Good morning.</strong>&nbsp;<em>This is Aaron Zitner, politics reporter in our Washington Bureau, filling in for Damian Paletta.</em></p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s another sign of the challenges the MAGA movement faces in rebounding from its midterm drubbing: <a href=\"https://www.wsj.com/topics/person/tucker-carlson\">Tucker Carlson</a>, the most significant voice in conservative media, won’t be heard this week at one of the most significant events on the MAGA calendar.</p>",
-      "id": "https://www.wsj.com/politics/what-tucker-carlsons-absence-from-this-event-says-about-magas-problems-1510d2fb?mod=hp_lead_pos10",
-      "url": "https://www.wsj.com/politics/what-tucker-carlsons-absence-from-this-event-says-about-magas-problems-1510d2fb?mod=hp_lead_pos10",
-      "external_url": "https://www.wsj.com/politics/what-tucker-carlsons-absence-from-this-event-says-about-magas-problems-1510d2fb?mod=hp_lead_pos10",
-      "image": "https://images.wsj.net/im-29604554?width=780&height=520"
-    },
-    {
-      "title": "He Was Barred From College Football on Tuesday. Now He’ll Play on Saturday.",
-      "date_published": "2026-12-18T12:00:00.0000000+00:00",
-      "date_modified": "2026-12-18T12:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Robert O’Connell",
-          "url": "https://www.wsj.com/news/author/robert-oconnell"
-        },
-        {
-          "name": "Amanda Christovich",
-          "url": "https://www.wsj.com/news/author/amanda-christovich"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Texas Tech quarterback Thomas Castellanos is now set to suit up against Miami on Saturday.\" src=\"https://images.wsj.net/im-93649584?width=700&height=466\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">In a courtroom in Lubbock County, Texas, Castellanos scored a last-minute restraining order against the NCAA that will allow him to suit up against Miami on Saturday night after all.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In a hearing quickly convened on Thursday evening, lawyers for the fifth-year quarterback argued that his being barred for the upcoming playoff amounted to “imminent and irreparable harm.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“The opportunity to compete in the College Football Playoff and receive the exposure and benefits of those games cannot be repaid or returned once the games are played,” Castellanos’s complaint read.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Thursday’s ruling caps 48 tense hours that threatened to turn college football’s signature event into a never-before-seen circus. On Tuesday, a judge in Kentucky dissolved a temporary injunction that had allowed Castellanos to play this season—essentially barring the quarterback from the most important games of the year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Immediately, the Red Raiders launched an all-out war of words against the NCAA. Texas Tech board chairman Cody Campbell insisted that, if the decision wasn’t reversed by kickoff on Saturday, the Red Raiders had a straightforward fix: play Castellanos anyway and dare college sports’ governing bodies to do something about it.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“The frustration has reached a boiling point with the NCAA and Texas Tech,” Campbell said. “These people need to be put in check, and the only way to do it is by openly defying them.”</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Texas Tech fans hold a sign supporting Castellanos during a basketball game between Texas Tech and Incarnate Word on Dec. 15. \" src=\"https://images.wsj.net/im-16900375?width=700&height=466\"></picture></figure><figcaption><figcaption>Texas Tech fans hold a sign supporting Castellanos during a basketball game between Texas Tech and Incarnate Word on Dec. 15. </figcaption> <span>Justin Rex/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The College Football Playoff management committee, in turn, prepared its own drastic measures. The committee announced that No. 10 Texas Tech would forfeit its game against No. 7 Miami the instant Castellanos stepped on the field.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“If an institution knowingly uses an ineligible student-athlete in a CFP game and he takes a snap in that game,” the committee wrote in a statement, “the institution will forfeit the game.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Thursday’s ruling pre-empted the need for such an unprecedented showdown.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The central issue surrounding Castellanos’s eligibility is that athletes under current NCAA rules have five calendar years to play five seasons. But Castellanos and other athletes in his class aged out of <a href=\"https://www.wsj.com/topics/subject/college-sports\">college sports</a> just before these rules went into effect.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Before the fall college season, hundreds of affected athletes sued, claiming they were unfairly barred from playing. The various cases have stoked controversy across sports, and sparked lawsuits across the country.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Castellanos’s strategy for reinstatement hinged on a new judge—and a new argument. When the quarterback’s lawyers filed their case in Lubbock County, they argued that they weren’t judge-shopping. Instead, the case brought different claims than those considered in the earlier lawsuit, including an antitrust claim under Texas state law. Castellanos also argued he would lose valuable name, image, and likeness opportunities without eligibility, and asked for monetary damages over $1 million.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“If I am not allowed to play, I will lose the NIL compensation tied to my eligibility and the national exposure that comes only from competing in nationally televised Playoff games,” Castellanos said in a sworn affidavit. “Each day without relief also keeps me from the practice and preparation I need to compete in those games. Once the Playoff is over, that opportunity cannot be given back to me.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The NCAA, meanwhile, argued during Thursday’s hearing that if Castellanos should earn the right to play college football this weekend, so should Kansas City Chiefs quarterback—and Red Raiders alum—Patrick Mahomes.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Castellanos’s strategy for reinstatement hinged on a new judge—and a new argument.\" src=\"https://images.wsj.net/im-57705992?width=700&height=466\"></picture></figure><figcaption><figcaption>Castellanos’s strategy for reinstatement hinged on a new judge—and a new argument.</figcaption> <span>John E. Moore Iii/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">But Judge John Grace sided with Castellanos, granting him the temporary restraining order—his gridiron golden ticket.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“The NCAA continues to defend its eligibility rules from legal challenges, and the NCAA has consistently made clear that all schools rostering players who are eligible only by temporary court order do so at their own risk as the legal processes plays out,” the governing body said in a statement Thursday after the ruling.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For the Red Raiders, Castellanos’s last-second return to eligibility means that the team should be at full strength in pursuit of their first playoff win in school history.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Now,” Campbell wrote on social media minutes after the ruling, “let’s SPOT THE BALL!!!”</p>",
-      "id": "https://www.wsj.com/sports/football/thomas-castellanos-texas-tech-playoff-2f0cfab8?mod=hp_lead_pos11",
-      "url": "https://www.wsj.com/sports/football/thomas-castellanos-texas-tech-playoff-2f0cfab8?mod=hp_lead_pos11",
-      "external_url": "https://www.wsj.com/sports/football/thomas-castellanos-texas-tech-playoff-2f0cfab8?mod=hp_lead_pos11",
-      "image": "https://images.wsj.net/im-93649584?width=700&height=466"
-    },
-    {
-      "title": "The Senate Will Vote on the College Sports Bill—Again. Here’s What to Know.",
-      "date_published": "2026-12-18T15:00:00.0000000+00:00",
-      "date_modified": "2026-12-18T15:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Amanda Christovich",
-          "url": "https://www.wsj.com/news/author/amanda-christovich"
-        }
-      ],
-      "tags": [
-        "college sports"
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Indiana and Miami played in the College Football Playoff title game at Hard Rock Stadium in Miami last season. \" src=\"https://images.wsj.net/im-44349841?width=700&height=466\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Trump, a longtime proponent of the legislation, is expected to sign it into law shortly after receiving it. Bill supporters have suggested that Trump sign the legislation at a College Football Playoff game.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s what to know about the legislation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>What is in the bill? </strong></p><p style=\"margin-top:0;margin-bottom:1.25em;\">At its core, the bill seeks to end what many consider a system of runaway player movement and compensation that has accelerated in recent years. To do so, the PCSA grants the NCAA federal pre-emption of disparate state laws, and offers limited antitrust protections.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The PCSA would cap at around $50 million the amount that each Division I school can share directly with players across all sports. It also seeks to prevent NIL deals from being used to circumvent that threshold, allows players one opportunity to transfer schools without penalty, and gives them five years to complete five seasons of eligibility (with an age limit of 24). </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Coaches will face new limitations, as well. Under the “Lane Kiffin” provision, coaches would be required to sit out a year if they jump from one team to another during the season. And schools would be drastically limited in the amount of money they can pay to buy out coaching contracts. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Among its other provisions, the bill requires the wealthiest schools to maintain a certain number of women’s and Olympic sports roster spots, and it limits international athlete participation on every varsity college sports roster to 20%. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">The bill also offers guidelines for the future of college sports. Schools could pool and sell media rights as one entity, rather than conference-by-conference. But at the same time, they face new restrictions on conference realignment.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">One NCAA priority that didn’t make it into the bill: a clause preventing players from being deemed employees. </p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Why is Congress legislating college sports?</strong></p><p style=\"margin-top:0;margin-bottom:1.25em;\">For several years, the NCAA and power conferences—the Big Ten, Southeastern Conference, Big 12, Atlantic Coast Conference, and previously the Pac-12—have spent millions of dollars lobbying Congress for legislation that would restore their ability to enforce rules in college sports after court decisions stripped their ability to do so.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A major inflection point came with the 2021 Supreme Court decision that weakened the NCAA’s ability to set and enforce rules without antitrust challenges. That paved the way for the NCAA to allow players to earn NIL (name, image, and likeness) compensation. Other lawsuits allowed direct revenue-sharing payments from schools to players, led to the creation of an unrestricted transfer portal and effectively made the NCAA’s eligibility rules unenforceable.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Sen. Ted Cruz (R.,Texas) speaks as Sen. Maria Cantwell (D.,Wash.) listens during a news conference about the Protect College Sports Act.\" src=\"https://images.wsj.net/im-72513198?width=700&height=466\"></picture></figure><figcaption><figcaption>Sen. Ted Cruz (R.,Texas) speaks as Sen. Maria Cantwell (D.,Wash.) listens during a news conference about the Protect College Sports Act.</figcaption> <span>Mariam Zuhaib/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>How did the bill get to this point? </strong></p><p style=\"margin-top:0;margin-bottom:1.25em;\">Despite the introduction of several bills, the NCAA and power-conference lobbying efforts had little success in advancing legislation until this spring. In May, after months of bipartisan negotiations, Republican Sens. Eric Schmitt of Missouri and Ted Cruz of Texas, along with Democratic Sens. Maria Cantwell of Washington and Chris Coons of Delaware, introduced the PCSA. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">In September, the chamber passed the bill with a sweeping bipartisan vote of 77-22. But by that point, the House had left for its election recess—and after Democrats swept the midterm elections, chances of passage lowered. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">By mid-November, the bill appeared dead in the water. But bill authors and the White House, with the help of Trump’s liaisons on the issue in Texas Tech board chairman Cody Campbell and New York Yankees president Randy Levine, kept pushing. “I was never going to give up on it,” Schmitt said. “That’s just the God’s honest truth.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Senate’s version of the bill without amendments recently stalled in the House. In response, House leadership cooked up several new provisions—including the coaching buyout and international athlete limit—to bring together a winning coalition. They were successful, sending a new version of the PCSA back to the Senate on Tuesday night after a 218-205 vote.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Is everyone on board with this bill?</strong></p><p style=\"margin-top:0;margin-bottom:1.25em;\">Many Democrats oppose the legislation, as do some prominent labor and civil rights groups, including the NAACP and AFL-CIO. They see the bill as an infringement upon the rights of college athletes, given that professional sports allow many of these issues—from player pay to movement—to be negotiated through collective bargaining. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I urge [senators] to reject this legislation and start over next year with athletes at the table,” Rep. Lori Trahan (D., Mass.), said in a statement Tuesday night. “The young men and women who put their bodies on the line for their schools every day deserve better, and we can deliver it.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Plus, the latest version of the bill has created some new detractors. While coaches associations like the American Football Coaches Association originally supported the bill, they have now taken a strong stance against the coaching buyout limit. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">And Olympic sports groups, like the Intercollegiate Tennis Association, have voiced concerns about the international athlete restrictions. Some hockey teams are up in arms over the potential loss of Canadian players, and coaches in other sports like basketball have voiced concerns. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">“This can only be interpreted as an act of discrimination toward a class of student-athletes that have done nothing wrong and have added tremendous value to the NCAA for nearly as long as it has existed,” Arizona men’s basketball coach Tommy Lloyd said Thursday. “There should be no world where U.S. immigration policy should overlap with college athletics.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><em>This explanatory article may be periodically updated.</em></p>",
-      "id": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-6d506cb5",
-      "url": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-6d506cb5",
-      "external_url": "https://www.wsj.com/sports/football/protect-college-sports-act-congress-6d506cb5",
-      "image": "https://images.wsj.net/im-44349841?width=700&height=466"
-    },
-    {
-      "title": "How a Top CNBC Anchor Wound Up in Warren Buffett’s Will",
-      "date_published": "2026-12-18T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-18T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Krystal Hur",
-          "url": "https://www.wsj.com/news/author/krystal-hur"
-        },
-        {
-          "name": "Alexandra Bruell",
-          "url": "https://www.wsj.com/news/author/alexandra-bruell"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Warren Buffett being interviewed by reporters with Fox Business and CNBC microphones.\" src=\"https://images.wsj.net/im-63771438?width=700&height=700\"></picture></figure><figcaption><figcaption>Warren Buffett spoke with Becky Quick of CNBC during the Berkshire Hathaway shareholders meeting in 2018.</figcaption> <span>Brendan Sullivan/<wbr>Omaha World-Herald/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">It started with a photo.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">CNBC reporter Becky Quick was moving up the line of journalists to get her allotted five minutes with Warren Buffett at the 2005 <span><a href=\"https://www.wsj.com/market-data/stock/brk.b?mod=article_chiclet\">Berkshire Hathaway</a> <a href=\"https://www.wsj.com/market-data/stock/brk.b?mod=article_chiclet\">BRK.B <span>1.81%</span><span><span>increase; green up pointing triangle</span></span></a></span> annual meeting, weighing potential questions. She went with: Could they get a picture together?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Nearly two decades later, the Oracle of Omaha recommended Quick as a backup executor for his estate and named her as one of the beneficiaries of a $20 million trust for medical and financial emergencies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Along the way, Quick forged a close working relationship—and, ultimately, friendship—with the billionaire, helping propel her rise at CNBC. As she became the go-to interviewer and unofficial Warren Whisperer, CNBC landed hours of new, exclusive content that attracted Buffett-obsessed viewers, turning the connection into a strategic imperative. There were corporate ties between CNBC and Buffett as well, courtesy of a Berkshire board member who became NBCUniversal’s CEO in 2011.</p>",
-      "id": "https://www.wsj.com/business/media/warren-buffett-will-becky-quick-cnbc-702e0c44?mod=hp_featst_pos3",
-      "url": "https://www.wsj.com/business/media/warren-buffett-will-becky-quick-cnbc-702e0c44?mod=hp_featst_pos3",
-      "external_url": "https://www.wsj.com/business/media/warren-buffett-will-becky-quick-cnbc-702e0c44?mod=hp_featst_pos3",
-      "image": "https://images.wsj.net/im-63771438?width=700&height=700"
-    },
-    {
-      "title": "Dan Carney, Pizza Hut Co-Founder Who Pioneered Fast-Food Franchising, Dies at 95",
-      "date_published": "2026-12-18T15:00:00.0000000+00:00",
-      "date_modified": "2026-12-18T15:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jon Mooallem",
-          "url": "https://www.wsj.com/news/author/jon-mooallem"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Pizza Hut co-founder Dan Carney sits in front of a U.S. map showing store locations marked with pushpins.\" src=\"https://images.wsj.net/im-11908463?width=700&height=762\"></picture></figure><figcaption><figcaption>Dan Carney with a map showing Pizza Hut store locations.</figcaption> <span>Wichita State University</span></figcaption></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">In November 1957, a Saturday Evening Post article described a downtrodden <a href=\"https://www.wsj.com/topics/place/new-jersey\">New Jersey</a> truck driver who, having grown sick of “smoke, traffic jams, rude cops and ruder drivers,” had settled out West, opened his own restaurant and achieved a kind of bucolic, entrepreneurial bliss.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The man was capitalizing on a new food craze—something called “pizza,” the magazine wrote: “a delectable pungent Italian concoction [that] is giving the hot dog a run for the money as the favorite American snack!”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Dan Carney had just turned 26 and was helping run his family’s grocery store in Wichita, Kan., when the market’s landlady, Molly Mollohan, handed him that article and pitched him an idea. Mollohan owned the squat, 500-square-foot brick building next to the Carneys’ market as well, and was trying to rid herself of its current occupant. She wanted Carney to take over the space and become a pizza guy, too.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I didn’t know anything at the time about pizzas,” Carney later told the Wichita Eagle. Nor did he have any money. But, like the truck driver in the magazine, Carney was looking for something of his own—a better life. So he borrowed $600 from his mother and enlisted his 19-year-old brother Frank as a partner. A third partner, John Bender—a neighbor of one of the Carneys’ sisters—was also brought on initially, because he knew how to make sauce.</p>",
-      "id": "https://www.wsj.com/business/hospitality/dan-carney-pizza-hut-founder-dies-a4908a58?mod=hp_featst_pos4",
-      "url": "https://www.wsj.com/business/hospitality/dan-carney-pizza-hut-founder-dies-a4908a58?mod=hp_featst_pos4",
-      "external_url": "https://www.wsj.com/business/hospitality/dan-carney-pizza-hut-founder-dies-a4908a58?mod=hp_featst_pos4",
-      "image": "https://images.wsj.net/im-11908463?width=700&height=762"
+      "id": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?mod=WSJ_home_feature_1_pos_1",
+      "url": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?mod=WSJ_home_feature_1_pos_1",
+      "external_url": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?mod=WSJ_home_feature_1_pos_1"
     },
     {
       "title": "See How the Massive Population Slowdown Played Out Across America",
@@ -323,70 +310,74 @@
         }
       ],
       "content_html": "<img src=\"https://images.wsj.net/im-60216035/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">The immigration drop-off that <a href=\"https://www.wsj.com/economy/u-s-population-growth-stalls-as-more-people-leave-nation-than-arrive-0c872eb0?mod=article_inline\">brought the U.S. population to a near standstill</a> is playing out differently across the country.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">U.S. immigration went negative in the year ended June 30, a sharp swing from a gain of nearly 1.3 million the prior year, <a href=\"https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html\">new Census Bureau estimates show</a>. Just three states—Texas, California and Florida—accounted for 41% of the drop and, together with New York and North Carolina, made up half.</p>",
-      "id": "https://www.wsj.com/us-news/see-how-the-massive-population-slowdown-played-out-across-america-c435d19f?mod=WSJ_home_feature_1_pos_1",
-      "url": "https://www.wsj.com/us-news/see-how-the-massive-population-slowdown-played-out-across-america-c435d19f?mod=WSJ_home_feature_1_pos_1",
-      "external_url": "https://www.wsj.com/us-news/see-how-the-massive-population-slowdown-played-out-across-america-c435d19f?mod=WSJ_home_feature_1_pos_1",
+      "id": "https://www.wsj.com/us-news/see-how-the-massive-population-slowdown-played-out-across-america-c435d19f?mod=WSJ_home_feature_1_pos_2",
+      "url": "https://www.wsj.com/us-news/see-how-the-massive-population-slowdown-played-out-across-america-c435d19f?mod=WSJ_home_feature_1_pos_2",
+      "external_url": "https://www.wsj.com/us-news/see-how-the-massive-population-slowdown-played-out-across-america-c435d19f?mod=WSJ_home_feature_1_pos_2",
       "image": "https://images.wsj.net/im-60216035/social"
     },
     {
-      "title": "Five Key Takeaways From Lutnick’s Fiery Senate Hearing",
-      "date_published": "2026-12-17T18:18:00.0000000+00:00",
-      "date_modified": "2026-12-17T18:18:00.0000000+00:00",
+      "title": "House Panel Says GOP Lawmaker Received $450,000 in Mystery Cash",
+      "date_published": "2026-12-18T16:01:00.0000000+00:00",
+      "date_modified": "2026-12-18T20:31:00.0000000+00:00",
       "authors": [
+        {
+          "name": "Reese Gorman",
+          "url": "https://www.wsj.com/news/author/reese-gorman"
+        },
+        {
+          "name": "C. Ryan Barber",
+          "url": "https://www.wsj.com/news/author/cryan-barber"
+        },
         {
           "name": "Neil Mehta",
           "url": "https://www.wsj.com/news/author/neil-mehta"
         }
       ],
-      "content_html": "<img src=\"https://images.wsj.net/im-54759515/social\" alt=\"U.S. Secretary of Commerce Howard Lutnick testifies before the Senate Committee on Banking, Housing, and Urban Affairs.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption> <span> Photo: Jim Watson/AFP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Commerce Secretary Howard Lutnick delivered a fiery defense of his leadership Thursday as he faced a barrage of lawmakers’ questions about AI chip smuggling that resulted in powerful chips from <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a></span> reaching China.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Lutnick, a close Trump ally, sought to rebut allegations of corruption and inaction by his department. He repeatedly attributed controversial decisions on export restrictions to the need to manage the delicate trade relationship with China.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
-      "id": "https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7",
-      "url": "https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7",
-      "external_url": "https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7",
-      "image": "https://images.wsj.net/im-54759515/social"
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Rep. Cory Mills during a House Armed Services Committee hearing.\" src=\"https://images.wsj.net/im-80952201?width=700&height=467\"></picture></figure><figcaption><figcaption>Rep. Cory Mills, a Republican from Florida</figcaption> <span>Daniel Heuer/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—The House Ethics Committee voted to refer outgoing Rep. Cory Mills (R., Fla.) to the Justice Department for criminal investigation, citing its findings that he received $450,000 from an unknown source during his time in Congress.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The referral came as the committee released its <a href=\"https://ethics.house.gov/committee-reports/in-the-matter-of-allegations-relating-to-representative-cory-mills/\">report</a> on Mills after a more than yearlong investigation. The committee interviewed more than 30 witnesses and reviewed over 4,800 documents over the course of its investigation. The long-anticipated report is over 100 pages.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=WSJ_home_feature_1_pos_3",
+      "url": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=WSJ_home_feature_1_pos_3",
+      "external_url": "https://www.wsj.com/politics/policy/house-panel-says-gop-lawmaker-received-450-000-in-mystery-cash-f520e346?mod=WSJ_home_feature_1_pos_3",
+      "image": "https://images.wsj.net/im-80952201?width=700&height=467"
     },
     {
-      "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
-      "date_published": "2026-12-17T21:20:00.0000000+00:00",
-      "date_modified": "2026-12-17T22:19:00.0000000+00:00",
+      "title": "The Farm Bill Just Passed. Here’s What’s in It.",
+      "date_published": "2026-12-18T15:51:00.0000000+00:00",
+      "date_modified": "2026-12-18T16:50:00.0000000+00:00",
       "authors": [
         {
-          "name": "Isabella Simonetti",
-          "url": "https://www.wsj.com/news/author/isabella-simonetti"
-        },
-        {
-          "name": "James Fanelli",
-          "url": "https://www.wsj.com/news/author/james-fanelli"
+          "name": "Patrick Thomas",
+          "url": "https://www.wsj.com/news/author/patrick-thomas"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"New York City Mayor Zohran Mamdani waves to a crowd at a rally.\" src=\"https://images.wsj.net/im-78048137?width=700&height=466\"></picture></figure><figcaption><figcaption>New York City Mayor Zohran Mamdani at a rally this month.</figcaption> <span>Ryan Murphy/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The New York City Council approved a landmark bill Thursday that will change the way <span><a href=\"https://www.wsj.com/market-data/stock/amzn?mod=article_chiclet\">Amazon.com</a></span> works with the couriers who deliver its packages.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The legislation, dubbed the Delivery Protection Act, <a href=\"https://www.wsj.com/us-news/showdown-between-mamdani-and-amazon-over-deliveries-coming-to-a-head-f1b339c0?mod=article_inline\">has been the subject of a heated battle</a> between the City Council and the e-commerce giant since Mayor <a href=\"https://www.wsj.com/topics/person/zohran-mamdani\">Zohran Mamdani</a> announced his support for it over the summer.</p>",
-      "id": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=hp_lead_pos3",
-      "url": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=hp_lead_pos3",
-      "external_url": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=hp_lead_pos3",
-      "image": "https://images.wsj.net/im-78048137?width=700&height=466"
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A customer shops for produce at a grocery store.\" src=\"https://images.wsj.net/im-14196034?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>Stephanie Scarbrough/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The Senate passed a new farm bill, sending the pivotal agriculture package to President Trump’s desk.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">​The farm bill is a series of agriculture policies that Congress has typically renewed every five years since 1933. The wide-reaching legislation sets spending plans for crop insurance for farmers, farmland conservation and food stamps for millions of low-income Americans. It also introduces new agriculture policies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/politics/policy/the-farm-bill-just-passed-heres-whats-in-it-11819e02?mod=WSJ_home_feature_1_pos_4",
+      "url": "https://www.wsj.com/politics/policy/the-farm-bill-just-passed-heres-whats-in-it-11819e02?mod=WSJ_home_feature_1_pos_4",
+      "external_url": "https://www.wsj.com/politics/policy/the-farm-bill-just-passed-heres-whats-in-it-11819e02?mod=WSJ_home_feature_1_pos_4",
+      "image": "https://images.wsj.net/im-14196034?width=700&height=466"
     },
     {
-      "title": "GOP-Led House and Senate Override Trump’s Veto of Epstein Files Bill",
-      "date_published": "2026-12-17T05:00:00.0000000+00:00",
-      "date_modified": "2026-12-18T00:47:00.0000000+00:00",
+      "title": "Lutnick Reveals an Uncomfortable Truth: China Holds Strong Hand in Chip Fight",
+      "date_published": "2026-12-18T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-18T04:05:00.0000000+00:00",
       "authors": [
         {
-          "name": "Ken Thomas",
-          "url": "https://www.wsj.com/news/author/ken-thomas"
+          "name": "Robbie Whelan",
+          "url": "https://www.wsj.com/news/author/robbie-whelan"
         },
         {
-          "name": "Maya Davis",
-          "url": "https://www.wsj.com/news/author/maya-davis"
+          "name": "Amrith Ramkumar",
+          "url": "https://www.wsj.com/news/author/amrith-ramkumar"
         },
         {
-          "name": "Lydia Wheeler",
-          "url": "https://www.wsj.com/news/author/lydia-wheeler"
+          "name": "Brian Schwartz",
+          "url": "https://www.wsj.com/news/author/brian-schwartz"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"President Donald Trump in a blue suit arrives for a news conference.\" src=\"https://images.wsj.net/im-30304601?width=700&height=466\"></picture></figure><figcaption><figcaption>President Trump.</figcaption> <span>Julia Demaree Nikhinson/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—The House and Senate voted Thursday to override President Trump’s veto of legislation designed to force the Justice Department <a href=\"https://www.wsj.com/politics/policy/house-passes-bill-promising-more-access-to-epstein-files-2932cc39?mod=article_inline\">to release more records</a> related to <a href=\"https://www.wsj.com/topics/person/jeffrey-epstein?mod=article_inline\">Jeffrey Epstein</a>, delivering an overwhelming rebuke to the White House in the final days of the GOP-led Congress.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The vote in the House was 415 to 5, and the Senate followed hours later on a vote of 98 to 1. Both tallies were well above the two-thirds supermajority required to override a presidential veto, clearing the way for the bill to become law despite Trump’s opposition.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The measure, called the Epstein Files Transparency Act II, allows state prosecutors and survivors of Epstein’s crimes to sue the Justice Department over records related to the convicted sex offender that it has withheld or redacted. The legislation would also let members of Congress request full, unredacted access to the files.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The override represents a fierce condemnation of Trump in the aftermath of November’s midterm drubbing of Republicans and was among the final legislative actions taken by the House before Democrats take control of both chambers next month. Rank-and-file Republicans noted that they had previously approved the legislation with more than 400 votes in the House—and expressed shock that the president would veto it.</p>",
-      "id": "https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1?mod=hp_lead_pos5",
-      "url": "https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1?mod=hp_lead_pos5",
-      "external_url": "https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1?mod=hp_lead_pos5",
-      "image": "https://images.wsj.net/im-30304601?width=700&height=466"
+      "content_html": "<img src=\"https://images.wsj.net/im-11478155/social\" alt=\"U.S. Ambassador to India Sergio Gor, Commerce Secretary Howard Lutnick, and Secretary of the Treasury Scott Bessent stand together during a trade deal signing ceremony.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>WSJ’s Amrith Ramkumar explains what’s next for Howard Lutnick. <span> Photo: Win McNamee/Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/person/howard-lutnick\">Howard Lutnick</a> spoke <a href=\"https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7?mod=article_inline\">an uncomfortable truth</a> to the Senate Banking Committee Thursday: When it comes to policing exports of powerful artificial-intelligence technology, China has the U.S. over a barrel.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The commerce secretary repeatedly deflected blame to other Trump cabinet members during a three-hour questioning by Republicans and Democrats about the administration’s role in allowing China to access <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia’s</a></span> advanced chips. He belittled media reports documenting government inaction as “fake news” and at times offered explanations that conflicted with public claims by other administration officials. The performance drew praise from his boss in a sign that he avoided severe damage to his political standing.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
+      "id": "https://www.wsj.com/politics/policy/white-house-blame-game-shows-chinas-strong-hand-in-chip-export-fight-cfff23f5?mod=hp_lead_pos1",
+      "url": "https://www.wsj.com/politics/policy/white-house-blame-game-shows-chinas-strong-hand-in-chip-export-fight-cfff23f5?mod=hp_lead_pos1",
+      "external_url": "https://www.wsj.com/politics/policy/white-house-blame-game-shows-chinas-strong-hand-in-chip-export-fight-cfff23f5?mod=hp_lead_pos1",
+      "image": "https://images.wsj.net/im-11478155/social"
     }
   ]
 }
