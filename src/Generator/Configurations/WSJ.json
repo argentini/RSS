@@ -1,6 +1,6 @@
 {
     "GoogleNewsUrl": "https://news.google.com/rss/search?q=site%3Awww.wsj.com%2Fworld%2Fus%2F&hl=en-US&gl=US&ceid=US%3Aen",
-    "LatestCount": 20,
+    "LatestCount": 15,
     "DestinationRssFilePath": "../../feeds/WSJ.json",
     "FeedName": "WSJ",
     "FeedHomePageUrl": "https://www.wsj.com/",
