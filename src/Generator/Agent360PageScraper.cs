@@ -1,5 +1,6 @@
 using System.Text.Json.Nodes;
 using CliWrap;
+using CliWrap.Buffered;
 using ModelContextProtocol.Client;
 using ModelContextProtocol.Protocol;
 
@@ -304,7 +305,7 @@ internal sealed class Agent360BrowserSessionFactory
     public async Task<IAgent360BrowserSession> CreateAsync(
         CancellationToken cancellationToken)
     {
-        await OpenChromeAsync(cancellationToken);
+        await EnsureChromeRunningAsync(cancellationToken);
         var transport = new StdioClientTransport(
             new StdioClientTransportOptions
             {
@@ -352,12 +353,21 @@ internal sealed class Agent360BrowserSessionFactory
         }
     }
 
-    private static async Task OpenChromeAsync(
+    private static async Task EnsureChromeRunningAsync(
         CancellationToken cancellationToken)
     {
         if (OperatingSystem.IsMacOS() == false)
             throw new PlatformNotSupportedException(
                 "Automatic Chrome startup currently requires macOS.");
+
+        var status = await Cli.Wrap("/usr/bin/osascript")
+            .WithArguments(arguments => arguments
+                .Add("-e")
+                .Add("""application id "com.google.Chrome" is running"""))
+            .ExecuteBufferedAsync(cancellationToken);
+
+        if (status.StandardOutput.Trim() == "true")
+            return;
 
         var result = await Cli.Wrap("/usr/bin/open")
             .WithArguments(arguments => arguments
