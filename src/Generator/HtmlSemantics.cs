@@ -6,6 +6,10 @@ namespace Generator;
 internal static class HtmlSemantics
 {
     private static readonly Regex WordBreak = new(@"(?<=[a-z])(?=[A-Z])|[^\p{L}]+", RegexOptions.CultureInvariant);
+    private static readonly Regex CopyrightNotice = new(
+        @"\A(?:copyright\s*(?:©|\(c\))?|©|\(c\))\s*[0-9]{4}(?:\s*[-–—]\s*[0-9]{2,4})?\s+" +
+        @"[\p{L}\p{N}][\p{L}\p{M}\p{N}\s.,&'’()/-]{0,119}?[.\s·|]+all\s+rights\s+reserved\.?(?:\s+[0-9a-f]{16,64})?\z",
+        RegexOptions.IgnoreCase | RegexOptions.CultureInvariant | RegexOptions.NonBacktracking);
 
     internal static string Labels(HtmlNode node)
     {
@@ -53,6 +57,9 @@ internal static class HtmlSemantics
 
     internal static bool IsNoise(HtmlNode node)
     {
+        if (IsStandaloneCopyrightNotice(node))
+            return true;
+
         if (node.Name is "article" or "main" or "body" || IsBody(node) || HasAuxiliaryHints(node) == false)
             return false;
 
@@ -64,6 +71,17 @@ internal static class HtmlSemantics
         // Keep ambiguous content for the model instead of deleting it by its class name.
         var text = HtmlEntity.DeEntitize(node.InnerText);
         return text.Length < 250 || LinkDensity(node) > 0.35;
+    }
+
+    private static bool IsStandaloneCopyrightNotice(HtmlNode node)
+    {
+        if (node.Name is not ("p" or "div" or "small"))
+            return false;
+
+        var text = HtmlEntity.DeEntitize(node.InnerText).Trim();
+        return CopyrightNotice.IsMatch(text) &&
+            node.SelectSingleNode("ancestor::blockquote | ancestor::q | ancestor::figure | ancestor::figcaption | " +
+                "ancestor::pre | ancestor::code | .//blockquote | .//q | .//figure | .//img | .//pre | .//code") is null;
     }
 
     internal static bool IsEditorialSummary(HtmlNode node) => HasAny(node, "summary", "abstract") &&

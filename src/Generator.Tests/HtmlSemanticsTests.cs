@@ -115,4 +115,18 @@ public sealed class HtmlSemanticsTests
 
         Assert.Contains(reporting, clean);
     }
+
+    [TestMethod]
+    [DataRow("<p>Copyright © 2026 City Archive. All rights reserved. The library challenged that claim.</p>",
+        DisplayName = "Reporting continues after a rights claim")]
+    [DataRow("<blockquote><p>Copyright © 2026 City Archive. All rights reserved.</p></blockquote>",
+        DisplayName = "Notice quoted in a blockquote")]
+    [DataRow("<p><q>Copyright © 2026 City Archive. All rights reserved.</q></p>",
+        DisplayName = "Notice quoted inline")]
+    public void Prepare_CopyrightInEditorialContext_KeepsText(string reporting)
+    {
+        var clean = HtmlPromptContent.Prepare("<article><h1>Archive access</h1>" + reporting + "</article>");
+
+        Assert.Contains(reporting, clean);
+    }
 }

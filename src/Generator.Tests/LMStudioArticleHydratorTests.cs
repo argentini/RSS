@@ -81,6 +81,30 @@ public sealed class LMStudioArticleHydratorTests
     }
 
     [TestMethod]
+    [DataRow("<p class='x9'>Copyright &copy;2026 Lantern Media &amp; Co., Inc. All Rights Reserved. 0123456789abcdef0123456789abcdef</p>",
+        DisplayName = "Copyright paragraph with document identifier")]
+    [DataRow("<div><small>&copy; 2020–2026 <a href='/about'>Morning Journal</a> · All rights reserved</small></div>",
+        DisplayName = "Linked copyright holder with year range")]
+    public async Task HydrateAsync_PreviewWithCopyrightNotice_KeepsCapturedReporting(string notice)
+    {
+        const string reporting = "<figure><img src=\"https://source.test/photo.jpg\"><figcaption>The council chambers.</figcaption></figure>" +
+            "<p>The council approved a new evening bus route on Tuesday after hearing from workers who could not get home on existing services.</p>" +
+            "<p>The transit agency said the route would run every half hour until midnight, and that it would publish a review after the first three months.</p>";
+        var html = "<article><h1>Evening bus service</h1><time datetime='2026-12-10T14:00:00Z'></time>" +
+            "<section>" + reporting + "</section>" + notice + "</article>";
+        var handler = new ModelTestHandler(ModelTestHandler.Complete("{\"block_ids\":[0,1,2]}"));
+        using var client = CreateClient(handler);
+
+        var item = await new LMStudioArticleHydrator(client, ModelTestHandler.Settings()).HydrateAsync(
+            html, ArticleSourceContentTests.SourceUrl, CancellationToken.None);
+
+        Assert.AreEqual(reporting, item["content_html"]?.GetValue<string>());
+        Assert.AreEqual("https://source.test/photo.jpg", item["image"]?.GetValue<string>());
+        Assert.HasCount(1, handler.Requests);
+        Assert.DoesNotContain("rights reserved", handler.Requests[0], StringComparison.OrdinalIgnoreCase);
+    }
+
+    [TestMethod]
     [DataRow(true, DisplayName = "Schema first")]
     [DataRow(false, DisplayName = "Plain JSON first")]
     public async Task HydrateAsync_FailedSelection_ChangesModeAndRecordsRecovery(bool schema)
