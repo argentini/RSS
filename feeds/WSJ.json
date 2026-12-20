@@ -7,6 +7,273 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
+      "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
+      "date_published": "2026-12-20T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-20T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Joe Parkinson",
+          "url": "https://www.wsj.com/news/author/joe-parkinson"
+        },
+        {
+          "name": "Laurence Norman",
+          "url": "https://www.wsj.com/news/author/laurence-norman"
+        },
+        {
+          "name": "Drew Hinshaw",
+          "url": "https://www.wsj.com/news/author/drew-hinshaw"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/person/vladimir-putin\">Vladimir Putin</a> was visibly pleased as he listened to the American negotiators in the Kremlin echo his ideas about how to end the war in <a href=\"https://www.wsj.com/topics/place/ukraine\">Ukraine</a>. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Seated in a gilded reception room, <a href=\"https://www.wsj.com/topics/person/jared-kushner\">Jared Kushner</a> was floating the idea of a grand bargain that harked back to Franklin Delano Roosevelt’s deal with Joseph Stalin to partition the globe near the end of World War II. Many of <a href=\"https://www.wsj.com/topics/place/russia\">Russia</a>’s anxieties, Kushner said to Putin, lay not with Ukraine, but Europe, where NATO had expanded after the Cold War. To resolve the continent’s deadliest conflict since 1945, Washington and Moscow needed to reconsider what Kushner called “Europe’s security architecture.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Yes!” the Russian president responded, according to a U.S. official. “That’s what we need.” Kushner, sitting alongside President Trump’s special envoy, Steve Witkoff, had rarely seen Putin so animated.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The suggestion, mentioned in an hourslong meeting on Sept. 5, seemed like a logical next step to Kushner, who saw himself as willing to break from traditional foreign-policy views to end a conflict that has now slogged on longer than World War I. But when the idea finally reached European leaders weeks later, they held anxious calls to discuss whether America was offering the Russian strongman a chance to shape not just the future security arrangements of Ukraine, but of the entire continent.</p>",
+      "id": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=hp_lead_pos1",
+      "url": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=hp_lead_pos1",
+      "external_url": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=hp_lead_pos1"
+    },
+    {
+      "title": "Exclusive | How Artex Became the Open-Source Weapon for Global Hackers",
+      "date_published": "2026-12-20T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-20T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Robert McMillan",
+          "url": "https://www.wsj.com/news/author/robert-mcmillan"
+        },
+        {
+          "name": "Alexander Saeedy",
+          "url": "https://www.wsj.com/news/author/alexander-saeedy"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"An audience seated in a hall facing a large screen displaying speakers at an Artex/CyberStrikeAI event.\" src=\"https://images.wsj.net/im-69037306?width=700&height=466\"></picture></figure><figcaption><figcaption>A ThreatBook event in Beijing in November.</figcaption> <span>Liang Wang</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">In early October, a Chinese security researcher going by the name of Autumn-27 removed an AI-driven hacking tool from the code-sharing website GitHub.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Autumn-27, whose real name is Puhua Li, was trying to put a genie back into a bottle.</p>",
+      "id": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc?mod=hp_lead_pos2",
+      "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc?mod=hp_lead_pos2",
+      "external_url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc?mod=hp_lead_pos2",
+      "image": "https://images.wsj.net/im-69037306?width=700&height=466"
+    },
+    {
+      "title": "America Is Obsessed With Protein. These Charts Show Meatpackers Are Missing Out.",
+      "date_published": "2026-12-20T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-20T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Patrick Thomas",
+          "url": "https://www.wsj.com/news/author/patrick-thomas"
+        },
+        {
+          "name": "Andrew Mollica",
+          "url": "https://www.wsj.com/news/author/andrew-mollica"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Meat processors are struggling to cash in on America’s <a href=\"https://www.wsj.com/business/hospitality/protein-food-restaurant-chain-406b5f2f?mod=article_inline\">obsessive appetite for protein</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Consumption of key meats like beef and chicken is rising, even as <a href=\"https://www.wsj.com/business/high-beef-prices-here-to-stay-004f9119?mod=article_inline\">prices for steaks</a> and burgers swell. Yet the companies that slaughter and process hogs, cattle and chickens are barely scraping by, and in some cases are losing money.</p>",
+      "id": "https://www.wsj.com/business/retail/america-is-obsessed-with-protein-these-charts-show-meatpackers-are-missing-out-5fddba49?mod=hp_lead_pos3",
+      "url": "https://www.wsj.com/business/retail/america-is-obsessed-with-protein-these-charts-show-meatpackers-are-missing-out-5fddba49?mod=hp_lead_pos3",
+      "external_url": "https://www.wsj.com/business/retail/america-is-obsessed-with-protein-these-charts-show-meatpackers-are-missing-out-5fddba49?mod=hp_lead_pos3"
+    },
+    {
+      "title": "JD Vance Booed at Conservative Gathering Marked by Signs of MAGA Frustration",
+      "date_published": "2026-12-19T20:43:00.0000000+00:00",
+      "date_modified": "2026-12-20T00:52:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Aaron Zitner",
+          "url": "https://www.wsj.com/news/author/aaron-zitner"
+        },
+        {
+          "name": "Natalie Andrews",
+          "url": "https://www.wsj.com/news/author/natalie-andrews"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-43422659?width=780&amp;height=520\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>Vice President JD Vance fired back at demonstrators who repeatedly interrupted his speech at Turning Point USA’s AmericaFest. WSJ’s Aaron Zitner reports from the scene. <span> Photo: Daniel Cole/Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">PHOENIX—Vice President JD Vance was repeatedly interrupted and booed at a major conservative gathering here on Saturday, in a weekend that exposed deep divisions over the future of the Republican Party.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The protesters, overwhelmingly young men, interrupted the speech at several points and were escorted out by security each time. Some chanted “McEntee,” a reference to potential GOP presidential candidate John McEntee, a former White House official who has drawn interest online from some young voters. People in the room said security officials ejected about 150 protesters.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Vice President JD Vance speaks at a podium during Turning Point USA's AmericaFest in Phoenix.\" src=\"https://images.wsj.net/im-43422659?width=780&height=520\"></picture></figure><figcaption><figcaption>Vice President JD Vance speaks at Turning Point USA's AmericaFest 2026 in Phoenix.</figcaption> <span>Mark Schiefelbein/<wbr>Press Pool</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">“Here’s my challenge to you: rather than interrupt the speech that all these thousands of people came to hear, why don’t you get your ass on up here and speak for yourself?” Vance said at the event, the annual conference of Turning Point USA, the conservative campus-oriented group founded by the late Charlie Kirk. He dismissed the protesters as “ankle biters.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I understand that there are some people here who wish that things had gone a little different in November,” Vance added. “I’m one of them.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Protests in the crowd were met with chants of “JD! JD” and “USA!” A spokesman for Vance called the hecklers an “astroturfed” effort that fell apart quickly.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Vance asked to talk to the protesters on stage, saying “Let’s have the debate and let’s have the conversation. I cannot imagine a better way to honor Charlie Kirk than to debate ideas and not shout everybody down.”</p>",
+      "id": "https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5?mod=hp_lead_pos4",
+      "url": "https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5?mod=hp_lead_pos4",
+      "external_url": "https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5?mod=hp_lead_pos4",
+      "image": "https://images.wsj.net/im-43422659?width=780&height=520"
+    },
+    {
+      "title": "Exclusive | Three People Rescued After U.S. Strike on Suspected Drug Boat",
+      "date_published": "2026-12-19T18:30:00.0000000+00:00",
+      "date_modified": "2026-12-19T19:19:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Shelby Holliday",
+          "url": "https://www.wsj.com/news/author/shelby-holliday"
+        },
+        {
+          "name": "Vera Bergengruen",
+          "url": "https://www.wsj.com/news/author/vera-bergengruen"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of a kinetic strike on a low-profile vessel.\" src=\"https://images.wsj.net/im-09582064?width=700&height=394\"></picture></figure><figcaption><figcaption>An aerial view of Friday’s U.S. military strike on a suspected drug vessel.</figcaption> <span>U.S. Southern Command</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Three people survived a U.S. military strike on a suspected drug boat off the coast of South America on Friday evening and were rescued by a nearby commercial vessel, according to U.S. and Colombian officials familiar with the matter.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The survivors, whom one person described as being in stable condition when they were rescued in the water, have been transferred to a U.S. Coast Guard vessel and are being transported to <a href=\"https://www.wsj.com/topics/place/colombia\">Colombia</a>.</p>",
+      "id": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=hp_lead_pos5",
+      "url": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=hp_lead_pos5",
+      "external_url": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=hp_lead_pos5",
+      "image": "https://images.wsj.net/im-09582064?width=700&height=394"
+    },
+    {
+      "title": "The Mad Dash to Confirm Judges Before Trump’s Window Closes",
+      "date_published": "2026-12-20T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-20T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "C. Ryan Barber",
+          "url": "https://www.wsj.com/news/author/cryan-barber"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The White House in Washington with construction cranes in the background.\" src=\"https://images.wsj.net/im-24536046?width=700&height=466\"></picture></figure><figcaption><figcaption>Republicans are rushing to confirm conservative judges before Democrats take control of Congress in January.</figcaption> <span>Julia Demaree Nikhinson/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—President Trump has engineered a conservative shift in the federal judiciary by appointing more than 300 judges to life tenures, in what will go down as among his longest lasting achievements. This month has been the last hurrah.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Republicans have been racing to push through a final batch of nominees before Democrats take control of Congress, many of whom have connections to the administration.</p>",
+      "id": "https://www.wsj.com/politics/policy/the-mad-dash-to-confirm-judges-before-trumps-window-closes-a767c533?mod=hp_lead_pos6",
+      "url": "https://www.wsj.com/politics/policy/the-mad-dash-to-confirm-judges-before-trumps-window-closes-a767c533?mod=hp_lead_pos6",
+      "external_url": "https://www.wsj.com/politics/policy/the-mad-dash-to-confirm-judges-before-trumps-window-closes-a767c533?mod=hp_lead_pos6",
+      "image": "https://images.wsj.net/im-24536046?width=700&height=466"
+    },
+    {
+      "title": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
+      "date_published": "2026-12-20T00:00:00.0000000+00:00",
+      "date_modified": "2026-12-20T00:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Gunjan Banerji",
+          "url": "https://www.wsj.com/news/author/gunjan-banerji"
+        },
+        {
+          "name": "Audrey Valbuena",
+          "url": "https://www.wsj.com/news/author/audrey-valbuena"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Can a fleet of AI agents outsmart Wall Street, or destroy your portfolio?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Investors are eager to find out, increasingly <a href=\"https://www.wsj.com/finance/investing/i-asked-chatgpt-to-manage-a-stock-portfolio-heres-how-it-did-0d62900b?mod=article_inline\">turning to artificial intelligence</a> for financial advice. Some access AI tools through brokerages that will link customers’ accounts to mainstream models such as ChatGPT and Claude. Those who are more tech-savvy and hungry to take bigger risks are managing teams of agents to run mini hedge funds from bedroom computers.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I’m more of a buy-and-hold investor, and The Wall Street Journal forbids its reporters from trading stocks or options actively, anyway. But for the good of our readers (and humanity?) I had to see for myself what benefits or havoc AI agents might bring to my portfolio.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I persuaded my editors to give me $1,000 to test whether a team of AI agents could beat the market.</p>",
+      "id": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=hp_lead_pos7",
+      "url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=hp_lead_pos7",
+      "external_url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=hp_lead_pos7"
+    },
+    {
+      "title": "Nevada Has an Abundance of Empty Land—but Nowhere to Build",
+      "date_published": "2026-12-20T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-20T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Nicholas G. Miller",
+          "url": "https://www.wsj.com/news/author/nicholas-g-miller"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of a suburban housing development in Henderson, Nevada, with mountains in the background.\" src=\"https://images.wsj.net/im-90677699?width=700&height=700\"></picture></figure><figcaption><figcaption>A housing development in Henderson, Nev. </figcaption> <span>Justin Sullivan/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/place/nevada\">Nevada</a>, with 60 million acres of wide-open spaces, is running out of land for housing.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The population of the <a href=\"https://www.wsj.com/topics/place/las-vegas\">Las Vegas</a> metro area, where nearly three-quarters of the state lives, <a href=\"https://www.wsj.com/business/hospitality/las-vegas-vacation-wealthy-e77c0e63?mod=article_inline\">has jumped 17% since 2015</a> to 2.5 million people.</p>",
+      "id": "https://www.wsj.com/real-estate/nevada-has-an-abundance-of-empty-landbut-nowhere-to-build-d9041859?mod=hp_lead_pos8",
+      "url": "https://www.wsj.com/real-estate/nevada-has-an-abundance-of-empty-landbut-nowhere-to-build-d9041859?mod=hp_lead_pos8",
+      "external_url": "https://www.wsj.com/real-estate/nevada-has-an-abundance-of-empty-landbut-nowhere-to-build-d9041859?mod=hp_lead_pos8",
+      "image": "https://images.wsj.net/im-90677699?width=700&height=700"
+    },
+    {
+      "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
+      "date_published": "2026-12-20T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-20T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Ben Fritz",
+          "url": "https://www.wsj.com/news/author/ben-fritz"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Kevin Feige sitting with his hands clasped, wearing a dark jacket, a green polo shirt, and a black cap featuring a Doctor Doom emblem.\" src=\"https://images.wsj.net/im-35124657?width=700&height=864\"></picture></figure><figcaption><figcaption>Kevin Feige has been behind many of the most spectacular blockbusters in moviemaking.</figcaption> <span>Ben Trivett/<wbr>Contour/<wbr>Getty Images</span></figcaption></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">BURBANK, Calif.—“Avengers: Doomsday” is delivering another huge opening for Kevin Feige, the most commercially successful producer in modern Hollywood history.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But the maestro of the Marvel Cinematic Universe is looking beyond the potential $1 billion worldwide debut his latest mega-movie is pulling off despite scathingly bad reviews. He wants “Doomsday” to launch a new era of superhero storytelling—one he and his team have mapped out on a conference room’s walls with ideas for films through 2042, when he will be 69 years old.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Retirement?” Feige said during a recent interview in his office, filled with awards, superhero models and a poster of Christopher Reeve as Superman. “I couldn’t imagine.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A healthy Marvel is vital to a healthy <span><a href=\"https://www.wsj.com/market-data/stock/dis?mod=article_chiclet\">Disney</a> <a href=\"https://www.wsj.com/market-data/stock/dis?mod=article_chiclet\">DIS <span>2.18%</span><span><span>increase; up pointing triangle</span></span></a></span>. The business Feige runs accounts for about a third of its parent company’s global box office in the past 14 years, controls two franchises that sell more than $1 billion of products annually, generated more than 1 billion streaming hours since last year, and has attractions open, or being built, at five of Disney’s six global theme park resorts.</p>",
+      "id": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=hp_lead_pos9",
+      "url": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=hp_lead_pos9",
+      "external_url": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=hp_lead_pos9",
+      "image": "https://images.wsj.net/im-35124657?width=700&height=864"
+    },
+    {
+      "title": "The Push for Americans to Buy Homes on Israel’s Most Contested Land",
+      "date_published": "2026-12-20T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-20T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Anvee Bhutani",
+          "url": "https://www.wsj.com/news/author/anvee-bhutani"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Gedaliah Borvick sets up a projector for a presentation at a private home.\" src=\"https://images.wsj.net/im-59319709?width=1280&height=853\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">BALA CYNWYD, Pa.—In this suburb west of Philadelphia, synagogues and kosher shops serve a sizable Orthodox community and last year the principal of the local Jewish high school moved to <a href=\"https://www.wsj.com/topics/place/israel\">Israel</a>. On a Sunday evening this fall, around 20 people gathered in a nearby home to hear how they might follow.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Men in yarmulkes, young couples and retirees squeezed onto sofas and chairs in a living room lined with cookbooks: “Tahini Baby” and “Aromas of Aleppo.” On the coffee table lay luggage tags and pens stamped with the evening’s sponsor, real-estate agency My Israel Home.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Rabbi Kalman Topp, in a blue suit and black <em>kippah</em>, or yarmulke, held the room’s gaze as he spoke, a skill honed over three decades in the pulpit.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">His pitch: He and his wife, Jordana, are leaving Los Angeles for a new settlement in <a href=\"https://www.wsj.com/topics/place/jerusalem\">Jerusalem</a> called Givat Hamatos, where he will be a founding rabbi of a development slated for completion around 2028. The congregation will be called Kehillat Ahavat Yisrael, loosely “love of Israel,” and Topp wants it to be warm, welcoming and nonjudgmental.</p>",
+      "id": "https://www.wsj.com/us-news/the-push-for-americans-to-buy-homes-on-israels-most-contested-land-5dfbb6bc?mod=hp_lead_pos10",
+      "url": "https://www.wsj.com/us-news/the-push-for-americans-to-buy-homes-on-israels-most-contested-land-5dfbb6bc?mod=hp_lead_pos10",
+      "external_url": "https://www.wsj.com/us-news/the-push-for-americans-to-buy-homes-on-israels-most-contested-land-5dfbb6bc?mod=hp_lead_pos10",
+      "image": "https://images.wsj.net/im-59319709?width=1280&height=853"
+    },
+    {
+      "title": "New York Subway Killing Case Puts Spotlight on Youth Offender Laws",
+      "date_published": "2026-12-19T20:02:00.0000000+00:00",
+      "date_modified": "2026-12-19T20:02:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Chao Deng",
+          "url": "https://www.wsj.com/news/author/chao-deng"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A person places a flower next to a memorial portrait of Liang Jie Cai. \" src=\"https://images.wsj.net/im-86426505?width=700&height=466\"></picture></figure><figcaption><figcaption>A vigil for ’Jacky’ Liang at the New York subway station where he was attacked. </figcaption> <span>Andres Kudacki/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">In a packed <a href=\"https://www.wsj.com/topics/place/new-york\">New York</a> courtroom Monday, Judge Craig S. Walker weighed whether the 17-year-old defendant accused of killing a Chinese immigrant in a subway would be tried as an adult.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The teenager’s defense attorney argued that his client walked away from the victim, <a href=\"https://www.wsj.com/us-news/grand-jury-indicts-17-year-old-on-murder-charge-in-subway-beating-death-81266db1?mod=article_inline\">Liang Jie Cai</a>, before a younger boy stomped his neck. The prosecutor countered that the older boy’s kicks and punches smashed Liang’s head into the platform. It was now Walker’s job to determine the legal forum that would decide the teen’s fate.</p>",
+      "id": "https://www.wsj.com/us-news/law/new-york-subway-killing-case-puts-spotlight-on-youth-offender-laws-c967f4af?mod=hp_lead_pos11",
+      "url": "https://www.wsj.com/us-news/law/new-york-subway-killing-case-puts-spotlight-on-youth-offender-laws-c967f4af?mod=hp_lead_pos11",
+      "external_url": "https://www.wsj.com/us-news/law/new-york-subway-killing-case-puts-spotlight-on-youth-offender-laws-c967f4af?mod=hp_lead_pos11",
+      "image": "https://images.wsj.net/im-86426505?width=700&height=466"
+    },
+    {
+      "title": "These Objects Defined Culture in 2026. How Many Do You Remember?",
+      "date_published": "2026-12-20T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-20T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "WSJ Staff"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"\" src=\"https://images.wsj.net/im-53339124?width=1280&height=853\"></picture></figure><figcaption><figcaption></figcaption> <span>Victoria Rosselli/<wbr>WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Between the Olympics and World Cup, A-list weddings and record-breaking auctions, 2026 gave us plenty to discuss. Powering the discourse and many of the memes were objects that people coveted, held, sold, saw and debated, often passionately. They included cutting-edge technology along with devices that discourage using it; foods that made us smile and sick; clothes that have become synonymous with their wearers; and all manner of collectibles, from towering dinosaur skeletons to a diminutive Trojan Horse. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Think you know these 26 objects that defined 2026? Take our quiz below to find out.</p>",
+      "id": "https://www.wsj.com/lifestyle/2026-year-in-culture-objects-quiz-d1455888?mod=hp_featst_pos3",
+      "url": "https://www.wsj.com/lifestyle/2026-year-in-culture-objects-quiz-d1455888?mod=hp_featst_pos3",
+      "external_url": "https://www.wsj.com/lifestyle/2026-year-in-culture-objects-quiz-d1455888?mod=hp_featst_pos3",
+      "image": "https://images.wsj.net/im-53339124?width=1280&height=853"
+    },
+    {
+      "title": "All the Ways RFK Jr. Has Changed Health Policy—and Where He’s Hit a Wall",
+      "date_published": "2026-12-20T10:00:00.0000000+00:00",
+      "date_modified": "2026-12-20T10:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Liz Essley Whyte",
+          "url": "https://www.wsj.com/news/author/liz-essley-whyte"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Secretary of Health and Human Services Robert F. Kennedy, Jr., arrives at a press conference.\" src=\"https://images.wsj.net/im-59561623?width=1280&height=853\"></picture></figure><figcaption><figcaption>Health Secretary Robert F. Kennedy Jr. </figcaption> <span>Nathan Howard/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Health Secretary Robert F. Kennedy Jr. has enacted the most sweeping changes to the federal health apparatus in at least a generation. Yet many of his supporters are disappointed that he hasn’t done more.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">His efforts are <a href=\"https://www.wsj.com/politics/policy/coming-soon-rfk-jr-s-long-delayed-ultraprocessed-food-definition-49c3aabc?mod=article_inline\">getting a boost</a> under new White House chief of staff Stephen Miller, a top ally of the Make America Healthy Again movement that brought Kennedy into the Trump administration. Some of Kennedy’s efforts have been <a href=\"https://www.wsj.com/health/healthcare/judge-blocks-new-childhood-vaccine-recommendations-da83325a?mod=article_inline\">blocked by courts</a> or were stymied by White House officials in the face of industry and political pressure during midterm campaigns, current and former officials say.</p>",
+      "id": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658?mod=hp_featst_pos4",
+      "url": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658?mod=hp_featst_pos4",
+      "external_url": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658?mod=hp_featst_pos4",
+      "image": "https://images.wsj.net/im-59561623?width=1280&height=853"
+    },
+    {
+      "title": "AI Employees Mix Holiday Cheer and Extinction Fears at Secular Solstice",
+      "date_published": "2026-12-20T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-20T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Erin Woo",
+          "url": "https://www.wsj.com/news/author/erin-woo"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"More than 400 people attended this year’s Secular Solstice.\" src=\"https://images.wsj.net/im-51655523?width=700&height=525\"></picture></figure><figcaption><figcaption>More than 400 people attended this year’s Secular Solstice.</figcaption> <span>Erin Woo/<wbr>WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">BERKELEY, Calif.— In some ways, it seemed like a typical holiday service.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">There was a choir dressed in black and gold, and hymns sung by all. There were speakers offering historical readings and personal reflections. There was Christmas apparel.</p>",
+      "id": "https://www.wsj.com/tech/ai/secular-solstice-ai-anthropic-openai-38ea7398?mod=hp_featst_pos5",
+      "url": "https://www.wsj.com/tech/ai/secular-solstice-ai-anthropic-openai-38ea7398?mod=hp_featst_pos5",
+      "external_url": "https://www.wsj.com/tech/ai/secular-solstice-ai-anthropic-openai-38ea7398?mod=hp_featst_pos5",
+      "image": "https://images.wsj.net/im-51655523?width=700&height=525"
+    },
+    {
+      "title": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
+      "date_published": "2026-12-19T00:00:00.0000000+00:00",
+      "date_modified": "2026-12-19T00:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Erich Schwartzel",
+          "url": "https://www.wsj.com/news/author/erich-schwartzel"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Collage illustration of J.K. Rowling, the Warner Bros. water tower, and Harry Potter characters.\" src=\"https://images.wsj.net/im-89195871?width=1280&height=1280\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">On one hand, Kate Snijdewind is the ideal fan for Harry Potter’s Hollywood team.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The self-identifying Slytherin spent a recent Sunday at the Harry Potter theme park in <a href=\"https://www.wsj.com/topics/place/los-angeles\">Los Angeles</a>, dressed in a branded sweater of her Hogwarts house colors (green and silver). On the drive up from Orange County, she listened to the audiobook of “Harry Potter and the Order of the Phoenix.” The 22-year-old is on her third listen of the entire series—in the past month.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But when it comes to the Harry Potter TV show debuting on HBO Max on Christmas, Snijdewind says she plans to watch—of course she will—but more out of duty than excitement. She would have preferred a spinoff about the band of pals responsible for the Marauder’s Map, or maybe an exploration of the villainous Voldemort’s early years.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’d be nice if they had done something that the fans wanted,” she said, “rather than another version of what we have.”</p>",
+      "id": "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377?mod=WSJ_home_feature_1_pos_1",
+      "url": "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377?mod=WSJ_home_feature_1_pos_1",
+      "external_url": "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377?mod=WSJ_home_feature_1_pos_1",
+      "image": "https://images.wsj.net/im-89195871?width=1280&height=1280"
+    },
+    {
       "title": "JD Vance Booed at Conservative Gathering Marked by Signs of MAGA Frustration",
       "date_published": "2026-12-19T20:43:00.0000000+00:00",
       "date_modified": "2026-12-20T00:52:00.0000000+00:00",
@@ -63,27 +330,6 @@
       "image": "https://images.wsj.net/im-55025868?width=700&height=466"
     },
     {
-      "title": "I Let AI Agents Manage My Portfolio. Here’s How They Did.",
-      "date_published": "2026-12-20T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-20T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Gunjan Banerji",
-          "url": "https://www.wsj.com/news/author/gunjan-banerji"
-        },
-        {
-          "name": "Audrey Valbuena",
-          "url": "https://www.wsj.com/news/author/audrey-valbuena"
-        }
-      ],
-      "tags": [],
-      "content_html": "<img src=\"https://images.wsj.net/im-28108465/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Can a fleet of AI agents outsmart Wall Street, or destroy your portfolio?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Investors are eager to find out, increasingly <a href=\"https://www.wsj.com/finance/investing/i-asked-chatgpt-to-manage-a-stock-portfolio-heres-how-it-did-0d62900b?mod=article_inline\">turning to artificial intelligence</a> for financial advice. Some access AI tools through brokerages that will link customers’ accounts to mainstream models such as ChatGPT and Claude. Those who are more tech-savvy and hungry to take bigger risks are managing teams of agents to run mini hedge funds from bedroom computers.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I’m more of a buy-and-hold investor, and The Wall Street Journal forbids its reporters from trading stocks or options actively, anyway. But for the good of our readers (and humanity?) I had to see for myself what benefits or havoc AI agents might bring to my portfolio.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I persuaded my editors to give me $1,000 to test whether a team of AI agents could beat the market.</p>",
-      "id": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=hp_lead_pos7",
-      "url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=hp_lead_pos7",
-      "external_url": "https://www.wsj.com/articles/i-let-ai-agents-manage-my-portfolio-heres-how-they-did-8429b1dd?mod=hp_lead_pos7",
-      "image": "https://images.wsj.net/im-28108465/social"
-    },
-    {
       "title": "This 77-Year-Old Granny Fled Russia’s Kill Zone on a Prayer and a Robot Ambulance",
       "date_published": "2026-12-19T03:00:00.0000000+00:00",
       "date_modified": "2026-12-19T03:00:00.0000000+00:00",
@@ -103,22 +349,6 @@
       "external_url": "https://www.wsj.com/world/europe/this-77-year-old-granny-fled-russias-kill-zone-on-a-prayer-and-a-robot-ambulance-88e3ba9f?mod=hp_lead_pos8"
     },
     {
-      "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
-      "date_published": "2026-12-20T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-20T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ben Fritz",
-          "url": "https://www.wsj.com/news/author/ben-fritz"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Kevin Feige sitting with his hands clasped, wearing a dark jacket, a green polo shirt, and a black cap featuring a Doctor Doom emblem.\" src=\"https://images.wsj.net/im-35124657?width=700&height=864\"></picture></figure><figcaption><figcaption>Kevin Feige has been behind many of the most spectacular blockbusters in moviemaking.</figcaption> <span>Ben Trivett/<wbr>Contour/<wbr>Getty Images</span></figcaption></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">BURBANK, Calif.—“Avengers: Doomsday” is delivering another huge opening for Kevin Feige, the most commercially successful producer in modern Hollywood history.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But the maestro of the Marvel Cinematic Universe is looking beyond the potential $1 billion worldwide debut his latest mega-movie is pulling off despite scathingly bad reviews. He wants “Doomsday” to launch a new era of superhero storytelling—one he and his team have mapped out on a conference room’s walls with ideas for films through 2042, when he will be 69 years old.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Retirement?” Feige said during a recent interview in his office, filled with awards, superhero models and a poster of Christopher Reeve as Superman. “I couldn’t imagine.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A healthy Marvel is vital to a healthy <span><a href=\"https://www.wsj.com/market-data/stock/dis?mod=article_chiclet\">Disney</a> <a href=\"https://www.wsj.com/market-data/stock/dis?mod=article_chiclet\">DIS <span>2.18%</span><span><span>increase; up pointing triangle</span></span></a></span>. The business Feige runs accounts for about a third of its parent company’s global box office in the past 14 years, controls two franchises that sell more than $1 billion of products annually, generated more than 1 billion streaming hours since last year, and has attractions open, or being built, at five of Disney’s six global theme park resorts.</p>",
-      "id": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=hp_lead_pos9",
-      "url": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=hp_lead_pos9",
-      "external_url": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d?mod=hp_lead_pos9",
-      "image": "https://images.wsj.net/im-35124657?width=700&height=864"
-    },
-    {
       "title": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
       "date_published": "2026-12-19T00:00:00.0000000+00:00",
       "date_modified": "2026-12-19T00:00:00.0000000+00:00",
@@ -134,225 +364,6 @@
       "url": "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377?mod=hp_lead_pos10",
       "external_url": "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377?mod=hp_lead_pos10",
       "image": "https://images.wsj.net/im-89195871?width=1280&height=1280"
-    },
-    {
-      "title": "The Latest Privacy Nightmare: AI Can Read Shredded Files and Your Phone Passcode",
-      "date_published": "2026-12-18T23:24:00.0000000+00:00",
-      "date_modified": "2026-12-18T23:24:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Maxwell Zeff",
-          "url": "https://www.wsj.com/news/author/maxwell-zeff"
-        },
-        {
-          "name": "Angel Au-Yeung",
-          "url": "https://www.wsj.com/news/author/angel-au-yeung"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://images.wsj.net/im-83692908?width=1920&height=1080\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div><figcaption>Thijs Simonian used GPT-6.3 Astra to reconstruct a trove of shredded documents. THIJS SIMONIAN </figcaption></figure></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a>’s new GPT-6.3 Astra model went viral this week as social-media users claimed it could reconstruct shredded documents, read lips, and even decode what people were writing based on videos of their hand movements.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The company isn’t advertising these use cases, and independent researchers have had mixed results replicating the claims. Still, the fervor has raised questions about when new AI models might bring advanced surveillance technology to the masses—and what implications that has for our expectations of privacy.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
-      "id": "https://www.wsj.com/tech/ai/the-latest-privacy-nightmare-ai-can-read-shredded-documents-and-decode-passwords-ee95cd91?mod=hp_lead_pos11",
-      "url": "https://www.wsj.com/tech/ai/the-latest-privacy-nightmare-ai-can-read-shredded-documents-and-decode-passwords-ee95cd91?mod=hp_lead_pos11",
-      "external_url": "https://www.wsj.com/tech/ai/the-latest-privacy-nightmare-ai-can-read-shredded-documents-and-decode-passwords-ee95cd91?mod=hp_lead_pos11",
-      "image": "https://images.wsj.net/im-83692908?width=1920&height=1080"
-    },
-    {
-      "title": "What to Know About a Newly Approved Blood Test that Screens for Cancer",
-      "date_published": "2026-12-19T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-19T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Sumathi Reddy",
-          "url": "https://www.wsj.com/news/author/sumathi-reddy"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/sumathi-reddy\"><img alt=\"Sumathi Reddy\" src=\"https://images.wsj.net/im-93143459\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A gloved person holds a Galleri multi-cancer detection test kit box in a laboratory setting.\" src=\"https://images.wsj.net/im-03360516?width=700&height=466\"></picture></figure><figcaption><figcaption>Galleri can detect tiny amounts of DNA shed by cancer cells.</figcaption> <span>Grail/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A new era of <a href=\"https://www.wsj.com/topics/subject/cancer\">cancer</a> screening or another test for the “worried well”?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The U.S. Food and Drug Administration <a href=\"https://www.wsj.com/health/healthcare/first-ever-blood-test-that-looks-for-dozens-of-cancers-gets-u-s-approval-2807be27?mod=article_inline\">approved Galleri on Tuesday</a>. This made it the first approved, multicancer early-detection blood test and paved the way for similar tests in development.</p>",
-      "id": "https://www.wsj.com/health/healthcare/what-to-know-about-a-newly-approved-blood-test-that-screens-for-cancer-5487b562?mod=hp_featst_pos3",
-      "url": "https://www.wsj.com/health/healthcare/what-to-know-about-a-newly-approved-blood-test-that-screens-for-cancer-5487b562?mod=hp_featst_pos3",
-      "external_url": "https://www.wsj.com/health/healthcare/what-to-know-about-a-newly-approved-blood-test-that-screens-for-cancer-5487b562?mod=hp_featst_pos3",
-      "image": "https://images.wsj.net/im-93143459"
-    },
-    {
-      "title": "Historic Homes: An 1880s Adirondack Mountain Retreat",
-      "date_published": "2026-12-19T16:00:00.0000000+00:00",
-      "date_modified": "2026-12-19T16:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Sarah Paynter",
-          "url": "https://www.wsj.com/news/author/sarah-paynter"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-18794442?size=0.8&amp;height=900\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">“The way he proposed bringing electricity to the island fascinated us,” Rose wrote in her 1982 memoir. “As the boat went from shore to island, the cable would be fed-out, sinking to the bottom of the lake, except for the shore and island ends.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Once power was brought to the island, they installed electrical outlets at about $2.50 a piece, according to the memoir. They also set up a telephone, says Mike, and fitted the home’s antique oil lamps for electricity while retaining their original glass chimneys and globes, Rose wrote.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><div><div><div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-18794442?size=0.8&height=900\"></figure></div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-18794442?size=0.9&height=900\"></figure></div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-83699970?size=1.5&height=900\"></figure></div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-83699970?size=1&height=900\"></figure></div></div><figcaption><span>Kristi and Ethan Benson</span></figcaption></div></div></div></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The home’s current steward likes to host dinner parties in the dining room.\" src=\"https://images.wsj.net/im-99352588?width=1260&height=839\"></picture></figure><figcaption><figcaption>The home’s current steward likes to host dinner parties in the dining room.</figcaption> <span>Kristi and Ethan Benson</span></figcaption></figure><h3>The history</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">The estate, which includes three houses and two apartments on the mainland, dates to around 1886, when Rochester-based refrigerator-car industrialist James Wickes built it as a base for fishing and hunting trips, says local historian Colleen Murtagh. After Wickes died in 1892, the family of Albany cigar manufacturer George Van Slyke bought the mountain retreat—which they dubbed “Seven Pines”—for around $4,250, property records show.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Schultzes, who were based in Flushing, N.Y., were vacationing in the Adirondacks when the home hit the market in the 1940s. Property records show Henry offered about $8,000, roughly half the asking price. The couple was shocked when the offer was accepted, Rose wrote. The estate came fully furnished, down to an antique piano, custom stationery and a cedar boat, according to the book.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Island House is pictured during the Schultz family’s early ownership, around 1949.\" src=\"https://images.wsj.net/im-39261575?width=1260&height=839\"></picture></figure><figcaption><figcaption>The Island House is pictured during the Schultz family’s early ownership, around 1949.</figcaption> <span>Horicon Historian’s office</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Island House is pictured during the Schultz family’s early ownership, around 1949.\" src=\"https://images.wsj.net/im-39261575?width=1260&height=1260\"></picture></figure><figcaption><figcaption>The Island House is pictured during the Schultz family’s early ownership, around 1949.</figcaption> <span>Horicon Historian’s office</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><div><div><div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-08736710?size=1.1&height=900\"></figure></div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-44173435?size=1.6&height=900\"></figure></div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-74680262?size=1.1&height=900\"></figure></div></div><figcaption><span>Schultz family</span></figcaption></div></div></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Each summer, the family boated and fished on the lake. Rose and Henry liked to sit on the porch, listening to voices carry across the water. Once, when two boaters said they wished for some martinis, Rose rowed out to them and delivered the drinks. “No canapés?” the men joked, according to her book.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A lawyer, Henry served as an advisor to New York City mayor Fiorello La Guardia and as chairman of the Anti-Defamation League. After he died in 1979, Mike inherited the property and Rose continued to vacation there before she died in 1997.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://m.wsj.net/video-atmo/20261217/64676f56-bc66-4d61-aee6-58fd07a6d91c/1/b5d196af-b785-4d3c-bb98-cc1ffa6cf800_1920x1080.jpg\"><div><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div></div><figcaption>Over the years, the Schultzes built out the mainland. The property now includes four houses, two apartments, a tennis court and equestrian facilities. ETHAN BENSON </figcaption></figure></figure><h3>Modern day</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">Mike, now 90, placed the property in a trust for his two children and four grandchildren, he says. His son and daughter-in-law, Richard and Laura Schultz, have spent summers at Island House since around 1998.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Richard and Laura estimate they invested somewhere around $10,000 to $20,000 into maintaining and upgrading the house each year. They renovated the kitchen, removing linoleum to reveal original pine floors, and added a screened-in porch, an outdoor bar and floating swim docks.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"‘The porch is just amazing. You just feel like you’re on a ship,’ Mike says.\" src=\"https://images.wsj.net/im-84398216?width=1260&height=756\"></picture></figure><figcaption><figcaption>‘The porch is just amazing. You just feel like you’re on a ship,’ Mike says.</figcaption> <span>Kristi and Ethan Benson</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"‘The porch is just amazing. You just feel like you’re on a ship,’ Mike says.\" src=\"https://images.wsj.net/im-84398216?width=1260&height=840\"></picture></figure><figcaption><figcaption>‘The porch is just amazing. You just feel like you’re on a ship,’ Mike says.</figcaption> <span>Kristi and Ethan Benson</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://m.wsj.net/video-atmo/20261216/8a367639-0138-4c00-8f7a-4156d118998b/1/34fdf889-2b81-4c21-b248-6f5ff09ae98f_1920x1080.jpg\"><div><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div></div><figcaption>Laura and Richard renovated the kitchen in 2022. ETHAN BENSON </figcaption></figure></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Island House has multiple docks.\" src=\"https://images.wsj.net/im-39473757?width=1260&height=756\"></picture></figure><figcaption><figcaption>The Island House has multiple docks.</figcaption> <span>Kristi and Ethan Benson</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Island House has multiple docks.\" src=\"https://images.wsj.net/im-39473757?width=1260&height=840\"></picture></figure><figcaption><figcaption>The Island House has multiple docks.</figcaption> <span>Kristi and Ethan Benson</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">They have turned the house into a hub for entertaining, says Laura, hosting dinner parties, a friend’s wedding and “boat concerts,” where up to 80 boats tailgated near shore to listen to bands play live music from their front porch.</p><h3>Best part of owning a historic house</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">“You almost feel the history when you’re there,” says Laura. On summer mornings, she pours coffee at a bar hand built in the 1800s, stirring in cream with 19th-century spoons passed down from the home’s original owners.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"This bar, which Laura uses as a coffee bar, is original to the house.\" src=\"https://images.wsj.net/im-74965098?width=1260&height=756\"></picture></figure><figcaption><figcaption>This bar, which Laura uses as a coffee bar, is original to the house.</figcaption> <span>Kristi and Ethan Benson</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"This bar, which Laura uses as a coffee bar, is original to the house.\" src=\"https://images.wsj.net/im-74965098?width=1260&height=840\"></picture></figure><figcaption><figcaption>This bar, which Laura uses as a coffee bar, is original to the house.</figcaption> <span>Kristi and Ethan Benson</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://m.wsj.net/video-atmo/20261217/631db8fd-5347-4607-a357-2cb70bd45fd3/2/70a7f011-b456-46ce-a446-030e31c321f7_1920x1080.jpg\"><div><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div></div><figcaption>ETHAN BENSON </figcaption></figure></figure><h3>Hardest part of owning a historic house</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">Maintenance. “You really have to be diligent,” Laura says.</p><h3>Reason for selling?</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">Mike, who lives in Florida, isn’t using the property as frequently. Richard and Laura have also relocated from New York to Florida, making trips up north less convenient.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“We reluctantly came to the conclusion that it didn’t make any sense for our family to continue this, and some other family should take it over and enjoy it,” Mike says.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><div><div><div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-82012624?size=1.3&height=900\"></figure><figcaption><figcaption>Mike and his wife, Hazel Schultz, on their boat with their dog, Pippi Longtail.</figcaption></figcaption></div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-76463262?size=1.4&height=900\"></figure><figcaption><figcaption>Richard and Laura at their 2023 'boat party.'</figcaption></figcaption></div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-76463262?size=1&height=900\"></figure><figcaption><figcaption>Richard and Laura at their 2023 'boat party.'</figcaption></figcaption></div></div><figcaption><figcaption>Mike and his wife, Hazel Schultz, on their boat with their dog, Pippi Longtail; Richard and Laura at their 2023 'boat party.'</figcaption><span>Schultz family</span></figcaption></div></div></div></figure><h3>Market snapshot</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">Though the property includes a number of residences and a tennis court, the Island House’s well-preserved historic character also contributes to its asking price, says listing agent Erin Steinbach of Julie &amp; Co. Realty.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">There is strong demand for luxury properties in the Adirondacks, says Steinbach. In Warren County, where the house is located, homes sold for a median price of $392,000 in the third quarter, according to Redfin.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Thumbnail photo: Kristi and Ethan Benson</p>",
-      "id": "https://www.wsj.com/real-estate/luxury-homes/historic-homes-an-1880s-adirondack-mountain-retreat-7f37ee41?mod=hp_featst_pos4",
-      "url": "https://www.wsj.com/real-estate/luxury-homes/historic-homes-an-1880s-adirondack-mountain-retreat-7f37ee41?mod=hp_featst_pos4",
-      "external_url": "https://www.wsj.com/real-estate/luxury-homes/historic-homes-an-1880s-adirondack-mountain-retreat-7f37ee41?mod=hp_featst_pos4",
-      "image": "https://images.wsj.net/im-18794442?size=0.8&height=900"
-    },
-    {
-      "title": "Honda’s Product Planners Scored a Big Win With the Passport",
-      "date_published": "2026-12-19T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-19T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Dan Neil",
-          "url": "https://www.wsj.com/news/author/dan-neil"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Honda’s 2027 Passport TrailSport, now in its fourth design generation, is the more intrepid version of the company’s two-row midsize SUV, with a host of soft-road upgrades, including higher ground clearance.\" src=\"https://images.wsj.net/im-50806738?width=700&height=467\"></picture></figure><figcaption><figcaption>Honda’s 2027 Passport TrailSport, now in its fourth design generation, is the more intrepid version of the company’s two-row midsize SUV, with a host of soft-road upgrades, including higher ground clearance.</figcaption> <span>Honda</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">We are indebted to the writer Cory Doctorow for popularizing the term “enshittification”—a crass but apt description of the process by which goods and services gradually grow worse over time, as owners claim more profits at users’ expense. Doctorow’s original thesis dealt with “platform decay,” about the worsening of online services. The narrative also applies with conspicuous precision to the auto market. I don’t have to tell you.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But not always. Swimming against this sewer-y tide is Honda’s Passport SUV. When commodification and compromise came calling for the fourth-generation Passport, Honda’s plucky management team chose instead to spend a lot of money and add a ton of value. It’s a bold strategy, Cotton. Let’s see if it pays off for them.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
-      "id": "https://www.wsj.com/lifestyle/cars/2027-honda-passport-trailsport-review-7d3d4cca?mod=hp_featst_pos5",
-      "url": "https://www.wsj.com/lifestyle/cars/2027-honda-passport-trailsport-review-7d3d4cca?mod=hp_featst_pos5",
-      "external_url": "https://www.wsj.com/lifestyle/cars/2027-honda-passport-trailsport-review-7d3d4cca?mod=hp_featst_pos5",
-      "image": "https://images.wsj.net/im-50806738?width=700&height=467"
-    },
-    {
-      "title": "Exclusive | The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
-      "date_published": "2026-12-18T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-18T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Nick Kostov",
-          "url": "https://www.wsj.com/news/author/nick-kostov"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of Ursula Andress and Eric Freymond with a snake and a luxury handbag against a cityscape.\" src=\"https://images.wsj.net/im-39553251?width=1280&height=899\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">GENEVA—In their yearslong efforts to unravel one of the most epic and baffling financial sagas of the century, authorities in <a href=\"https://www.wsj.com/topics/place/switzerland\">Switzerland</a> and France have been tracing the dealings of Eric Freymond, the late Swiss wealth manager who handled the fortunes of some of Europe’s richest people.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Now another of Freymond’s clients is providing investigators with fresh leads: Ursula Andress, the Swiss actress who emerged from the sea in a white bikini in 1962 in “Dr. No” to become the world’s first Bond girl.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Andress, 90, says some 18 million Swiss francs, or $21 million, of her personal fortune is gone.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">How a fiercely private woman who took pride in her financial savvy lost much of her life savings is a tale of shadowy bank transfers, fine art and obscure African ventures. It involves the missing fortune of an heir to a luxury giant, a suicide and opulent settings from Italian palazzos to Alpine chalets.</p>",
-      "id": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=WSJ_home_feature_1_pos_1",
-      "url": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=WSJ_home_feature_1_pos_1",
-      "external_url": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=WSJ_home_feature_1_pos_1",
-      "image": "https://images.wsj.net/im-39553251?width=1280&height=899"
-    },
-    {
-      "title": "Exclusive | Three People Rescued After U.S. Strike on Suspected Drug Boat",
-      "date_published": "2026-12-19T18:30:00.0000000+00:00",
-      "date_modified": "2026-12-19T19:19:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Shelby Holliday",
-          "url": "https://www.wsj.com/news/author/shelby-holliday"
-        },
-        {
-          "name": "Vera Bergengruen",
-          "url": "https://www.wsj.com/news/author/vera-bergengruen"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of a kinetic strike on a low-profile vessel.\" src=\"https://images.wsj.net/im-09582064?width=700&height=394\"></picture></figure><figcaption><figcaption>An aerial view of Friday’s U.S. military strike on a suspected drug vessel.</figcaption> <span>U.S. Southern Command</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Three people survived a U.S. military strike on a suspected drug boat off the coast of South America on Friday evening and were rescued by a nearby commercial vessel, according to U.S. and Colombian officials familiar with the matter.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The survivors, whom one person described as being in stable condition when they were rescued in the water, have been transferred to a U.S. Coast Guard vessel and are being transported to <a href=\"https://www.wsj.com/topics/place/colombia\">Colombia</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Copyright ©2026 Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856818d5eddac44c7b1cdeb8</p>",
-      "id": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=hp_lead_pos1",
-      "url": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=hp_lead_pos1",
-      "external_url": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=hp_lead_pos1",
-      "image": "https://images.wsj.net/im-09582064?width=700&height=394"
-    },
-    {
-      "title": "JD Vance Booed at Conservative Gathering Marked by Signs of MAGA Frustration",
-      "date_published": "2026-12-19T20:43:00.0000000+00:00",
-      "date_modified": "2026-12-19T20:43:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Aaron Zitner",
-          "url": "https://www.wsj.com/news/author/aaron-zitner"
-        },
-        {
-          "name": "Natalie Andrews",
-          "url": "https://www.wsj.com/news/author/natalie-andrews"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Vice President JD Vance speaks at Turning Point USA's AmericaFest 2026 in Phoenix.\" src=\"https://images.wsj.net/im-43422659?width=700&height=466\"></picture></figure><figcaption><figcaption>Vice President JD Vance speaks at Turning Point USA's AmericaFest 2026 in Phoenix.</figcaption> <span>Mark Schiefelbein/<wbr>Press Pool</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">PHOENIX—Vice President JD Vance was repeatedly interrupted and booed at a major conservative gathering here on Saturday, a sign of the deep divisions over the future of the Republican Party.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Security escorted out several young men as Vance spoke.</p>",
-      "id": "https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5?mod=hp_lead_pos2",
-      "url": "https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5?mod=hp_lead_pos2",
-      "external_url": "https://www.wsj.com/politics/policy/jd-vance-booed-at-conservative-gathering-marked-by-signs-of-maga-frustration-27921de5?mod=hp_lead_pos2",
-      "image": "https://images.wsj.net/im-43422659?width=700&height=466"
-    },
-    {
-      "title": "A $29,990 Car You Don’t Even Drive? Meet Tesla’s First Cybercab Buyers",
-      "date_published": "2026-12-19T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-19T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Sean O’Kane",
-          "url": "https://www.wsj.com/news/author/sean-okane"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A gold Tesla Cybercab waits at a stoplight on a city street.\" src=\"https://images.wsj.net/im-20069945?width=700&height=466\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The 55-year-old real-estate agent in <a href=\"https://www.wsj.com/topics/place/austin\">Austin</a>, Texas, made the call to buy Tesla’s Cybercab—the fully autonomous coupe that lacks a steering wheel and pedals—not long after the offer landed in his inbox on Nov. 13.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I went back and forth. I’m like, ‘No, I don’t want it…I do want it,’ ” he told The Wall Street Journal.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Holm is among a very small group of people <a href=\"https://www.wsj.com/business/autos/tesla-opens-sales-of-autonomous-cybercab-for-select-customers-8d2feae3?mod=article_inline\">who will personally own the Cybercab</a>, which until now has only been deployed in Tesla’s Robotaxi fleets. All of the buyers were invited to do so; the car cannot be purchased on Tesla’s website or at a Tesla store.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Holm doesn’t have the car yet but believes delivery is imminent. He said Tesla has set, and then pushed back, at least two prospective handover dates already.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Matt Holm wearing a white cable-knit cardigan.\" src=\"https://images.wsj.net/im-91536766?width=700&height=700\"></picture></figure><figcaption><figcaption>Matt Holm</figcaption> <span>Lauren Slusher</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Buying the Cybercab will cost $29,990—a steal by today’s new-car standards—but it requires a $299-a-month subscription fee to operate its autonomous-driving features. The Journal has identified at least three others so far who received invites from Tesla. Two of them didn’t respond or declined to comment.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Tesla didn’t respond to a request for comment.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For Tesla, selling Cybercabs to regular people <a href=\"https://www.wsj.com/business/autos/tesla-is-tearing-up-its-own-business-to-make-way-for-the-cybercab-39830dd5?mod=article_inline\">is a potential new line of business</a>, one that comes at the end of a year when it stopped making two of its five existing electric vehicle models. Musk also said the company will stop making the Cybertruck in 2027 as Tesla increasingly focuses on artificial intelligence and robotics.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Holm said buying a Cybercab was something of a no-brainer. He’s a longtime Tesla fan, runs the Austin Tesla owners’ club, and was an early Model S buyer who has since gone on to own eight other cars from Tesla. He even once sat with Musk at the Texas Capitol in one of Tesla’s early attempts to lobby the state to allow direct sales.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">While he said he didn’t need another car, he pulled the trigger nonetheless for the novelty of it. It won’t get him to the ranches or modern farmhouse mansions he sells outside Austin’s city limits, but he thinks it will be a fun perk to have the car ferry potential clients to his office. Holm has an eye for marketing. He once fired guns with Shaquille O’Neal at a Tesla owners event, and his Cybertruck is polished to a mirror finish.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I just do wacky stuff a lot of the time and have fun,” he said. “It keeps life interesting.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In a few ways, buying a Cybercab is like buying any other car. There is a warranty. It needs to be insured—through Tesla, for Holm, as major insurers aren’t yet sure how to back a car like this—and titled and registered.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That is where the similarities end. For one, Cybercab owners have to pay the subscription fee for the car to drive. Basic maintenance is also included in that $299-a-month subscription, such as tire changes, air filter and windshield-wiper replacements, and washer fluid refills.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Owning the Cybercab also comes with some caveats. It is geofenced to only operate in specific areas that Tesla approves, which for now is just part of Austin. By the terms of their contracts, these owners cannot use their Cybercabs for commercial purposes, according to documents viewed by the Journal. They can, however, allow four other people to use the Cybercabs by granting access in Tesla’s app.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Meanwhile, the National Highway Traffic Safety Administration is actively investigating Tesla’s rollout of the Cybercab. Since September, the top automotive safety regulator has been probing the company’s justification of how the two-seater EV complies with Federal Motor Vehicle Safety Standards, which require manual controls like brake pedals.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">At the same time, the NHTSA has proposed lifting some of these requirements for “vehicles designed to be driven exclusively by automated driving systems.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Despite this uncertainty, Tesla seems eager to push ahead with Cybercab sales.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The geofence restriction will also limit at least one other early buyer: tech-review YouTuber Marques Brownlee. He got an invitation to buy a Cybercab a few hours after Holm’s email arrived.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That was perplexing, Brownlee said, because the 33-year-old lives in New Jersey—nowhere near Tesla’s active robotaxi deployments.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Marques Brownlee speaking onstage seated in an armchair.\" src=\"https://images.wsj.net/im-08556441?width=700&height=466\"></picture></figure><figcaption><figcaption>Marques Brownlee </figcaption> <span>Chance Yeh/<wbr>Getty Images/<wbr>HubSpot</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Brownlee said he chose to have his Cybercab delivered in Austin and that he’s ready to travel there to take ownership of the vehicle. He expects to use it for a day or so for a video shoot in Austin, but then he’s planning to bring it home.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">There, the Cybercab is “probably not going to work for a while,” he admitted. “But that’s where I live.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Brownlee isn’t certain why he was offered a Cybercab when he lives so far outside its current operating area—but he has a guess, and it might have to do with a bet he made.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In a video published after the Cybercab was revealed in 2024, Brownlee said he doubted Musk would deliver on his promise to sell them to the general public for $30,000 by the end of 2026. He promised to shave his head on camera if Musk pulled it off.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Musk hinted at this motivation during Tesla’s annual shareholder meeting on Dec. 3.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“We’re just gonna sell a few Cybercabs this month. There was a certain bet made by a certain individual, and I do hate losing bets,” Musk said.</p>",
-      "id": "https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff?mod=hp_lead_pos7",
-      "url": "https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff?mod=hp_lead_pos7",
-      "external_url": "https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff?mod=hp_lead_pos7",
-      "image": "https://images.wsj.net/im-20069945?width=700&height=466"
-    },
-    {
-      "title": "Faces of Power: Black Lawmakers Wield Unprecedented Influence in New Congress",
-      "date_published": "2026-12-19T15:00:00.0000000+00:00",
-      "date_modified": "2026-12-19T17:50:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ken Thomas",
-          "url": "https://www.wsj.com/news/author/ken-thomas"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">For much of the year, the Congressional Black Caucus faced grim projections: A mid-decade redistricting push by Republicans had threatened about a dozen CBC members in November’s elections. But then a blue wave turned the tide.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As a result, the CBC, which was founded more than a half-century ago with just 13 members, will enter next year with the largest membership in its history—68 members. That makes it one of the most influential power centers within the Democratic majorities in Congress.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">House Democratic Leader Hakeem Jeffries (D., N.Y.), one of its members, is on a <a href=\"https://www.wsj.com/politics/democrats-back-hakeem-jeffries-for-speaker-in-secret-ballot-6403e6e1?mod=article_inline\">glide path</a> to become the first Black speaker in U.S. history. And several CBC members have been selected to chair committees, including Reps. Maxine Waters (D., Calif.) on Financial Services, Gregory Meeks (D., N.Y.) on Foreign Affairs, Shontel Brown (D., Ohio) on Agriculture, Bennie Thompson (D., Miss.) on Homeland Security and Jahana Hayes (D., Conn.) on Education and Workforce.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The caucus also, however, expects to display the ideological divisions within the party: The CBC will be home to a new group of far-left freshmen who have vowed to challenge the status quo. One early sign: When Jeffries was overwhelmingly nominated by his Democratic colleagues to be the next speaker last month, five incoming CBC members were among the 11 who voted “no,” citing ongoing negotiations with House leaders over Medicare for All, campaign-finance reform and the war in Gaza. The five lawmakers said in December that they would vote for Jeffries for speaker on the House floor.</p>",
-      "id": "https://www.wsj.com/politics/faces-of-power-black-lawmakers-wield-unprecedented-influence-in-new-congress-c3ee5459?mod=hp_lead_pos9",
-      "url": "https://www.wsj.com/politics/faces-of-power-black-lawmakers-wield-unprecedented-influence-in-new-congress-c3ee5459?mod=hp_lead_pos9",
-      "external_url": "https://www.wsj.com/politics/faces-of-power-black-lawmakers-wield-unprecedented-influence-in-new-congress-c3ee5459?mod=hp_lead_pos9"
-    },
-    {
-      "title": "What to Know About a Newly Approved Blood Test that Screens for Cancer",
-      "date_published": "2026-12-19T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-19T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Sumathi Reddy",
-          "url": "https://www.wsj.com/news/author/sumathi-reddy"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">It sounds almost too good to be true: A single blood draw that can detect signals associated with up to 100 cancer types and subtypes, including ones for which there are no recommended screenings or tests.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But will detecting cancer earlier save lives? Or will the tests lead to unnecessary scans and procedures, fueling anxiety from false-positive results. Or worse, will the tests miss some cancers and provide false reassurance about others?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s what you need to know before considering the test.</p><h3>Who is the test for and how does it work?</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">The FDA indication is for adults 50 years old and older who aren’t being evaluated for suspected cancer.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">There might be people younger than 50 with strong genetic factors that put them at an elevated risk for cancer who may opt to take the test off-label, says Megan Hall, senior vice president of global medical affairs at <span><a href=\"https://www.wsj.com/market-data/stock/gral?mod=article_chiclet\">Grail</a></span>, the maker of Galleri. People under 22, pregnant women or those undergoing active evaluation for cancer shouldn’t take the test.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Galleri detects tiny amounts of DNA shed by cancer cells in the blood.</p><h3>Is this the same thing as getting diagnosed with cancer?</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">Absolutely not. Doctors are clear that Galleri can’t and shouldn’t replace existing cancer-screening tools, such as mammograms and colonoscopies. It is merely a tool that can pick up a positive signal that then must be followed up with the appropriate tests and work-up.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’s a test that has the possibility of finding cancers we can’t currently screen for now,” says Dr. Karthik Giridhar, a medical oncologist at Mayo Clinic in Rochester, Minn., and lead author of one of the Grail studies. “A positive test doesn’t necessarily mean someone has cancer. We need to do an evaluation to look for why the signal is being detected.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">He adds that “existing screenings show a reduction in cancer-specific mortality but we haven’t seen that with this yet.”</p><h3>Does the test pick up signals of some types of cancer more than others?</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">Yes. The test’s sensitivity is wide-ranging depending on the type of cancer. It’s much better at detecting pancreatic, ovarian, liver and esophageal cancer than more common cancers including breast and prostate.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">And the test can be useful in identifying those cancers with high mortality rates that we don’t have screening tools for, including ovarian and pancreatic cancer, says Dr. Stephan Burgeson, a primary care doctor in St. Paul, Minn.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">He tells his patients that if they are concerned about cancers that we can’t screen for, this is a good alternative to try.</p><h3>Wasn’t this already on the market? What changed?</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">Yes, Grail has been selling Galleri since 2021 because of rules that allow certain laboratory-developed tests to be taken if ordered by a healthcare provider. The FDA approval allows for wider marketing and could help Grail pursue broader <a href=\"https://www.wsj.com/topics/industry/insurance\">insurance</a> coverage.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Still, the test won’t be available direct-to-consumer. Rather, it must be obtained through a doctor’s office or a telehealth service. Grail joins with a telehealth service to prescribe its test, and popular platforms such as Hims &amp; Hers Health also sell Galleri.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The company says it has sold more than 650,000 tests. The test was selling for $949. Following the FDA approval, Grail said it would cut the self-pay price to $799.</p><h3>So will my insurance now cover the cost?</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">At the moment, probably not. But while most insurers typically don’t cover the test, a law signed earlier this year establishes a pathway for Medicare to cover FDA-approved multicancer, early-detection tests beginning in 2029.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">First, the Centers for Medicare and Medicaid Services—the federal agency that administers health insurance for seniors—must determine that a Galleri meets certain criteria through a national coverage-determination process.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Although the test isn’t currently covered by insurance providers, follow-up scans and tests required for a diagnosis following a positive test have often been covered<strong>.</strong></p><p style=\"margin-top:0;margin-bottom:1.25em;\">But some doctors have questioned whether insurance providers will balk at paying for tests if they don’t deem the Galleri test worthy of coverage.</p><h3>Does the test have a higher false positive or false negative rate?</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">Galleri has a low false positive rate at less than 1%, or 0.15%. Clinical trials have found that about 66% to 77% of patients who have a positive test result end up diagnosed with cancer.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">On the flip side, it has a pretty high false negative rate. In other words, the test misses many cancers. In clinical trials, Galleri detected only about one-third of cancers diagnosed over the following 12 months. In general, the more-aggressive cancers shed more DNA into the blood and are more easily detected.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’s not a sensitive test,” says Dr. Scott Ramsey, a professor at the Fred Hutchinson Cancer Center in Seattle. He noted in both of Galleri’s clinical trials there were more cancers eventually diagnosed in people who received a negative test result than those who received a positive one.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">So a negative test shouldn’t be a reassurance that there is no cancer.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Even if a test is negative, you should still get the recommended tests,” says Ramsey. “A negative test doesn’t mean you don’t have cancer.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Luckily for Charles Butler, a 78-year-old San Diego resident, he did both simultaneously.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Butler hadn’t been to a doctor in years. So when he was getting worked up for symptoms last year, his doctor recommended a Galleri test, along with other scans and tests. He got a negative Galleri test last December. In January he was diagnosed with lung cancer.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“This test was a total failure,” he says.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The company says the bottom line is that the test isn’t meant to replace recommended screening tests. “A negative test result does not necessarily mean you don’t have cancer,” says Hall. “You should absolutely continue with your recommended screening tests.”</p>",
-      "id": "https://www.wsj.com/health/healthcare/what-to-know-about-a-newly-approved-blood-test-that-screens-for-cancer-5487b562?mod=hp_lead_pos11",
-      "url": "https://www.wsj.com/health/healthcare/what-to-know-about-a-newly-approved-blood-test-that-screens-for-cancer-5487b562?mod=hp_lead_pos11",
-      "external_url": "https://www.wsj.com/health/healthcare/what-to-know-about-a-newly-approved-blood-test-that-screens-for-cancer-5487b562?mod=hp_lead_pos11"
-    },
-    {
-      "title": "Honda’s Product Planners Scored a Big Win With the Passport",
-      "date_published": "2026-12-19T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-19T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Dan Neil",
-          "url": "https://www.wsj.com/news/author/dan-neil"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-71617128?width=700&amp;height=467\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">So far, so good. Through November, sales of the fourth-gen Passport (introduced last year for the 2026 model year) are up 73% compared to the prior generation. Among other distinctions, Passport is now the brand’s number-one conquest model—that is, buyers new to Honda. I attribute that to the Passport’s naturally aspirated 3.5-liter V6, paired with Honda’s own 10-speed automatic transmission and torque-vectoring all-wheel drive. In this way Passport speaks to a diverse constituency of the turbo-averse and CVT-allergic buyers.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">How has Passport so far avoided Doctorow’s slippery slope? Some credit goes to Honda’s decadeslong investment in North American manufacturing. The Passport was designed in Honda’s studio in California. The V6 engine hails from Honda’s engine plant in Alabama and the transmission is assembled in Georgia. The savings seemed to have helped sweeten the Passport’s proposition.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Speaking of proposals, Honda’s pitch deck notes that Passport has the highest percentage of single male buyers of any Honda SUV. How are we meant to unpack that? I mean, If you’ve ever dated a hyperfocused cyclist, rock climber or kayaking enthusiast, you think, yeah, that figures. In keeping with the unattached-enthusiast theme, I took the TrailSport fishing—surf-casting, actually, at Fort Fisher, N.C., joining the solitary figures standing in the surf, with rod in hand, so to speak.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The fourth-gen Passport is slightly bigger, boxier and roomier in many dimensions, calling for adventure-lifestyle weights and measures. With the rear seat folded, Honda says the TrailSport can fit two full-size mountain bikes (front wheels removed). The rear cargo floor measures two full-size golf bags in area.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here, alas, I have to deal with Honda’s stammering nomenclature. Passport is the model name for Honda’s two-row midsize SUV—available in RTL, TrailSport and TrailSport Elite trims. TrailSport denotes the off-road package, akin to Jeep’s “Trail Rated” branding. The TrailSport badge is also available on Honda CR-V, Pilot and Ridgeline. It only sounds naff when it comes after Passport.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The take-rate speaks for itself: 80% of fourth-generation Passport buyers opted for the TrailSport ($49,995, MSRP) or TrailSport Elite ($53,695) upsells. TrailSport gets the 18-inch wheels and 31-inch all-terrain tires; steel skid plates for the oil pan, transmission and gas tank; cast-iron front recovery hooks (painted emergency orange); panoramic roof; and “all-season” floor mats.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Honda’s product planners thoughtfully bundled several citified upgrades—perforated leather seat covers; Bose premium audio system with 12 speakers; and hands-free liftgate with walkaway locking—into a single, easy-to-decline spec, called Elite.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The 2027 Honda Passport TrailSport is powered by a naturally aspirated 3.5-liter DOHC V6 (280 hp/258 lb-ft), 10-speed transmission and an intelligent all-wheel drive system with seven drive modes.&nbsp;\" src=\"https://images.wsj.net/im-71617128?width=700&height=467\"></picture></figure><figcaption><figcaption>The 2027 Honda Passport TrailSport is powered by a naturally aspirated 3.5-liter DOHC V6 (280 hp/258 lb-ft), 10-speed transmission and an intelligent all-wheel drive system with seven drive modes.&nbsp;</figcaption> <span>Honda</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">If the toolbox styling and punched out fender flares didn’t tip you off, TrailSport versions have a distinctive lighting signature, with amber LED filaments bracketing the headlamps and amber elements at the leading edge of the hood.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Yet the biggest difference between the regular Passport and TrailSport versions measures just 1.38 inches—the added ground clearance under the TrailSport. With 9.65 inches ground clearance, the TrailSport stands taller than, for instance, Toyota’s 4Runner TRD Off-Road or Subaru’s Outback Wilderness.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Adding a bit more ground clearance may sound simple. In fact, many manufacturers would have slapped on longer springs, bigger tires and, <em>voilà</em>, a modest lift. Honda felt obliged to substantially re-engineer the chassis. Seventy percent of the suspension components have been breathed upon. The front subframe is now solidly mounted to the unit-body, without any elastomeric bushings, so as to create clearance for the drive shaft. New wheel knuckles, inverted ball joints, different control arms, tie rods, halfshafts…<em>then</em> come the taller springs and longer strut-style dampers.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The object of this largess is not to maximize off-roading prowess but to minimize potential effects on cabin comfort, ride quality and handling—drivability is an awful word, the TrailSport’s composure on asphalt is in some ways even more impressive than its appetite for sand.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Like how? Inside, it’s surprisingly quiet, even at highway speeds. To judge how quiet, one need only lower a window. The sudden roar of the knobby tires will blow out your eardrums. So, good job, noise-vibration-harshness team. Somebody send them a case of beer.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Practical and durable, in design and materials, the cabin can yet be gussied up with the Elite upgrade, including perforated-leather seat upholstery and a Bose audio system.\" src=\"https://images.wsj.net/im-89514033?width=700&height=466\"></picture></figure><figcaption><figcaption>Practical and durable, in design and materials, the cabin can yet be gussied up with the Elite upgrade, including perforated-leather seat upholstery and a Bose audio system.</figcaption> <span>Honda</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The rangier suspension (longer wheel travel, higher spring rates, all-terrain tires) adds a lot of elasticity at all four corners. The chassis dynamics team’s job is to constrain the movement of a very heavy box bearing on four bendy-wendy springs. But the suspension tuning is spot on—benign and predictable through corners and plenty comfy on the straight and narrow. Another box ticked.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The drive-mode selector can be found (quickly, in emergencies) in the center console, providing seven drive modes, including a Sand algorithm. Arriving at the gates of Fort Fisher, I simply toggled into Sand mode and stormed onto the beach like a legend. I didn’t even bother to let air out of the tires for more grip.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In deep sand, the TrailSport’s added ground clearance really pays off. The AWD system shunts up to 70% of available torque rearward and up to 100% side to side, in a relentless search for grip—while you just smile and keep your foot down. But like many AWD systems, Honda’s relies on a series of electro-hydraulically actuated clutch plates. After a few minutes at full power, these clutches get a bit stinky.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I was particularly pleased by the “all-season” floor mats. These rigid plastic pans are fitted to the footwells, and they are easily removed for cleaning. With all the hucking about on the beach, my cooler full of bait got loose in the cargo area. When I emptied the floor mats onto the beach, seagulls began divebombing me like I was Tippi Hedren.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Honda says the inspiration for the exterior design was a backpack—thus engaging notions of independence, adventure and portability. The angled roof pillars are meant to suggest the straps. Honda goes on to describe the exterior as “rugged…brawny and broad-shouldered.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">It loves long drives on the beach.</p><h3>2027 Honda Passport TrailSport </h3><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Designed at Honda’s design studios in California and assembled at Honda’s vast campus in Alabama, with 65% U.S./Canadian parts, the Honda Passport is one of the most American-made lines of vehicles in the U.S. market.\" src=\"https://images.wsj.net/im-18689966?width=700&height=466\"></picture></figure><figcaption><figcaption>Designed at Honda’s design studios in California and assembled at Honda’s vast campus in Alabama, with 65% U.S./Canadian parts, the Honda Passport is one of the most American-made lines of vehicles in the U.S. market.</figcaption> <span>Honda</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Price, as tested</strong> $51,590</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Powertrain</strong> Naturally aspirated, direct-injected 3.5-liter DOHC V6 engine, with variable valve timing and variable cylinder management; 10-speed automatic transmission; torque-vectoring all-wheel drive.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Power/torque</strong> 280 hp at 6,100 rpm; 258 lb-ft at 5,000 pounds</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Length/wheelbase/width/height </strong>191.5/113.8/79.4/74.5 inches</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Curb weight</strong> 4,705 pounds</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Towing capacity</strong> 5,000 pounds</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>EPA fuel economy </strong>18/22/20 mpg city/highway/combined</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Cargo capacity </strong>83.3/44.0 cubic feet (behind 1st/2nd row)</p>",
-      "id": "https://www.wsj.com/lifestyle/cars/2027-honda-passport-trailsport-review-7d3d4cca?mod=hp_featst_pos3",
-      "url": "https://www.wsj.com/lifestyle/cars/2027-honda-passport-trailsport-review-7d3d4cca?mod=hp_featst_pos3",
-      "external_url": "https://www.wsj.com/lifestyle/cars/2027-honda-passport-trailsport-review-7d3d4cca?mod=hp_featst_pos3",
-      "image": "https://images.wsj.net/im-71617128?width=700&height=467"
-    },
-    {
-      "title": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
-      "date_published": "2026-12-19T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-19T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Erich Schwartzel",
-          "url": "https://www.wsj.com/news/author/erich-schwartzel"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Collage illustration of J.K. Rowling, the Warner Bros. water tower, and Harry Potter characters.\" src=\"https://images.wsj.net/im-89195871?width=1280&height=1280\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">On one hand, Kate Snijdewind is the ideal fan for Harry Potter’s Hollywood team.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The self-identifying Slytherin spent a recent Sunday at the Harry Potter theme park in <a href=\"https://www.wsj.com/topics/place/los-angeles\">Los Angeles</a>, dressed in a branded sweater of her Hogwarts house colors (green and silver). On the drive up from Orange County, she listened to the audiobook of “Harry Potter and the Order of the Phoenix.” The 22-year-old is on her third listen of the entire series—in the past month.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But when it comes to the Harry Potter TV show debuting on HBO Max on Christmas, Snijdewind says she plans to watch—of course she will—but more out of duty than excitement. She would have preferred a spinoff about the band of pals responsible for the Marauder’s Map, or maybe an exploration of the villainous Voldemort’s early years.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’d be nice if they had done something that the fans wanted,” she said, “rather than another version of what we have.”</p>",
-      "id": "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377?mod=hp_featst_pos4",
-      "url": "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377?mod=hp_featst_pos4",
-      "external_url": "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377?mod=hp_featst_pos4",
-      "image": "https://images.wsj.net/im-89195871?width=1280&height=1280"
-    },
-    {
-      "title": "The Most Popular Players in Baseball Are Ohtani, Judge…and Rocky Colavito?",
-      "date_published": "2026-12-19T12:00:00.0000000+00:00",
-      "date_modified": "2026-12-19T12:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jared Diamond",
-          "url": "https://www.wsj.com/news/author/jared-diamond"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Rocky Colavito played in the majors from 1955 through 1968. He hit 374 home runs, primarily for Cleveland and Detroit.\" src=\"https://images.wsj.net/im-91645071?width=700&height=493\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Then there was <a href=\"https://www.wsj.com/topics/place/south-dakota\">South Dakota</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The player who drew the most interest there wasn’t a Japanese superstar or an MVP slugger. Instead, the residents of the Mount Rushmore State showed an unlikely affinity for a player who was born in the Bronx, starred in Ohio and hasn’t played in the majors in 58 years.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">His name was Rocky Colavito. And from 1955 through 1968, he hit 374 home runs, primarily for Cleveland and Detroit. It added up to a more than respectable career, but that alone doesn’t explain why Colavito generated more views in South Dakota across the entire suite of Sports Reference websites than any athlete but LeBron James.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For that, Colavito’s fans have one man to thank: John Pancheri, a 45-year-old in Omaha, Neb., who made it his mission to turn Colavito into a South Dakota legend—and bring attention to an underappreciated star with no connection whatsoever to the state he now represents.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"John Pancheri and his wife at the World Baseball Classic in Miami this year.\" src=\"https://images.wsj.net/im-16710984?width=639&height=639\"></picture></figure><figcaption><figcaption>John Pancheri and his wife at the World Baseball Classic in Miami this year.</figcaption> <span>John Pancheri</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">“Now,” Pancheri said, “there are going to be a bunch of people who know who this guy is.” </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Pancheri grew up as an avid Padres fan in San Diego, living a couple doors down from former pitcher Andy Benes. But his father hailed from Michigan and loved Colavito, who spent four seasons with the Tigers in the early 1960s. The elder Pancheri’s favorite piece of baseball trivia was that the teammates who combined for the most RBIs in 1961 weren’t Mickey Mantle and Roger Maris, despite their famous home-run chase—but rather Colavito and a first baseman named Norm Cash. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">After seeing Baseball Reference’s map of the most-viewed players last year, Pancheri wondered if he could push Colavito to the top in a sparsely populated state. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">So in early March, he messaged two of his employees at the technology company he works at who were based in Sioux Falls. He passed along the link to Colavito’s Baseball Reference page and instructed them to click on it 20 times a day, telling them only that it would help with a contest.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“They are really loyal employees,” Pancheri said, “so it was good to see their output.”</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"New York Yankees sluggers Roger Maris, left, and Mickey Mantle, right, get together with the Detroit Tigers' Rocky Colavito, second from left, and Norm Cash.\" src=\"https://images.wsj.net/im-18041218?width=700&height=697\"></picture></figure><figcaption><figcaption>New York Yankees sluggers Roger Maris, left, and Mickey Mantle, right, get together with the Detroit Tigers' Rocky Colavito, second from left, and Norm Cash.</figcaption> <span>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The employees deputized by Pancheri aren’t baseball fans and didn’t know who Colavito was. But they fulfilled their boss’s request, dutifully navigating to Colavito’s page throughout the workday. Whenever a colleague asked what they were doing, they would simply respond, “John wants us to click this.” </p><p style=\"margin-top:0;margin-bottom:1.25em;\">When Pancheri <a href=\"https://www.sports-reference.com/mapped/players/2026/baseball/usa/\">saw the results last week</a>, his first thought was, “I can’t believe this actually worked.” His wife called Pancheri’s quest “absurd.” </p><p style=\"margin-top:0;margin-bottom:1.25em;\">A Sports Reference spokeswoman said the views of Colavito’s page were concentrated in the Sioux Falls area and that it’s “reasonable to conclude” that Pancheri’s efforts were successful.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I’m guessing throughout the year there were probably a handful of other people who randomly searched Colavito through Sioux Falls,” Pancheri said. “But my boys did more than that in one day.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Colavito is worthy of the recognition. He was wildly popular throughout his career, owing to his colorful nickname, prolific power at the plate and cannon of an arm in right field. He hit more than 40 homers in consecutive seasons for Cleveland in 1958 and 1959, only to be suddenly traded to Detroit the following spring.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Fans were outraged. The franchise, which finished with 89 victories in Colavito’s final season before the trade, wouldn’t surpass that win total until 1995.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Colavito’s production quickly declined in his early 30s, but he led the American League in homers during his prime from 1957 through 1966. He is often cited among the best players from his era not in the Hall of Fame.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Several dozen nuns visited Municipal Stadium in 1959 to watch the Cleveland Indians-Baltimore game and chatted with Rocky Colavito.\" src=\"https://images.wsj.net/im-95516490?width=700&height=569\"></picture></figure><figcaption><figcaption>Several dozen nuns visited Municipal Stadium in 1959 to watch the Cleveland Indians-Baltimore game and chatted with Rocky Colavito.</figcaption> <span>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Marisa McGrath, Colavito’s daughter, said that she hopes that renewed interest in her father’s career will “generate a review of my dad’s statistics and impact on and off the field.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Before his death two years ago at the age of 91, Colavito indicated to his family that he didn’t want to be considered for the Hall if he wasn’t alive to see it. His children talked him out of that stance, telling him, “There’s a lot of people who love you that are looking out for you and want to see you in there,” said Colavito’s son, Steve.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Colavito’s candidacy for Cooperstown could be reassessed as soon as next offseason, when the Classic Baseball Era Committee is set to convene. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">In the meantime, Pancheri has ensured that a new generation of fans knows the name Rocky Colavito—and not only in South Dakota. </p>",
-      "id": "https://www.wsj.com/sports/baseball/rocky-colavito-baseball-reference-62a76769?mod=hp_featst_pos5",
-      "url": "https://www.wsj.com/sports/baseball/rocky-colavito-baseball-reference-62a76769?mod=hp_featst_pos5",
-      "external_url": "https://www.wsj.com/sports/baseball/rocky-colavito-baseball-reference-62a76769?mod=hp_featst_pos5",
-      "image": "https://images.wsj.net/im-91645071?width=700&height=493"
     }
   ]
 }
