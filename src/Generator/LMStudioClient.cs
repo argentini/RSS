@@ -1,3 +1,4 @@
+using System.Net;
 using System.Net.Http.Json;
 using System.Text;
 using System.Text.Json;
@@ -30,21 +31,6 @@ internal sealed class LMStudioClient(HttpClient httpClient, GeneratorSettings se
     internal async Task<ModelCompletion> CompleteWithDetailsAsync(string systemPrompt, string prompt,
         JsonElement? responseFormat, CancellationToken cancellationToken)
     {
-        var payload = new
-        {
-            model = settings.Model,
-            messages = new[] { new { role = "system", content = systemPrompt }, new { role = "user", content = prompt } },
-            reasoning_effort = settings.UseReasoning
-                ? settings.ReasoningEffort == "auto" ? null : settings.ReasoningEffort : "none",
-            response_format = responseFormat,
-            max_tokens = settings.MaxOutputTokens,
-            temperature = 0,
-            stream = true
-        };
-        using var request = new HttpRequestMessage(HttpMethod.Post, "v1/chat/completions")
-        {
-            Content = JsonContent.Create(payload, options: RequestJsonOptions)
-        };
         using var timeout = CancellationTokenSource.CreateLinkedTokenSource(cancellationToken);
         timeout.CancelAfter(TimeSpan.FromMinutes(settings.TimeoutMinutes));
         var content = new StringBuilder();
@@ -56,7 +42,12 @@ internal sealed class LMStudioClient(HttpClient httpClient, GeneratorSettings se
 
         try
         {
-            using var response = await httpClient.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, timeout.Token);
+            using var initial = await SendCompletionAsync(settings.Model);
+            using var retry = initial.StatusCode == HttpStatusCode.BadRequest &&
+                IsNoModelsLoaded(await initial.Content.ReadAsStringAsync(timeout.Token))
+                    ? await SendCompletionAsync(await LoadModelAsync(timeout.Token))
+                    : null;
+            var response = retry ?? initial;
 
             if (response.IsSuccessStatusCode == false)
                 throw new HttpRequestException($"LM Studio returned {(int)response.StatusCode}: " +
@@ -141,6 +132,61 @@ internal sealed class LMStudioClient(HttpClient httpClient, GeneratorSettings se
         catch (Exception exception) when (exception is IOException or JsonException && exception is not ModelResponseException)
         {
             throw new ModelResponseException("Model stream failed: " + exception.Message, content.ToString(), finishReason ?? "error", exception);
+        }
+
+        async Task<HttpResponseMessage> SendCompletionAsync(string model)
+        {
+            var payload = new
+            {
+                model,
+                messages = new[] { new { role = "system", content = systemPrompt }, new { role = "user", content = prompt } },
+                reasoning_effort = settings.UseReasoning
+                    ? settings.ReasoningEffort == "auto" ? null : settings.ReasoningEffort : "none",
+                response_format = responseFormat,
+                max_tokens = settings.MaxOutputTokens,
+                temperature = 0,
+                stream = true
+            };
+            using var request = new HttpRequestMessage(HttpMethod.Post, "v1/chat/completions")
+            {
+                Content = JsonContent.Create(payload, options: RequestJsonOptions)
+            };
+            return await httpClient.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, timeout.Token);
+        }
+    }
+
+    private async Task<string> LoadModelAsync(CancellationToken cancellationToken)
+    {
+        using var response = await httpClient.PostAsJsonAsync(
+            "api/v1/models/load", new { model = settings.Model }, cancellationToken);
+
+        if (response.IsSuccessStatusCode == false)
+            throw new HttpRequestException($"LM Studio could not load '{settings.Model}' ({(int)response.StatusCode}): " +
+                await response.Content.ReadAsStringAsync(cancellationToken), null, response.StatusCode);
+
+        var result = await response.Content.ReadFromJsonAsync<JsonElement>(cancellationToken);
+
+        if (result.ValueKind == JsonValueKind.Object && result.TryGetProperty("instance_id", out var id) &&
+            id.ValueKind == JsonValueKind.String && id.GetString() is { Length: > 0 } instanceId)
+            return instanceId;
+
+        throw new HttpRequestException($"LM Studio did not return an instance ID for '{settings.Model}'.");
+    }
+
+    private static bool IsNoModelsLoaded(string response)
+    {
+        try
+        {
+            using var document = JsonDocument.Parse(response);
+            var root = document.RootElement;
+            return root.ValueKind == JsonValueKind.Object &&
+                root.TryGetProperty("error", out var error) && error.ValueKind == JsonValueKind.Object &&
+                error.TryGetProperty("message", out var message) && message.ValueKind == JsonValueKind.String &&
+                message.GetString()?.StartsWith("No models loaded.", StringComparison.OrdinalIgnoreCase) == true;
+        }
+        catch (JsonException)
+        {
+            return false;
         }
     }
 }
