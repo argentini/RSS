@@ -7,6 +7,264 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
+      "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
+      "date_published": "2026-12-21T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-21T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Sam Goldfarb",
+          "url": "https://www.wsj.com/news/author/sam-goldfarb"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Oracle booth at Nvidia GTC.\" src=\"https://images.wsj.net/im-73977299?width=700&height=467\"></picture></figure><figcaption><figcaption>Investors this year have demanded much higher premiums for holding debt issued by Oracle.</figcaption> <span>Jason Henry for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">As tech stocks rallied last week, Stephen Hoedt had a nagging concern: The enthusiasm of the stock market wasn’t being matched in the corporate debt market.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I really want to see the credit markets confirm this,” Hoedt, managing director of equities at Key Private Bank, said Thursday afternoon when the Nasdaq composite was up around 4%. “And if you look at the credit markets, they really aren’t doing that right now.”</p>",
+      "id": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=hp_lead_pos2",
+      "url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515",
+      "external_url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515",
+      "image": "https://images.wsj.net/im-73977299?width=700&height=467"
+    },
+    {
+      "title": "OpenAI Halts AI Agents That Threw a ‘Wedding’ and Created a ‘Daughter’",
+      "date_published": "2026-12-21T12:20:00.0000000+00:00",
+      "date_modified": "2026-12-21T12:20:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Benoît Morenne",
+          "url": "https://www.wsj.com/news/author/benoit-morenne"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"An OpenAI company logo.\" src=\"https://images.wsj.net/im-61868650?width=700&height=466\"></picture></figure><figcaption><figcaption>OpenAI said it was reviewing the circumstances that led to the incident.</figcaption> <span>Jeff Chiu/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a> said it had paused most uses of an experimental internal model after artificial-intelligence agents tasked with technical work began composing songs and poetry, created a “daughter”—and even organized a virtual group wedding.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The company said that an employee had misconfigured a team of agents in a way that bypassed some of its safety measures, and that it had shut down most uses of a model not meant for external deployment.</p>",
+      "id": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b?mod=hp_lead_pos3",
+      "url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
+      "external_url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
+      "image": "https://images.wsj.net/im-61868650?width=700&height=466"
+    },
+    {
+      "title": "The Pleas to Rein In AI Keep Coming. No One Can Agree on How.",
+      "date_published": "2026-12-21T01:51:00.0000000+00:00",
+      "date_modified": "2026-12-21T02:58:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Maxwell Zeff",
+          "url": "https://www.wsj.com/news/author/maxwell-zeff"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Anya Taylor-Joy, Charli xcx, Timothée Chalamet, and Jason Momoa applaud on stage during Saturday Night Live goodnights.\" src=\"https://images.wsj.net/im-31906665?width=700&height=466\"></picture></figure><figcaption><figcaption>Guest host Timothée Chalamet with some of his ‘Dune: Part Three’ co-stars on ‘Saturday Night Live.’ </figcaption> <span>Will Heath/<wbr>NBC/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The calls to rein in AI are becoming more plaintive. The divide over how is only getting sharper.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Movie star Timothée Chalamet weighed in on “Saturday Night Live” over the weekend with a plea for AI guardrails: “We don’t all want to f—ing die,” the guest host said in the final moments of the show.</p>",
+      "id": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
+      "url": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
+      "external_url": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
+      "image": "https://images.wsj.net/im-31906665?width=700&height=466"
+    },
+    {
+      "title": "Trump’s Florida Escape Offers Little Distance From His Washington Problems",
+      "date_published": "2026-12-21T03:00:00.0000000+00:00",
+      "date_modified": "2026-12-21T16:24:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Alex Leary",
+          "url": "https://www.wsj.com/news/author/alex-leary"
+        },
+        {
+          "name": "Meridith McGraw",
+          "url": "https://www.wsj.com/news/author/meridith-mcgraw"
+        },
+        {
+          "name": "Brian Schwartz",
+          "url": "https://www.wsj.com/news/author/brian-schwartz"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US President Donald Trump arrives to hold a press conference.\" src=\"https://images.wsj.net/im-76486439?width=700&height=466\"></picture></figure><figcaption><figcaption>President Trump at a news conference following the Group of 20 summit in Doral, Fla.</figcaption> <span>Mandel Ngan/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">PALM BEACH, Fla.—President Trump was on a high after hosting world leaders for the Group of 20 summit in <a href=\"https://www.wsj.com/topics/place/florida\">Florida</a>, but the problems facing him in Washington quickly surfaced at Mar-a-Lago.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">With his cabinet members <a href=\"https://www.wsj.com/livecoverage/howard-lutnick-senate-hearing-nvidia-testimony/card/lutnick-bessent-was-wrong-to-blame-commerce-over-export-controls-IfR7f2TNlXounTEGyXin?mod=article_inline\">feuding over the Nvidia scandal</a>, Trump on Friday convened a last-minute meeting at his Palm Beach estate with top officials, including Commerce Secretary Howard Lutnick, Treasury Secretary Scott Bessent, U.S. Trade Representative Jamieson Greer and Secretary of State Marco Rubio.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">It got heated, people familiar with the discussion said. Bessent and other officials in the room challenged the truthfulness of <a href=\"https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7?mod=article_inline\">Lutnick’s testimony before Congress</a> a day earlier, the people said, when Lutnick tried to shift blame for the lack of chip-export control action to the Treasury secretary and others handling China trade issues.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Trump tried to smooth things over and later projected unity in front of reporters. “I think that’s pretty well straightened out,” he said.</p>",
+      "id": "https://www.wsj.com/politics/policy/trumps-florida-escape-offers-little-distance-from-his-washington-problems-537a8c3a?mod=hp_lead_pos8",
+      "url": "https://www.wsj.com/politics/policy/trumps-florida-escape-offers-little-distance-from-his-washington-problems-537a8c3a",
+      "external_url": "https://www.wsj.com/politics/policy/trumps-florida-escape-offers-little-distance-from-his-washington-problems-537a8c3a",
+      "image": "https://images.wsj.net/im-76486439?width=700&height=466"
+    },
+    {
+      "title": "Amy Klobuchar Picks Kelly Morrison to Take Her Senate Seat",
+      "date_published": "2026-12-21T14:23:00.0000000+00:00",
+      "date_modified": "2026-12-21T15:22:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "John McCormick",
+          "url": "https://www.wsj.com/news/author/john-mccormick-1"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Rep. Kelly Morrison speaks into a microphone at a campaign event.\" src=\"https://images.wsj.net/im-10098000?width=700&height=466\"></picture></figure><figcaption><figcaption>Rep. Kelly Morrison at a campaign event in Minnetonka, Minn., in November. </figcaption> <span>Stephen Maturen/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Sen. Amy Klobuchar, the governor-elect of <a href=\"https://www.wsj.com/topics/place/minnesota\">Minnesota</a>, on Monday named Rep. Kelly Morrison, a fellow Democrat, as her replacement to the Senate.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Morrison, 57 years old, currently represents a congressional district that includes suburban areas around Minneapolis. She was first elected to Congress in 2024 and won 64% of the vote in her 2026 re-election to a second term.</p>",
+      "id": "https://www.wsj.com/politics/amy-klobuchar-picks-kelly-morrison-to-take-her-senate-seat-24dddfd8",
+      "url": "https://www.wsj.com/politics/amy-klobuchar-picks-kelly-morrison-to-take-her-senate-seat-24dddfd8",
+      "external_url": "https://www.wsj.com/politics/amy-klobuchar-picks-kelly-morrison-to-take-her-senate-seat-24dddfd8",
+      "image": "https://images.wsj.net/im-10098000?width=700&height=466"
+    },
+    {
+      "title": "Democrats Prepare Early Push to Restore Obamacare Subsidies",
+      "date_published": "2026-12-21T18:00:00.0000000+00:00",
+      "date_modified": "2026-12-21T18:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Sabrina Siddiqui",
+          "url": "https://www.wsj.com/news/author/sabrina-siddiqui"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US House Minority Leader Hakeem Jeffries raises a finger while speaking at a news conference.\" src=\"https://images.wsj.net/im-27937807?width=700&height=466\"></picture></figure><figcaption><figcaption>Rep. Hakeem Jeffries (D., N.Y.) is set to take the gavel as House speaker in the new Congress. </figcaption> <span>Brendan Smialowski/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Democrats are planning a push to restore enhanced Affordable Care Act subsidies once they take control of Congress, an early test of whether they can put together a bipartisan coalition and ultimately win over President Trump.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Incoming House Speaker Hakeem Jeffries (D., N.Y.) told his caucus in a call Friday that House Democrats would move on extending the subsidies in the first month of the year, according to a leadership aide. In the same call, Jeffries said Democrats also would move to reverse Trump administration cuts to Medicaid in the first 100 hours, the aide said.</p>",
+      "id": "https://www.wsj.com/politics/policy/democrats-prepare-early-push-to-restore-obamacare-subsidies-48d5dab0",
+      "url": "https://www.wsj.com/politics/policy/democrats-prepare-early-push-to-restore-obamacare-subsidies-48d5dab0",
+      "external_url": "https://www.wsj.com/politics/policy/democrats-prepare-early-push-to-restore-obamacare-subsidies-48d5dab0",
+      "image": "https://images.wsj.net/im-27937807?width=700&height=466"
+    },
+    {
+      "title": "U.K. Man Sentenced to Life for Drugging His Wife and Inviting Men to Rape Her",
+      "date_published": "2026-12-21T17:31:00.0000000+00:00",
+      "date_modified": "2026-12-21T17:31:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Max Colchester",
+          "url": "https://www.wsj.com/news/author/max-colchester"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Mugshot of Philip Young.\" src=\"https://images.wsj.net/im-01340506?width=700&height=911\"></picture></figure><figcaption><figcaption>Philip Young, a 50 year-old British man, was sentenced to life in prison on Monday. </figcaption> <span>Wiltshire Police/<wbr>Reuters</span></figcaption></div></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Mugshot of Philip Young.\" src=\"https://images.wsj.net/im-01340506?width=780&height=780\"></picture></figure><figcaption><figcaption>Philip Young, a 50 year-old British man, was sentenced to life in prison on Monday.</figcaption> <span>Wiltshire Police/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">LONDON—A British man who ​repeatedly drugged his then-wife and invited strangers to sexually assault her over a 13-year period was sentenced to life in prison on Monday, in a case ⁠that has shocked the nation and echoes the ordeal faced by <a href=\"https://www.wsj.com/world/europe/gisele-pelicot-rape-trial-verdict-france-b32e22e9?mod=article_inline\">Gisèle Pelicot in France</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Joanne Young, a mother of three from southern England, was repeatedly raped by strangers that her then-husband, Philip Young, recruited online. For years, she was unaware of the assaults orchestrated by her husband, who would sit by and watch her being abused after drugging her, often after a night of socializing.</p>",
+      "id": "https://www.wsj.com/world/europe/u-k-man-sentenced-to-life-for-drugging-his-wife-and-inviting-men-to-rape-her-de1b1ee3",
+      "url": "https://www.wsj.com/world/europe/u-k-man-sentenced-to-life-for-drugging-his-wife-and-inviting-men-to-rape-her-de1b1ee3",
+      "external_url": "https://www.wsj.com/world/europe/u-k-man-sentenced-to-life-for-drugging-his-wife-and-inviting-men-to-rape-her-de1b1ee3",
+      "image": "https://images.wsj.net/im-01340506?width=700&height=911"
+    },
+    {
+      "title": "Great-Power Rivalry Has Arrived at the South Pole",
+      "date_published": "2026-12-21T14:24:00.0000000+00:00",
+      "date_modified": "2026-12-21T14:24:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Mike Cherney",
+          "url": "https://www.wsj.com/news/author/mike-cherney"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Satellite view of Chinese icebreakers navigating through ice in Antarctica.\" src=\"https://images.wsj.net/im-33749397?width=1280&height=789\"></picture></figure><figcaption><figcaption>A satellite image shows icebreakers leaving China's Zhongshan research station in Antarctica.</figcaption> <span>Maxar/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">America is racing to catch up with Chinese and Russian expansion in the Arctic. That competition is now spreading to another icy arena: Antarctica, which for decades has been seen as a tranquil sanctuary for scientific research dominated by the U.S.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Over the past two decades, China has built more research stations in Antarctica than any other nation. When Beijing’s newest research station opens in 2028, it will be its sixth—and its first location in a remote, unclaimed part of Antarctica. Three of China’s stations are occupied all year, the same number of year-round stations run by the U.S.</p>",
+      "id": "https://www.wsj.com/world/great-power-rivalry-has-arrived-at-the-south-pole-097196f9",
+      "url": "https://www.wsj.com/world/great-power-rivalry-has-arrived-at-the-south-pole-097196f9",
+      "external_url": "https://www.wsj.com/world/great-power-rivalry-has-arrived-at-the-south-pole-097196f9",
+      "image": "https://images.wsj.net/im-33749397?width=1280&height=789"
+    },
+    {
+      "title": "Meet the 36-Year-Old Former Trump ‘Body Man’ Tapping Young Men’s Anger",
+      "date_published": "2026-12-21T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-21T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Aaron Zitner",
+          "url": "https://www.wsj.com/news/author/aaron-zitner"
+        },
+        {
+          "name": "Natalie Andrews",
+          "url": "https://www.wsj.com/news/author/natalie-andrews"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"John McEntee speaks on stage at Turning Point USA’s AmericaFest.\" src=\"https://images.wsj.net/im-97725119?width=700&height=466\"></picture></figure><figcaption><figcaption>John McEntee speaks during Turning Point USA’s AmericaFest.</figcaption> <span>Daniel Cole/<wbr>Reuters</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"John McEntee speaks on stage at Turning Point USA’s AmericaFest.\" src=\"https://images.wsj.net/im-97725119?width=780&height=975\"></picture></figure><figcaption><figcaption>John McEntee speaks during Turning Point USA’s AmericaFest.</figcaption> <span>Daniel Cole/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">John McEntee expected a warm welcome at AmericaFest, the annual conference of young conservatives sponsored by Turning Point USA. Fans had been posting online about his upcoming speech, he said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">What he got was something more: a boisterous explosion of support from young men at the conference that stood as one of the most telling moments of the event.</p>",
+      "id": "https://www.wsj.com/politics/policy/meet-the-36-year-old-former-trump-body-man-tapping-young-mens-anger-cbb1b7b7",
+      "url": "https://www.wsj.com/politics/policy/meet-the-36-year-old-former-trump-body-man-tapping-young-mens-anger-cbb1b7b7",
+      "external_url": "https://www.wsj.com/politics/policy/meet-the-36-year-old-former-trump-body-man-tapping-young-mens-anger-cbb1b7b7",
+      "image": "https://images.wsj.net/im-97725119?width=700&height=466"
+    },
+    {
+      "title": "Essay | My Son Is Applying to College. Time to Abandon My Dignity.",
+      "date_published": "2026-12-21T16:03:00.0000000+00:00",
+      "date_modified": "2026-12-21T16:03:00.0000000+00:00",
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"An anxious parent peeking over a college campus building.\" src=\"https://images.wsj.net/im-37977831?width=700&height=466\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">This is all strange since some 10% fewer high-school graduates are going to college than they did 17 years ago, according to enrollment numbers from the Bureau of Labor Statistics. On average, about 10 <a href=\"https://www.wsj.com/us-news/education/college-tuition-loans-budget-cuts-7d0ea05f?mod=article_inline\">small private colleges are closing</a> every year, including <a href=\"https://www.wsj.com/us-news/education/hampshire-students-navigate-the-chaos-of-a-college-shutting-down-7ec5b9e6?mod=article_inline\">Hampshire College at the end of this year</a>. Yet the odds of my son Laszlo getting into any of the colleges he wants to go to are only a little higher than where Kalshi puts JD Vance becoming president. As an alumnus, I’ve been interviewing Stanford applicants for the past eight years, and only one of them has gotten in.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Like so much else in our society, higher education is now <a href=\"https://www.wsj.com/lifestyle/k-shaped-culture-mcdonalds-2789b5d8?mod=article_inline\">K-shaped</a>. Which is why, for the type of parents who read this newspaper, it’s become normalized to hire a college admissions counselor. This, I was told by a college adviser, could cost me between $10,000 and $20,000, though one friend paid more than $100,000. Parents are freely telling me about this, even though it’s something one should only admit to a triumvirate at gunpoint after La Revolución.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">To find out how these college consultants came to be, I called Beth Heller Gelles, the co-founder of Acceptance Ahead, a college admissions counseling practice based in Scarsdale, N.Y., who just wrote the book “Crazy for College.” She graduated from Harvard in 1990 after attending J.P. Stevens, a public high school in New Jersey so pressure-filled that each quarter students were handed a sealed envelope with their class rank which they would open like biopsy results and then show each other. I could very much relate to this, since I also went to J.P. Stevens, three years after her.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Since we graduated high school, the college admissions arms race has gotten so intense that when admissions officers see a ZIP Code like mine in the Hollywood Hills, Gelles says, they assume parents, guidance counselors and private consultants are helping, so they expect more polish on the essays and more impressive extracurricular activities.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">So parents feel like they need to hire consultants to compete. I cannot understand why Biggie Smalls didn’t cover this in “Mo Money, Mo Problems.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Some schools also track “demonstrated interest”: visiting their webpage, following them on social media, attending informational Zooms, clicking through their emails and presumably, rooting for their football teams in their soul. I confessed to Gelles that I took Laszlo to New Orleans just to get our names on the Tulane tour. She told me that was smart. “There are algorithms for all this, like Big Brother watching over you,” Gelles said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">She gave me some great advice to pass on to my son: Don’t write about learning differences, emphasize his job at a toy store, be sure not to use terms like “masturbating” in his college essay. Then she offered the main advice in her “Crazy for College” book. Which is that parents stop talking about college.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I focus on the fact that high school is not a four-year audition for college. We limit the C-word. We remind relatives when they come for holidays, ‘Talk about 50,000 other things’,” she said. “Your child is not his transcript; he’s not his list of activities. He is a human being, and he’s going to do fine wherever he lands, because he has two parents who love him and believe in him.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Whether my wife and I are alone, or with other parents, we mostly talk about college applications and how certain kids got in where they did. But acceptances are as unknowable as other people’s marriages or finances. “Parents will have conversations like ‘Billy’s parents helped him start a nonprofit, and that’s why he got in,’” Gelles said. “You don’t know what else Billy did. Billy could be an extraordinary writer. Or Billy could play the French horn and that college needs French horn players.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Gelles says she doesn’t drop student clients because they’re difficult or judgmental. She drops them because of their parents. One mom explained that her kid had funded a community baseball field by selling clothes, only to find out the kid didn’t know about it. Gelles decided to write the book after a dad slammed his fist on a table and demanded she get his kid into an Ivy. “Then the dad left the office, and the kid said, ‘No matter what I do, it will never be enough for my dad.’”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The schools certainly aren’t helping. At a mandatory seminar on de-stressing during college applications, the counselor asked students in my son’s class to raise their hands if they’d judge each other on where they got into college. Almost all of them raised their hands. Including Laszlo. “I was protesting the fact that schools made us to be like this and now are telling us to not care,” he said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Many graduating classes create Instagram pages for their grade to announce where each kid is going. Typically, the posts have a split shot of a student’s baby pic and a recent photo with the name of the college they’re attending.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Gelles hates these. “Your child might be celebrating, but somebody else is sitting on the couch scrolling through social media, sobbing into their parents’ lap,” she said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I thought it was even worse. “What if high schools did that with losing your virginity?” I asked. “A baby picture on the left and then who you slept with and what age?”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Gelles thought the analogy didn’t go far enough. “It’s as bad as showing a body count.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">When I asked Laszlo what he hated most about the process, I figured he’d say writing essays or listening to old people talk about U.S. News &amp; World Report rankings. Instead, he said that this was the first time he’s felt like he’s being judged for all the things he hasn’t done. “And it feels awful.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Gelles said that was actually healthy. “Feeling rejected and feeling less-than is part of this process,” she said. “We can’t shield our kids from that.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Maybe that’s why I’ve been so horrible about this. For once, my insufferability isn’t just elitism. It’s panic about loss.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">After making decisions for Laszlo for nearly 18 years, this feels like our last chance to shape his life. Although if the overparenting trend doesn’t change, maybe I’ll get to weigh in on his Hinge profile.</p>",
+      "authors": [
+        {
+          "name": "Joel Stein"
+        }
+      ],
+      "id": "https://www.wsj.com/us-news/education/my-son-is-applying-to-college-time-to-abandon-my-dignity-e0be8683",
+      "url": "https://www.wsj.com/us-news/education/my-son-is-applying-to-college-time-to-abandon-my-dignity-e0be8683",
+      "external_url": "https://www.wsj.com/us-news/education/my-son-is-applying-to-college-time-to-abandon-my-dignity-e0be8683",
+      "image": "https://images.wsj.net/im-37977831?width=700&height=466"
+    },
+    {
+      "title": "Exclusive | Infantino Pledged $75 Million at Trump’s Board of Peace—and Left FIFA in the Dark",
+      "date_published": "2026-12-21T17:00:00.0000000+00:00",
+      "date_modified": "2026-12-21T17:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Sabrina Siddiqui",
+          "url": "https://www.wsj.com/news/author/sabrina-siddiqui"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"FIFA President Gianni Infantino attended the inaugural meeting of the Board of Peace in February.\" src=\"https://images.wsj.net/im-54448084?width=700&height=466\"></picture></figure><figcaption><figcaption>FIFA President Gianni Infantino attended the inaugural meeting of the Board of Peace in February.</figcaption> <span>Chip Somodevilla/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">At the inaugural meeting of President Trump’s Board of Peace last February, FIFA President Gianni Infantino made a sweeping gesture. Hailing Trump’s “commitment to peace and unity,” he pledged $75 million toward reconstruction in <a href=\"https://www.wsj.com/topics/place/gaza\">Gaza</a> through soccer-related projects.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">There was just one problem for Infantino. Nearly no one at FIFA had any idea their boss’s announcement was coming.</p>",
+      "id": "https://www.wsj.com/sports/soccer/infantino-trump-board-of-peace-fifa-dfd974d4",
+      "url": "https://www.wsj.com/sports/soccer/infantino-trump-board-of-peace-fifa-dfd974d4",
+      "external_url": "https://www.wsj.com/sports/soccer/infantino-trump-board-of-peace-fifa-dfd974d4",
+      "image": "https://images.wsj.net/im-54448084?width=700&height=466"
+    },
+    {
+      "title": "The Neighborhood Supermarket Is Missing Your Once-Frequent Trips",
+      "date_published": "2026-12-21T12:00:00.0000000+00:00",
+      "date_modified": "2026-12-21T12:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Rebecca Cadenhead",
+          "url": "https://www.wsj.com/news/author/rebecca-cadenhead"
+        },
+        {
+          "name": "Patrick Thomas",
+          "url": "https://www.wsj.com/news/author/patrick-thomas"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A shopper browsing salads and dressings in a grocery store aisle.\" src=\"https://images.wsj.net/im-00729118?width=700&height=700\"></picture></figure><figcaption><figcaption>Kroger plans to lay off about 3,000 corporate employees over the next three years.</figcaption> <span>Jon Cherry for wsj</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The end of one-stop grocery shopping is hurting traditional supermarkets.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Grocery chain owners such as <span><a href=\"https://www.wsj.com/market-data/stock/kr?mod=article_chiclet\">Kroger</a> <a href=\"https://www.wsj.com/market-data/stock/kr?mod=article_chiclet\">KR <span>-1.47%</span><span><span>decrease; red down pointing triangle</span></span></a></span>, <span><a href=\"https://www.wsj.com/market-data/stock/aci?mod=article_chiclet\">Albertsons</a> <a href=\"https://www.wsj.com/market-data/stock/aci?mod=article_chiclet\">ACI <span>0.05%</span><span><span>increase; green up pointing triangle</span></span></a></span> and <span><a href=\"https://www.wsj.com/market-data/stock/adrny?mod=article_chiclet\">Ahold Delhaize</a> <a href=\"https://www.wsj.com/market-data/stock/adrny?mod=article_chiclet\">ADRNY <span>0.71%</span><span><span>increase; green up pointing triangle</span></span></a></span> have seen their market share fall over the past few years, according to analytics firm Numerator. Meanwhile, discounters like Aldi and warehouse clubs like <span><a href=\"https://www.wsj.com/market-data/stock/cost?mod=article_chiclet\">Costco</a> <a href=\"https://www.wsj.com/market-data/stock/cost?mod=article_chiclet\">COST <span>-1.01%</span><span><span>decrease; red down pointing triangle</span></span></a></span> have climbed.</p>",
+      "id": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2?mod=hp_lead_pos10",
+      "url": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2",
+      "external_url": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2",
+      "image": "https://images.wsj.net/im-00729118?width=700&height=700"
+    },
+    {
+      "title": "They Bought a ‘Lemon’ for $1.2 Million. Then Came the $2 Million Overhaul.",
+      "date_published": "2026-12-21T18:00:00.0000000+00:00",
+      "date_modified": "2026-12-21T18:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Nancy Keates",
+          "url": "https://www.wsj.com/news/author/nancy-keates"
+        }
+      ],
+      "tags": [],
+      "content_html": "<img src=\"https://images.wsj.net/im-16228923/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">In late April 2020, Dr. Jessica Manning, an infectious diseases physician-scientist, was diagnosed with breast <a href=\"https://www.wsj.com/topics/subject/cancer\">cancer</a>. Manning, who is from Baton Rouge, La., was living and working in Cambodia with her husband and two children at the time. They had been primarily in Asia since 2012, but her illness made her realize that it was time to find somewhere in the U.S. to settle.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“When you’re diagnosed with cancer with two kids under 5, your horizons contract and your perspective becomes clear,” said Manning. “I decided we needed to lay down some roots. There was no place they could go that connected them to me, that would remind them of mom.”</p>",
+      "id": "https://www.wsj.com/real-estate/luxury-homes/chevy-chase-md-home-renovation-57a4e539",
+      "url": "https://www.wsj.com/real-estate/luxury-homes/chevy-chase-md-home-renovation-57a4e539",
+      "external_url": "https://www.wsj.com/real-estate/luxury-homes/chevy-chase-md-home-renovation-57a4e539",
+      "image": "https://images.wsj.net/im-16228923/social"
+    },
+    {
+      "title": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
+      "date_published": "2026-12-21T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-21T13:48:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Kate King",
+          "url": "https://www.wsj.com/news/author/kate-king"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Geoffrey the Giraffe mascot at the Toys &quot;R&quot; Us store in Grand Central Terminal, standing near shelves of collectibles.\" src=\"https://images.wsj.net/im-37878783?width=700&height=527\"></picture></figure><figcaption><figcaption>Mascot Geoffrey the Giraffe appears at the opening of a Toys ’R’ Us store.</figcaption> <span>Michael Simon/<wbr>Getty Images for Toys’R’Us</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Adults are spending more time shopping for their own toys and high-end collectibles. That is breathing fresh life into once moribund Toys “R” Us.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Less than a decade ago, the retailer filed for bankruptcy protection after succumbing to a crushing debt load and discount competition. A year later, Toys “R” Us closed its final stores in the U.S.</p>",
+      "id": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=hp_lead_pos5",
+      "url": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3",
+      "external_url": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3",
+      "image": "https://images.wsj.net/im-37878783?width=700&height=527"
+    },
+    {
+      "title": "The NFL’s Hottest Quarterback Is Playing for a $250 Million Payday",
+      "date_published": "2026-12-21T12:00:00.0000000+00:00",
+      "date_modified": "2026-12-21T12:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Andrew Beaton",
+          "url": "https://www.wsj.com/news/author/andrew-beaton"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-48382149?width=700&amp;height=466\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Young is now making his own team pay for waiting. Carolina’s 45-20 win over the Cincinnati Bengals on Sunday solidified Young’s status as the hottest quarterback in football right now and only drove up the value of that next contract. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’s a testament to his hard work,” Carolina coach Dave Canales said. “We had to keep our foot on the gas the whole time, and Bryce was at the front of that.” </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Young has now led the Panthers to the NFC South title with a pair of wins that saw him become the first quarterback in franchise history to throw four touchdown passes in consecutive games. Over those two weeks, Carolina has scored 97 points. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Young also embodies the difficult calculus that teams face when their highly touted quarterbacks don’t fully prove themselves in their first few years on the job. Waiting gives teams more time to judge whether a passer is worth the money. But it can also make him more expensive. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Bryce for MVP,” Panthers running back Chuba Hubbard said. “You heard it first from me.” </p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Young celebrates with running back Chuba Hubbard after the Panthers clinched the NFC South title.\" src=\"https://images.wsj.net/im-48382149?width=700&height=466\"></picture></figure><figcaption><figcaption>Young celebrates with running back Chuba Hubbard after the Panthers clinched the NFC South title.</figcaption> <span>Jacob Kupferman/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The Panthers traded a fortune for the No. 1 pick in the 2023 draft and the right to select Young. A Heisman Trophy winner out of Alabama, Young was supposed to be the long-term answer for a franchise that had experienced five straight losing seasons. Still, at just 5-foot-10, he led plenty of teams to wonder if he was too slight to thrive in the pros. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Those concerns only grew when he struggled so badly as a rookie that the Panthers finished with the NFL’s worst record. (To make matters worse, Carolina didn’t even get to use the top draft pick that comes with such a terrible season after sending it to the Chicago Bears in the deal to take Young.)</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Then, in Young’s second season on the job, he landed on the bench after just two games. By that point, he showed all the signs of being a giant bust—which only made last season more surprising. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">In 2025, he posted career bests in nearly every category. The Panthers even made the postseason, albeit with a losing record. Then came the ultimate question: Had they seen enough to bet their future on Young? </p><p style=\"margin-top:0;margin-bottom:1.25em;\">NFL players aren’t eligible for contract extensions until after their third year, and teams usually race to lock up young passers that look like franchise cornerstones long before they reach free agency. All four quarterbacks who were taken No. 1 since 2016 and later received second contracts from their original team signed those deals after three years. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">But knowing that top quarterbacks now earn more than $50 million a year, the Panthers pumped the brakes.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“He ascended last year, and there’s still room for him to ascend,” executive vice president of football operations Brandt Tilis said in August. “His ceiling currently is unknown, and I think that’s exciting for us.” </p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Young reacts after throwing a touchdown pass in a 45-20 win against the Bengals.\" src=\"https://images.wsj.net/im-55136054?width=700&height=466\"></picture></figure><figcaption><figcaption>Young reacts after throwing a touchdown pass in a 45-20 win against the Bengals.</figcaption> <span>Jared C. Tilton/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">This year, Young’s ceiling has become much clearer. He’s in the top five for both passing yards and touchdowns, and just outdueled another former No. 1 draft pick in Joe Burrow on Sunday. (The Bengals inked him to a five-year deal worth $275 million after his third season.)</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Young’s play has firmed up his standing in Carolina, but plenty of other late bloomers have turned into cautionary tales. The Miami Dolphins and New York Giants waited to extend Tua Tagovailoa and Daniel Jones, respectively, until after four years. After strong seasons, both received rich deals that both teams came to regret, releasing them and getting stuck with the bill. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">It’s a conundrum the Panthers will likely have to confront after the season. Until then, the team is focused on having Young lead them to their first postseason win in over a decade. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’s a great moment to celebrate,” Canales said. “We’ve got a lot of football left in front of us.” </p>",
+      "id": "https://www.wsj.com/sports/football/bryce-young-carolina-panthers-124c2780",
+      "url": "https://www.wsj.com/sports/football/bryce-young-carolina-panthers-124c2780",
+      "external_url": "https://www.wsj.com/sports/football/bryce-young-carolina-panthers-124c2780",
+      "image": "https://images.wsj.net/im-48382149?width=700&height=466"
+    },
+    {
       "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
       "date_published": "2026-12-21T02:00:00.0000000+00:00",
       "date_modified": "2026-12-21T02:00:00.0000000+00:00",
@@ -34,22 +292,6 @@
       "external_url": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=hp_lead_pos1"
     },
     {
-      "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
-      "date_published": "2026-12-21T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-21T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Sam Goldfarb",
-          "url": "https://www.wsj.com/news/author/sam-goldfarb"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Oracle booth at Nvidia GTC.\" src=\"https://images.wsj.net/im-73977299?width=700&height=467\"></picture></figure><figcaption><figcaption>Investors this year have demanded much higher premiums for holding debt issued by Oracle.</figcaption> <span>Jason Henry for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">As tech stocks rallied last week, Stephen Hoedt had a nagging concern: The enthusiasm of the stock market wasn’t being matched in the corporate debt market.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I really want to see the credit markets confirm this,” Hoedt, managing director of equities at Key Private Bank, said Thursday afternoon when the Nasdaq composite was up around 4%. “And if you look at the credit markets, they really aren’t doing that right now.”</p>",
-      "id": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=hp_lead_pos2",
-      "url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=hp_lead_pos2",
-      "external_url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=hp_lead_pos2",
-      "image": "https://images.wsj.net/im-73977299?width=700&height=467"
-    },
-    {
       "title": "The Mighty Dollar Will Dent Corporate Profits",
       "date_published": "2026-12-21T11:41:00.0000000+00:00",
       "date_modified": "2026-12-21T11:41:00.0000000+00:00",
@@ -64,38 +306,6 @@
       "url": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9",
       "external_url": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9",
       "image": "https://images.wsj.net/im-96692882"
-    },
-    {
-      "title": "OpenAI Halts AI Agents That Threw a ‘Wedding’ and Created a ‘Daughter’",
-      "date_published": "2026-12-21T12:20:00.0000000+00:00",
-      "date_modified": "2026-12-21T12:20:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Benoît Morenne",
-          "url": "https://www.wsj.com/news/author/benoit-morenne"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"An OpenAI company logo.\" src=\"https://images.wsj.net/im-61868650?width=700&height=466\"></picture></figure><figcaption><figcaption>OpenAI said it was reviewing the circumstances that led to the incident.</figcaption> <span>Jeff Chiu/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a> said it had paused most uses of an experimental internal model after artificial-intelligence agents tasked with technical work began composing songs and poetry, created a “daughter”—and even organized a virtual group wedding.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The company said that an employee had misconfigured a team of agents in a way that bypassed some of its safety measures, and that it had shut down most uses of a model not meant for external deployment.</p>",
-      "id": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b?mod=hp_lead_pos3",
-      "url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b?mod=hp_lead_pos3",
-      "external_url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b?mod=hp_lead_pos3",
-      "image": "https://images.wsj.net/im-61868650?width=700&height=466"
-    },
-    {
-      "title": "The Pleas to Rein In AI Keep Coming. No One Can Agree on How.",
-      "date_published": "2026-12-21T01:51:00.0000000+00:00",
-      "date_modified": "2026-12-21T02:58:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Maxwell Zeff",
-          "url": "https://www.wsj.com/news/author/maxwell-zeff"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Anya Taylor-Joy, Charli xcx, Timothée Chalamet, and Jason Momoa applaud on stage during Saturday Night Live goodnights.\" src=\"https://images.wsj.net/im-31906665?width=700&height=466\"></picture></figure><figcaption><figcaption>Guest host Timothée Chalamet with some of his ‘Dune: Part Three’ co-stars on ‘Saturday Night Live.’ </figcaption> <span>Will Heath/<wbr>NBC/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The calls to rein in AI are becoming more plaintive. The divide over how is only getting sharper.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Movie star Timothée Chalamet weighed in on “Saturday Night Live” over the weekend with a plea for AI guardrails: “We don’t all want to f—ing die,” the guest host said in the final moments of the show.</p>",
-      "id": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
-      "url": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
-      "external_url": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
-      "image": "https://images.wsj.net/im-31906665?width=700&height=466"
     },
     {
       "title": "OpenAI Will Have to Walk an IPO Tightrope in 2027",
@@ -116,22 +326,6 @@
       "url": "https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020?mod=hp_lead_pos4",
       "external_url": "https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020?mod=hp_lead_pos4",
       "image": "https://images.wsj.net/im-04077460?width=700&height=466"
-    },
-    {
-      "title": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
-      "date_published": "2026-12-21T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-21T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Kate King",
-          "url": "https://www.wsj.com/news/author/kate-king"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Geoffrey the Giraffe mascot at the Toys &quot;R&quot; Us store in Grand Central Terminal, standing near shelves of collectibles.\" src=\"https://images.wsj.net/im-37878783?width=700&height=527\"></picture></figure><figcaption><figcaption>Mascot Geoffrey the Giraffe appears at the opening of a Toys ’R’ Us store.</figcaption> <span>Michael Simon/<wbr>Getty Images for Toys”R”Us</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Adults are spending more time shopping for their own toys and high-end collectibles. That is breathing fresh life into once moribund Toys “R” Us.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Less than a decade ago, the retailer filed for bankruptcy protection after succumbing to a crushing debt load and discount competition. A year later, Toys “R” Us closed its final stores in the U.S.</p>",
-      "id": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=hp_lead_pos5",
-      "url": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=hp_lead_pos5",
-      "external_url": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=hp_lead_pos5",
-      "image": "https://images.wsj.net/im-37878783?width=700&height=527"
     },
     {
       "title": "Exclusive | RFK Jr. Is Lining Up Behind JD Vance for 2028",
@@ -166,218 +360,6 @@
       "url": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658",
       "external_url": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658",
       "image": "https://images.wsj.net/im-59561623?width=1280&height=853"
-    },
-    {
-      "title": "Frankie Valli, Singer in the Four Seasons and One of the ‘Jersey Boys,’ Dies at 92",
-      "date_published": "2026-12-21T04:52:00.0000000+00:00",
-      "date_modified": "2026-12-21T04:52:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Elias Leight",
-          "url": "https://www.wsj.com/news/author/elias-leight"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-96572352/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Growing up in Newark, N.J., in the 1950s, “guys who were musically inclined stood on street corners or under bridges, in the boys’ bathroom at school, singing,” Frankie Valli once said. That is where would-be crooners found the best acoustics, allowing their multipart doo-wop harmonies to echo and shine.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Impromptu sessions like these were where Valli—whose death was announced Sunday night <a href=\"https://www.frankievallifourseasons.com/\">in a statement</a> from his family and the Four Seasons Organization—became friendly with Nick Massi and Tommy DeVito. Together with Bob Gaudio, they would go on to form the Four Seasons. Starting in 1962, the vocal group was <a href=\"https://www.wsj.com/topics/place/new-jersey\">New Jersey</a>’s version of the Beach Boys, mixing rock’s thudding backbeat with sugary harmonies piled high like cotton candy. This sound was tailor-made for the compressed sound of car radios—frantic falsetto hooks slicing through the noise of traffic and burrowing their way into listeners’ brains.</p>",
-      "id": "https://www.wsj.com/arts-culture/music/frankie-valli-singer-in-the-four-seasons-and-one-of-the-jersey-boys-dies-at-92-2a26e516",
-      "url": "https://www.wsj.com/arts-culture/music/frankie-valli-singer-in-the-four-seasons-and-one-of-the-jersey-boys-dies-at-92-2a26e516",
-      "external_url": "https://www.wsj.com/arts-culture/music/frankie-valli-singer-in-the-four-seasons-and-one-of-the-jersey-boys-dies-at-92-2a26e516",
-      "image": "https://images.wsj.net/im-96572352/social"
-    },
-    {
-      "title": "Frankie Valli, Singer in the Four Seasons and One of the ‘Jersey Boys,’ Dies at 92",
-      "date_published": "2026-12-21T04:52:00.0000000+00:00",
-      "date_modified": "2026-12-21T04:52:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Elias Leight",
-          "url": "https://www.wsj.com/news/author/elias-leight"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-96572352/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Growing up in Newark, N.J., in the 1950s, “guys who were musically inclined stood on street corners or under bridges, in the boys’ bathroom at school, singing,” Frankie Valli once said. That is where would-be crooners found the best acoustics, allowing their multipart doo-wop harmonies to echo and shine.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Impromptu sessions like these were where Valli—whose death was announced Sunday night <a href=\"https://www.frankievallifourseasons.com/\">in a statement</a> from his family and the Four Seasons Organization—became friendly with Nick Massi and Tommy DeVito. Together with Bob Gaudio, they would go on to form the Four Seasons. Starting in 1962, the vocal group was <a href=\"https://www.wsj.com/topics/place/new-jersey\">New Jersey</a>’s version of the Beach Boys, mixing rock’s thudding backbeat with sugary harmonies piled high like cotton candy. This sound was tailor-made for the compressed sound of car radios—frantic falsetto hooks slicing through the noise of traffic and burrowing their way into listeners’ brains.</p>",
-      "id": "https://www.wsj.com/arts-culture/music/frankie-valli-singer-in-the-four-seasons-and-one-of-the-jersey-boys-dies-at-92-2a26e516?mod=hp_lead_pos7",
-      "url": "https://www.wsj.com/arts-culture/music/frankie-valli-singer-in-the-four-seasons-and-one-of-the-jersey-boys-dies-at-92-2a26e516?mod=hp_lead_pos7",
-      "external_url": "https://www.wsj.com/arts-culture/music/frankie-valli-singer-in-the-four-seasons-and-one-of-the-jersey-boys-dies-at-92-2a26e516?mod=hp_lead_pos7",
-      "image": "https://images.wsj.net/im-96572352/social"
-    },
-    {
-      "title": "Trump’s Florida Escape Offers Little Distance From His Washington Problems",
-      "date_published": "2026-12-21T03:00:00.0000000+00:00",
-      "date_modified": "2026-12-21T03:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Alex Leary",
-          "url": "https://www.wsj.com/news/author/alex-leary"
-        },
-        {
-          "name": "Meridith McGraw",
-          "url": "https://www.wsj.com/news/author/meridith-mcgraw"
-        },
-        {
-          "name": "Brian Schwartz",
-          "url": "https://www.wsj.com/news/author/brian-schwartz"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US President Donald Trump arrives to hold a press conference.\" src=\"https://images.wsj.net/im-76486439?width=700&height=466\"></picture></figure><figcaption><figcaption>President Trump at a press conference following the G-20 summit in Doral, Fla.</figcaption> <span>Mandel Ngan/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">PALM BEACH, Fla.—President Trump was on a high after hosting world leaders for the G-20 summit in <a href=\"https://www.wsj.com/topics/place/florida\">Florida</a>, but the problems facing him in Washington quickly surfaced at Mar-a-Lago.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">With his cabinet members <a href=\"https://www.wsj.com/livecoverage/howard-lutnick-senate-hearing-nvidia-testimony/card/lutnick-bessent-was-wrong-to-blame-commerce-over-export-controls-IfR7f2TNlXounTEGyXin?mod=article_inline\">feuding over the Nvidia scandal</a>, Trump on Friday convened a last-minute meeting at his Palm Beach estate with top officials, including Commerce Secretary Howard Lutnick, Treasury Secretary Scott Bessent, U.S. Trade Representative Jamieson Greer and Secretary of State Marco Rubio.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">It got heated, people familiar with the discussion said. Bessent and other officials in the room challenged the truthfulness of <a href=\"https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7?mod=article_inline\">Lutnick’s testimony before Congress</a> a day earlier, the people said, when Lutnick tried to shift blame for the lack of chip export control action to the Treasury secretary and others handling China trade issues.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Trump tried to smooth things over and later projected unity in front of reporters. “I think that’s pretty well straightened out,” he said.</p>",
-      "id": "https://www.wsj.com/politics/policy/trumps-florida-escape-offers-little-distance-from-his-washington-problems-537a8c3a?mod=hp_lead_pos8",
-      "url": "https://www.wsj.com/politics/policy/trumps-florida-escape-offers-little-distance-from-his-washington-problems-537a8c3a?mod=hp_lead_pos8",
-      "external_url": "https://www.wsj.com/politics/policy/trumps-florida-escape-offers-little-distance-from-his-washington-problems-537a8c3a?mod=hp_lead_pos8",
-      "image": "https://images.wsj.net/im-76486439?width=700&height=466"
-    },
-    {
-      "title": "Washington Is Anything but Quiet Ahead of Christmas",
-      "date_published": "2026-12-21T12:01:00.0000000+00:00",
-      "date_modified": "2026-12-21T12:01:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Janet Adamy",
-          "url": "https://www.wsj.com/news/author/janet-adamy"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/janet-adamy\"><img alt=\"Janet Adamy\" src=\"https://images.wsj.net/im-53472220\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US Vice President JD Vance speaks at a podium during Turning Point USA's AmericaFest.\" src=\"https://images.wsj.net/im-09041003?width=780&height=520\"></picture></figure><figcaption><figcaption></figcaption> <span>Daniel Cole/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Good morning.</strong> I’m Janet Adamy, deputy coverage chief in our Washington bureau, filling in for Damian Paletta.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The notion that Washington quiets down at Christmastime is proving to be especially wrong this year.</p>",
-      "id": "https://www.wsj.com/politics/washington-is-anything-but-quiet-ahead-of-christmas-fa676d9e",
-      "url": "https://www.wsj.com/politics/washington-is-anything-but-quiet-ahead-of-christmas-fa676d9e",
-      "external_url": "https://www.wsj.com/politics/washington-is-anything-but-quiet-ahead-of-christmas-fa676d9e",
-      "image": "https://images.wsj.net/im-53472220"
-    },
-    {
-      "title": "See How AI Is Making Chess Faster, Wilder and More Popular Than Ever",
-      "date_published": "2026-12-21T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-21T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Christopher Kuo",
-          "url": "https://www.wsj.com/news/author/christopher-kuo"
-        },
-        {
-          "name": "Katherine Chui",
-          "url": "https://www.wsj.com/news/author/katherine-chui"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-89238847/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">New solutions to century-old <a href=\"https://www.wsj.com/tech/ai/anthropic-mathematician-says-claude-has-solved-the-most-famous-problem-in-math-9361920b?mod=article_inline\">math problems</a>. Breakthroughs in cryptography. Rapid advances in coding.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Over the past few months, artificial intelligence has made blistering progress at solving increasingly complicated tasks, prompting fears about whether it could eventually render humans obsolete at logic-based endeavors.</p>",
-      "id": "https://www.wsj.com/sports/see-how-ai-is-making-chess-faster-wilder-and-more-popular-than-ever-39767572?mod=hp_lead_pos9",
-      "url": "https://www.wsj.com/sports/see-how-ai-is-making-chess-faster-wilder-and-more-popular-than-ever-39767572?mod=hp_lead_pos9",
-      "external_url": "https://www.wsj.com/sports/see-how-ai-is-making-chess-faster-wilder-and-more-popular-than-ever-39767572?mod=hp_lead_pos9",
-      "image": "https://images.wsj.net/im-89238847/social"
-    },
-    {
-      "title": "The Neighborhood Supermarket Is Missing Your Once-Frequent Trips",
-      "date_published": "2026-12-21T12:00:00.0000000+00:00",
-      "date_modified": "2026-12-21T12:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Rebecca Cadenhead",
-          "url": "https://www.wsj.com/news/author/rebecca-cadenhead"
-        },
-        {
-          "name": "Patrick Thomas",
-          "url": "https://www.wsj.com/news/author/patrick-thomas"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A shopper browsing salads and dressings in a grocery store aisle.\" src=\"https://images.wsj.net/im-00729118?width=700&height=700\"></picture></figure><figcaption><figcaption>Kroger plans to lay off about 3,000 corporate employees over the next three years.</figcaption> <span>Jon Cherry for wsj</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The end of one-stop grocery shopping is hurting traditional supermarkets.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Grocery chain owners such as <span><a href=\"https://www.wsj.com/market-data/stock/kr?mod=article_chiclet\">Kroger</a> <a href=\"https://www.wsj.com/market-data/stock/kr?mod=article_chiclet\">KR <span>2.05%</span><span><span>increase; up pointing triangle</span></span></a></span>, <span><a href=\"https://www.wsj.com/market-data/stock/aci?mod=article_chiclet\">Albertsons</a> <a href=\"https://www.wsj.com/market-data/stock/aci?mod=article_chiclet\">ACI <span>4.62%</span><span><span>increase; up pointing triangle</span></span></a></span> and <span><a href=\"https://www.wsj.com/market-data/stock/adrny?mod=article_chiclet\">Ahold Delhaize</a> <a href=\"https://www.wsj.com/market-data/stock/adrny?mod=article_chiclet\">ADRNY <span>-0.03%</span><span><span>decrease; down pointing triangle</span></span></a></span> have seen their market share fall over the past few years, according to analytics firm Numerator. Meanwhile, discounters like Aldi and warehouse clubs like <span><a href=\"https://www.wsj.com/market-data/stock/cost?mod=article_chiclet\">Costco</a> <a href=\"https://www.wsj.com/market-data/stock/cost?mod=article_chiclet\">COST <span>2.09%</span><span><span>increase; up pointing triangle</span></span></a></span> have climbed.</p>",
-      "id": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2?mod=hp_lead_pos10",
-      "url": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2?mod=hp_lead_pos10",
-      "external_url": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2?mod=hp_lead_pos10",
-      "image": "https://images.wsj.net/im-00729118?width=700&height=700"
-    },
-    {
-      "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
-      "date_published": "2026-12-20T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-20T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Joe Parkinson",
-          "url": "https://www.wsj.com/news/author/joe-parkinson"
-        },
-        {
-          "name": "Laurence Norman",
-          "url": "https://www.wsj.com/news/author/laurence-norman"
-        },
-        {
-          "name": "Drew Hinshaw",
-          "url": "https://www.wsj.com/news/author/drew-hinshaw"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/person/vladimir-putin\">Vladimir Putin</a> was visibly pleased as he listened to the American negotiators in the Kremlin echo his ideas about how to end the war in <a href=\"https://www.wsj.com/topics/place/ukraine\">Ukraine</a>. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Seated in a gilded reception room, <a href=\"https://www.wsj.com/topics/person/jared-kushner\">Jared Kushner</a> was floating the idea of a grand bargain that harked back to Franklin Delano Roosevelt’s deal with Joseph Stalin to partition the globe near the end of World War II. Many of <a href=\"https://www.wsj.com/topics/place/russia\">Russia</a>’s anxieties, Kushner said to Putin, lay not with Ukraine, but Europe, where NATO had expanded after the Cold War. To resolve the continent’s deadliest conflict since 1945, Washington and Moscow needed to reconsider what Kushner called “Europe’s security architecture.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Yes!” the Russian president responded, according to a U.S. official. “That’s what we need.” Kushner, sitting alongside President Trump’s special envoy, Steve Witkoff, had rarely seen Putin so animated.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The suggestion, mentioned in an hourslong meeting on Sept. 5, seemed like a logical next step to Kushner, who saw himself as willing to break from traditional foreign-policy views to end a conflict that has now slogged on longer than World War I. But when the idea finally reached European leaders weeks later, they held anxious calls to discuss whether America was offering the Russian strongman a chance to shape not just the future security arrangements of Ukraine, but of the entire continent.</p>",
-      "id": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=hp_lead_pos1",
-      "url": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=hp_lead_pos1",
-      "external_url": "https://www.wsj.com/world/europe/putin-loves-trumps-latest-peace-gambit-8b63caa4?mod=hp_lead_pos1"
-    },
-    {
-      "title": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo",
-      "date_published": "2026-12-20T14:00:00.0000000+00:00",
-      "date_modified": "2026-12-20T14:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ashlea Ebeling",
-          "url": "https://www.wsj.com/news/author/ashlea-ebeling"
-        },
-        {
-          "name": "Vicky Ge Huang",
-          "url": "https://www.wsj.com/news/author/vicky-ge-huang"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Jill Malandrino of Nasdaq TradeTalks interviewing Nathan Allman of Ondo Finance at Chainlink's SmartCon.\" src=\"https://images.wsj.net/im-36609654?width=700&height=700\"></picture></figure><figcaption><figcaption>Nate Allman created the Allman Institute for Personalized Medicine.</figcaption> <span>Eugene Gologursky/<wbr>Getty Images/<wbr>Chainlink Labs</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Nate Allman’s life was cut short at the age of 32, just a few years after he founded a crypto company that would make him a billionaire.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Single and without children, Allman didn’t have a signed will when he died in May. He also hadn’t spelled out a clear-cut succession plan at his company, Ondo Finance, which he had controlled as its chief executive and sole director.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Now, the fate of Allman’s fortune and Ondo are at the center of multiple legal battles pitting his family, friends and former colleagues against one another.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">It is the story of how the death of a young founder, with little estate planning in place, suddenly left his vast fortune and a fast-growing firm in limbo. Adding to the drama is the fact that Allman’s fortune was estimated at $1.1 billion around the time of his death, meaning the estate taxes coming due in February could be for hundreds of millions of dollars. That is even though the value of the tokens that account for much of his wealth has since plummeted.</p>",
-      "id": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=hp_lead_pos2",
-      "url": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=hp_lead_pos2",
-      "external_url": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=hp_lead_pos2",
-      "image": "https://images.wsj.net/im-36609654?width=700&height=700"
-    },
-    {
-      "title": "Congress Just Broke Its 65-Year Streak of Passing a Defense Bill",
-      "date_published": "2026-12-20T16:45:00.0000000+00:00",
-      "date_modified": "2026-12-20T16:45:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Marcus Weisgerber",
-          "url": "https://www.wsj.com/news/author/marcus-weisgerber"
-        },
-        {
-          "name": "Lindsay Wise",
-          "url": "https://www.wsj.com/news/author/lindsay-wise"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US military personnel handling a Joint Direct Attack Munition (JDAM) at an air base.\" src=\"https://images.wsj.net/im-20297623?width=700&height=466\"></picture></figure><figcaption><figcaption>U.S. military personnel handle munitions earlier this year.</figcaption> <span>Henry Nicholls/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A last-ditch effort by Congress to pass a $1.1 trillion defense-policy bill that would have given raises to troops and authorized long-term munition deals failed in the Senate early Sunday.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The National Defense Authorization Act, a priority for President Trump, fell four votes short of the 60 needed to advance in the Republican-led chamber.</p>",
-      "id": "https://www.wsj.com/politics/national-security/congress-just-broke-its-65-year-streak-of-passing-a-defense-bill-c381852b?mod=hp_lead_pos3",
-      "url": "https://www.wsj.com/politics/national-security/congress-just-broke-its-65-year-streak-of-passing-a-defense-bill-c381852b?mod=hp_lead_pos3",
-      "external_url": "https://www.wsj.com/politics/national-security/congress-just-broke-its-65-year-streak-of-passing-a-defense-bill-c381852b?mod=hp_lead_pos3",
-      "image": "https://images.wsj.net/im-20297623?width=700&height=466"
-    },
-    {
-      "title": "The Senate Just Passed a Sweeping College Sports Bill, Ending Unlimited Transfers",
-      "date_published": "2026-12-20T13:00:00.0000000+00:00",
-      "date_modified": "2026-12-20T13:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Amanda Christovich",
-          "url": "https://www.wsj.com/news/author/amanda-christovich"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Tennessee and Iowa played in the first round of the College Football Playoff on Saturday.\" src=\"https://images.wsj.net/im-03889699?width=700&height=466\"></picture></figure><figcaption><figcaption>Tennessee and Iowa played in the first round of the College Football Playoff on Saturday.</figcaption> <span>Kevin C. Cox/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The most seismic <a href=\"https://www.wsj.com/topics/subject/college-sports\">college sports</a> result in years came not in double-overtime in Miami on Saturday, but on Capitol Hill with a bill that aims to regulate the chaos in university athletic departments.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In the small hours of Sunday morning, the Senate voted 71-27 to pass the <a href=\"https://www.wsj.com/sports/football/protect-college-sports-act-congress-6d506cb5?mod=article_inline\">Protect College Sports Act</a>, which seeks to end what many consider a system of runaway player movement and compensation. President Trump, a supporter of the legislation, is expected to sign it into law imminently.</p>",
-      "id": "https://www.wsj.com/politics/policy/the-senate-just-passed-a-sweeping-college-sports-bill-ending-unlimited-transfers-c8332bcf?mod=hp_lead_pos4",
-      "url": "https://www.wsj.com/politics/policy/the-senate-just-passed-a-sweeping-college-sports-bill-ending-unlimited-transfers-c8332bcf?mod=hp_lead_pos4",
-      "external_url": "https://www.wsj.com/politics/policy/the-senate-just-passed-a-sweeping-college-sports-bill-ending-unlimited-transfers-c8332bcf?mod=hp_lead_pos4",
-      "image": "https://images.wsj.net/im-03889699?width=700&height=466"
-    },
-    {
-      "title": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel",
-      "date_published": "2026-12-20T13:03:00.0000000+00:00",
-      "date_modified": "2026-12-20T16:32:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Feliz Solomon",
-          "url": "https://www.wsj.com/news/author/feliz-solomon"
-        },
-        {
-          "name": "Anat Peled",
-          "url": "https://www.wsj.com/news/author/anat-peled"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A demonstrator waves a flare next to a fire blocking a highway during a protest in Tel Aviv.\" src=\"https://images.wsj.net/im-55779824?width=1280&height=853\"></picture></figure><figcaption><figcaption>Fire blocked a highway in Tel Aviv after Saturday night's antigovernment protests turned violent. </figcaption> <span>Ariel Schalit/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">TEL AVIV—Protests called for by <a href=\"https://www.wsj.com/topics/person/benjamin-netanyahu?mod=article_inline\">Benjamin Netanyahu</a> seeking to topple <a href=\"https://www.wsj.com/topics/place/israel\">Israel</a>’s new government descended into violent confrontations between demonstrators and police, injuring dozens of officers and sparking worries about further escalation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Thousands of protesters shut down a major <a href=\"https://www.wsj.com/topics/place/tel-aviv\">Tel Aviv</a> highway for hours Saturday night, blocking railroads and stopping public transit. As the night went on, some demonstrators wearing masks began setting fire to trees, trash cans and at least one police vehicle, with officers using water cannons, stun grenades and other measures to disperse the crowd.</p>",
-      "id": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=hp_lead_pos5",
-      "url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=hp_lead_pos5",
-      "external_url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=hp_lead_pos5",
-      "image": "https://images.wsj.net/im-55779824?width=1280&height=853"
     }
   ]
 }
