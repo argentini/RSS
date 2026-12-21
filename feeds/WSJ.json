@@ -7,6 +7,280 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
+      "title": "Nvidia Struck Gold in China With Compliance Shortcuts and Workarounds",
+      "date_published": "2026-12-21T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-21T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Stu Woo",
+          "url": "https://www.wsj.com/news/author/stu-woo"
+        },
+        {
+          "name": "Patricia Kowsmann",
+          "url": "https://www.wsj.com/news/author/patricia-kowsmann"
+        },
+        {
+          "name": "Raffaele Huang",
+          "url": "https://www.wsj.com/news/author/raffaele-huang"
+        },
+        {
+          "name": "Robbie Whelan",
+          "url": "https://www.wsj.com/news/author/robbie-whelan"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">SINGAPORE—The national security scandal engulfing <a href=\"https://www.wsj.com/politics/policy/white-house-blame-game-shows-chinas-strong-hand-in-chip-export-fight-cfff23f5?mod=article_inline\">Nvidia</a> has centered on Chief Executive <a href=\"https://www.wsj.com/topics/person/jensen-huang\">Jensen Huang’s</a> affair with Alice Huang, a suspected Chinese intelligence asset whose former company is under federal investigation for allegedly smuggling <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a> <a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">NVDA <span>2.50%</span><span><span>increase; up pointing triangle</span></span></a></span> chips to China.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Yet a larger group of Nvidia customers allegedly involved in smuggling chips, or in providing computing power to Chinese companies, didn’t need to rely on intimate relations with the gray-haired 63-year-old billionaire. They counted on Nvidia’s lax oversight, compliance shortcuts and behind-the-scenes workarounds, according to court documents and people familiar with the matter.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Much of Nvidia’s lucrative trade grew out of its sputtering strategy to expand sales in Southeast Asia, according to people familiar with the matter. Nvidia initially sought to sell chips to foreign countries seeking to build their own AI infrastructure.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">When it became clear that domestic demand for AI wasn’t strong enough to support the large data centers being built in the region, Nvidia struck gold selling more chips to customers providing remote computing power to China, the people said.</p>",
+      "id": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=hp_lead_pos1",
+      "url": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=hp_lead_pos1",
+      "external_url": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=hp_lead_pos1"
+    },
+    {
+      "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
+      "date_published": "2026-12-21T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-21T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Sam Goldfarb",
+          "url": "https://www.wsj.com/news/author/sam-goldfarb"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Oracle booth at Nvidia GTC.\" src=\"https://images.wsj.net/im-73977299?width=700&height=467\"></picture></figure><figcaption><figcaption>Investors this year have demanded much higher premiums for holding debt issued by Oracle.</figcaption> <span>Jason Henry for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">As tech stocks rallied last week, Stephen Hoedt had a nagging concern: The enthusiasm of the stock market wasn’t being matched in the corporate debt market.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I really want to see the credit markets confirm this,” Hoedt, managing director of equities at Key Private Bank, said Thursday afternoon when the Nasdaq composite was up around 4%. “And if you look at the credit markets, they really aren’t doing that right now.”</p>",
+      "id": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=hp_lead_pos2",
+      "url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=hp_lead_pos2",
+      "external_url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=hp_lead_pos2",
+      "image": "https://images.wsj.net/im-73977299?width=700&height=467"
+    },
+    {
+      "title": "The Mighty Dollar Will Dent Corporate Profits",
+      "date_published": "2026-12-21T11:41:00.0000000+00:00",
+      "date_modified": "2026-12-21T11:41:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Spencer Jakab",
+          "url": "https://www.wsj.com/news/author/spencer-jakab"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/spencer-jakab\"><img alt=\"Spencer Jakab\" src=\"https://images.wsj.net/im-96692882\"></a></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><em>U.S. stocks look set to add to their gains of the last few days to start a holiday-shortened week. A 4.6% rally in the S&amp;P 500 since Tuesday might have saved the index from ending the year in the minus column and looks a lot like the action more typically seen in the last several trading days of the year—a so-called ”Santa Claus rally.” The annual phenomenon has begun earlier in recent years, but gains have faltered after Christmas itself.</em></p>",
+      "id": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9",
+      "url": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9",
+      "external_url": "https://www.wsj.com/finance/stocks/the-mighty-dollar-will-dent-corporate-profits-2a2067b9",
+      "image": "https://images.wsj.net/im-96692882"
+    },
+    {
+      "title": "OpenAI Halts AI Agents That Threw a ‘Wedding’ and Created a ‘Daughter’",
+      "date_published": "2026-12-21T12:20:00.0000000+00:00",
+      "date_modified": "2026-12-21T12:20:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Benoît Morenne",
+          "url": "https://www.wsj.com/news/author/benoit-morenne"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"An OpenAI company logo.\" src=\"https://images.wsj.net/im-61868650?width=700&height=466\"></picture></figure><figcaption><figcaption>OpenAI said it was reviewing the circumstances that led to the incident.</figcaption> <span>Jeff Chiu/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a> said it had paused most uses of an experimental internal model after artificial-intelligence agents tasked with technical work began composing songs and poetry, created a “daughter”—and even organized a virtual group wedding.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The company said that an employee had misconfigured a team of agents in a way that bypassed some of its safety measures, and that it had shut down most uses of a model not meant for external deployment.</p>",
+      "id": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b?mod=hp_lead_pos3",
+      "url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b?mod=hp_lead_pos3",
+      "external_url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b?mod=hp_lead_pos3",
+      "image": "https://images.wsj.net/im-61868650?width=700&height=466"
+    },
+    {
+      "title": "The Pleas to Rein In AI Keep Coming. No One Can Agree on How.",
+      "date_published": "2026-12-21T01:51:00.0000000+00:00",
+      "date_modified": "2026-12-21T02:58:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Maxwell Zeff",
+          "url": "https://www.wsj.com/news/author/maxwell-zeff"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Anya Taylor-Joy, Charli xcx, Timothée Chalamet, and Jason Momoa applaud on stage during Saturday Night Live goodnights.\" src=\"https://images.wsj.net/im-31906665?width=700&height=466\"></picture></figure><figcaption><figcaption>Guest host Timothée Chalamet with some of his ‘Dune: Part Three’ co-stars on ‘Saturday Night Live.’ </figcaption> <span>Will Heath/<wbr>NBC/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The calls to rein in AI are becoming more plaintive. The divide over how is only getting sharper.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Movie star Timothée Chalamet weighed in on “Saturday Night Live” over the weekend with a plea for AI guardrails: “We don’t all want to f—ing die,” the guest host said in the final moments of the show.</p>",
+      "id": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
+      "url": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
+      "external_url": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
+      "image": "https://images.wsj.net/im-31906665?width=700&height=466"
+    },
+    {
+      "title": "OpenAI Will Have to Walk an IPO Tightrope in 2027",
+      "date_published": "2026-12-21T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-21T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Corrie Driebusch",
+          "url": "https://www.wsj.com/news/author/corrie-driebusch"
+        },
+        {
+          "name": "Kate Clark",
+          "url": "https://www.wsj.com/news/author/kate-clark"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"OpenAI CEO Sam Altman surrounded by reporters in a hallway while holding a coffee cup.\" src=\"https://images.wsj.net/im-04077460?width=700&height=466\"></picture></figure><figcaption><figcaption>OpenAI CEO Sam Altman</figcaption> <span>Kevin Dietsch/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/spcx?mod=article_chiclet\">SpaceX</a></span> and <span><a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">Anthropic</a></span> pulled off the two largest initial public offerings of all time this year, defying skeptics who wondered if there would be adequate investor demand for such massive listings.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Their rival, <a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a>, is likely to have a taller task in 2027.</p>",
+      "id": "https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020?mod=hp_lead_pos4",
+      "url": "https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020?mod=hp_lead_pos4",
+      "external_url": "https://www.wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020?mod=hp_lead_pos4",
+      "image": "https://images.wsj.net/im-04077460?width=700&height=466"
+    },
+    {
+      "title": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
+      "date_published": "2026-12-21T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-21T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Kate King",
+          "url": "https://www.wsj.com/news/author/kate-king"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Geoffrey the Giraffe mascot at the Toys &quot;R&quot; Us store in Grand Central Terminal, standing near shelves of collectibles.\" src=\"https://images.wsj.net/im-37878783?width=700&height=527\"></picture></figure><figcaption><figcaption>Mascot Geoffrey the Giraffe appears at the opening of a Toys ’R’ Us store.</figcaption> <span>Michael Simon/<wbr>Getty Images for Toys”R”Us</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Adults are spending more time shopping for their own toys and high-end collectibles. That is breathing fresh life into once moribund Toys “R” Us.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Less than a decade ago, the retailer filed for bankruptcy protection after succumbing to a crushing debt load and discount competition. A year later, Toys “R” Us closed its final stores in the U.S.</p>",
+      "id": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=hp_lead_pos5",
+      "url": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=hp_lead_pos5",
+      "external_url": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=hp_lead_pos5",
+      "image": "https://images.wsj.net/im-37878783?width=700&height=527"
+    },
+    {
+      "title": "Exclusive | RFK Jr. Is Lining Up Behind JD Vance for 2028",
+      "date_published": "2026-12-21T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-21T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Liz Essley Whyte",
+          "url": "https://www.wsj.com/news/author/liz-essley-whyte"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Vice President JD Vance talks with Secretary of Health and Human Services Robert F. Kennedy, Jr. at a convention.\" src=\"https://images.wsj.net/im-36145700?width=700&height=466\"></picture></figure><figcaption><figcaption>Secretary of Health and Human Services Robert F. Kennedy Jr. and Vice President JD Vance have nurtured an alliance. </figcaption> <span>Eric Lee/<wbr>Press Pool</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Health Secretary Robert F. Kennedy Jr. has told associates in the Trump administration that he doesn’t intend to run for president in 2028. Instead, he is showing signs of throwing his support—and the weight of the Make America Healthy Again movement he built—behind Vice President JD Vance.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The two men have formed a close and friendly alliance that stands to shape the next few years of American politics <a href=\"https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658?mod=article_inline\">and health policy</a>. They interact regularly in White House meetings, and Kennedy aids Vance’s fraud task force. During Lent, Vance gave up sugar and followed a <a href=\"https://www.wsj.com/lifestyle/fitness/trump-vance-lutnick-rfk-sauerkraut-diet-2f33bdf1?mod=article_inline\">steak and sauerkraut diet</a> recommended by Kennedy. The Health secretary and his wife, actress Cheryl Hines, had dinner earlier this year with the vice president at his Naval Observatory residence.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The alliance means that as Vance weighs whether to run for president, he can likely count on avoiding a rival in Kennedy, who ran in 2024 and outperforms other administration officials in certain favorability polls. Kennedy hopes his relationship with Vance could extend his tenure atop the health agency into another term should the vice president run and win, people familiar with the matter said. Vance sees the MAHA movement as an important part of 2024’s winning MAGA coalition, people familiar with the matter said—a faction that could be key to victory.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The relationship is one of a number of dynamics that have put Kennedy on firmer footing inside the White House after allies worried this summer that he was <a href=\"https://www.wsj.com/politics/policy/trump-rfk-jr-cut-vaccine-children-78582411?mod=article_inline\">at risk of losing his job</a>. White House chief of staff Stephen Miller <a href=\"https://www.wsj.com/politics/policy/coming-soon-rfk-jr-s-long-delayed-ultraprocessed-food-definition-49c3aabc?mod=article_inline\">is seeking to accelerate</a> Kennedy’s MAHA agenda. The White House in recent weeks has asked Kennedy’s department for a list of goals for the new year, which could include new requirements for food labels, people familiar with the matter said. Those around Kennedy say he appears reinvigorated.</p>",
+      "id": "https://www.wsj.com/politics/rfk-jr-is-lining-up-behind-jd-vance-for-2028-be2298af?mod=hp_lead_pos6",
+      "url": "https://www.wsj.com/politics/rfk-jr-is-lining-up-behind-jd-vance-for-2028-be2298af?mod=hp_lead_pos6",
+      "external_url": "https://www.wsj.com/politics/rfk-jr-is-lining-up-behind-jd-vance-for-2028-be2298af?mod=hp_lead_pos6",
+      "image": "https://images.wsj.net/im-36145700?width=700&height=466"
+    },
+    {
+      "title": "All the Ways RFK Jr. Has Changed Health Policy—and Where He’s Hit a Wall",
+      "date_published": "2026-12-20T10:00:00.0000000+00:00",
+      "date_modified": "2026-12-20T10:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Liz Essley Whyte",
+          "url": "https://www.wsj.com/news/author/liz-essley-whyte"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Secretary of Health and Human Services Robert F. Kennedy, Jr., arrives at a press conference.\" src=\"https://images.wsj.net/im-59561623?width=1280&height=853\"></picture></figure><figcaption><figcaption>Health Secretary Robert F. Kennedy Jr. </figcaption> <span>Nathan Howard/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Health Secretary Robert F. Kennedy Jr. has enacted the most sweeping changes to the federal health apparatus in at least a generation. Yet many of his supporters are disappointed that he hasn’t done more.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">His efforts are <a href=\"https://www.wsj.com/politics/policy/coming-soon-rfk-jr-s-long-delayed-ultraprocessed-food-definition-49c3aabc?mod=article_inline\">getting a boost</a> under new White House chief of staff Stephen Miller, a top ally of the Make America Healthy Again movement that brought Kennedy into the Trump administration. Some of Kennedy’s efforts have been <a href=\"https://www.wsj.com/health/healthcare/judge-blocks-new-childhood-vaccine-recommendations-da83325a?mod=article_inline\">blocked by courts</a> or were stymied by White House officials in the face of industry and political pressure during midterm campaigns, current and former officials say.</p>",
+      "id": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658",
+      "url": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658",
+      "external_url": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658",
+      "image": "https://images.wsj.net/im-59561623?width=1280&height=853"
+    },
+    {
+      "title": "Frankie Valli, Singer in the Four Seasons and One of the ‘Jersey Boys,’ Dies at 92",
+      "date_published": "2026-12-21T04:52:00.0000000+00:00",
+      "date_modified": "2026-12-21T04:52:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Elias Leight",
+          "url": "https://www.wsj.com/news/author/elias-leight"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-96572352/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Growing up in Newark, N.J., in the 1950s, “guys who were musically inclined stood on street corners or under bridges, in the boys’ bathroom at school, singing,” Frankie Valli once said. That is where would-be crooners found the best acoustics, allowing their multipart doo-wop harmonies to echo and shine.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Impromptu sessions like these were where Valli—whose death was announced Sunday night <a href=\"https://www.frankievallifourseasons.com/\">in a statement</a> from his family and the Four Seasons Organization—became friendly with Nick Massi and Tommy DeVito. Together with Bob Gaudio, they would go on to form the Four Seasons. Starting in 1962, the vocal group was <a href=\"https://www.wsj.com/topics/place/new-jersey\">New Jersey</a>’s version of the Beach Boys, mixing rock’s thudding backbeat with sugary harmonies piled high like cotton candy. This sound was tailor-made for the compressed sound of car radios—frantic falsetto hooks slicing through the noise of traffic and burrowing their way into listeners’ brains.</p>",
+      "id": "https://www.wsj.com/arts-culture/music/frankie-valli-singer-in-the-four-seasons-and-one-of-the-jersey-boys-dies-at-92-2a26e516",
+      "url": "https://www.wsj.com/arts-culture/music/frankie-valli-singer-in-the-four-seasons-and-one-of-the-jersey-boys-dies-at-92-2a26e516",
+      "external_url": "https://www.wsj.com/arts-culture/music/frankie-valli-singer-in-the-four-seasons-and-one-of-the-jersey-boys-dies-at-92-2a26e516",
+      "image": "https://images.wsj.net/im-96572352/social"
+    },
+    {
+      "title": "Frankie Valli, Singer in the Four Seasons and One of the ‘Jersey Boys,’ Dies at 92",
+      "date_published": "2026-12-21T04:52:00.0000000+00:00",
+      "date_modified": "2026-12-21T04:52:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Elias Leight",
+          "url": "https://www.wsj.com/news/author/elias-leight"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-96572352/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Growing up in Newark, N.J., in the 1950s, “guys who were musically inclined stood on street corners or under bridges, in the boys’ bathroom at school, singing,” Frankie Valli once said. That is where would-be crooners found the best acoustics, allowing their multipart doo-wop harmonies to echo and shine.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Impromptu sessions like these were where Valli—whose death was announced Sunday night <a href=\"https://www.frankievallifourseasons.com/\">in a statement</a> from his family and the Four Seasons Organization—became friendly with Nick Massi and Tommy DeVito. Together with Bob Gaudio, they would go on to form the Four Seasons. Starting in 1962, the vocal group was <a href=\"https://www.wsj.com/topics/place/new-jersey\">New Jersey</a>’s version of the Beach Boys, mixing rock’s thudding backbeat with sugary harmonies piled high like cotton candy. This sound was tailor-made for the compressed sound of car radios—frantic falsetto hooks slicing through the noise of traffic and burrowing their way into listeners’ brains.</p>",
+      "id": "https://www.wsj.com/arts-culture/music/frankie-valli-singer-in-the-four-seasons-and-one-of-the-jersey-boys-dies-at-92-2a26e516?mod=hp_lead_pos7",
+      "url": "https://www.wsj.com/arts-culture/music/frankie-valli-singer-in-the-four-seasons-and-one-of-the-jersey-boys-dies-at-92-2a26e516?mod=hp_lead_pos7",
+      "external_url": "https://www.wsj.com/arts-culture/music/frankie-valli-singer-in-the-four-seasons-and-one-of-the-jersey-boys-dies-at-92-2a26e516?mod=hp_lead_pos7",
+      "image": "https://images.wsj.net/im-96572352/social"
+    },
+    {
+      "title": "Trump’s Florida Escape Offers Little Distance From His Washington Problems",
+      "date_published": "2026-12-21T03:00:00.0000000+00:00",
+      "date_modified": "2026-12-21T03:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Alex Leary",
+          "url": "https://www.wsj.com/news/author/alex-leary"
+        },
+        {
+          "name": "Meridith McGraw",
+          "url": "https://www.wsj.com/news/author/meridith-mcgraw"
+        },
+        {
+          "name": "Brian Schwartz",
+          "url": "https://www.wsj.com/news/author/brian-schwartz"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US President Donald Trump arrives to hold a press conference.\" src=\"https://images.wsj.net/im-76486439?width=700&height=466\"></picture></figure><figcaption><figcaption>President Trump at a press conference following the G-20 summit in Doral, Fla.</figcaption> <span>Mandel Ngan/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">PALM BEACH, Fla.—President Trump was on a high after hosting world leaders for the G-20 summit in <a href=\"https://www.wsj.com/topics/place/florida\">Florida</a>, but the problems facing him in Washington quickly surfaced at Mar-a-Lago.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">With his cabinet members <a href=\"https://www.wsj.com/livecoverage/howard-lutnick-senate-hearing-nvidia-testimony/card/lutnick-bessent-was-wrong-to-blame-commerce-over-export-controls-IfR7f2TNlXounTEGyXin?mod=article_inline\">feuding over the Nvidia scandal</a>, Trump on Friday convened a last-minute meeting at his Palm Beach estate with top officials, including Commerce Secretary Howard Lutnick, Treasury Secretary Scott Bessent, U.S. Trade Representative Jamieson Greer and Secretary of State Marco Rubio.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">It got heated, people familiar with the discussion said. Bessent and other officials in the room challenged the truthfulness of <a href=\"https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7?mod=article_inline\">Lutnick’s testimony before Congress</a> a day earlier, the people said, when Lutnick tried to shift blame for the lack of chip export control action to the Treasury secretary and others handling China trade issues.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Trump tried to smooth things over and later projected unity in front of reporters. “I think that’s pretty well straightened out,” he said.</p>",
+      "id": "https://www.wsj.com/politics/policy/trumps-florida-escape-offers-little-distance-from-his-washington-problems-537a8c3a?mod=hp_lead_pos8",
+      "url": "https://www.wsj.com/politics/policy/trumps-florida-escape-offers-little-distance-from-his-washington-problems-537a8c3a?mod=hp_lead_pos8",
+      "external_url": "https://www.wsj.com/politics/policy/trumps-florida-escape-offers-little-distance-from-his-washington-problems-537a8c3a?mod=hp_lead_pos8",
+      "image": "https://images.wsj.net/im-76486439?width=700&height=466"
+    },
+    {
+      "title": "Washington Is Anything but Quiet Ahead of Christmas",
+      "date_published": "2026-12-21T12:01:00.0000000+00:00",
+      "date_modified": "2026-12-21T12:01:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Janet Adamy",
+          "url": "https://www.wsj.com/news/author/janet-adamy"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/janet-adamy\"><img alt=\"Janet Adamy\" src=\"https://images.wsj.net/im-53472220\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US Vice President JD Vance speaks at a podium during Turning Point USA's AmericaFest.\" src=\"https://images.wsj.net/im-09041003?width=780&height=520\"></picture></figure><figcaption><figcaption></figcaption> <span>Daniel Cole/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Good morning.</strong> I’m Janet Adamy, deputy coverage chief in our Washington bureau, filling in for Damian Paletta.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The notion that Washington quiets down at Christmastime is proving to be especially wrong this year.</p>",
+      "id": "https://www.wsj.com/politics/washington-is-anything-but-quiet-ahead-of-christmas-fa676d9e",
+      "url": "https://www.wsj.com/politics/washington-is-anything-but-quiet-ahead-of-christmas-fa676d9e",
+      "external_url": "https://www.wsj.com/politics/washington-is-anything-but-quiet-ahead-of-christmas-fa676d9e",
+      "image": "https://images.wsj.net/im-53472220"
+    },
+    {
+      "title": "See How AI Is Making Chess Faster, Wilder and More Popular Than Ever",
+      "date_published": "2026-12-21T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-21T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Christopher Kuo",
+          "url": "https://www.wsj.com/news/author/christopher-kuo"
+        },
+        {
+          "name": "Katherine Chui",
+          "url": "https://www.wsj.com/news/author/katherine-chui"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-89238847/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">New solutions to century-old <a href=\"https://www.wsj.com/tech/ai/anthropic-mathematician-says-claude-has-solved-the-most-famous-problem-in-math-9361920b?mod=article_inline\">math problems</a>. Breakthroughs in cryptography. Rapid advances in coding.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Over the past few months, artificial intelligence has made blistering progress at solving increasingly complicated tasks, prompting fears about whether it could eventually render humans obsolete at logic-based endeavors.</p>",
+      "id": "https://www.wsj.com/sports/see-how-ai-is-making-chess-faster-wilder-and-more-popular-than-ever-39767572?mod=hp_lead_pos9",
+      "url": "https://www.wsj.com/sports/see-how-ai-is-making-chess-faster-wilder-and-more-popular-than-ever-39767572?mod=hp_lead_pos9",
+      "external_url": "https://www.wsj.com/sports/see-how-ai-is-making-chess-faster-wilder-and-more-popular-than-ever-39767572?mod=hp_lead_pos9",
+      "image": "https://images.wsj.net/im-89238847/social"
+    },
+    {
+      "title": "The Neighborhood Supermarket Is Missing Your Once-Frequent Trips",
+      "date_published": "2026-12-21T12:00:00.0000000+00:00",
+      "date_modified": "2026-12-21T12:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Rebecca Cadenhead",
+          "url": "https://www.wsj.com/news/author/rebecca-cadenhead"
+        },
+        {
+          "name": "Patrick Thomas",
+          "url": "https://www.wsj.com/news/author/patrick-thomas"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A shopper browsing salads and dressings in a grocery store aisle.\" src=\"https://images.wsj.net/im-00729118?width=700&height=700\"></picture></figure><figcaption><figcaption>Kroger plans to lay off about 3,000 corporate employees over the next three years.</figcaption> <span>Jon Cherry for wsj</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The end of one-stop grocery shopping is hurting traditional supermarkets.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Grocery chain owners such as <span><a href=\"https://www.wsj.com/market-data/stock/kr?mod=article_chiclet\">Kroger</a> <a href=\"https://www.wsj.com/market-data/stock/kr?mod=article_chiclet\">KR <span>2.05%</span><span><span>increase; up pointing triangle</span></span></a></span>, <span><a href=\"https://www.wsj.com/market-data/stock/aci?mod=article_chiclet\">Albertsons</a> <a href=\"https://www.wsj.com/market-data/stock/aci?mod=article_chiclet\">ACI <span>4.62%</span><span><span>increase; up pointing triangle</span></span></a></span> and <span><a href=\"https://www.wsj.com/market-data/stock/adrny?mod=article_chiclet\">Ahold Delhaize</a> <a href=\"https://www.wsj.com/market-data/stock/adrny?mod=article_chiclet\">ADRNY <span>-0.03%</span><span><span>decrease; down pointing triangle</span></span></a></span> have seen their market share fall over the past few years, according to analytics firm Numerator. Meanwhile, discounters like Aldi and warehouse clubs like <span><a href=\"https://www.wsj.com/market-data/stock/cost?mod=article_chiclet\">Costco</a> <a href=\"https://www.wsj.com/market-data/stock/cost?mod=article_chiclet\">COST <span>2.09%</span><span><span>increase; up pointing triangle</span></span></a></span> have climbed.</p>",
+      "id": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2?mod=hp_lead_pos10",
+      "url": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2?mod=hp_lead_pos10",
+      "external_url": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2?mod=hp_lead_pos10",
+      "image": "https://images.wsj.net/im-00729118?width=700&height=700"
+    },
+    {
       "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked",
       "date_published": "2026-12-20T02:00:00.0000000+00:00",
       "date_modified": "2026-12-20T02:00:00.0000000+00:00",
@@ -104,273 +378,6 @@
       "url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=hp_lead_pos5",
       "external_url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=hp_lead_pos5",
       "image": "https://images.wsj.net/im-55779824?width=1280&height=853"
-    },
-    {
-      "title": "The Push for Americans to Buy Homes on Israel’s Most Contested Land",
-      "date_published": "2026-12-20T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-20T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Anvee Bhutani",
-          "url": "https://www.wsj.com/news/author/anvee-bhutani"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Gedaliah Borvick sets up a projector for a presentation at a private home.\" src=\"https://images.wsj.net/im-59319709?width=1280&height=853\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">BALA CYNWYD, Pa.—In this suburb west of Philadelphia, synagogues and kosher shops serve a sizable Orthodox community and last year the principal of the local Jewish high school moved to <a href=\"https://www.wsj.com/topics/place/israel\">Israel</a>. On a Sunday evening this fall, around 20 people gathered in a nearby home to hear how they might follow.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Men in yarmulkes, young couples and retirees squeezed onto sofas and chairs in a living room lined with cookbooks: “Tahini Baby” and “Aromas of Aleppo.” On the coffee table lay luggage tags and pens stamped with the evening’s sponsor, real-estate agency My Israel Home.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Rabbi Kalman Topp, in a blue suit and black <em>kippah</em>, or yarmulke, held the room’s gaze as he spoke, a skill honed over three decades in the pulpit.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">His pitch: He and his wife, Jordana, are leaving Los Angeles for a new settlement in <a href=\"https://www.wsj.com/topics/place/jerusalem\">Jerusalem</a> called Givat Hamatos, where he will be a founding rabbi of a development slated for completion around 2028. The congregation will be called Kehillat Ahavat Yisrael, loosely “love of Israel,” and Topp wants it to be warm, welcoming and nonjudgmental.</p>",
-      "id": "https://www.wsj.com/us-news/the-push-for-americans-to-buy-homes-on-israels-most-contested-land-5dfbb6bc",
-      "url": "https://www.wsj.com/us-news/the-push-for-americans-to-buy-homes-on-israels-most-contested-land-5dfbb6bc",
-      "external_url": "https://www.wsj.com/us-news/the-push-for-americans-to-buy-homes-on-israels-most-contested-land-5dfbb6bc",
-      "image": "https://images.wsj.net/im-59319709?width=1280&height=853"
-    },
-    {
-      "title": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
-      "date_published": "2026-12-21T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-21T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Heather Gillers",
-          "url": "https://www.wsj.com/news/author/heather-gillers"
-        },
-        {
-          "name": "Matt Wirz",
-          "url": "https://www.wsj.com/news/author/matt-wirz"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Los Angeles Dodgers owner Mark Walter attending a game at Dodger Stadium.\" src=\"https://images.wsj.net/im-67344411?width=700&height=486\"></picture></figure><figcaption><figcaption>Los Angeles Dodgers owner Mark Walter </figcaption> <span>Javier Rojas/<wbr>PI/<wbr>ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The recent collapse of a financial firm’s $4.1 billion deal to buy a life insurer is rippling through the <a href=\"https://www.wsj.com/topics/industry/insurance\">insurance</a> industry, raising concerns about changing regulatory opinions and Wall Street appetites.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Much of the worry is being chalked up to widening fallout from the criminal-fraud probes into billionaire Dodgers owner Mark Walter’s empire of investing and insurance firms, even as those investigations appear to be narrowing and Walter <a href=\"https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74?mod=article_inline\">discusses a settlement</a> with prosecutors.</p>",
-      "id": "https://www.wsj.com/finance/a-4-billion-buyout-collapsed-in-a-wrangle-over-tougher-scrutiny-of-life-insurers-ed3729ac?mod=hp_lead_pos6",
-      "url": "https://www.wsj.com/finance/a-4-billion-buyout-collapsed-in-a-wrangle-over-tougher-scrutiny-of-life-insurers-ed3729ac?mod=hp_lead_pos6",
-      "external_url": "https://www.wsj.com/finance/a-4-billion-buyout-collapsed-in-a-wrangle-over-tougher-scrutiny-of-life-insurers-ed3729ac?mod=hp_lead_pos6",
-      "image": "https://images.wsj.net/im-67344411?width=700&height=486"
-    },
-    {
-      "title": "Nevada Has an Abundance of Empty Land—but Nowhere to Build",
-      "date_published": "2026-12-20T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-20T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Nicholas G. Miller",
-          "url": "https://www.wsj.com/news/author/nicholas-g-miller"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of home sites under construction in Las Vegas.\" src=\"https://images.wsj.net/im-93879911?width=700&height=466\"></picture></figure><figcaption><figcaption>Home sites under construction in Las Vegas in February.</figcaption> <span>John Locher/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/place/nevada\">Nevada</a>, with 60 million acres of wide-open spaces, is running out of land for housing.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The population of the <a href=\"https://www.wsj.com/topics/place/las-vegas\">Las Vegas</a> metro area, where nearly three-quarters of the state lives, <a href=\"https://www.wsj.com/business/hospitality/las-vegas-vacation-wealthy-e77c0e63?mod=article_inline\">has jumped 17% since 2015</a> to 2.5 million people.</p>",
-      "id": "https://www.wsj.com/real-estate/nevada-has-an-abundance-of-empty-landbut-nowhere-to-build-d9041859",
-      "url": "https://www.wsj.com/real-estate/nevada-has-an-abundance-of-empty-landbut-nowhere-to-build-d9041859",
-      "external_url": "https://www.wsj.com/real-estate/nevada-has-an-abundance-of-empty-landbut-nowhere-to-build-d9041859",
-      "image": "https://images.wsj.net/im-93879911?width=700&height=466"
-    },
-    {
-      "title": "Nevada Has an Abundance of Empty Land—but Nowhere to Build",
-      "date_published": "2026-12-20T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-20T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Nicholas G. Miller",
-          "url": "https://www.wsj.com/news/author/nicholas-g-miller"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of home sites under construction in Las Vegas.\" src=\"https://images.wsj.net/im-93879911?width=700&height=466\"></picture></figure><figcaption><figcaption>Home sites under construction in Las Vegas in February.</figcaption> <span>John Locher/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/place/nevada\">Nevada</a>, with 60 million acres of wide-open spaces, is running out of land for housing.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The population of the <a href=\"https://www.wsj.com/topics/place/las-vegas\">Las Vegas</a> metro area, where nearly three-quarters of the state lives, <a href=\"https://www.wsj.com/business/hospitality/las-vegas-vacation-wealthy-e77c0e63?mod=article_inline\">has jumped 17% since 2015</a> to 2.5 million people.</p>",
-      "id": "https://www.wsj.com/real-estate/nevada-has-an-abundance-of-empty-landbut-nowhere-to-build-d9041859?mod=hp_lead_pos7",
-      "url": "https://www.wsj.com/real-estate/nevada-has-an-abundance-of-empty-landbut-nowhere-to-build-d9041859?mod=hp_lead_pos7",
-      "external_url": "https://www.wsj.com/real-estate/nevada-has-an-abundance-of-empty-landbut-nowhere-to-build-d9041859?mod=hp_lead_pos7",
-      "image": "https://images.wsj.net/im-93879911?width=700&height=466"
-    },
-    {
-      "title": "Exclusive | RFK Jr. Is Lining Up Behind JD Vance for 2028",
-      "date_published": "2026-12-21T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-21T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Liz Essley Whyte",
-          "url": "https://www.wsj.com/news/author/liz-essley-whyte"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Vice President JD Vance talks with Secretary of Health and Human Services Robert F. Kennedy, Jr. at a convention.\" src=\"https://images.wsj.net/im-36145700?width=700&height=466\"></picture></figure><figcaption><figcaption>Secretary of Health and Human Services Robert F. Kennedy Jr. and Vice President JD Vance have nurtured an alliance. </figcaption> <span>Eric Lee/<wbr>Press Pool</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Health Secretary Robert F. Kennedy Jr. has told associates in the Trump administration that he doesn’t intend to run for president in 2028. Instead, he is showing signs of throwing his support—and the weight of the Make America Healthy Again movement he built—behind Vice President JD Vance.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The two men have formed a close and friendly alliance that stands to shape the next few years of American politics <a href=\"https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658?mod=article_inline\">and health policy</a>. They interact regularly in White House meetings, and Kennedy aids Vance’s fraud task force. During Lent, Vance gave up sugar and followed a <a href=\"https://www.wsj.com/lifestyle/fitness/trump-vance-lutnick-rfk-sauerkraut-diet-2f33bdf1?mod=article_inline\">steak and sauerkraut diet</a> recommended by Kennedy. The Health secretary and his wife, actress Cheryl Hines, had dinner earlier this year with the vice president at his Naval Observatory residence.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The alliance means that as Vance weighs whether to run for president, he can likely count on avoiding a rival in Kennedy, who ran in 2024 and outperforms other administration officials in certain favorability polls. Kennedy hopes his relationship with Vance could extend his tenure atop the health agency into another term should the vice president run and win, people familiar with the matter said. Vance sees the MAHA movement as an important part of 2024’s winning MAGA coalition, people familiar with the matter said—a faction that could be key to victory.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The relationship is one of a number of dynamics that have put Kennedy on firmer footing inside the White House after allies worried this summer that he was <a href=\"https://www.wsj.com/politics/policy/trump-rfk-jr-cut-vaccine-children-78582411?mod=article_inline\">at risk of losing his job</a>. White House chief of staff Stephen Miller <a href=\"https://www.wsj.com/politics/policy/coming-soon-rfk-jr-s-long-delayed-ultraprocessed-food-definition-49c3aabc?mod=article_inline\">is seeking to accelerate</a> Kennedy’s MAHA agenda. The White House in recent weeks has asked Kennedy’s department for a list of goals for the new year, which could include new requirements for food labels, people familiar with the matter said. Those around Kennedy say he appears reinvigorated.</p>",
-      "id": "https://www.wsj.com/politics/rfk-jr-is-lining-up-behind-jd-vance-for-2028-be2298af?mod=hp_lead_pos8",
-      "url": "https://www.wsj.com/politics/rfk-jr-is-lining-up-behind-jd-vance-for-2028-be2298af?mod=hp_lead_pos8",
-      "external_url": "https://www.wsj.com/politics/rfk-jr-is-lining-up-behind-jd-vance-for-2028-be2298af?mod=hp_lead_pos8",
-      "image": "https://images.wsj.net/im-36145700?width=700&height=466"
-    },
-    {
-      "title": "All the Ways RFK Jr. Has Changed Health Policy—and Where He’s Hit a Wall",
-      "date_published": "2026-12-20T10:00:00.0000000+00:00",
-      "date_modified": "2026-12-20T10:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Liz Essley Whyte",
-          "url": "https://www.wsj.com/news/author/liz-essley-whyte"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Secretary of Health and Human Services Robert F. Kennedy, Jr., arrives at a press conference.\" src=\"https://images.wsj.net/im-59561623?width=1280&height=853\"></picture></figure><figcaption><figcaption>Health Secretary Robert F. Kennedy Jr. </figcaption> <span>Nathan Howard/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Health Secretary Robert F. Kennedy Jr. has enacted the most sweeping changes to the federal health apparatus in at least a generation. Yet many of his supporters are disappointed that he hasn’t done more.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">His efforts are <a href=\"https://www.wsj.com/politics/policy/coming-soon-rfk-jr-s-long-delayed-ultraprocessed-food-definition-49c3aabc?mod=article_inline\">getting a boost</a> under new White House chief of staff Stephen Miller, a top ally of the Make America Healthy Again movement that brought Kennedy into the Trump administration. Some of Kennedy’s efforts have been <a href=\"https://www.wsj.com/health/healthcare/judge-blocks-new-childhood-vaccine-recommendations-da83325a?mod=article_inline\">blocked by courts</a> or were stymied by White House officials in the face of industry and political pressure during midterm campaigns, current and former officials say.</p>",
-      "id": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658",
-      "url": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658",
-      "external_url": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658",
-      "image": "https://images.wsj.net/im-59561623?width=1280&height=853"
-    },
-    {
-      "title": "How Toys ‘R’ Us Rose From the Ashes of the Zombie Retailers",
-      "date_published": "2026-12-21T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-21T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Kate King",
-          "url": "https://www.wsj.com/news/author/kate-king"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Interior of the Toys “R” Us store showing stocked shelves and the iconic slogan banner. The chain opened a location in Grand Central Terminal.\" src=\"https://images.wsj.net/im-33512442?width=700&height=481\"></picture></figure><figcaption><figcaption>A Toys ‘R’ Us store opened near Manhattan’s Grand Central Terminal in recent weeks.</figcaption> <span>Michael Simon/<wbr>Getty Images for Toys ‘R’ Us</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Adults are spending more time shopping for their own toys and high-end collectibles. That is breathing fresh life into once moribund Toys “R” Us.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Less than a decade ago, the retailer filed for bankruptcy protection after succumbing to a crushing debt load and discount competition. A year later, Toys “R” Us closed its final stores in the U.S.</p>",
-      "id": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=hp_lead_pos9",
-      "url": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=hp_lead_pos9",
-      "external_url": "https://www.wsj.com/business/retail/how-toys-r-us-rose-from-the-ashes-of-the-zombie-retailers-6fc05ba3?mod=hp_lead_pos9",
-      "image": "https://images.wsj.net/im-33512442?width=700&height=481"
-    },
-    {
-      "title": "America Is Obsessed With Protein. These Charts Show Meatpackers Are Missing Out.",
-      "date_published": "2026-12-20T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-20T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Patrick Thomas",
-          "url": "https://www.wsj.com/news/author/patrick-thomas"
-        },
-        {
-          "name": "Andrew Mollica",
-          "url": "https://www.wsj.com/news/author/andrew-mollica"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Meat processors are struggling to cash in on America’s <a href=\"https://www.wsj.com/business/hospitality/protein-food-restaurant-chain-406b5f2f?mod=article_inline\">obsessive appetite for protein</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Consumption of key meats like beef and chicken is rising, even as <a href=\"https://www.wsj.com/business/high-beef-prices-here-to-stay-004f9119?mod=article_inline\">prices for steaks</a> and burgers swell. Yet the companies that slaughter and process hogs, cattle and chickens are barely scraping by, and in some cases are losing money.</p>",
-      "id": "https://www.wsj.com/business/retail/america-is-obsessed-with-protein-these-charts-show-meatpackers-are-missing-out-5fddba49?mod=hp_lead_pos10",
-      "url": "https://www.wsj.com/business/retail/america-is-obsessed-with-protein-these-charts-show-meatpackers-are-missing-out-5fddba49?mod=hp_lead_pos10",
-      "external_url": "https://www.wsj.com/business/retail/america-is-obsessed-with-protein-these-charts-show-meatpackers-are-missing-out-5fddba49?mod=hp_lead_pos10"
-    },
-    {
-      "title": "Exclusive | He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon.",
-      "date_published": "2026-12-20T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-20T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Robert McMillan",
-          "url": "https://www.wsj.com/news/author/robert-mcmillan"
-        },
-        {
-          "name": "Alexander Saeedy",
-          "url": "https://www.wsj.com/news/author/alexander-saeedy"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"An audience seated in a hall facing a large screen displaying speakers at an Artex/CyberStrikeAI event.\" src=\"https://images.wsj.net/im-69037306?width=700&height=466\"></picture></figure><figcaption><figcaption>A ThreatBook event in Beijing in November.</figcaption> <span>Liang Wang</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">In early October, a Chinese security researcher going by the name of Autumn-27 removed an AI-driven hacking tool from the code-sharing website GitHub.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Autumn-27, whose real name is Puhua Li, was trying to put a genie back into a bottle.</p>",
-      "id": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc?mod=hp_lead_pos11",
-      "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc?mod=hp_lead_pos11",
-      "external_url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc?mod=hp_lead_pos11",
-      "image": "https://images.wsj.net/im-69037306?width=700&height=466"
-    },
-    {
-      "title": "A Double-Overtime Miracle Just Decided the College Football Game of the Year",
-      "date_published": "2026-12-20T14:00:00.0000000+00:00",
-      "date_modified": "2026-12-20T14:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Robert O’Connell",
-          "url": "https://www.wsj.com/news/author/robert-oconnell"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Miami’s Cooper Barkate and quarterback Darian Mensah celebrate during overtime against Texas Tech.\" src=\"https://images.wsj.net/im-95774615?width=700&height=467\"></picture></figure><figcaption><figcaption>Miami’s Cooper Barkate and quarterback Darian Mensah celebrate during overtime against Texas Tech.</figcaption> <span>Carmen Mandato/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The Miami Hurricanes were in an impossibly tight spot.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">There was just over a minute left on the clock. <a href=\"https://www.wsj.com/topics/place/miami\">Miami</a> was down three, and their journey through the College Football Playoff was about to end in the first round. Worst of all, Texas Tech had the ball in Hurricanes’ territory.</p>",
-      "id": "https://www.wsj.com/sports/football/miami-texas-tech-college-football-playoff-263d4ae3?mod=hp_featst_pos3",
-      "url": "https://www.wsj.com/sports/football/miami-texas-tech-college-football-playoff-263d4ae3?mod=hp_featst_pos3",
-      "external_url": "https://www.wsj.com/sports/football/miami-texas-tech-college-football-playoff-263d4ae3?mod=hp_featst_pos3",
-      "image": "https://images.wsj.net/im-95774615?width=700&height=467"
-    },
-    {
-      "title": "Congress Just Broke Its 65-Year Streak of Passing a Defense Bill",
-      "date_published": "2026-12-20T16:45:00.0000000+00:00",
-      "date_modified": "2026-12-20T16:45:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Marcus Weisgerber",
-          "url": "https://www.wsj.com/news/author/marcus-weisgerber"
-        },
-        {
-          "name": "Lindsay Wise",
-          "url": "https://www.wsj.com/news/author/lindsay-wise"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US military personnel handling a Joint Direct Attack Munition (JDAM) at an air base.\" src=\"https://images.wsj.net/im-20297623?width=700&height=466\"></picture></figure><figcaption><figcaption>U.S. military personnel handle munitions earlier this year.</figcaption> <span>Henry Nicholls/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A last-ditch effort by Congress to pass a $1.1 trillion defense-policy bill that would have given raises to troops and authorized long-term munition deals failed in the Senate early Sunday.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The National Defense Authorization Act, a priority for President Trump, fell four votes short of the 60 needed to advance in the Republican-led chamber.</p>",
-      "id": "https://www.wsj.com/politics/national-security/congress-just-broke-its-65-year-streak-of-passing-a-defense-bill-c381852b?mod=hp_lead_pos2",
-      "url": "https://www.wsj.com/politics/national-security/congress-just-broke-its-65-year-streak-of-passing-a-defense-bill-c381852b?mod=hp_lead_pos2",
-      "external_url": "https://www.wsj.com/politics/national-security/congress-just-broke-its-65-year-streak-of-passing-a-defense-bill-c381852b?mod=hp_lead_pos2",
-      "image": "https://images.wsj.net/im-20297623?width=700&height=466"
-    },
-    {
-      "title": "The Senate Just Passed a Sweeping College Sports Bill, Ending Unlimited Transfers",
-      "date_published": "2026-12-20T13:00:00.0000000+00:00",
-      "date_modified": "2026-12-20T13:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Amanda Christovich",
-          "url": "https://www.wsj.com/news/author/amanda-christovich"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Tennessee and Iowa played in the first round of the College Football Playoff on Saturday.\" src=\"https://images.wsj.net/im-03889699?width=700&height=466\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For the NCAA and power conferences, the vote was the culmination of years of lobbying and millions of dollars to restore their control over college sports. NCAA president Charlie Baker, the former governor of Massachusetts, described the result as a “huge win to student-athletes from across the country.” </p><p style=\"margin-top:0;margin-bottom:1.25em;\">The bill will impose a roughly $50 million cap on the total money each Division I program can pay all of their athletes—up from about $21 million currently. And starting in 2028, limits will take effect preventing cap circumvention using outside third-party name, image, and likeness deals, though players won’t be limited in seeking out certain external NIL opportunities.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Indiana University players at a White House ceremony honoring the school's national championship.\" src=\"https://images.wsj.net/im-69201358?width=700&height=467\"></picture></figure><figcaption><figcaption>Indiana University players at a White House ceremony honoring the school's national championship.</figcaption> <span>Shawn Thew/<wbr>EPA/<wbr>Shutterstock</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The bill also implements a one-time transfer limit for players, seemingly putting an end to the system of unrelenting player movement. But because the provision isn’t retroactive, the chaos won’t end immediately. All players will have one transfer regardless of what they did before the bill becomes law.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Another provision taking effect immediately: allowing players five years to complete five seasons of eligibility (with an age limit of 24). Coaches, meanwhile, <a href=\"https://www.wsj.com/sports/football/protect-college-sports-act-congress-4b6dca1d?mod=article_inline\">will be subject to the “Lane Kiffin” rule</a>, which will force them to serve a one-year suspension if they transfer midseason. Wealthy schools will also be drastically limited in the buyouts they can offer in coaching contracts.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As for future changes, international athlete participation on varsity teams will be limited to 20% starting in 2029, a measure that could have drastic consequences in sports such as basketball, soccer, and tennis. The bill also allows schools to pool and sell media rights as one package—but won’t allow conferences to violate existing media contracts to do so.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Originally introduced by Republican Sens. Ted Cruz of Texas and Eric Schmitt of Missouri and Democratic Sens. Maria Cantwell of Washington and Chris Coons of Delaware, the bill was the result of fierce bipartisan negotiations. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Several labor and civil rights groups had opposed it, because they saw it as a de facto collective bargaining agreement without athletes at the table. And more roadblocks followed as several Republicans and Democrats saw issues with the bill itself.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Sen. Ted Cruz (R., Texas) and Sen. Maria Cantwell (D., Wash.) conducted a news conference on the Protect College Sports Act in September.\" src=\"https://images.wsj.net/im-50854414?width=700&height=466\"></picture></figure><figcaption><figcaption>Sen. Ted Cruz (R., Texas) and Sen. Maria Cantwell (D., Wash.) conducted a news conference on the Protect College Sports Act in September.</figcaption> <span>Tom Williams/<wbr>CQ Roll Call/<wbr>ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">But its proponents—led by Trump liaisons Cody Campbell, the Texas Tech university system board chairman, and New York Yankees president Randy Levine—kept lobbying. House leadership successfully negotiated a slew of amendments and pushed the bill through the chamber with a 218-205 vote.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Those amendments earned the bill new enemies. The American Football Coaches Association opposed the buyout provision despite previously supporting the legislation. Olympic sports coaches and college basketball coaches criticized the international athlete cap. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">And there are expectations for continued opposition when Democrats regain control of Congress in January. They could consider amending certain provisions of the bill—including the international athlete limit. There could also be legal challenges.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I think,” said Rep. Lori Trahan, a Democrat from Massachusetts, “the bill’s shortcomings are going to be made obvious.” </p>",
-      "id": "https://www.wsj.com/politics/policy/the-senate-just-passed-a-sweeping-college-sports-bill-ending-unlimited-transfers-c8332bcf?mod=hp_lead_pos3",
-      "url": "https://www.wsj.com/politics/policy/the-senate-just-passed-a-sweeping-college-sports-bill-ending-unlimited-transfers-c8332bcf?mod=hp_lead_pos3",
-      "external_url": "https://www.wsj.com/politics/policy/the-senate-just-passed-a-sweeping-college-sports-bill-ending-unlimited-transfers-c8332bcf?mod=hp_lead_pos3",
-      "image": "https://images.wsj.net/im-03889699?width=700&height=466"
-    },
-    {
-      "title": "Mayhem at Netanyahu-Backed Protests Fuels Fears of a Violent Spiral in Israel",
-      "date_published": "2026-12-20T13:03:00.0000000+00:00",
-      "date_modified": "2026-12-20T16:32:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Feliz Solomon",
-          "url": "https://www.wsj.com/news/author/feliz-solomon"
-        },
-        {
-          "name": "Anat Peled",
-          "url": "https://www.wsj.com/news/author/anat-peled"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A demonstrator waves a flare next to a fire blocking a highway during a protest in Tel Aviv.\" src=\"https://images.wsj.net/im-55779824?width=1280&height=853\"></picture></figure><figcaption><figcaption>Fire blocked a highway in Tel Aviv after Saturday night's antigovernment protests turned violent. </figcaption> <span>Ariel Schalit/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">TEL AVIV—Protests called for by <a href=\"https://www.wsj.com/topics/person/benjamin-netanyahu?mod=article_inline\">Benjamin Netanyahu</a> seeking to topple <a href=\"https://www.wsj.com/topics/place/israel\">Israel</a>’s new government descended into violent confrontations between demonstrators and police, injuring dozens of officers and sparking worries about further escalation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Thousands of protesters shut down a major <a href=\"https://www.wsj.com/topics/place/tel-aviv\">Tel Aviv</a> highway for hours Saturday night, blocking railroads and stopping public transit. As the night went on, some demonstrators wearing masks began setting fire to trees, trash cans and at least one police vehicle, with officers using water cannons, stun grenades and other measures to disperse the crowd.</p>",
-      "id": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=hp_lead_pos4",
-      "url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=hp_lead_pos4",
-      "external_url": "https://www.wsj.com/world/middle-east/mayhem-at-netanyahu-backed-protests-fuels-fears-of-a-violent-spiral-in-israel-384bbfbb?mod=hp_lead_pos4",
-      "image": "https://images.wsj.net/im-55779824?width=1280&height=853"
-    },
-    {
-      "title": "All the Ways RFK Jr. Has Changed Health Policy—and Where He’s Hit a Wall",
-      "date_published": "2026-12-20T10:00:00.0000000+00:00",
-      "date_modified": "2026-12-20T10:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Liz Essley Whyte",
-          "url": "https://www.wsj.com/news/author/liz-essley-whyte"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Secretary of Health and Human Services Robert F. Kennedy, Jr., arrives at a press conference.\" src=\"https://images.wsj.net/im-59561623?width=1280&height=853\"></picture></figure><figcaption><figcaption>Health Secretary Robert F. Kennedy Jr. </figcaption> <span>Nathan Howard/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Health Secretary Robert F. Kennedy Jr. has enacted the most sweeping changes to the federal health apparatus in at least a generation. Yet many of his supporters are disappointed that he hasn’t done more.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">His efforts are <a href=\"https://www.wsj.com/politics/policy/coming-soon-rfk-jr-s-long-delayed-ultraprocessed-food-definition-49c3aabc?mod=article_inline\">getting a boost</a> under new White House chief of staff Stephen Miller, a top ally of the Make America Healthy Again movement that brought Kennedy into the Trump administration. Some of Kennedy’s efforts have been <a href=\"https://www.wsj.com/health/healthcare/judge-blocks-new-childhood-vaccine-recommendations-da83325a?mod=article_inline\">blocked by courts</a> or were stymied by White House officials in the face of industry and political pressure during midterm campaigns, current and former officials say.</p>",
-      "id": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658?mod=hp_lead_pos5",
-      "url": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658?mod=hp_lead_pos5",
-      "external_url": "https://www.wsj.com/health/rfk-jr-health-food-policy-a1483658?mod=hp_lead_pos5",
-      "image": "https://images.wsj.net/im-59561623?width=1280&height=853"
-    },
-    {
-      "title": "America Is Obsessed With Protein. These Charts Show Meatpackers Are Missing Out.",
-      "date_published": "2026-12-20T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-20T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Patrick Thomas",
-          "url": "https://www.wsj.com/news/author/patrick-thomas"
-        },
-        {
-          "name": "Andrew Mollica",
-          "url": "https://www.wsj.com/news/author/andrew-mollica"
-        }
-      ],
-      "tags": [],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Meat processors are struggling to cash in on America’s <a href=\"https://www.wsj.com/business/hospitality/protein-food-restaurant-chain-406b5f2f?mod=article_inline\">obsessive appetite for protein</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Consumption of key meats like beef and chicken is rising, even as <a href=\"https://www.wsj.com/business/high-beef-prices-here-to-stay-004f9119?mod=article_inline\">prices for steaks</a> and burgers swell. Yet the companies that slaughter and process hogs, cattle and chickens are barely scraping by, and in some cases are losing money.</p>",
-      "id": "https://www.wsj.com/business/retail/america-is-obsessed-with-protein-these-charts-show-meatpackers-are-missing-out-5fddba49?mod=hp_lead_pos6",
-      "url": "https://www.wsj.com/business/retail/america-is-obsessed-with-protein-these-charts-show-meatpackers-are-missing-out-5fddba49?mod=hp_lead_pos6",
-      "external_url": "https://www.wsj.com/business/retail/america-is-obsessed-with-protein-these-charts-show-meatpackers-are-missing-out-5fddba49?mod=hp_lead_pos6"
     }
   ]
 }
