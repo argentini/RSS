@@ -139,6 +139,8 @@ In index mode, the browser captures the rendered DOM without injecting page scri
 
 Article captures have a minimum five-second gap after the previous article capture completes or fails, including across configurations. The first article loads immediately; waiting is cancellable. Index-page captures have no added delay.
 
+Step 1 prefers each page's declared canonical URL. Pages without one use their source URL with known tracking parameters removed. Invalid or duplicate article URLs are skipped. Capture continues until `LatestCount` distinct articles are saved or the source runs out. `URLs.json` records only successful captures. The console reports any shortfall.
+
 The working directory contains `Index.html` instead of `GoogleNews.xml`, followed by the same numbered `URLs.json` and article files. Index mode makes no Google News requests. Empty selections write an empty `URLs.json` and preserve the existing feed. Model or page-capture failures are reported for that configuration. Article merging and the existing minimum feed-depth validation still apply when fewer URLs are found.
 
 ### 5. Review the schedule

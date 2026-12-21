@@ -136,19 +136,19 @@ public static class ArticleItemParser
         return Parse(response, sourceUrl, null);
     }
 
-    internal static JsonObject Parse(string response, Uri sourceUrl, string? sourceHtml)
+    internal static JsonObject Parse(string response, Uri sourceUrl, string? sourceHtml, Uri? articleUrl = null)
     {
-        return ParseItem(ParseObject(response), sourceUrl, sourceHtml);
+        return ParseItem(ParseObject(response), sourceUrl, sourceHtml, articleUrl);
     }
 
     internal static JsonObject ParseWithFallbacks(string response, Uri sourceUrl, string? sourceHtml)
     {
         var item = ParseObject(response);
         ArticleMetadata.ApplyFallbacks(item, sourceHtml);
-        return ParseItem(item, sourceUrl, sourceHtml);
+        return ParseItem(item, sourceUrl, sourceHtml, null);
     }
 
-    private static JsonObject ParseItem(JsonObject item, Uri sourceUrl, string? sourceHtml)
+    private static JsonObject ParseItem(JsonObject item, Uri sourceUrl, string? sourceHtml, Uri? articleUrl)
     {
         var title = GetRequiredString(item, "title");
         var published = GetRequiredString(item, "date_published");
@@ -177,9 +177,7 @@ public static class ArticleItemParser
         }
 
         item["title"] = title;
-        item["id"] = sourceUrl.ToString();
-        item["url"] = sourceUrl.ToString();
-        item["external_url"] = sourceUrl.ToString();
+        SetArticleUrl(item, articleUrl ?? ArticleUrls.Preferred(sourceHtml, sourceUrl));
 
         var image = FindPreviewImage(item)
             ?? FindHtmlImage(document, null)
@@ -194,6 +192,13 @@ public static class ArticleItemParser
         JsonFeedValidator.ValidateItem(item);
 
         return item;
+    }
+
+    internal static void SetArticleUrl(JsonObject item, Uri url)
+    {
+        item["id"] = url.AbsoluteUri;
+        item["url"] = url.AbsoluteUri;
+        item["external_url"] = url.AbsoluteUri;
     }
 
     private static HtmlDocument ValidateContent(string content)

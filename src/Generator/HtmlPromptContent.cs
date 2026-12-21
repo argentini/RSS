@@ -55,13 +55,31 @@ public static class HtmlPromptContent
 
     public static string Prepare(string html) => Prepare(html, null);
 
-    public static string Prepare(string html, Uri? sourceUrl)
+    public static string Prepare(string html, Uri? sourceUrl) => Prepare(ParseDocument(html), sourceUrl);
+
+    internal static (string Html, Uri ArticleUrl) PrepareArticle(string html, Uri sourceUrl)
+    {
+        var document = ParseDocument(html);
+        var articleUrl = ArticleUrls.Preferred(document.DocumentNode, sourceUrl, rejectInvalid: true);
+        return (Prepare(document, sourceUrl), articleUrl);
+    }
+
+    private static HtmlDocument ParseDocument(string html)
     {
         ArgumentException.ThrowIfNullOrWhiteSpace(html);
         var document = new HtmlDocument();
         document.LoadHtml(html);
+        return document;
+    }
+
+    private static string Prepare(HtmlDocument document, Uri? sourceUrl)
+    {
         ArticleStructuredMetadata.Preserve(document, sourceUrl);
         Clean(document.DocumentNode);
+
+        if (sourceUrl is not null)
+            ArticleUrls.NormalizeMetadata(document.DocumentNode, sourceUrl);
+
         NormalizeAttributes(document.DocumentNode, sourceUrl);
         var article = FindLargest(document.DocumentNode, "article");
         var main = article is null
@@ -103,13 +121,14 @@ public static class HtmlPromptContent
 
     private static void AppendMetadata(HtmlNode root, StringBuilder content)
     {
-        var nodes = root.SelectNodes(".//title | .//meta");
+        var nodes = root.SelectNodes(".//title | .//meta | ./link[@rel] | .//head/link[@rel]");
 
         if (nodes is null)
             return;
 
         for (var index = 0; index < nodes.Count; index++)
-            content.Append(nodes[index].OuterHtml);
+            if (nodes[index].Name != "link" || ArticleUrls.IsCanonicalLink(nodes[index]))
+                content.Append(nodes[index].OuterHtml);
     }
 
     private static void Clean(HtmlNode root)

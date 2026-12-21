@@ -339,8 +339,8 @@ public sealed class GeneratorConsole(
         var detail = string.IsNullOrWhiteSpace(phaseProgress?.Detail)
             ? ""
             : $" [grey]• {Markup.Escape(phaseProgress.Detail)}[/]";
-        var count = units > 0 && phase is GenerationPhase.Resolve or GenerationPhase.Render or GenerationPhase.Hydrate
-            ? $" [grey]• {units}/{units} articles[/]"
+        var count = units > 0 && phase is GenerationPhase.Render or GenerationPhase.Hydrate
+            ? $" [grey]• {phaseProgress?.Completed ?? 0}/{units} articles[/]"
             : "";
         console.MarkupLine(
             $"[green]✓[/] {GetPhaseTitle(phase)}{count}{detail} " +
@@ -433,7 +433,7 @@ public sealed class GeneratorConsole(
             completed,
             elapsed);
         var displayedCount = Math.Min(completed + 1, units);
-        var count = units > 0 && phase is GenerationPhase.Resolve or GenerationPhase.Render or GenerationPhase.Hydrate
+        var count = units > 0 && phase is GenerationPhase.Render or GenerationPhase.Hydrate
             ? $" • articles {displayedCount}/{units}"
             : "";
         var detailText = string.IsNullOrWhiteSpace(detail)
@@ -478,7 +478,7 @@ public sealed class GeneratorConsole(
                 ? "Load saved articles"
                 : "Prepare workspace",
             GenerationPhase.Download => "Load source page or feed",
-            GenerationPhase.Resolve => "Resolve article URLs",
+            GenerationPhase.Resolve => "Discover article candidates",
             GenerationPhase.Render => "Download and clean HTML",
             GenerationPhase.Hydrate => "Parse saved HTML to JSON",
             GenerationPhase.Write => "Write feed",
@@ -492,14 +492,14 @@ public sealed class GeneratorConsole(
         List<string> warnings,
         Action<int, string?> update) : IPhaseProgress
     {
-        private int completed;
+        public int Completed { get; private set; }
         public string? Detail { get; private set; }
 
         public void Report(int completed, string? detail = null)
         {
-            this.completed = Math.Clamp(completed, 0, total);
+            Completed = Math.Clamp(completed, 0, total);
             Detail = detail;
-            update(this.completed, detail);
+            update(Completed, detail);
         }
 
         public void Warn(string message)
@@ -509,7 +509,7 @@ public sealed class GeneratorConsole(
 
         public void Complete()
         {
-            Report(total, Detail);
+            update(total, Detail);
         }
     }
 
@@ -537,10 +537,7 @@ public sealed class GeneratorConsole(
                 if (mode != GenerationMode.FeedBuild)
                 {
                     Add(configuration.Name, GenerationPhase.Download, 1);
-                    Add(
-                        configuration.Name,
-                        GenerationPhase.Resolve,
-                        configuration.Settings.LatestCount);
+                    Add(configuration.Name, GenerationPhase.Resolve, 1);
                     Add(
                         configuration.Name,
                         GenerationPhase.Render,

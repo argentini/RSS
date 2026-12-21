@@ -20,7 +20,7 @@ public sealed class LMStudioIndexPageParserTests
     [DataRow(1, DisplayName = "Below article count")]
     [DataRow(3, DisplayName = "Exact article count")]
     [DataRow(8, DisplayName = "Fewer articles than requested")]
-    public async Task ParseAsync_SelectedArticles_ReturnsUniquePageOrderWithinLimit(int latestCount)
+    public async Task ParseAsync_SelectedArticles_ReturnsAllUniqueCandidatesInPageOrder(int latestCount)
     {
         var handler = new ModelResponseHandler("{\"article_link_ids\":[4,0,3,0]}");
         using var client = CreateClient(handler);
@@ -29,8 +29,7 @@ public sealed class LMStudioIndexPageParserTests
         var links = await parser.ParseAsync(IndexHtml, Configuration(latestCount), CancellationToken.None);
 
         CollectionAssert.AreEqual(
-            new[] { "https://source.test/first", "https://source.test/second", "https://source.test/third" }
-                .Take(latestCount).ToArray(),
+            new[] { "https://source.test/first", "https://source.test/second", "https://source.test/third" },
             links.Select(url => url.AbsoluteUri).ToArray());
     }
 

@@ -165,7 +165,7 @@ public sealed class JsonFeedFilesTests
 
         var result = JsonFeedFiles.BuildFeed(
             settings,
-            [CreateItem("fresh")],
+            [new HydratedArticle(CreateItem("fresh"), new Uri("https://source.test/fresh"))],
             path);
 
         Assert.IsTrue(result.Success, result.Message);
@@ -177,6 +177,31 @@ public sealed class JsonFeedFilesTests
         Assert.AreEqual(
             "https://source.test/legacy.jpg",
             items[1]?["image"]?.GetValue<string>());
+    }
+
+    [TestMethod]
+    public async Task BuildFeed_CanonicalMapping_CoalescesFallbackAndRefillsPriorDepth()
+    {
+        using var workspace = new TestWorkspace();
+        var settings = workspace.CreateSettings();
+        var path = Path.Combine(workspace.Root, "feeds", "feed.json");
+        var previous = JsonFeedFiles.CreateFeed(settings,
+            [CreateItem("alias?gclid=old"), CreateItem("alias?utm_source=old"), CreateItem("prior")]);
+        await JsonFeedFiles.WriteAsync(path, previous, CancellationToken.None);
+        var fresh = new[]
+        {
+            new HydratedArticle(CreateItem("alias"), new Uri("https://source.test/alias?fbclid=fallback")),
+            new HydratedArticle(CreateItem("canonical"), new Uri("https://source.test/alias?utm_medium=email")),
+            new HydratedArticle(CreateItem("new"), new Uri("https://source.test/new"))
+        };
+
+        var result = JsonFeedFiles.BuildFeed(settings, fresh, path);
+
+        Assert.IsTrue(result.Success, result.Message);
+        var items = Assert.IsInstanceOfType<JsonArray>(result.Feed?["items"]);
+        CollectionAssert.AreEqual(new[] { "https://source.test/canonical", "https://source.test/new", "https://source.test/prior" },
+            items.Select(item => item?["url"]?.GetValue<string>()).ToArray());
+        Assert.AreEqual("https://source.test/alias?gclid=old", items[0]?["id"]?.GetValue<string>());
     }
 
     [TestMethod]

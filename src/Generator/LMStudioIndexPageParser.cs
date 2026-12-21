@@ -86,11 +86,9 @@ public sealed class LMStudioIndexPageParser(
             ids.Add(id);
         }
 
-        var links = new List<Uri>(Math.Min(ids.Count, configuration.LatestCount));
+        var links = new List<Uri>(ids.Count);
 
-        for (var index = 0;
-            index < content.Links.Count && links.Count < configuration.LatestCount;
-            index++)
+        for (var index = 0; index < content.Links.Count; index++)
             if (ids.Contains(index))
                 links.Add(content.Links[index]);
 

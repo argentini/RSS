@@ -19,6 +19,7 @@ internal sealed class ArticleSourceContent
     };
     internal string Html { get; }
     internal Uri SourceUrl { get; }
+    internal Uri ArticleUrl { get; }
     internal JsonObject Metadata { get; }
     internal IReadOnlyList<ArticleSourceBlock> Blocks { get; }
     internal bool HasArticleBody { get; }
@@ -26,11 +27,12 @@ internal sealed class ArticleSourceContent
     private readonly string _contextHtml;
     internal IReadOnlyList<int>? SelectedBlockIds { get; private set; }
 
-    private ArticleSourceContent(string html, Uri sourceUrl, JsonObject metadata,
+    private ArticleSourceContent(string html, Uri sourceUrl, Uri articleUrl, JsonObject metadata,
         IReadOnlyList<ArticleSourceBlock> blocks, bool hasArticleBody, string sourceHash, string contextHtml)
     {
         Html = html;
         SourceUrl = sourceUrl;
+        ArticleUrl = articleUrl;
         Metadata = metadata;
         Blocks = blocks;
         HasArticleBody = hasArticleBody;
@@ -84,7 +86,7 @@ internal sealed class ArticleSourceContent
                 context.SelectSingleNode("." + path[article.XPath.Length..])?.Remove();
         }
 
-        return new ArticleSourceContent(cleaned, sourceUrl, metadata, blocks,
+        return new ArticleSourceContent(cleaned, sourceUrl, ArticleUrls.Preferred(root, sourceUrl), metadata, blocks,
             explicitBody && blocks.TrueForAll(block => block.Required),
             Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(html))).ToLowerInvariant(), context.OuterHtml);
 
@@ -209,13 +211,15 @@ internal sealed class ArticleSourceContent
         var sourceBlocks = string.Concat(SelectedBlockIds.Select(id => Blocks[id].Html));
         item["content_html"] = sourceBlocks;
         ArticleMetadata.ApplySource(item, Html, SourceUrl);
-        return ArticleItemParser.Parse(item.ToJsonString(), SourceUrl, sourceBlocks);
+        return ArticleItemParser.Parse(item.ToJsonString(), SourceUrl, sourceBlocks, ArticleUrl);
     }
 
     internal void ValidateCached(JsonObject item, IReadOnlyList<int>? blockIds = null)
     {
-        if (item["id"]?.GetValue<string>() != SourceUrl.AbsoluteUri ||
-            item["url"]?.GetValue<string>() != SourceUrl.AbsoluteUri)
+        var cachedId = item["id"]?.GetValue<string>();
+        var cachedUrl = item["url"]?.GetValue<string>();
+
+        if (cachedId != cachedUrl || cachedUrl != ArticleUrl.AbsoluteUri && cachedUrl != SourceUrl.AbsoluteUri)
             throw new JsonException("Saved article URL differs from its source.");
 
         blockIds ??= SelectedBlockIds;
@@ -226,7 +230,7 @@ internal sealed class ArticleSourceContent
         var selected = ValidateSelection(blockIds ?? Blocks.Select(block => block.Id).ToArray());
         SelectedBlockIds = Blocks.Where(block => selected.Contains(block.Id)).Select(block => block.Id).ToArray();
         var sourceBlocks = string.Concat(SelectedBlockIds.Select(id => Blocks[id].Html));
-        var parsed = ArticleItemParser.Parse(item.ToJsonString(), SourceUrl, sourceBlocks);
+        var parsed = ArticleItemParser.Parse(item.ToJsonString(), SourceUrl, sourceBlocks, ArticleUrl);
         var document = new HtmlDocument();
         document.LoadHtml(parsed["content_html"]!.GetValue<string>());
         var text = Normalize(document.DocumentNode.InnerText);

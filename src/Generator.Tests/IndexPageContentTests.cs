@@ -104,6 +104,23 @@ public sealed class IndexPageContentTests
         Assert.DoesNotContain("onload", content.Html);
     }
 
+    [TestMethod]
+    public void Create_TrackingVariants_ShareAnArticleLinkId()
+    {
+        var content = IndexPageContent.Create("""
+            <body>
+                <a href="/report?gclid=first">Main headline</a>
+                <a href="/report?utm_campaign=second">Alternate card</a>
+                <a href="/report?mod=hp_lead_pos3">Homepage card</a>
+                <a href="/report?edition=uk">UK edition</a>
+            </body>
+            """, Settings());
+
+        CollectionAssert.AreEqual(new[] { "https://source.test/report?gclid=first", "https://source.test/report?edition=uk" },
+            content.Links.Select(url => url.AbsoluteUri).ToArray());
+        Assert.AreEqual(3, content.Html.Split("data-article-link=\"0\"", StringSplitOptions.None).Length - 1);
+    }
+
     private static FeedConfiguration Settings() => new()
     {
         BasePageUrl = "https://source.test/news/",

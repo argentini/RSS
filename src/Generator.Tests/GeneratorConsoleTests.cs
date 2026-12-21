@@ -106,7 +106,7 @@ public sealed class GeneratorConsoleTests
         var text = output.ToString();
         StringAssert.Contains(text, "→ Prepare workspace");
         StringAssert.Contains(text, "step ETA 2s");
-        StringAssert.Contains(text, "run ETA 20s");
+        StringAssert.Contains(text, "run ETA 18s");
         Assert.DoesNotContain("Schedule item", text);
         Assert.DoesNotContain("\u001b", text);
     }
@@ -336,11 +336,17 @@ public sealed class GeneratorConsoleTests
         generatorConsole.FeedDownloadCompleted("News", 1);
         await generatorConsole.RunPhaseAsync(GenerationPhase.Download, "News", 1,
             _ => Task.FromResult(true));
+        await generatorConsole.RunPhaseAsync(GenerationPhase.Render, "News", 2, progress =>
+        {
+            progress.Report(1);
+            return Task.FromResult(true);
+        });
         generatorConsole.CompleteScheduleItem(new RunSummary(1, 1, 0, 0), 0);
 
         var text = output.ToString();
-        StringAssert.Contains(text, "→ Prepare workspace • step ETA 2s • run ETA 12s");
-        StringAssert.Contains(text, "→ Load source page or feed • step ETA 2s • run ETA 10s");
+        StringAssert.Contains(text, "→ Prepare workspace • step ETA 2s • run ETA 10s");
+        StringAssert.Contains(text, "→ Load source page or feed • step ETA 2s • run ETA 8s");
+        Assert.Contains("✓ Download and clean HTML • 1/2 articles", text);
         StringAssert.Contains(text, "HTML prep complete");
         StringAssert.Matches(text, new System.Text.RegularExpressions.Regex(@"Feeds prepared\s+1"));
         StringAssert.Matches(text, new System.Text.RegularExpressions.Regex(@"HTML files\s+1"));

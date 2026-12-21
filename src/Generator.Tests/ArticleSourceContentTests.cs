@@ -54,6 +54,28 @@ public sealed class ArticleSourceContentTests
     internal static readonly Uri SourceUrl = new("https://source.test/report");
 
     [TestMethod]
+    [DataRow("<link rel='alternate CANONICAL' href='permalink?edition=us&amp;page=2'><meta property='og:url' content='/social'>",
+        "https://source.test/news/permalink?edition=us&page=2", DisplayName = "Canonical link wins")]
+    [DataRow("<link rel='canonical' href='javascript:void(0)'><meta property='og:url' content='social'>",
+        "https://source.test/news/social", DisplayName = "Open Graph supplies the article URL")]
+    [DataRow("<link rel='canonical' href='/first'><link rel='canonical' href='/second'>",
+        "https://source.test/report?edition=uk&mod=compact", DisplayName = "Conflicting canonicals fall back")]
+    [DataRow("", "https://source.test/report?edition=uk&mod=compact", DisplayName = "Trackers stripped from source URL")]
+    public void RecoverFromSource_UsesPreferredUrlAfterHtmlPreparation(string metadata, string expected)
+    {
+        var sourceUrl = new Uri("https://source.test/report?%75tm_source=email&edition=uk&fbclid=click&mod=compact&mod=hp_lead_pos7");
+        var raw = "<html><head><base href='/news/'>" + metadata + "</head><body>" + SourceHtml + "</body></html>";
+        var prepared = HtmlPromptContent.Prepare(raw, sourceUrl);
+        var source = ArticleSourceContent.Create(prepared, sourceUrl);
+        var item = source.RecoverFromSource();
+
+        Assert.AreEqual(expected, item["id"]?.GetValue<string>());
+        Assert.AreEqual(expected, item["url"]?.GetValue<string>());
+        Assert.AreEqual(expected, item["external_url"]?.GetValue<string>());
+        source.ValidateCached(item);
+    }
+
+    [TestMethod]
     public void ParseSelection_ReversedIds_CopiesSourceInOrder()
     {
         var source = ArticleSourceContent.Create(SourceHtml, SourceUrl);

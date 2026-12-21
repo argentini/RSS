@@ -220,6 +220,135 @@ public sealed class GeneratorRunnerTests
     }
 
     [TestMethod]
+    public async Task BuildFeedsAsync_CanonicalAliases_MergeUnderExistingId()
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("News");
+        var directory = Path.Combine(workspace.TempRoot, configuration.Name);
+        Directory.CreateDirectory(directory);
+        var existingUrl = new Uri("https://source.test/older-slug?mod=hp_lead_pos5");
+        var secondEdition = new Uri("https://source.test/report?edition=uk");
+        WriteExistingFeed(configuration, CreateItem(existingUrl), CreateItem(secondEdition),
+            CreateItem(new Uri("https://source.test/older-slug?mod=home_feature_1_pos_3")));
+        var aliases = new[]
+        {
+            "https://source.test/older-slug?mod=hp_lead_pos7",
+            "https://source.test/mobile/report?gclid=click",
+            "https://source.test/print/report"
+        };
+        var manifest = new JsonObject();
+
+        for (var index = 0; index < aliases.Length; index++)
+        {
+            var number = NumberedFiles.Format(index + 1, aliases.Length);
+            manifest[number] = aliases[index];
+            var canonicalHtml = "<link rel='canonical' href='/report?edition=us'>" + ArticleSourceContentTests.SourceHtml;
+            File.WriteAllText(Path.Combine(directory, number + ".html"),
+                index == 0 ? ArticleSourceContentTests.SourceHtml : canonicalHtml);
+
+            if (index == 0)
+                File.WriteAllText(Path.Combine(directory, number + ".raw.html"), canonicalHtml);
+        }
+
+        File.WriteAllText(Path.Combine(directory, "URLs.json"), manifest.ToJsonString());
+        var cached = ArticleSourceContent.Create(
+            ArticleSourceContentTests.SourceHtml, new Uri(aliases[0])).RecoverFromSource();
+        foreach (var field in new[] { "id", "url", "external_url" })
+            cached[field] = aliases[0];
+
+        File.WriteAllText(Path.Combine(directory, "01.json"), cached.ToJsonString());
+        var hydrator = new DelegateArticleHydrator((html, url) => ArticleSourceContent.Create(html, url).RecoverFromSource());
+        var runner = CreateRunner(new FakeFeedClient("unused"),
+            new DelegatePageScraper(_ => throw new AssertFailedException("Unexpected download.")),
+            new RecordingGitPublisher(), new RecordingGeneratorConsole(), hydrator);
+
+        var summary = await runner.BuildFeedsAsync(workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(1, 2, 0, 0), summary);
+        Assert.AreEqual(2, hydrator.CallCount);
+        var items = JsonNode.Parse(File.ReadAllText(configuration.DestinationPath))?["items"]?.AsArray();
+        CollectionAssert.AreEqual(new[] { existingUrl.AbsoluteUri, secondEdition.AbsoluteUri },
+            items?.Select(item => item?["id"]?.GetValue<string>()).ToArray());
+        CollectionAssert.AreEqual(new[] { "https://source.test/report?edition=us", secondEdition.AbsoluteUri },
+            items?.Select(item => item?["url"]?.GetValue<string>()).ToArray());
+    }
+
+    [TestMethod]
+    public async Task RunAsync_ResolvedTrackingVariants_RefillArticleSlots()
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = workspace.CreateConfiguration("News");
+        var feed = new FakeFeedClient("""
+            <rss><channel>
+            <item><link>https://news.test/one</link></item>
+            <item><link>https://news.test/two</link></item>
+            <item><link>https://news.test/three</link></item>
+            </channel></rss>
+            """, url => new Uri(url.AbsolutePath switch
+            {
+                "/one" => "https://source.test/report?gclid=first",
+                "/two" => "https://source.test/report?utm_source=duplicate",
+                _ => "https://source.test/report?edition=uk"
+            }));
+        var hydrator = new DelegateArticleHydrator((html, url) => ArticleSourceContent.Create(html, url).RecoverFromSource());
+        var runner = CreateRunner(feed, new DelegatePageScraper(_ => ArticleSourceContentTests.SourceHtml),
+            new RecordingGitPublisher(), new RecordingGeneratorConsole(), hydrator);
+
+        var summary = await runner.RunAsync(workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(1, 2, 0, 0), summary);
+        Assert.AreEqual(3, feed.ResolveCount);
+        Assert.AreEqual(2, hydrator.CallCount);
+        var items = JsonNode.Parse(File.ReadAllText(configuration.DestinationPath))?["items"]?.AsArray();
+        CollectionAssert.AreEqual(new[] { "https://source.test/report", "https://source.test/report?edition=uk" },
+            items?.Select(item => item?["url"]?.GetValue<string>()).ToArray());
+    }
+
+    [TestMethod]
+    [DataRow(true, true, DisplayName = "Index backfills rejected canonicals")]
+    [DataRow(false, true, DisplayName = "RSS backfills rejected canonicals")]
+    [DataRow(false, false, DisplayName = "Exhausted source saves only accepted articles")]
+    public async Task PrepareHtmlAsync_RejectedCanonical_CapturesNextEligibleArticle(bool useIndex, bool hasReplacement)
+    {
+        using var workspace = new TestWorkspace();
+        var configuration = useIndex ? CreateIndexConfiguration(workspace, 2) : workspace.CreateConfiguration("News");
+        var candidates = hasReplacement
+            ? new[] { "original", "alias", "invalid", "replacement", "extra" }
+            : new[] { "original", "alias", "invalid" };
+        var downloads = new List<string>();
+        var console = new RecordingGeneratorConsole();
+        var runner = CreateRunner(CreateFeedClient(candidates), new DelegatePageScraper(url =>
+        {
+            if (url.AbsolutePath == "/news/")
+                return "<main>Index page</main>";
+
+            downloads.Add(url.AbsolutePath[1..]);
+            return (url.AbsolutePath switch
+            {
+                "/original" or "/alias" => "<link rel='canonical' href='/article'>",
+                "/invalid" => "<link rel='canonical' href='javascript:void(0)'>",
+                _ => ""
+            }) + "<article>Written reporting.</article>";
+        }), new RecordingGitPublisher(), console, indexPageParser: new DelegateIndexPageParser(
+            (_, _) => candidates.Select(name => new Uri("https://source.test/" + name)).ToArray()));
+
+        var summary = await runner.PrepareHtmlAsync(workspace.Context, [configuration], CancellationToken.None);
+
+        var expectedCount = hasReplacement ? 2 : 1;
+        Assert.AreEqual(new RunSummary(1, expectedCount, 2, 0), summary);
+        CollectionAssert.AreEqual(candidates.Take(hasReplacement ? 4 : 3).ToArray(), downloads);
+        var directory = Path.Combine(workspace.TempRoot, configuration.Name);
+        var manifest = Assert.IsInstanceOfType<JsonObject>(JsonNode.Parse(File.ReadAllText(Path.Combine(directory, "URLs.json"))));
+        Assert.HasCount(expectedCount, manifest);
+        Assert.AreEqual("https://source.test/original", manifest?["01"]?.GetValue<string>());
+        Assert.AreEqual(hasReplacement ? "https://source.test/replacement" : null,
+            manifest?["02"]?.GetValue<string>());
+        Assert.HasCount(expectedCount * 2, Directory.GetFiles(directory, "0*.html"));
+        Assert.AreEqual(hasReplacement == false,
+            console.Warnings.Any(warning => warning.Contains("1/2", StringComparison.Ordinal)));
+    }
+
+    [TestMethod]
     public async Task RunAsync_ExcludedPaths_RefillsSlotsAndRemovesPriorTopics()
     {
         using var workspace = new TestWorkspace();
@@ -570,9 +699,7 @@ public sealed class GeneratorRunnerTests
         Assert.AreEqual(
             "https://source.test/first",
             urls.RootElement.GetProperty("01").GetString());
-        Assert.AreEqual(
-            "https://source.test/second",
-            urls.RootElement.GetProperty("02").GetString());
+        Assert.IsFalse(urls.RootElement.TryGetProperty("02", out _));
         using var feed = JsonDocument.Parse(
             File.ReadAllText(configuration.DestinationPath));
         Assert.AreEqual(
@@ -614,10 +741,11 @@ public sealed class GeneratorRunnerTests
                 GenerationPhase.Publish
             },
             console.Phases);
-        Assert.HasCount(1, console.Warnings);
+        Assert.HasCount(2, console.Warnings);
         StringAssert.Contains(
             console.Warnings[0],
             "Article 02 render skipped");
+        Assert.Contains("1/2 articles", console.Warnings[1]);
     }
 
     [TestMethod]
@@ -872,8 +1000,9 @@ public sealed class GeneratorRunnerTests
         Assert.AreEqual(1, summary.ConfigurationFailures);
         Assert.IsFalse(File.Exists(configuration.DestinationPath));
         Assert.AreEqual(1, publisher.CallCount);
-        Assert.HasCount(1, console.Warnings);
-        StringAssert.Contains(console.Warnings[0], "2 required");
+        Assert.HasCount(2, console.Warnings);
+        Assert.Contains("1/2 articles", console.Warnings[0]);
+        StringAssert.Contains(console.Warnings[1], "2 required");
     }
 
     [TestMethod]
@@ -1405,7 +1534,7 @@ public sealed class GeneratorRunnerTests
 
         var summary = await runner.BuildFeedsAsync(workspace.Context, [first, second], CancellationToken.None);
 
-        Assert.AreEqual(new RunSummary(1, 1, 1, 1), summary);
+        Assert.AreEqual(new RunSummary(1, 1, 0, 1), summary);
         Assert.AreEqual(2, downloads);
         Assert.AreEqual(1, scraper.CleanupCount);
         Assert.AreEqual(1, hydrator.CallCount);

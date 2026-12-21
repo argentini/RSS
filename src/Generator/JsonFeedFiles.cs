@@ -5,6 +5,8 @@ using System.Text.Json.Nodes;
 
 namespace Generator;
 
+internal sealed record HydratedArticle(JsonObject Item, Uri SourceUrl);
+
 internal sealed record FeedBuildResult(
     JsonObject? Feed,
     string Message)
@@ -26,17 +28,28 @@ public static class JsonFeedFiles
 
     internal static FeedBuildResult BuildFeed(
         FeedConfiguration configuration,
-        IReadOnlyList<JsonObject> freshItems,
+        IReadOnlyList<HydratedArticle> freshItems,
         string destinationPath)
     {
         List<JsonObject> priorItems;
+        var aliases = new Dictionary<string, string>(StringComparer.Ordinal);
 
         try
         {
             priorItems = LoadPriorItems(configuration, destinationPath);
 
             for (var index = 0; index < freshItems.Count; index++)
-                JsonFeedValidator.ValidateItem(freshItems[index]);
+            {
+                var article = freshItems[index];
+                JsonFeedValidator.ValidateItem(article.Item);
+                var sourceKey = ArticleUrls.WithoutTracking(article.SourceUrl).AbsoluteUri;
+                var address = GetArticleAddress(article.Item);
+
+                if (Uri.TryCreate(address, UriKind.Absolute, out var articleUrl) &&
+                    articleUrl.Scheme is "http" or "https" &&
+                    sourceKey != ArticleUrls.WithoutTracking(articleUrl).AbsoluteUri)
+                    aliases.TryAdd(sourceKey, articleUrl.AbsoluteUri);
+            }
         }
         catch (Exception exception)
             when (exception is IOException or
@@ -47,17 +60,31 @@ public static class JsonFeedFiles
                 "Candidate feed rejected: " + exception.Message);
         }
 
+        var priorIds = new Dictionary<string, string>(StringComparer.Ordinal);
+
+        for (var index = 0; index < priorItems.Count; index++)
+        {
+            var item = priorItems[index];
+            priorIds.TryAdd(GetMatch(item).Key, GetItemId(item));
+        }
+
+        var minimumDepth = Math.Max(configuration.LatestCount, priorIds.Count);
         var targetDepth = Math.Max(configuration.LatestCount, priorItems.Count);
         var mergedItems = new List<JsonObject>(targetDepth);
+        var articleKeys = new HashSet<string>(StringComparer.Ordinal);
         var identifiers = new HashSet<string>(StringComparer.Ordinal);
-        AddUniqueItems(freshItems, targetDepth, mergedItems, identifiers);
-        AddUniqueItems(priorItems, targetDepth, mergedItems, identifiers);
 
-        if (mergedItems.Count < targetDepth)
+        for (var index = 0; index < freshItems.Count && mergedItems.Count < targetDepth; index++)
+            AddUnique(freshItems[index].Item);
+
+        for (var index = 0; index < priorItems.Count && mergedItems.Count < targetDepth; index++)
+            AddUnique(priorItems[index]);
+
+        if (mergedItems.Count < minimumDepth)
             return new FeedBuildResult(
                 null,
                 $"Candidate feed has {mergedItems.Count} valid items; " +
-                $"{targetDepth} required. Existing feed preserved.");
+                $"{minimumDepth} required. Existing feed preserved.");
 
         var feed = CreateFeed(configuration, mergedItems);
 
@@ -73,6 +100,35 @@ public static class JsonFeedFiles
             return new FeedBuildResult(
                 null,
                 "Candidate feed rejected: " + exception.Message);
+        }
+
+        (string Key, string? Canonical) GetMatch(JsonObject item)
+        {
+            var key = ArticleUrls.MatchKey(GetArticleAddress(item));
+            return aliases.TryGetValue(key, out var canonical)
+                ? (ArticleUrls.MatchKey(canonical), canonical)
+                : (key, null);
+        }
+
+        void AddUnique(JsonObject item)
+        {
+            var (key, canonical) = GetMatch(item);
+            var identifier = priorIds.TryGetValue(key, out var priorId) ? priorId : canonical ?? GetItemId(item);
+
+            if (articleKeys.Contains(key) || identifiers.Add(identifier) == false)
+                return;
+
+            articleKeys.Add(key);
+            var copy = (JsonObject)item.DeepClone();
+            copy["id"] = identifier;
+
+            if (canonical is not null)
+            {
+                copy["url"] = canonical;
+                copy["external_url"] = canonical;
+            }
+
+            mergedItems.Add(copy);
         }
     }
 
@@ -121,7 +177,7 @@ public static class JsonFeedFiles
         return WriteAtomicAsync(path, feed, cancellationToken);
     }
 
-    private static async Task WriteAtomicAsync(
+    internal static async Task WriteAtomicAsync(
         string path,
         JsonNode json,
         CancellationToken cancellationToken)
@@ -181,24 +237,11 @@ public static class JsonFeedFiles
         return result;
     }
 
-    private static void AddUniqueItems(
-        IReadOnlyList<JsonObject> source,
-        int maximumCount,
-        List<JsonObject> destination,
-        HashSet<string> identifiers)
-    {
-        for (var index = 0;
-            index < source.Count && destination.Count < maximumCount;
-            index++)
-        {
-            var item = source[index];
-            var identifier = item["id"]?.GetValue<string>()
-                ?? throw new JsonException("Feed item requires id.");
+    private static string GetArticleAddress(JsonObject item) =>
+        item["url"]?.GetValue<string>() ?? item["external_url"]?.GetValue<string>() ?? GetItemId(item);
 
-            if (identifiers.Add(identifier))
-                destination.Add((JsonObject)item.DeepClone());
-        }
-    }
+    private static string GetItemId(JsonObject item) =>
+        item["id"]?.GetValue<string>() ?? throw new JsonException("Feed item requires id.");
 
     private static void NormalizeLegacyValues(JsonObject feed)
     {

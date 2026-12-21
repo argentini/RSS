@@ -242,104 +242,53 @@ public sealed class GeneratorRunner(
                 progress.Report(1, settings.UseIndexPage ? "index captured" : "feed downloaded");
                 return content;
             });
-        var resolved = await console.RunPhaseAsync(
+        var candidates = await console.RunPhaseAsync(
             GenerationPhase.Resolve,
             configuration.Name,
-            latestCount,
+            1,
             async progress =>
             {
-                var feedArticles = settings.UseIndexPage
+                var articles = settings.UseIndexPage
                     ? (await indexPageParser.ParseAsync(
                         sourceContent,
                         settings,
                         cancellationToken)).Select(url => new FeedArticle(url)).ToArray()
-                    : GoogleNewsParser.ParseLatestArticles(
-                        sourceContent,
-                        settings.ExcludedHosts is { Length: > 0 } || settings.ExcludedPathPrefixes is { Length: > 0 }
-                            ? int.MaxValue
-                            : latestCount);
-                var articles = new List<NumberedArticle>(Math.Min(feedArticles.Count, latestCount));
-                var skipped = 0;
-                var candidateNumber = 1;
-
-                for (var index = 0;
-                    index < feedArticles.Count && candidateNumber <= latestCount;
-                    index++)
-                {
-                    var number = NumberedFiles.Format(
-                        candidateNumber,
-                        latestCount);
-
-                    try
-                    {
-                        var resolvedUrl = settings.UseIndexPage
-                            ? feedArticles[index].Url
-                            : await feedClient.ResolveAsync(
-                                feedArticles[index].Url,
-                                cancellationToken);
-
-                        if (settings.ExcludesUrl(resolvedUrl))
-                            continue;
-
-                        articles.Add(new NumberedArticle(number, resolvedUrl, feedArticles[index]));
-                    }
-                    catch (OperationCanceledException)
-                    {
-                        throw;
-                    }
-                    catch (Exception exception)
-                    {
-                        skipped++;
-                        progress.Warn(
-                            $"Article {number} URL skipped: " +
-                            exception.Message);
-                    }
-
-                    progress.Report(candidateNumber);
-                    candidateNumber++;
-                }
-
-                var urls = new JsonObject();
-
-                for (var index = 0; index < articles.Count; index++)
-                    urls[articles[index].Number] =
-                        articles[index].Url.ToString();
-
-                await JsonFeedFiles.WriteAsync(
-                    Path.Combine(workingDirectory, "URLs.json"),
-                    urls,
-                    cancellationToken);
-                return new ArticlePhaseResult(articles, skipped);
+                    : GoogleNewsParser.ParseLatestArticles(sourceContent, int.MaxValue);
+                progress.Report(1, $"{articles.Count} candidates");
+                return articles;
             });
         var captureFailureDirectory = GetFailureDirectory(workingDirectory, configuration.Name);
-        var rendered = await console.RunPhaseAsync(
+        return await console.RunPhaseAsync(
             GenerationPhase.Render,
             configuration.Name,
-            resolved.Articles.Count,
+            latestCount,
             async progress =>
             {
-                var articles = new List<NumberedArticle>(
-                    resolved.Articles.Count);
+                var articles = new List<NumberedArticle>(Math.Min(candidates.Count, latestCount));
+                var visitedUrls = new HashSet<string>(StringComparer.Ordinal);
+                var acceptedUrls = new HashSet<string>(StringComparer.Ordinal);
+                var homeKey = ArticleUrls.MatchKey(settings.FeedHomePageUrl);
+                var indexKey = settings.UseIndexPage ? ArticleUrls.MatchKey(settings.BasePageUrl) : null;
                 var skipped = 0;
+                var urls = new JsonObject();
+                var manifestPath = Path.Combine(workingDirectory, "URLs.json");
+                await JsonFeedFiles.WriteAtomicAsync(manifestPath, urls, cancellationToken);
 
-                for (var index = 0; index < resolved.Articles.Count; index++)
+                for (var index = 0; index < candidates.Count && articles.Count < latestCount; index++)
                 {
-                    var article = resolved.Articles[index];
+                    cancellationToken.ThrowIfCancellationRequested();
+                    var candidate = candidates[index];
+                    var attempt = NumberedFiles.Format(index + 1, latestCount);
+                    Uri url;
 
                     try
                     {
-                        var rawHtml = await LoadArticleAsync(article.Url, cancellationToken);
-                        await File.WriteAllTextAsync(Path.Combine(workingDirectory, article.Number + ".raw.html"),
-                            rawHtml, cancellationToken);
-                        var html = HtmlPromptContent.Prepare(rawHtml, article.Url);
-                        html = ArticleMetadata.IncludeFeed(html, article.Source);
-                        await File.WriteAllTextAsync(
-                            Path.Combine(
-                                workingDirectory,
-                                article.Number + ".html"),
-                            html,
-                            cancellationToken);
-                        articles.Add(article);
+                        url = settings.UseIndexPage
+                            ? candidate.Url
+                            : await feedClient.ResolveAsync(candidate.Url, cancellationToken);
+
+                        if (url.IsAbsoluteUri == false || url.Scheme is not ("http" or "https") || url.UserInfo.Length > 0)
+                            throw new InvalidOperationException("Invalid article URL.");
                     }
                     catch (OperationCanceledException)
                     {
@@ -348,26 +297,72 @@ public sealed class GeneratorRunner(
                     catch (Exception exception)
                     {
                         skipped++;
-                        var failureContext = new ArticleHydrationContext(Path.Combine(captureFailureDirectory, article.Number), 1,
-                            Path.Combine(workingDirectory, article.Number + ".raw.html"));
-                        await FailedModelResponses.SaveSourceAsync(failureContext, null, cancellationToken);
-                        await FailedModelResponses.RecordOutcomeAsync(failureContext, article.Url, "skipped",
-                            cancellationToken, error: exception.Message, mode: "capture");
-                        progress.Warn(
-                            $"Article {article.Number} render skipped: " +
-                            exception.Message);
+                        progress.Warn($"Article {attempt} URL skipped: {exception.Message}");
+                        continue;
                     }
 
-                    progress.Report(index + 1);
+                    var sourceKey = ArticleUrls.WithoutTracking(url).AbsoluteUri;
+
+                    if (settings.ExcludesUrl(url) || visitedUrls.Add(sourceKey) == false || acceptedUrls.Contains(sourceKey))
+                        continue;
+
+                    string? rawHtml = null;
+                    string html;
+                    string articleKey;
+
+                    try
+                    {
+                        rawHtml = await LoadArticleAsync(url, cancellationToken);
+                        var prepared = HtmlPromptContent.PrepareArticle(rawHtml, url);
+                        html = prepared.Html;
+                        articleKey = ArticleUrls.WithoutTracking(prepared.ArticleUrl).AbsoluteUri;
+
+                        if (articleKey == homeKey || articleKey == indexKey || settings.ExcludesUrl(prepared.ArticleUrl))
+                            throw new InvalidOperationException("Canonical URL is outside the eligible article links.");
+                    }
+                    catch (OperationCanceledException)
+                    {
+                        throw;
+                    }
+                    catch (Exception exception)
+                    {
+                        skipped++;
+                        var prefix = Path.Combine(captureFailureDirectory, attempt);
+                        var failureContext = new ArticleHydrationContext(prefix, 1);
+                        await FailedModelResponses.RecordOutcomeAsync(failureContext, url, "skipped",
+                            cancellationToken, error: exception.Message, mode: "capture");
+
+                        if (rawHtml is not null)
+                            await File.WriteAllTextAsync(prefix + ".raw.html", rawHtml, cancellationToken);
+
+                        progress.Warn($"Article {attempt} render skipped: {exception.Message}");
+                        continue;
+                    }
+
+                    if (acceptedUrls.Add(articleKey) == false)
+                    {
+                        skipped++;
+                        progress.Warn($"Article {attempt} skipped: duplicate canonical URL.");
+                        continue;
+                    }
+
+                    var number = NumberedFiles.Format(articles.Count + 1, latestCount);
+                    await File.WriteAllTextAsync(Path.Combine(workingDirectory, number + ".raw.html"),
+                        rawHtml, cancellationToken);
+                    await File.WriteAllTextAsync(Path.Combine(workingDirectory, number + ".html"),
+                        ArticleMetadata.IncludeFeed(html, candidate), cancellationToken);
+                    // Keep the fetched URL as the base for relative links when Step 2 reopens this capture.
+                    urls[number] = url.AbsoluteUri;
+                    await JsonFeedFiles.WriteAtomicAsync(manifestPath, urls, cancellationToken);
+                    articles.Add(new NumberedArticle(number, url, candidate));
+                    progress.Report(articles.Count);
                 }
 
-                return new ArticlePhaseResult(articles, skipped);
-            });
+                if (articles.Count < latestCount)
+                    progress.Warn($"Source exhausted after saving {articles.Count}/{latestCount} articles.");
 
-        return new DownloadedConfiguration(
-            workingDirectory,
-            rendered.Articles,
-            resolved.Skipped + rendered.Skipped);
+                return new DownloadedConfiguration(workingDirectory, articles, skipped);
+            });
     }
 
     private async Task<string> LoadArticleAsync(Uri url, CancellationToken cancellationToken)
@@ -455,7 +450,7 @@ public sealed class GeneratorRunner(
             articles.Count,
             async progress =>
             {
-                var items = new List<JsonObject>(articles.Count);
+                var items = new List<HydratedArticle>(articles.Count);
                 var skipped = 0;
 
                 for (var index = 0; index < articles.Count; index++)
@@ -465,10 +460,11 @@ public sealed class GeneratorRunner(
                     var itemPath = Path.Combine(
                         workingDirectory,
                         article.Number + ".json");
+                    var rawHtmlPath = Path.Combine(workingDirectory, article.Number + ".raw.html");
 
                     string? html = null;
                     var hydrationContext = new ArticleHydrationContext(Path.Combine(failureDirectory, article.Number), 1,
-                        Path.Combine(workingDirectory, article.Number + ".raw.html"));
+                        rawHtmlPath);
 
                     try
                     {
@@ -499,13 +495,34 @@ public sealed class GeneratorRunner(
                             await WriteCacheStampAsync(itemPath, html, cancellationToken, ReadBlockIds(extraction?["block_ids"]));
                         }
 
+                        if (reuseSavedItems && File.Exists(rawHtmlPath) &&
+                            ArticleUrls.CanonicalLink(html, article.Url) is null)
+                            try
+                            {
+                                var rawHtml = await File.ReadAllTextAsync(rawHtmlPath, cancellationToken);
+
+                                if (ArticleUrls.CanonicalLink(rawHtml, article.Url) is { } canonical)
+                                    ArticleItemParser.SetArticleUrl(item, canonical);
+                            }
+                            catch (Exception exception) when (exception is IOException or UnauthorizedAccessException)
+                            {
+                                progress.Warn($"Article {article.Number} original HTML unavailable: {exception.Message}");
+                            }
+
+                        if (item["url"] is JsonValue address && address.TryGetValue<string>(out var value) &&
+                            Uri.TryCreate(value, UriKind.Absolute, out var articleUrl) && configuration.Settings.ExcludesUrl(articleUrl))
+                        {
+                            progress.Report(index + 1);
+                            continue;
+                        }
+
                         var outcomePath = hydrationContext.FailurePathPrefix + ".outcome.json";
                         var recovered = File.Exists(outcomePath) &&
                             (JsonNode.Parse(await File.ReadAllTextAsync(outcomePath, cancellationToken)) as JsonObject)
                                 ?["status"]?.GetValue<string>() == "recovered";
                         await FailedModelResponses.RecordOutcomeAsync(hydrationContext, article.Url,
                             reused ? "reused" : recovered ? "recovered" : "saved", cancellationToken, html);
-                        items.Add(item);
+                        items.Add(new HydratedArticle(item, article.Url));
                     }
                     catch (OperationCanceledException)
                     {
@@ -639,9 +656,16 @@ public sealed class GeneratorRunner(
 
                 source.ValidateCached(item, blockIds);
                 await WriteCacheStampAsync(path, html, cancellationToken, source.SelectedBlockIds);
+                ArticleItemParser.SetArticleUrl(item, source.ArticleUrl);
             }
             else
+            {
+                if (item["id"]?.GetValue<string>() == sourceUrl.AbsoluteUri &&
+                    item["url"]?.GetValue<string>() == sourceUrl.AbsoluteUri)
+                    ArticleItemParser.SetArticleUrl(item, ArticleUrls.WithoutTracking(sourceUrl));
+
                 progress.Warn($"Saved article {Path.GetFileName(path)} has no source HTML; content checks unavailable.");
+            }
 
             return item;
         }
@@ -732,17 +756,13 @@ public sealed class GeneratorRunner(
         return workingDirectory;
     }
 
-    private sealed record ArticlePhaseResult(
-        IReadOnlyList<NumberedArticle> Articles,
-        int Skipped);
-
     private sealed record DownloadedConfiguration(
         string WorkingDirectory,
         IReadOnlyList<NumberedArticle> Articles,
         int Skipped);
 
     private sealed record HydrationPhaseResult(
-        IReadOnlyList<JsonObject> Items,
+        IReadOnlyList<HydratedArticle> Items,
         int Skipped);
 
     private sealed record ConfigurationResult(

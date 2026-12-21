@@ -88,10 +88,12 @@ internal sealed record IndexPageContent(string Html, IReadOnlyList<Uri> Links)
                     continue;
                 }
 
-                if (ids.TryGetValue(url.AbsoluteUri, out var id) == false)
+                var key = ArticleUrls.WithoutTracking(url).AbsoluteUri;
+
+                if (ids.TryGetValue(key, out var id) == false)
                 {
                     id = links.Count;
-                    ids.Add(url.AbsoluteUri, id);
+                    ids.Add(key, id);
                     links.Add(url);
                 }
 
