@@ -86,9 +86,11 @@ var modelCleanup = new LMStudioRunCleanup(
     settings,
     appConsole,
     TimeProvider.System);
-await using var scraper = new Agent360PageScraper(appConsole.Warning);
+using var requests = new RemoteRequestPolicy(TimeProvider.System,
+    delay => appConsole.Warning($"Received HTTP 429. Retrying in {delay.TotalSeconds:g} seconds."));
+await using var scraper = new Agent360PageScraper(appConsole.Warning, requests);
 var runner = new GeneratorRunner(
-    new WebFeedClient(webClient),
+    new WebFeedClient(webClient, requests),
     scraper,
     new LMStudioArticleHydrator(
         modelClient,

@@ -13,8 +13,6 @@ public sealed class GeneratorRunner(
     TimeProvider timeProvider,
     IGeneratorConsole console)
 {
-    private long? _lastArticleLoadCompletedTimestamp;
-
     public Task<RunSummary> RunAsync(
         GeneratorContext context,
         IReadOnlyList<ConfigurationFile> configurations,
@@ -294,7 +292,7 @@ public sealed class GeneratorRunner(
                     {
                         throw;
                     }
-                    catch (Exception exception)
+                    catch (Exception exception) when (exception is not RemoteRateLimitException)
                     {
                         skipped++;
                         progress.Warn($"Article {attempt} URL skipped: {exception.Message}");
@@ -312,7 +310,7 @@ public sealed class GeneratorRunner(
 
                     try
                     {
-                        rawHtml = await LoadArticleAsync(url, cancellationToken);
+                        rawHtml = await pageScraper.GetContentAsync(url, cancellationToken);
                         var prepared = HtmlPromptContent.PrepareArticle(rawHtml, url);
                         html = prepared.Html;
                         articleKey = ArticleUrls.WithoutTracking(prepared.ArticleUrl).AbsoluteUri;
@@ -324,7 +322,7 @@ public sealed class GeneratorRunner(
                     {
                         throw;
                     }
-                    catch (Exception exception)
+                    catch (Exception exception) when (exception is not RemoteRateLimitException)
                     {
                         skipped++;
                         var prefix = Path.Combine(captureFailureDirectory, attempt);
@@ -363,26 +361,6 @@ public sealed class GeneratorRunner(
 
                 return new DownloadedConfiguration(workingDirectory, articles, skipped);
             });
-    }
-
-    private async Task<string> LoadArticleAsync(Uri url, CancellationToken cancellationToken)
-    {
-        if (_lastArticleLoadCompletedTimestamp is long timestamp)
-        {
-            var delay = TimeSpan.FromSeconds(5) - timeProvider.GetElapsedTime(timestamp);
-
-            if (delay > TimeSpan.Zero)
-                await Task.Delay(delay, timeProvider, cancellationToken);
-        }
-
-        try
-        {
-            return await pageScraper.GetContentAsync(url, cancellationToken);
-        }
-        finally
-        {
-            _lastArticleLoadCompletedTimestamp = timeProvider.GetTimestamp();
-        }
     }
 
     private async Task<ConfigurationResult> BuildSavedConfigurationAsync(

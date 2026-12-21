@@ -1,3 +1,4 @@
+using System.Net;
 using System.Text.Json.Nodes;
 
 namespace Generator.Tests;
@@ -5,6 +6,17 @@ namespace Generator.Tests;
 [TestClass]
 public sealed class Agent360PageScraperTests
 {
+    private readonly FixedTimeProvider _clock = new(DateTimeOffset.UnixEpoch);
+    private readonly RemoteRequestPolicy _requests;
+
+    public Agent360PageScraperTests() => _requests = new RemoteRequestPolicy(_clock);
+
+    [TestCleanup]
+    public void DisposeRequestPolicy() => _requests.Dispose();
+
+    private Agent360PageScraper CreateScraper(IAgent360BrowserSessionFactory factory, TimeSpan timeout,
+        TimeSpan settleDelay, Action<string>? warning = null) => new(factory, timeout, settleDelay, warning, _requests);
+
     [TestMethod]
     public async Task StartAsync_FirstConnectionFails_RetriesOnce()
     {
@@ -12,7 +24,7 @@ public sealed class Agent360PageScraperTests
         var factory = new FakeSessionFactory(
             _ => throw new IOException("transport failed"),
             _ => Task.FromResult<IAgent360BrowserSession>(session));
-        await using var scraper = new Agent360PageScraper(
+        await using var scraper = CreateScraper(
             factory,
             TimeSpan.FromSeconds(1),
             TimeSpan.Zero);
@@ -38,11 +50,13 @@ public sealed class Agent360PageScraperTests
         var factory = new FakeSessionFactory(
             _ => Task.FromResult<IAgent360BrowserSession>(failedSession),
             _ => Task.FromResult<IAgent360BrowserSession>(successfulSession));
-        await using var scraper = new Agent360PageScraper(
+        await using var scraper = CreateScraper(
             factory,
             TimeSpan.FromSeconds(1),
             TimeSpan.Zero);
 
+        using var http = new HttpClient(new FeedHandler());
+        await new WebFeedClient(http, _requests).DownloadAsync(new Uri("https://source.test/feed"), CancellationToken.None);
         var html = await scraper.GetContentAsync(
             new Uri("https://source.test/article"),
             CancellationToken.None);
@@ -53,6 +67,32 @@ public sealed class Agent360PageScraperTests
         Assert.AreEqual(1, failedSession.DisposeCount);
         Assert.AreEqual(1, successfulSession.NavigateCount);
         Assert.AreEqual(1, successfulSession.CaptureCount);
+        CollectionAssert.AreEqual(new[] { TimeSpan.FromSeconds(5), TimeSpan.FromSeconds(5) }, _clock.Delays);
+    }
+
+    private sealed class FeedHandler : HttpMessageHandler
+    {
+        protected override Task<HttpResponseMessage> SendAsync(HttpRequestMessage request, CancellationToken cancellationToken) =>
+            Task.FromResult(new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent("<rss />") });
+    }
+
+    [TestMethod]
+    public async Task GetContentAsync_Persistent429_StopsAfterFourNavigationRetries()
+    {
+        var session = new FakeSession(
+            (_, _) => throw new HttpRequestException("Too many requests.", null, HttpStatusCode.TooManyRequests),
+            (_, _) => throw new AssertFailedException("Capture was unexpected."));
+        var factory = new FakeSessionFactory(_ => Task.FromResult<IAgent360BrowserSession>(session));
+        await using var scraper = CreateScraper(factory, TimeSpan.FromSeconds(1), TimeSpan.Zero);
+
+        await Assert.ThrowsExactlyAsync<RemoteRateLimitException>(() =>
+            scraper.GetContentAsync(new Uri("https://source.test/article"), CancellationToken.None));
+
+        Assert.AreEqual(1, factory.CreateCount);
+        Assert.AreEqual(5, session.NavigateCount);
+        Assert.AreEqual(0, session.CaptureCount);
+        CollectionAssert.AreEqual(new[] { 30, 60, 90, 300 }.Select(seconds => TimeSpan.FromSeconds(seconds)).ToArray(),
+            _clock.Delays);
     }
 
     [TestMethod]
@@ -74,7 +114,7 @@ public sealed class Agent360PageScraperTests
             }));
         var factory = new FakeSessionFactory(
             _ => Task.FromResult<IAgent360BrowserSession>(session));
-        await using var scraper = new Agent360PageScraper(
+        await using var scraper = CreateScraper(
             factory,
             TimeSpan.FromSeconds(1),
             TimeSpan.Zero);
@@ -107,7 +147,7 @@ public sealed class Agent360PageScraperTests
         var factory = new FakeSessionFactory(
             _ => Task.FromResult<IAgent360BrowserSession>(shallowSession),
             _ => Task.FromResult<IAgent360BrowserSession>(successfulSession));
-        await using var scraper = new Agent360PageScraper(
+        await using var scraper = CreateScraper(
             factory,
             TimeSpan.FromSeconds(1),
             TimeSpan.Zero);
@@ -132,7 +172,7 @@ public sealed class Agent360PageScraperTests
         var factory = new FakeSessionFactory(
             _ => Task.FromResult<IAgent360BrowserSession>(first),
             _ => Task.FromResult<IAgent360BrowserSession>(second));
-        await using var scraper = new Agent360PageScraper(
+        await using var scraper = CreateScraper(
             factory,
             TimeSpan.FromMilliseconds(30),
             TimeSpan.Zero);
@@ -163,7 +203,7 @@ public sealed class Agent360PageScraperTests
             (_, _) => throw new AssertFailedException("Capture was unexpected."));
         var factory = new FakeSessionFactory(
             _ => Task.FromResult<IAgent360BrowserSession>(session));
-        await using var scraper = new Agent360PageScraper(
+        await using var scraper = CreateScraper(
             factory,
             TimeSpan.FromSeconds(1),
             TimeSpan.Zero);
@@ -202,7 +242,7 @@ public sealed class Agent360PageScraperTests
         var factory = new FakeSessionFactory(
             _ => Task.FromResult<IAgent360BrowserSession>(failedSession),
             _ => Task.FromResult<IAgent360BrowserSession>(successfulSession));
-        await using var scraper = new Agent360PageScraper(
+        await using var scraper = CreateScraper(
             factory,
             TimeSpan.FromMilliseconds(30),
             TimeSpan.Zero,
@@ -231,7 +271,7 @@ public sealed class Agent360PageScraperTests
         var factory = new FakeSessionFactory(
             _ => Task.FromResult<IAgent360BrowserSession>(previous),
             _ => Task.FromResult<IAgent360BrowserSession>(current));
-        await using var scraper = new Agent360PageScraper(
+        await using var scraper = CreateScraper(
             factory,
             TimeSpan.FromSeconds(1),
             TimeSpan.Zero);
@@ -259,7 +299,7 @@ public sealed class Agent360PageScraperTests
         var factory = new FakeSessionFactory(
             _ => Task.FromResult<IAgent360BrowserSession>(first),
             _ => Task.FromResult<IAgent360BrowserSession>(second));
-        await using var scraper = new Agent360PageScraper(
+        await using var scraper = CreateScraper(
             factory,
             TimeSpan.FromSeconds(1),
             TimeSpan.Zero);
@@ -293,7 +333,7 @@ public sealed class Agent360PageScraperTests
                 : Task.CompletedTask);
         var factory = new FakeSessionFactory(
             _ => Task.FromResult<IAgent360BrowserSession>(session));
-        await using var scraper = new Agent360PageScraper(
+        await using var scraper = CreateScraper(
             factory,
             TimeSpan.FromSeconds(1),
             TimeSpan.Zero,
@@ -320,7 +360,7 @@ public sealed class Agent360PageScraperTests
     {
         var factory = new FakeSessionFactory(
             _ => throw new AssertFailedException("Unexpected browser access."));
-        await using var scraper = new Agent360PageScraper(
+        await using var scraper = CreateScraper(
             factory,
             TimeSpan.FromSeconds(1),
             TimeSpan.Zero);
@@ -347,7 +387,7 @@ public sealed class Agent360PageScraperTests
             () => throw new IOException("transport unavailable"));
         var factory = new FakeSessionFactory(
             _ => Task.FromResult<IAgent360BrowserSession>(session));
-        await using var scraper = new Agent360PageScraper(
+        await using var scraper = CreateScraper(
             factory,
             TimeSpan.FromSeconds(1),
             TimeSpan.Zero,

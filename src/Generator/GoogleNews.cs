@@ -6,49 +6,46 @@ using System.Text.Json.Nodes;
 
 namespace Generator;
 
-public sealed class WebFeedClient(HttpClient httpClient) : IFeedClient
+public sealed class WebFeedClient : IFeedClient
 {
-    public async Task<string> DownloadAsync(
-        Uri url,
-        CancellationToken cancellationToken)
-    {
-        using var response = await httpClient.GetAsync(
-            url,
-            HttpCompletionOption.ResponseHeadersRead,
-            cancellationToken);
+    private readonly HttpClient _httpClient;
+    private readonly RemoteRequestPolicy _requests;
 
-        response.EnsureSuccessStatusCode();
-        return await response.Content.ReadAsStringAsync(cancellationToken);
+    public WebFeedClient(HttpClient httpClient) : this(httpClient, RemoteRequestPolicy.Shared)
+    {
     }
 
-    public async Task<Uri> ResolveAsync(
-        Uri url,
-        CancellationToken cancellationToken)
+    internal WebFeedClient(HttpClient httpClient, RemoteRequestPolicy requests)
     {
-        using var request = new HttpRequestMessage(HttpMethod.Get, url);
-        request.Headers.Accept.ParseAdd(
-            "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8");
-        request.Headers.AcceptLanguage.ParseAdd("en-US,en;q=0.9");
-        request.Headers.TryAddWithoutValidation(
-            "Cookie",
-            "CONSENT=PENDING+987");
-        using var response = await httpClient.SendAsync(
-            request,
-            HttpCompletionOption.ResponseHeadersRead,
-            cancellationToken);
+        _httpClient = httpClient;
+        _requests = requests;
+    }
 
-        response.EnsureSuccessStatusCode();
-        var resolvedUrl = response.RequestMessage?.RequestUri
-            ?? throw new HttpRequestException(
-                $"No resolved URL was returned for {url}.");
+    public Task<string> DownloadAsync(Uri url, CancellationToken cancellationToken) =>
+        _requests.SendAsync(async token =>
+        {
+            using var response = await _httpClient.GetAsync(url, HttpCompletionOption.ResponseHeadersRead, token);
+            response.EnsureSuccessStatusCode();
+            return await response.Content.ReadAsStringAsync(token);
+        }, cancellationToken);
 
-        if (IsGoogleNewsUrl(resolvedUrl) == false)
-            return resolvedUrl;
+    public async Task<Uri> ResolveAsync(Uri url, CancellationToken cancellationToken)
+    {
+        var (resolvedUrl, html) = await _requests.SendAsync(async token =>
+        {
+            using var request = new HttpRequestMessage(HttpMethod.Get, url);
+            request.Headers.Accept.ParseAdd(
+                "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8");
+            request.Headers.AcceptLanguage.ParseAdd("en-US,en;q=0.9");
+            request.Headers.TryAddWithoutValidation("Cookie", "CONSENT=PENDING+987");
+            using var response = await _httpClient.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, token);
+            response.EnsureSuccessStatusCode();
+            var resolved = response.RequestMessage?.RequestUri
+                ?? throw new HttpRequestException($"No resolved URL was returned for {url}.");
+            return (resolved, IsGoogleNewsUrl(resolved) ? await response.Content.ReadAsStringAsync(token) : null);
+        }, cancellationToken);
 
-        var html = await response.Content.ReadAsStringAsync(cancellationToken);
-        return await DecodeGoogleNewsUrlAsync(
-            html,
-            cancellationToken);
+        return html is null ? resolvedUrl : await DecodeGoogleNewsUrlAsync(html, cancellationToken);
     }
 
     private async Task<Uri> DecodeGoogleNewsUrlAsync(
@@ -119,28 +116,24 @@ public sealed class WebFeedClient(HttpClient httpClient) : IFeedClient
                     new object?[] { "Fbv4je", innerJson }
                 }
             });
-        using var request = new HttpRequestMessage(
-            HttpMethod.Post,
-            "https://news.google.com/_/DotsSplashUi/data/batchexecute")
+        var responseText = await _requests.SendAsync(async token =>
         {
-            Content = new FormUrlEncodedContent(
-                [new KeyValuePair<string, string>("f.req", outerJson)])
-        };
-        request.Headers.Accept.ParseAdd("*/*");
-        request.Headers.AcceptLanguage.ParseAdd("en-US,en;q=0.9");
-        request.Headers.Referrer = new Uri("https://news.google.com/");
-        request.Headers.TryAddWithoutValidation(
-            "Origin",
-            "https://news.google.com");
-        request.Headers.TryAddWithoutValidation("X-Same-Domain", "1");
-        using var response = await httpClient.SendAsync(
-            request,
-            HttpCompletionOption.ResponseHeadersRead,
-            cancellationToken);
+            using var request = new HttpRequestMessage(HttpMethod.Post,
+                "https://news.google.com/_/DotsSplashUi/data/batchexecute")
+            {
+                Content = new FormUrlEncodedContent(
+                    [new KeyValuePair<string, string>("f.req", outerJson)])
+            };
 
-        response.EnsureSuccessStatusCode();
-        var responseText = await response.Content.ReadAsStringAsync(
-            cancellationToken);
+            request.Headers.Accept.ParseAdd("*/*");
+            request.Headers.AcceptLanguage.ParseAdd("en-US,en;q=0.9");
+            request.Headers.Referrer = new Uri("https://news.google.com/");
+            request.Headers.TryAddWithoutValidation("Origin", "https://news.google.com");
+            request.Headers.TryAddWithoutValidation("X-Same-Domain", "1");
+            using var response = await _httpClient.SendAsync(request, HttpCompletionOption.ResponseHeadersRead, token);
+            response.EnsureSuccessStatusCode();
+            return await response.Content.ReadAsStringAsync(token);
+        }, cancellationToken);
         var decodedUrl = ParseDecodedUrl(responseText);
 
         if (Uri.TryCreate(

@@ -1,3 +1,4 @@
+using System.Net;
 using System.Text.Json;
 using System.Threading.Channels;
 using ModelContextProtocol.Client;
@@ -9,6 +10,69 @@ namespace Generator.Tests;
 [TestClass]
 public sealed class Agent360BrowserSessionTests
 {
+    [TestMethod]
+    [DataRow(true, DisplayName = "Main document 429 is reported")]
+    [DataRow(false, DisplayName = "Other document 429 does not block navigation")]
+    public async Task NavigateAsync_NetworkCapture_ChecksMainDocument(bool mainDocument)
+    {
+        var calls = new List<string>();
+        var url = new Uri("https://source.test/article");
+        var finalUrl = new Uri("https://source.test/final-article");
+        await using var browser = await BrowserHarness.CreateAsync(request =>
+        {
+            if (request.Name == "browser_navigate")
+            {
+                calls.Add("navigate");
+                return Result($$"""{"ok":true,"url":"{{finalUrl}}"}""");
+            }
+
+            Assert.AreEqual("browser_network", request.Name);
+            Assert.IsNotNull(request.Arguments);
+            var action = request.Arguments["action"].GetString();
+            calls.Add(action ?? "");
+
+            if (action == "start")
+                return Result("""{"ok":true,"capturing":true,"tab_id":7,"last_id":12}""");
+
+            Assert.AreEqual(7, request.Arguments["tab_id"].GetInt32());
+            Assert.AreEqual(12, request.Arguments["since_id"].GetInt32());
+            Assert.AreEqual(429, request.Arguments["status"].GetInt32());
+            Assert.AreEqual("Document", request.Arguments["resource_type"].GetString());
+            var responseUrl = mainDocument ? finalUrl.AbsoluteUri : finalUrl.AbsoluteUri + "/frame";
+            return Result($$"""{"requests":[{"url":"{{responseUrl}}","status":429}]}""");
+        }, enableNetwork: true);
+
+        if (mainDocument)
+        {
+            var error = await Assert.ThrowsExactlyAsync<HttpRequestException>(
+                () => browser.Session.NavigateAsync(url, CancellationToken.None));
+            Assert.AreEqual(HttpStatusCode.TooManyRequests, error.StatusCode);
+        }
+        else
+            Assert.IsTrue((await browser.Session.NavigateAsync(url, CancellationToken.None))["ok"]?.GetValue<bool>() ?? false);
+
+        CollectionAssert.AreEqual(new[] { "start", "navigate", "read" }, calls);
+    }
+
+    [TestMethod]
+    public async Task NavigateAsync_ExtensionLacksNetworkCapture_ContinuesNavigating()
+    {
+        var calls = new List<string>();
+        await using var browser = await BrowserHarness.CreateAsync(request =>
+        {
+            calls.Add(request.Name);
+            return request.Name == "browser_network"
+                ? Result("""{"error":"unsupported"}""", isError: true)
+                : Result("""{"ok":true}""");
+        }, enableNetwork: true);
+        var url = new Uri("https://source.test/article");
+
+        await browser.Session.NavigateAsync(url, CancellationToken.None);
+        await browser.Session.NavigateAsync(url, CancellationToken.None);
+
+        CollectionAssert.AreEqual(new[] { "browser_network", "browser_navigate", "browser_navigate" }, calls);
+    }
+
     [TestMethod]
     public async Task CloseAsync_SeveralOwnedTabs_ClosesOnlyListedIds()
     {
@@ -134,7 +198,7 @@ public sealed class Agent360BrowserSessionTests
         public Agent360BrowserSession Session { get; } = session;
 
         public static async Task<BrowserHarness> CreateAsync(
-            Func<CallToolRequestParams, CallToolResult> call)
+            Func<CallToolRequestParams, CallToolResult> call, bool enableNetwork = false)
         {
             var requests = Channel.CreateUnbounded<JsonRpcMessage>();
             var responses = Channel.CreateUnbounded<JsonRpcMessage>();
@@ -165,7 +229,8 @@ public sealed class Agent360BrowserSessionTests
                 Tool("browser_navigate"),
                 Tool("browser_get_page_content"),
                 Tool("browser_list_tabs"),
-                Tool("browser_close_tab")));
+                Tool("browser_close_tab"),
+                enableNetwork ? Tool("browser_network") : null));
         }
 
         public async ValueTask DisposeAsync()

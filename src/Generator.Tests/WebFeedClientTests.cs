@@ -21,29 +21,37 @@ public sealed class WebFeedClientTests
 
             [["wrb.fr","Fbv4je","[\"garturlres\",\"https://source.test/article\"]",null,null,null,"generic"]]
             """;
+        var clock = new FixedTimeProvider(DateTimeOffset.UnixEpoch);
+        using var requests = new RemoteRequestPolicy(clock);
         var handler = new SequencedHandler(
+            new HttpResponseMessage(HttpStatusCode.OK) { Content = new StringContent("<rss />") },
             new HttpResponseMessage(HttpStatusCode.OK)
             {
                 Content = new StringContent(html)
             },
+            new HttpResponseMessage(HttpStatusCode.TooManyRequests),
             new HttpResponseMessage(HttpStatusCode.OK)
             {
                 Content = new StringContent(batchResponse)
             });
         using var httpClient = new HttpClient(handler);
-        var client = new WebFeedClient(httpClient);
+        var client = new WebFeedClient(httpClient, requests);
 
+        var feed = await client.DownloadAsync(new Uri("https://news.google.com/rss"), CancellationToken.None);
         var resolved = await client.ResolveAsync(
             new Uri(
                 "https://news.google.com/rss/articles/" + articleId),
             CancellationToken.None);
 
+        Assert.AreEqual("<rss />", feed);
         Assert.AreEqual("https://source.test/article", resolved.ToString());
-        Assert.HasCount(2, handler.Requests);
-        Assert.AreEqual(HttpMethod.Get, handler.Requests[0].Method);
-        Assert.AreEqual(HttpMethod.Post, handler.Requests[1].Method);
-        StringAssert.Contains(handler.Requests[1].Body, "Fbv4je");
-        StringAssert.Contains(handler.Requests[1].Body, articleId);
+        CollectionAssert.AreEqual(new[] { HttpMethod.Get, HttpMethod.Get, HttpMethod.Post, HttpMethod.Post },
+            handler.Requests.Select(request => request.Method).ToArray());
+        StringAssert.Contains(handler.Requests[2].Body, "Fbv4je");
+        StringAssert.Contains(handler.Requests[2].Body, articleId);
+        Assert.AreEqual(handler.Requests[2], handler.Requests[3]);
+        CollectionAssert.AreEqual(new[] { TimeSpan.FromSeconds(5), TimeSpan.FromSeconds(5), TimeSpan.FromSeconds(30) },
+            clock.Delays);
     }
 
     [TestMethod]
@@ -59,7 +67,8 @@ public sealed class WebFeedClientTests
                 Content = new StringContent("")
             });
         using var httpClient = new HttpClient(handler);
-        var client = new WebFeedClient(httpClient);
+        using var requests = new RemoteRequestPolicy(new FixedTimeProvider(DateTimeOffset.UnixEpoch));
+        var client = new WebFeedClient(httpClient, requests);
 
         var resolved = await client.ResolveAsync(
             new Uri("https://redirect.test/article"),

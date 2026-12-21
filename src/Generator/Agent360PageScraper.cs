@@ -1,3 +1,4 @@
+using System.Net;
 using System.Text.Json.Nodes;
 using CliWrap;
 using CliWrap.Buffered;
@@ -39,6 +40,7 @@ public sealed class Agent360PageScraper : IPageScraper, IAsyncDisposable
     private readonly TimeSpan _cleanupTimeout;
     private readonly TimeSpan _pageSettleDelay;
     private readonly Action<string> _warning;
+    private readonly RemoteRequestPolicy _requests;
     private readonly SemaphoreSlim _lock = new(1, 1);
     private IAgent360BrowserSession? _session;
 
@@ -48,11 +50,17 @@ public sealed class Agent360PageScraper : IPageScraper, IAsyncDisposable
     }
 
     public Agent360PageScraper(Action<string>? warning)
+        : this(warning, RemoteRequestPolicy.Shared)
+    {
+    }
+
+    internal Agent360PageScraper(Action<string>? warning, RemoteRequestPolicy requests)
         : this(
             new Agent360BrowserSessionFactory(),
             DefaultOperationTimeout,
             TimeSpan.FromSeconds(1),
-            warning)
+            warning,
+            requests)
     {
     }
 
@@ -60,7 +68,8 @@ public sealed class Agent360PageScraper : IPageScraper, IAsyncDisposable
         IAgent360BrowserSessionFactory sessionFactory,
         TimeSpan operationTimeout,
         TimeSpan pageSettleDelay,
-        Action<string>? warning = null)
+        Action<string>? warning = null,
+        RemoteRequestPolicy? requests = null)
     {
         if (operationTimeout <= TimeSpan.Zero)
             throw new ArgumentOutOfRangeException(nameof(operationTimeout));
@@ -72,6 +81,7 @@ public sealed class Agent360PageScraper : IPageScraper, IAsyncDisposable
         _operationTimeout = operationTimeout;
         _pageSettleDelay = pageSettleDelay;
         _warning = warning ?? Console.Error.WriteLine;
+        _requests = requests ?? RemoteRequestPolicy.Shared;
         _cleanupTimeout = operationTimeout < MaximumCleanupTimeout
             ? operationTimeout
             : MaximumCleanupTimeout;
@@ -118,9 +128,10 @@ public sealed class Agent360PageScraper : IPageScraper, IAsyncDisposable
             return await ExecuteWithReconnectAsync(
                 async (session, operationToken) =>
                 {
-                    var navigation = await RunWithDeadlineAsync(
-                        token => session.NavigateAsync(url, token),
-                        "navigation",
+                    var navigation = await _requests.SendAsync(
+                        token => RunWithDeadlineAsync(
+                            navigationToken => session.NavigateAsync(url, navigationToken),
+                            "navigation", token),
                         operationToken);
                     ValidateNavigation(navigation, url);
 
@@ -196,11 +207,11 @@ public sealed class Agent360PageScraper : IPageScraper, IAsyncDisposable
                 await ResetSessionAsync();
                 throw;
             }
-            catch
+            catch (Exception exception)
             {
                 await ResetSessionAsync();
 
-                if (attempt == MaximumAttempts)
+                if (attempt == MaximumAttempts || exception is RemoteRateLimitException)
                     throw;
             }
         }
@@ -332,7 +343,8 @@ internal sealed class Agent360BrowserSessionFactory
                 GetRequiredTool(tools, "browser_navigate"),
                 GetRequiredTool(tools, "browser_get_page_content"),
                 GetRequiredTool(tools, "browser_list_tabs"),
-                GetRequiredTool(tools, "browser_close_tab"));
+                GetRequiredTool(tools, "browser_close_tab"),
+                tools.FirstOrDefault(tool => tool.Name == "browser_network"));
         }
         catch
         {
@@ -402,13 +414,17 @@ internal sealed class Agent360BrowserSession(
     McpClientTool navigate,
     McpClientTool getPageContent,
     McpClientTool listTabs,
-    McpClientTool closeTab) : IAgent360BrowserSession
+    McpClientTool closeTab,
+    McpClientTool? network = null) : IAgent360BrowserSession
 {
-    public Task<JsonObject> NavigateAsync(
+    private McpClientTool? _network = network;
+
+    public async Task<JsonObject> NavigateAsync(
         Uri url,
         CancellationToken cancellationToken)
     {
-        return CallAsync(
+        var capture = await TryNetworkCallAsync(new Dictionary<string, object?> { ["action"] = "start" }, cancellationToken);
+        var navigation = await CallAsync(
             navigate,
             new Dictionary<string, object?>
             {
@@ -417,6 +433,56 @@ internal sealed class Agent360BrowserSession(
             },
             "navigation",
             cancellationToken);
+
+        if (capture?["tab_id"] is JsonValue id && id.TryGetValue<int>(out var tabId) &&
+            capture["capturing"]?.GetValue<bool>() == true)
+            await CheckNavigationStatusAsync(tabId, capture["last_id"]?.GetValue<int>() ?? 0,
+                navigation, url, cancellationToken);
+
+        return navigation;
+    }
+
+    private async Task CheckNavigationStatusAsync(int tabId, int previousRequestId, JsonObject navigation,
+        Uri requestedUrl, CancellationToken cancellationToken)
+    {
+        var url = Uri.TryCreate(navigation["url"]?.GetValue<string>(), UriKind.Absolute, out var finalUrl)
+            ? finalUrl
+            : requestedUrl;
+        var page = url.GetLeftPart(UriPartial.Path);
+        var result = await TryNetworkCallAsync(new Dictionary<string, object?>
+        {
+            ["action"] = "read",
+            ["tab_id"] = tabId,
+            ["since_id"] = previousRequestId,
+            ["resource_type"] = "Document",
+            ["status"] = (int)HttpStatusCode.TooManyRequests,
+            ["url_contains"] = page
+        }, cancellationToken);
+
+        if (result?["requests"] is JsonArray responses && responses.Any(response =>
+            response?["status"] is JsonValue status && status.TryGetValue<int>(out var code) &&
+            code == (int)HttpStatusCode.TooManyRequests &&
+            Uri.TryCreate(response?["url"]?.GetValue<string>(), UriKind.Absolute, out var address) &&
+            address.GetLeftPart(UriPartial.Path) == page))
+            throw new HttpRequestException($"Chrome received HTTP 429 from {url.Host}.", null, HttpStatusCode.TooManyRequests);
+    }
+
+    private async Task<JsonObject?> TryNetworkCallAsync(
+        IReadOnlyDictionary<string, object?> arguments, CancellationToken cancellationToken)
+    {
+        if (_network is null)
+            return null;
+
+        try
+        {
+            return await CallAsync(_network, arguments, "network status", cancellationToken);
+        }
+        catch (HttpRequestException)
+        {
+            // Older extensions can navigate without supporting network capture.
+            _network = null;
+            return null;
+        }
     }
 
     public Task<JsonObject> GetPageContentAsync(

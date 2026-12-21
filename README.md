@@ -137,7 +137,9 @@ To add another feed, copy an existing configuration, give it a unique filename, 
 
 In index mode, the browser captures the rendered DOM without injecting page scripts. The index parser preserves all article cards and their surrounding labels, rather than applying the single-article content cleanup. The local model uses that context to exclude ads, sponsored promotions, social posts, community discussions, podcasts, standalone audio/video, navigation, and other non-article content. It can select only IDs assigned to actual HTTP(S) anchors on the publisher's host or its subdomains; relative URLs are resolved, fragments and duplicate URLs are removed, and `ExcludedHosts` still applies. The parser reads the first page only and does not follow pagination.
 
-Article captures have a minimum five-second gap after the previous article capture completes or fails, including across configurations. The first article loads immediately; waiting is cancellable. Index-page captures have no added delay.
+Generator-issued feed requests, link lookups, and browser navigations share a minimum five-second gap. The gap starts when the previous request completes or fails, including across configurations. The first request starts immediately. Waiting is cancellable.
+
+An HTTP 429 retries the same request after waits of 30, 60, 90, and 300 seconds. A fifth 429 aborts that feed and continues with the next configuration. Browser 429 detection uses network status when the Agent360 extension exposes it.
 
 Step 1 prefers each page's declared canonical URL. Pages without one use their source URL with known tracking parameters removed. Invalid or duplicate article URLs are skipped. Capture continues until `LatestCount` distinct articles are saved or the source runs out. `URLs.json` records only successful captures. The console reports any shortfall.
 
