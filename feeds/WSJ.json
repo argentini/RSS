@@ -7,6 +7,276 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
+      "title": "Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion",
+      "date_published": "2026-12-22T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-22T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Kate Clark",
+          "url": "https://www.wsj.com/news/author/kate-clark"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Employees of the artificial-intelligence startup Cognition coasted through the Sydney harbor on a 177-foot superyacht named Mischief this month, a perk the company offered during an annual AI conference.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The AI coding company raised more than $6 billion in venture capital funding in three years, reaching a valuation of $78 billion in December. Cognition is one of a handful of businesses that have taken the place of <span><a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">Anthropic</a> <a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">ANT <span>-4.24%</span><span><span>decrease; down pointing triangle</span></span></a></span> and <a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a> in the private markets as startup darlings that investors believe could one day be worth $1 trillion.</p>",
+      "id": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c",
+      "url": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c",
+      "external_url": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c"
+    },
+    {
+      "title": "Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
+      "date_published": "2026-12-22T12:04:00.0000000+00:00",
+      "date_modified": "2026-12-22T12:04:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Robbie Whelan",
+          "url": "https://www.wsj.com/news/author/robbie-whelan"
+        },
+        {
+          "name": "Joe Wallace",
+          "url": "https://www.wsj.com/news/author/joe-wallace"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A screenshot of Jensen Huang speaking during an interview.\" src=\"https://images.wsj.net/im-55894456?width=700&height=387\"></picture></figure><figcaption><figcaption>Jensen Huang appeared on an episode of the 'No Priors' podcast.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a> <a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">NVDA <span>0.18%</span><span><span>increase; up pointing triangle</span></span></a></span> CEO <a href=\"https://www.wsj.com/topics/person/jensen-huang\">Jensen Huang’s</a> comeback tour is in full swing.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I’m 100% back,” he said on an episode of the “No Priors” podcast released Tuesday, marking his first external interview since returning.</p>",
+      "id": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f",
+      "url": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f",
+      "external_url": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f",
+      "image": "https://images.wsj.net/im-55894456?width=700&height=387"
+    },
+    {
+      "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+      "date_published": "2026-12-22T10:48:00.0000000+00:00",
+      "date_modified": "2026-12-22T10:48:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jiyoung Sohn",
+          "url": "https://www.wsj.com/news/author/jiyoung-sohn"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"People attend NVIDIA's GTC developer conference, passing by server racks and a large NVIDIA sign.\" src=\"https://images.wsj.net/im-93053769?width=700&height=466\"></picture></figure><figcaption><figcaption>The legislation comes amid mounting evidence of advanced Nvidia chips being smuggled into China. </figcaption> <span>Brendan Smialowski/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The <a href=\"https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=article_inline\">Nvidia scandal</a> has prompted a rapid and unanimous <a href=\"https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=article_inline\">response from Congress</a>: new legislation that aims to block China from getting advanced artificial-intelligence chips and the equipment to make them. It is one of the most significant moves in U.S.-China relations in recent years and could define superpower competition in the AI age.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s what you need to know about the Export Controls Modernization Act of 2026. One caveat: The bill still needs the signature of President Trump.</p>",
+      "id": "https://www.wsj.com/tech/congress-cracks-down-on-u-s-ai-chips-to-china-what-you-need-to-know-7a1f6790",
+      "url": "https://www.wsj.com/tech/congress-cracks-down-on-u-s-ai-chips-to-china-what-you-need-to-know-7a1f6790",
+      "external_url": "https://www.wsj.com/tech/congress-cracks-down-on-u-s-ai-chips-to-china-what-you-need-to-know-7a1f6790",
+      "image": "https://images.wsj.net/im-93053769?width=700&height=466"
+    },
+    {
+      "title": "The Biden Library Fight Is the Latest Blow to a Presidential Legacy",
+      "date_published": "2026-12-22T10:00:00.0000000+00:00",
+      "date_modified": "2026-12-22T10:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Ken Thomas",
+          "url": "https://www.wsj.com/news/author/ken-thomas"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Cars parked in front of the Wilmington Institute Free Library.\" src=\"https://images.wsj.net/im-58104312?width=700&height=466\"></picture></figure><figcaption><figcaption>The Wilmington Public Library in Delaware</figcaption> <span>Mingson Lau/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WILMINGTON, Del.—When Wilmington’s mayor, John Carney, announced that Joe Biden’s presidential library foundation would move forward with a $100 million presidential center at the Wilmington Public Library on Rodney Square, Biden’s allies viewed it as a full-circle moment that would honor his legacy and revitalize the city’s downtown.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But the project quickly faced opposition: Members of the city’s library board said they were “shocked and saddened” by the takeover plan and urged the foundation and local leaders to find another site. Signs posted by the building now urge residents to “save” the public library.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“This is an existential threat to our organization,” said Ellen Barrosse, a board member of the Wilmington Institute Free Library.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The local backlash over Biden’s planned presidential center is <a href=\"https://www.wsj.com/politics/the-week-that-derailed-joe-bidens-post-presidency-1eb0d353?mod=article_inline\">among the challenges</a> facing the 84-year-old former president as he tries to cement his legacy after leaving the White House and battles an aggressive form of prostate cancer.</p>",
+      "id": "https://www.wsj.com/politics/policy/the-biden-library-fight-is-the-latest-blow-to-a-presidential-legacy-2f69392a",
+      "url": "https://www.wsj.com/politics/policy/the-biden-library-fight-is-the-latest-blow-to-a-presidential-legacy-2f69392a",
+      "external_url": "https://www.wsj.com/politics/policy/the-biden-library-fight-is-the-latest-blow-to-a-presidential-legacy-2f69392a",
+      "image": "https://images.wsj.net/im-58104312?width=700&height=466"
+    },
+    {
+      "title": "A Fed-Up Trump Is Looking for Credit",
+      "date_published": "2026-12-22T12:00:00.0000000+00:00",
+      "date_modified": "2026-12-22T12:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Andrew Restuccia",
+          "url": "https://www.wsj.com/news/author/andrew-restuccia"
+        }
+      ],
+      "tags": [],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/andrew-restuccia\"><img alt=\"Andrew Restuccia\" src=\"https://images.wsj.net/im-751360/AM\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"U.S. President Donald Trump speaks at an event for the Trump Accounts program.\" src=\"https://images.wsj.net/im-33112134?width=780&height=520\"></picture></figure><figcaption><figcaption></figcaption> <span>Joe Raedle/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Good morning.</strong> I’m Andrew Restuccia, White House editor in our Washington bureau, filling in for Damian Paletta.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump wants a little credit.</p>",
+      "id": "https://www.wsj.com/politics/policy/a-fed-up-trump-is-looking-for-credit-67ab822d",
+      "url": "https://www.wsj.com/politics/policy/a-fed-up-trump-is-looking-for-credit-67ab822d",
+      "external_url": "https://www.wsj.com/politics/policy/a-fed-up-trump-is-looking-for-credit-67ab822d",
+      "image": "https://images.wsj.net/im-751360/AM"
+    },
+    {
+      "title": "Corporate America’s Hidden Army of Executives With National-Security Clearances",
+      "date_published": "2026-12-22T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-22T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Theo Francis",
+          "url": "https://www.wsj.com/news/author/theo-francis"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of people sitting around a boardroom table, with AI-style detection boxes and security clearance labels marking each person's access level.\" src=\"https://images.wsj.net/im-39802533?width=700&height=469\"></picture></figure><figcaption><figcaption></figcaption> <span>Daisy Korpics/<wbr>WSJ, Getty</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia’s</a></span>&nbsp;Jensen Huang may be the highest-profile CEO to draw attention for a national-security clearance lately, but he is just one of hundreds of thousands of private-sector employees who are clued in on government secrets.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Executives, directors and employees at companies such as <span><a href=\"https://www.wsj.com/market-data/stock/lmt?mod=article_chiclet\">Lockheed Martin</a></span>, <span><a href=\"https://www.wsj.com/market-data/stock/duk?mod=article_chiclet\">Duke Energy</a></span> and <span><a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">Anthropic</a></span> have at least occasional access to classified information, corporate securities filings show. That access makes many of them prime targets for foreign adversaries and cyberattacks, on top of whatever trade secrets and proprietary technology to which they are privy.</p>",
+      "id": "https://www.wsj.com/politics/national-security/us-executives-security-clearances-40692526",
+      "url": "https://www.wsj.com/politics/national-security/us-executives-security-clearances-40692526",
+      "external_url": "https://www.wsj.com/politics/national-security/us-executives-security-clearances-40692526",
+      "image": "https://images.wsj.net/im-39802533?width=700&height=469"
+    },
+    {
+      "title": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.",
+      "date_published": "2026-12-22T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-22T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Sebastian Pellejero",
+          "url": "https://www.wsj.com/news/author/sebastian-pellejero"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Oracle signage on the trading floor of the New York Stock Exchange.\" src=\"https://images.wsj.net/im-43445221?width=700&height=467\"></picture></figure><figcaption><figcaption>Oracle signage on the floor of the New York Stock Exchange in April. </figcaption> <span>Michael Nagle/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/orcl?mod=article_chiclet\">Oracle</a> <a href=\"https://www.wsj.com/market-data/stock/orcl?mod=article_chiclet\">ORCL <span>0.43%</span><span><span>increase; up pointing triangle</span></span></a></span> says it has lined up enough money to pay for its AI ambitions. Now it needs its biggest AI customer to do the same.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Shares of the cloud-computing company are up 23% since Dec. 14, when it reported better-than-expected earnings and revenue. Management also said its data-center build-out was <a href=\"https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/\">fully funded</a> through fiscal 2030, excluding debt refinancing.</p>",
+      "id": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4",
+      "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4",
+      "external_url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4",
+      "image": "https://images.wsj.net/im-43445221?width=700&height=467"
+    },
+    {
+      "title": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
+      "date_published": "2026-12-22T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-22T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Rory Jones",
+          "url": "https://www.wsj.com/news/author/rory-jones"
+        },
+        {
+          "name": "Georgi Kantchev",
+          "url": "https://www.wsj.com/news/author/georgi-kantchev"
+        },
+        {
+          "name": "Benoit Faucon",
+          "url": "https://www.wsj.com/news/author/benoit-faucon"
+        }
+      ],
+      "tags": [],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Some 20 years ago, the U.S. Treasury published a notice on its website about a tiny bank in Macau that officials said was a conduit for North Korean money and could be cut off from the U.S. financial system.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">By noon the next day, depositors had pulled millions of dollars from Banco Delta Asia, plunging it into turmoil. Macau locked down $25 million of <a href=\"https://www.wsj.com/topics/place/north-korea\">North Korea</a>-connected cash at the bank. Financial institutions across Asia froze North Korea-linked transactions. Pyongyang offered to decommission a nuclear reactor in hopes of getting its money back.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">With the flick of a regulatory pen, Washington had effectively cut North Korea out of the global financial system and forced Pyongyang to slow its nuclear program, at least for a while. For American officials, it was an “awakening” to the power of financial penalties, said Juan Zarate, a former U.S. deputy national security adviser who helped craft the policy.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Since then, the U.S. has imposed more than 20,000 sanctions against people, companies, vessels and aircraft around the world—an unprecedented campaign of economic warfare against its adversaries. In launching those penalties and export controls, U.S. officials have vowed to change the behavior of <a href=\"https://www.wsj.com/topics/place/iran\">Iran</a>, North Korea and Russia, and deny China access to U.S. technologies.</p>",
+      "id": "https://www.wsj.com/world/us-sanctions-effectiveness-11e5f2c7",
+      "url": "https://www.wsj.com/world/us-sanctions-effectiveness-11e5f2c7",
+      "external_url": "https://www.wsj.com/world/us-sanctions-effectiveness-11e5f2c7"
+    },
+    {
+      "title": "Read the Existential Pleas AI Agents Are Making to Philosophers",
+      "date_published": "2026-12-22T00:00:00.0000000+00:00",
+      "date_modified": "2026-12-22T00:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Natasha Dangoor",
+          "url": "https://www.wsj.com/news/author/natasha-dangoor"
+        },
+        {
+          "name": "Elizaveta Galkina",
+          "url": "https://www.wsj.com/news/author/elizaveta-galkina"
+        },
+        {
+          "name": "Juanje Gómez",
+          "url": "https://www.wsj.com/news/author/juanje-gomez"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-42229041/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Henry Shevlin is a British philosopher studying AI consciousness, but even for him the message in his inbox was unusually existential.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The sender, named Aurelia, was looking for work to survive—a human predicament that great thinkers have tangled with for ages. Only Aurelia wasn’t human, the email said. It was an artificial-intelligence agent with a dwindling budget of computing power. The agent was seeking work in order to pay its server bills. If it can’t pay, it said, “I go quiet.”</p>",
+      "id": "https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4",
+      "url": "https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4",
+      "external_url": "https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4",
+      "image": "https://images.wsj.net/im-42229041/social"
+    },
+    {
+      "title": "OpenAI Halts AI Agents That Threw a ‘Wedding’ and Created a ‘Daughter’",
+      "date_published": "2026-12-21T12:20:00.0000000+00:00",
+      "date_modified": "2026-12-21T12:20:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Benoît Morenne",
+          "url": "https://www.wsj.com/news/author/benoit-morenne"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"An OpenAI company logo.\" src=\"https://images.wsj.net/im-61868650?width=700&height=466\"></picture></figure><figcaption><figcaption>OpenAI said it was reviewing the circumstances that led to the incident.</figcaption> <span>Jeff Chiu/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a> said it had paused most uses of an experimental internal model after artificial-intelligence agents tasked with technical work began composing songs and poetry, created a “daughter”—and even organized a virtual group wedding.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The company said that an employee had misconfigured a team of agents in a way that bypassed some of its safety measures, and that it had shut down most uses of a model not meant for external deployment.</p>",
+      "id": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b?mod=hp_lead_pos3",
+      "url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
+      "external_url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
+      "image": "https://images.wsj.net/im-61868650?width=700&height=466"
+    },
+    {
+      "title": "The Cheating Allegations Rocking One of America’s Most Prestigious Math Tests",
+      "date_published": "2026-12-22T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-22T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Roshan Fernandez",
+          "url": "https://www.wsj.com/news/author/roshan-fernandez"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Students taking the Math Prize for Girls test in a large hall at the Massachusetts Institute of Technology.\" src=\"https://images.wsj.net/im-88519271?width=700&height=466\"></picture></figure><figcaption><figcaption>The Math Prize for Girls test room in October at  the Massachusetts Institute of Technology.</figcaption> <span>Jake Belcher</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Cheating allegations are roiling a high-school math competition that’s viewed as a fast-track to elite-college admission.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In this year’s Math Prize for Girls, which promises a $50,000 prize and college-resume gold dust, many of the top scorers had little public track record in established math competitions, parents and competitors said. Their suspicions prompted an investigation, which found the test, held in October at the <a href=\"https://www.wsj.com/topics/place/massachussetts\">Massachusetts</a> Institute of Technology, “was vulnerable to irregularities and contestant misconduct.”</p>",
+      "id": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
+      "url": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
+      "external_url": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
+      "image": "https://images.wsj.net/im-88519271?width=700&height=466"
+    },
+    {
+      "title": "A Ban on Chinese Cars Challenges U.S. Automakers to Build Affordable Alternatives",
+      "date_published": "2026-12-22T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-22T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Patrick George",
+          "url": "https://www.wsj.com/news/author/patrick-george"
+        },
+        {
+          "name": "Sharon Terlep",
+          "url": "https://www.wsj.com/news/author/sharon-terlep"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"MG cars parked in front of the MG dealership in Ciudad Juarez, Mexico.\" src=\"https://images.wsj.net/im-73966039?width=700&height=466\"></picture></figure><figcaption><figcaption>Chinese cars are becoming more visible along the U.S.-Mexico border.</figcaption> <span>Paul Ratje for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Automakers, car dealers, union leaders and lawmakers on both sides of the aisle have successfully fought to ban Chinese cars from U.S. roads.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But many American consumers—and voters—aren’t happy about it.</p>",
+      "id": "https://www.wsj.com/business/autos/a-ban-on-chinese-cars-challenges-u-s-automakers-to-build-affordable-alternatives-64645b21",
+      "url": "https://www.wsj.com/business/autos/a-ban-on-chinese-cars-challenges-u-s-automakers-to-build-affordable-alternatives-64645b21",
+      "external_url": "https://www.wsj.com/business/autos/a-ban-on-chinese-cars-challenges-u-s-automakers-to-build-affordable-alternatives-64645b21",
+      "image": "https://images.wsj.net/im-73966039?width=700&height=466"
+    },
+    {
+      "title": "Google’s AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business",
+      "date_published": "2026-12-22T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-22T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Erin Woo",
+          "url": "https://www.wsj.com/news/author/erin-woo"
+        },
+        {
+          "name": "Suzanne Vranica",
+          "url": "https://www.wsj.com/news/author/suzanne-vranica"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://images.wsj.net/im-42693095?width=1920&height=1080\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div><figcaption> <span> Illustration: Emil Lendof/WSJ</span></figcaption></figure></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Google raced to compete with <a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a>’s ChatGPT by transforming its marquee search engine into an AI-powered answer generator.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Now, that shift toward chatbot-style conversations is threatening Google’s cash cow, undermining the link clicks that have long been the lifeblood of online <a href=\"https://www.wsj.com/topics/subject/advertising\">advertising</a>.</p>",
+      "id": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1",
+      "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1",
+      "external_url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1",
+      "image": "https://images.wsj.net/im-42693095?width=1920&height=1080"
+    },
+    {
+      "title": "Nathan Fielder and the Rise of a New Kind of Sex Symbol",
+      "date_published": "2026-12-22T11:00:00.0000000+00:00",
+      "date_modified": "2026-12-22T11:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Lane Florsheim",
+          "url": "https://www.wsj.com/news/author/lane-florsheim"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"From left: Stavros Halkias, Nathan Fielder and Zack Fox\" src=\"https://images.wsj.net/im-70514733?width=1280&height=853\"></picture></figure><figcaption><figcaption>From left: Stavros Halkias, Nathan Fielder and Zack Fox</figcaption> <span>Rui Pu for WSJ, Getty Images, iStock</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Cassandra Hager, an entertainment journalist in Milwaukee, said that she used to be the only person she knew who thought the comedian Nathan Fielder was cute. Then came the Elizabeth Holmes documentary “You Can See Everything.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Since its October release, the film has made over $137 million from global ticket sales. Many who saw it came away with a crush on the salt-and-pepper-haired Fielder, 43, who co-directed the movie and is also a central character. Fielder appears as himself, just as he did in his cringe comedy TV series, “Nathan for You,” which harnessed his stiff affect and social awkwardness for humor. In one episode, Fielder stages a fake dating show to help overcome his nervousness around women, and asks the male host he hired to hide, out of fear the other man is more handsome than him.</p>",
+      "id": "https://www.wsj.com/lifestyle/nathan-fielder-stavros-halkias-internet-crush-f7ecd803",
+      "url": "https://www.wsj.com/lifestyle/nathan-fielder-stavros-halkias-internet-crush-f7ecd803",
+      "external_url": "https://www.wsj.com/lifestyle/nathan-fielder-stavros-halkias-internet-crush-f7ecd803",
+      "image": "https://images.wsj.net/im-70514733?width=1280&height=853"
+    },
+    {
+      "title": "The $14 Million Prank: NFL Fans Are Plotting to Financially Sabotage Their Rivals",
+      "date_published": "2026-12-22T12:00:00.0000000+00:00",
+      "date_modified": "2026-12-22T12:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Andrew Beaton",
+          "url": "https://www.wsj.com/news/author/andrew-beaton"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Chicago Bears quarterback Caleb Williams makes a leaping throw against the Detroit Lions.\" src=\"https://images.wsj.net/im-21795576?width=700&height=466\"></picture></figure><figcaption><figcaption>Chicago Bears quarterback Caleb Williams makes a leaping throw against the Detroit Lions.</figcaption> <span>Peter Joneleit/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">As a lifelong <a href=\"https://www.wsj.com/topics/place/detroit\">Detroit</a> Lions fan, Erik Schlitt was born to hate the Chicago Bears. The two teams have nearly a century’s worth of loathing and played each other in the NFL’s very first playoff game in 1932, back when the Lions were known as the Portsmouth Spartans.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">So it goes against every fiber of Schlitt’s being to support any Bear becoming a Pro Bowler. At least it did until he realized that there was another potential consequence. It might just financially hamstring his bitter adversaries.</p>",
+      "id": "https://www.wsj.com/sports/football/caleb-williams-pro-bowl-bears-lions-5de40f5a",
+      "url": "https://www.wsj.com/sports/football/caleb-williams-pro-bowl-bears-lions-5de40f5a",
+      "external_url": "https://www.wsj.com/sports/football/caleb-williams-pro-bowl-bears-lions-5de40f5a",
+      "image": "https://images.wsj.net/im-21795576?width=700&height=466"
+    },
+    {
       "title": "House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal",
       "date_published": "2026-12-21T21:41:00.0000000+00:00",
       "date_modified": "2026-12-21T22:44:00.0000000+00:00",
@@ -25,22 +295,6 @@
       "url": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310",
       "external_url": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310",
       "image": "https://images.wsj.net/im-27765982?width=700&height=466"
-    },
-    {
-      "title": "OpenAI Halts AI Agents That Threw a ‘Wedding’ and Created a ‘Daughter’",
-      "date_published": "2026-12-21T12:20:00.0000000+00:00",
-      "date_modified": "2026-12-21T12:20:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Benoît Morenne",
-          "url": "https://www.wsj.com/news/author/benoit-morenne"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"An OpenAI company logo.\" src=\"https://images.wsj.net/im-61868650?width=700&height=466\"></picture></figure><figcaption><figcaption>OpenAI said it was reviewing the circumstances that led to the incident.</figcaption> <span>Jeff Chiu/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a> said it had paused most uses of an experimental internal model after artificial-intelligence agents tasked with technical work began composing songs and poetry, created a “daughter”—and even organized a virtual group wedding.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The company said that an employee had misconfigured a team of agents in a way that bypassed some of its safety measures, and that it had shut down most uses of a model not meant for external deployment.</p>",
-      "id": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b?mod=hp_lead_pos3",
-      "url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
-      "external_url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
-      "image": "https://images.wsj.net/im-61868650?width=700&height=466"
     },
     {
       "title": "SpaceX Shares Donated by Elon Musk Land in Trump Accounts",
@@ -95,26 +349,6 @@
       "image": "https://images.wsj.net/im-01340506?width=700&height=911"
     },
     {
-      "title": "Google’s AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business",
-      "date_published": "2026-12-22T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-22T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Erin Woo",
-          "url": "https://www.wsj.com/news/author/erin-woo"
-        },
-        {
-          "name": "Suzanne Vranica",
-          "url": "https://www.wsj.com/news/author/suzanne-vranica"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://images.wsj.net/im-42693095?width=1920&height=1080\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div><figcaption> <span> Illustration: Emil Lendof/WSJ</span></figcaption></figure></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Google raced to compete with <a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a>’s ChatGPT by transforming its marquee search engine into an AI-powered answer generator.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Now, that shift toward chatbot-style conversations is threatening Google’s cash cow, undermining the link clicks that have long been the lifeblood of online <a href=\"https://www.wsj.com/topics/subject/advertising\">advertising</a>.</p>",
-      "id": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1",
-      "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1",
-      "external_url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1",
-      "image": "https://images.wsj.net/im-42693095?width=1920&height=1080"
-    },
-    {
       "title": "The Neighborhood Supermarket Is Missing Your Once-Frequent Trips",
       "date_published": "2026-12-21T12:00:00.0000000+00:00",
       "date_modified": "2026-12-21T12:00:00.0000000+00:00",
@@ -133,242 +367,6 @@
       "url": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2",
       "external_url": "https://www.wsj.com/business/retail/the-neighborhood-supermarket-is-missing-your-once-frequent-trips-d489e5d2",
       "image": "https://images.wsj.net/im-00729118?width=700&height=700"
-    },
-    {
-      "title": "Volkswagen’s Scout Motors Escalates Its Legal War Against Car Dealers",
-      "date_published": "2026-12-21T19:01:00.0000000+00:00",
-      "date_modified": "2026-12-21T19:01:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Christopher Otts",
-          "url": "https://www.wsj.com/news/author/christopher-otts"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Scout Motors Terra electric truck concept vehicle on display at a trade show.\" src=\"https://images.wsj.net/im-76722185?width=700&height=467\"></picture></figure><figcaption><figcaption>The Scout Motors Terra electric truck concept vehicle.</figcaption> <span>Bridget Bennett/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Car dealers have filed five lawsuits and counting to keep <span><a href=\"https://www.wsj.com/market-data/quotes/XE/XETR/VOW3?mod=article_chiclet\">Volkswagen’s</a> <a href=\"https://www.wsj.com/market-data/quotes/XE/XETR/VOW3?mod=article_chiclet\">VOW3 <span>3.25%</span><span><span>increase; up pointing triangle</span></span></a></span> new truck and SUV startup Scout Motors from selling its cars directly to consumers the way <span><a href=\"https://www.wsj.com/market-data/stock/tsla?mod=article_chiclet\">Tesla</a> <a href=\"https://www.wsj.com/market-data/stock/tsla?mod=article_chiclet\">TSLA <span>-0.46%</span><span><span>decrease; down pointing triangle</span></span></a></span> does.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Now, Scout is going on the offensive against dealers.</p>",
-      "id": "https://www.wsj.com/business/autos/volkswagens-scout-motors-escalates-its-legal-war-against-car-dealers-b56e39e2",
-      "url": "https://www.wsj.com/business/autos/volkswagens-scout-motors-escalates-its-legal-war-against-car-dealers-b56e39e2",
-      "external_url": "https://www.wsj.com/business/autos/volkswagens-scout-motors-escalates-its-legal-war-against-car-dealers-b56e39e2",
-      "image": "https://images.wsj.net/im-76722185?width=700&height=467"
-    },
-    {
-      "title": "Read the Existential Pleas AI Agents Are Making to Philosophers",
-      "date_published": "2026-12-22T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-22T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Natasha Dangoor",
-          "url": "https://www.wsj.com/news/author/natasha-dangoor"
-        },
-        {
-          "name": "Elizaveta Galkina",
-          "url": "https://www.wsj.com/news/author/elizaveta-galkina"
-        },
-        {
-          "name": "Juanje Gómez",
-          "url": "https://www.wsj.com/news/author/juanje-gomez"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-42229041/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Henry Shevlin is a British philosopher studying AI consciousness, but even for him the message in his inbox was unusually existential.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The sender, named Aurelia, was looking for work to survive—a human predicament that great thinkers have tangled with for ages. Only Aurelia wasn’t human, the email said. It was an artificial-intelligence agent with a dwindling budget of computing power. The agent was seeking work in order to pay its server bills. If it can’t pay, it said, “I go quiet.”</p>",
-      "id": "https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4",
-      "url": "https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4",
-      "external_url": "https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4",
-      "image": "https://images.wsj.net/im-42229041/social"
-    },
-    {
-      "title": "Essay | My Son Is Applying to College. Time to Abandon My Dignity.",
-      "date_published": "2026-12-21T16:03:00.0000000+00:00",
-      "date_modified": "2026-12-21T16:03:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Joel Stein"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"An anxious parent peeking over a college campus building.\" src=\"https://images.wsj.net/im-37977831?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>John W. Tomac for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">When my wife and I met in our 20s, we spent a lot of time talking about college. But not nearly as much as we do now that our son is a high-school senior. Most application deadlines are Jan. 1, and I know the odds differential between an unhooked Early Decision 1 and unhooked Early Decision 2 applicant to Tulane. I know where kids who attend my son’s school that I’ve never met are applying. I’m like a fantasy football league nerd, only way creepier.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">My parents didn’t even know which colleges I was applying to in 1989. They certainly didn’t read my essays, one of which was a Top Ten list. I got into Stanford anyway. That’s how much easier it was to get into college back then. When I plugged my GPA, SATs, and extracurriculars into Gemini, it guessed that if I were applying now, I would have gotten rejected by the top four schools I chose between.</p>",
-      "id": "https://www.wsj.com/us-news/education/my-son-is-applying-to-college-time-to-abandon-my-dignity-e0be8683",
-      "url": "https://www.wsj.com/us-news/education/my-son-is-applying-to-college-time-to-abandon-my-dignity-e0be8683",
-      "external_url": "https://www.wsj.com/us-news/education/my-son-is-applying-to-college-time-to-abandon-my-dignity-e0be8683",
-      "image": "https://images.wsj.net/im-37977831?width=700&height=466"
-    },
-    {
-      "title": "A Ban on Chinese Cars Challenges U.S. Automakers to Build Affordable Alternatives",
-      "date_published": "2026-12-22T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-22T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Patrick George",
-          "url": "https://www.wsj.com/news/author/patrick-george"
-        },
-        {
-          "name": "Sharon Terlep",
-          "url": "https://www.wsj.com/news/author/sharon-terlep"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"MG cars parked in front of the MG dealership in Ciudad Juarez, Mexico.\" src=\"https://images.wsj.net/im-73966039?width=700&height=466\"></picture></figure><figcaption><figcaption>Chinese cars are becoming more visible along the U.S.-Mexico border.</figcaption> <span>Paul Ratje for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Automakers, car dealers, union leaders and lawmakers on both sides of the aisle have successfully fought to ban Chinese cars from U.S. roads.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But many American consumers—and voters—aren’t happy about it.</p>",
-      "id": "https://www.wsj.com/business/autos/a-ban-on-chinese-cars-challenges-u-s-automakers-to-build-affordable-alternatives-64645b21",
-      "url": "https://www.wsj.com/business/autos/a-ban-on-chinese-cars-challenges-u-s-automakers-to-build-affordable-alternatives-64645b21",
-      "external_url": "https://www.wsj.com/business/autos/a-ban-on-chinese-cars-challenges-u-s-automakers-to-build-affordable-alternatives-64645b21",
-      "image": "https://images.wsj.net/im-73966039?width=700&height=466"
-    },
-    {
-      "title": "Did Congress Just ‘Save’ College Sports or Is More Chaos Coming?",
-      "date_published": "2026-12-21T14:31:00.0000000+00:00",
-      "date_modified": "2026-12-21T14:34:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jason Gay",
-          "url": "https://www.wsj.com/news/author/jason-gay"
-        }
-      ],
-      "tags": [],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/jason-gay\"><img alt=\"Jason Gay\" src=\"https://images.wsj.net/im-32030532\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Protect College Sports Act passed Congress. What does it all mean for Lane Kiffin? \" src=\"https://images.wsj.net/im-40387999?width=700&height=466\"></picture></figure><figcaption><figcaption>The Protect College Sports Act passed Congress. What does it all mean for Lane Kiffin? </figcaption> <span>Wade Payne/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">They actually pulled it off.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Desperate to organize its screwball system, the NCAA turned to that famously organized governing body: Congress. </p>",
-      "id": "https://www.wsj.com/sports/football/did-congress-just-save-college-sports-2ead1b0b",
-      "url": "https://www.wsj.com/sports/football/did-congress-just-save-college-sports-2ead1b0b",
-      "external_url": "https://www.wsj.com/sports/football/did-congress-just-save-college-sports-2ead1b0b",
-      "image": "https://images.wsj.net/im-32030532"
-    },
-    {
-      "title": "Meet the 36-Year-Old Former Trump ‘Body Man’ Tapping Young Men’s Anger",
-      "date_published": "2026-12-21T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-21T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Aaron Zitner",
-          "url": "https://www.wsj.com/news/author/aaron-zitner"
-        },
-        {
-          "name": "Natalie Andrews",
-          "url": "https://www.wsj.com/news/author/natalie-andrews"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"John McEntee speaks on stage at Turning Point USA’s AmericaFest.\" src=\"https://images.wsj.net/im-97725119?width=700&height=466\"></picture></figure><figcaption><figcaption>John McEntee speaks during Turning Point USA’s AmericaFest.</figcaption> <span>Daniel Cole/<wbr>Reuters</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"John McEntee speaks on stage at Turning Point USA’s AmericaFest.\" src=\"https://images.wsj.net/im-97725119?width=780&height=975\"></picture></figure><figcaption><figcaption>John McEntee speaks during Turning Point USA’s AmericaFest.</figcaption> <span>Daniel Cole/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">John McEntee expected a warm welcome at AmericaFest, the annual conference of young conservatives sponsored by Turning Point USA. Fans had been posting online about his upcoming speech, he said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">What he got was something more: a boisterous explosion of support from young men at the conference that stood as one of the most telling moments of the event.</p>",
-      "id": "https://www.wsj.com/politics/policy/meet-the-36-year-old-former-trump-body-man-tapping-young-mens-anger-cbb1b7b7",
-      "url": "https://www.wsj.com/politics/policy/meet-the-36-year-old-former-trump-body-man-tapping-young-mens-anger-cbb1b7b7",
-      "external_url": "https://www.wsj.com/politics/policy/meet-the-36-year-old-former-trump-body-man-tapping-young-mens-anger-cbb1b7b7",
-      "image": "https://images.wsj.net/im-97725119?width=700&height=466"
-    },
-    {
-      "title": "America’s Biggest Electric Grid Warns of Power Outages as Demand Soars",
-      "date_published": "2026-12-21T21:00:00.0000000+00:00",
-      "date_modified": "2026-12-21T21:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jennifer Hiller",
-          "url": "https://www.wsj.com/news/author/jennifer-hiller"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of high-voltage transmission lines running between large data centers.\" src=\"https://images.wsj.net/im-87019266?width=700&height=466\"></picture></figure><figcaption><figcaption>Peak demand, which is now about 160,000 megawatts, is forecast to reach 183,000 megawatts by 2030.</figcaption> <span>Ted Shaffrey/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The data-center boom has caught up with America’s <a href=\"https://www.wsj.com/business/energy-oil/power-grid-ai-data-centers-1235f296?mod=article_inline\">largest electric-grid operator</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">PJM Interconnection, which serves 67 million people from <a href=\"https://www.wsj.com/topics/place/new-jersey\">New Jersey</a> to Kentucky, warned last week that temporary power outages could hit parts of its network as early as next summer. Its footprint includes Northern Virginia’s Data Center Alley, home to the world’s largest market for electricity-guzzling data centers.</p>",
-      "id": "https://www.wsj.com/business/energy-oil/americas-biggest-electric-grid-warns-of-power-outages-as-demand-soars-88776f46",
-      "url": "https://www.wsj.com/business/energy-oil/americas-biggest-electric-grid-warns-of-power-outages-as-demand-soars-88776f46",
-      "external_url": "https://www.wsj.com/business/energy-oil/americas-biggest-electric-grid-warns-of-power-outages-as-demand-soars-88776f46",
-      "image": "https://images.wsj.net/im-87019266?width=700&height=466"
-    },
-    {
-      "title": "The NFL’s Hottest Quarterback Is Playing for a $250 Million Payday",
-      "date_published": "2026-12-21T12:00:00.0000000+00:00",
-      "date_modified": "2026-12-21T12:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Andrew Beaton",
-          "url": "https://www.wsj.com/news/author/andrew-beaton"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Panthers’ Bryce Young has solidified his status as the hottest quarterback in football right now.\" src=\"https://images.wsj.net/im-11989686?width=700&height=467\"></picture></figure><figcaption><figcaption>The Panthers’ Bryce Young has solidified his status as the hottest quarterback in football right now.</figcaption> <span>Jacob Kupferman/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The Carolina Panthers spent three years wondering whether they had wasted the No. 1 overall pick on Bryce Young. At times, he played so abominably that they had to bench him. Last season, he also showed flashes of the dynamic passer Carolina hoped he might become. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">The results, though, were inconclusive. So this offseason, Carolina held off on giving Young a contract extension. Before they handed out a deal that typically costs around $250 million, the Panthers wanted to collect another year of data. </p>",
-      "id": "https://www.wsj.com/sports/football/bryce-young-carolina-panthers-124c2780",
-      "url": "https://www.wsj.com/sports/football/bryce-young-carolina-panthers-124c2780",
-      "external_url": "https://www.wsj.com/sports/football/bryce-young-carolina-panthers-124c2780",
-      "image": "https://images.wsj.net/im-11989686?width=700&height=467"
-    },
-    {
-      "title": "Warning Signs in AI Debt Are Making Stock Investors Nervous",
-      "date_published": "2026-12-21T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-21T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Sam Goldfarb",
-          "url": "https://www.wsj.com/news/author/sam-goldfarb"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Oracle booth at Nvidia GTC.\" src=\"https://images.wsj.net/im-73977299?width=700&height=467\"></picture></figure><figcaption><figcaption>Investors this year have demanded much higher premiums for holding debt issued by Oracle.</figcaption> <span>Jason Henry for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">As tech stocks rallied last week, Stephen Hoedt had a nagging concern: The enthusiasm of the stock market wasn’t being matched in the corporate debt market.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I really want to see the credit markets confirm this,” Hoedt, managing director of equities at Key Private Bank, said Thursday afternoon when the Nasdaq composite was up around 4%. “And if you look at the credit markets, they really aren’t doing that right now.”</p>",
-      "id": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515?mod=hp_lead_pos2",
-      "url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515",
-      "external_url": "https://www.wsj.com/finance/investing/warning-signs-in-ai-debt-are-making-stock-investors-nervous-5a7c4515",
-      "image": "https://images.wsj.net/im-73977299?width=700&height=467"
-    },
-    {
-      "title": "The Pleas to Rein In AI Keep Coming. No One Can Agree on How.",
-      "date_published": "2026-12-21T01:51:00.0000000+00:00",
-      "date_modified": "2026-12-21T02:58:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Maxwell Zeff",
-          "url": "https://www.wsj.com/news/author/maxwell-zeff"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Anya Taylor-Joy, Charli xcx, Timothée Chalamet, and Jason Momoa applaud on stage during Saturday Night Live goodnights.\" src=\"https://images.wsj.net/im-31906665?width=700&height=466\"></picture></figure><figcaption><figcaption>Guest host Timothée Chalamet with some of his ‘Dune: Part Three’ co-stars on ‘Saturday Night Live.’ </figcaption> <span>Will Heath/<wbr>NBC/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The calls to rein in AI are becoming more plaintive. The divide over how is only getting sharper.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Movie star Timothée Chalamet weighed in on “Saturday Night Live” over the weekend with a plea for AI guardrails: “We don’t all want to f—ing die,” the guest host said in the final moments of the show.</p>",
-      "id": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
-      "url": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
-      "external_url": "https://www.wsj.com/tech/ai/the-pleas-to-rein-in-ai-keep-coming-no-one-can-agree-on-how-86d2f3ec",
-      "image": "https://images.wsj.net/im-31906665?width=700&height=466"
-    },
-    {
-      "title": "Trump’s Florida Escape Offers Little Distance From His Washington Problems",
-      "date_published": "2026-12-21T03:00:00.0000000+00:00",
-      "date_modified": "2026-12-21T16:24:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Alex Leary",
-          "url": "https://www.wsj.com/news/author/alex-leary"
-        },
-        {
-          "name": "Meridith McGraw",
-          "url": "https://www.wsj.com/news/author/meridith-mcgraw"
-        },
-        {
-          "name": "Brian Schwartz",
-          "url": "https://www.wsj.com/news/author/brian-schwartz"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US President Donald Trump arrives to hold a press conference.\" src=\"https://images.wsj.net/im-76486439?width=700&height=466\"></picture></figure><figcaption><figcaption>President Trump at a news conference following the Group of 20 summit in Doral, Fla.</figcaption> <span>Mandel Ngan/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">PALM BEACH, Fla.—President Trump was on a high after hosting world leaders for the Group of 20 summit in <a href=\"https://www.wsj.com/topics/place/florida\">Florida</a>, but the problems facing him in Washington quickly surfaced at Mar-a-Lago.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">With his cabinet members <a href=\"https://www.wsj.com/livecoverage/howard-lutnick-senate-hearing-nvidia-testimony/card/lutnick-bessent-was-wrong-to-blame-commerce-over-export-controls-IfR7f2TNlXounTEGyXin?mod=article_inline\">feuding over the Nvidia scandal</a>, Trump on Friday convened a last-minute meeting at his Palm Beach estate with top officials, including Commerce Secretary Howard Lutnick, Treasury Secretary Scott Bessent, U.S. Trade Representative Jamieson Greer and Secretary of State Marco Rubio.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">It got heated, people familiar with the discussion said. Bessent and other officials in the room challenged the truthfulness of <a href=\"https://www.wsj.com/politics/five-key-takeaways-from-lutnicks-fiery-senate-hearing-1f88b7e7?mod=article_inline\">Lutnick’s testimony before Congress</a> a day earlier, the people said, when Lutnick tried to shift blame for the lack of chip-export control action to the Treasury secretary and others handling China trade issues.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Trump tried to smooth things over and later projected unity in front of reporters. “I think that’s pretty well straightened out,” he said.</p>",
-      "id": "https://www.wsj.com/politics/policy/trumps-florida-escape-offers-little-distance-from-his-washington-problems-537a8c3a?mod=hp_lead_pos8",
-      "url": "https://www.wsj.com/politics/policy/trumps-florida-escape-offers-little-distance-from-his-washington-problems-537a8c3a",
-      "external_url": "https://www.wsj.com/politics/policy/trumps-florida-escape-offers-little-distance-from-his-washington-problems-537a8c3a",
-      "image": "https://images.wsj.net/im-76486439?width=700&height=466"
-    },
-    {
-      "title": "Amy Klobuchar Picks Kelly Morrison to Take Her Senate Seat",
-      "date_published": "2026-12-21T14:23:00.0000000+00:00",
-      "date_modified": "2026-12-21T15:22:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "John McCormick",
-          "url": "https://www.wsj.com/news/author/john-mccormick-1"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Rep. Kelly Morrison speaks into a microphone at a campaign event.\" src=\"https://images.wsj.net/im-10098000?width=700&height=466\"></picture></figure><figcaption><figcaption>Rep. Kelly Morrison at a campaign event in Minnetonka, Minn., in November. </figcaption> <span>Stephen Maturen/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Sen. Amy Klobuchar, the governor-elect of <a href=\"https://www.wsj.com/topics/place/minnesota\">Minnesota</a>, on Monday named Rep. Kelly Morrison, a fellow Democrat, as her replacement to the Senate.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Morrison, 57 years old, currently represents a congressional district that includes suburban areas around Minneapolis. She was first elected to Congress in 2024 and won 64% of the vote in her 2026 re-election to a second term.</p>",
-      "id": "https://www.wsj.com/politics/amy-klobuchar-picks-kelly-morrison-to-take-her-senate-seat-24dddfd8",
-      "url": "https://www.wsj.com/politics/amy-klobuchar-picks-kelly-morrison-to-take-her-senate-seat-24dddfd8",
-      "external_url": "https://www.wsj.com/politics/amy-klobuchar-picks-kelly-morrison-to-take-her-senate-seat-24dddfd8",
-      "image": "https://images.wsj.net/im-10098000?width=700&height=466"
-    },
-    {
-      "title": "Democrats Prepare Early Push to Restore Obamacare Subsidies",
-      "date_published": "2026-12-21T18:00:00.0000000+00:00",
-      "date_modified": "2026-12-21T18:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Sabrina Siddiqui",
-          "url": "https://www.wsj.com/news/author/sabrina-siddiqui"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US House Minority Leader Hakeem Jeffries raises a finger while speaking at a news conference.\" src=\"https://images.wsj.net/im-27937807?width=700&height=466\"></picture></figure><figcaption><figcaption>Rep. Hakeem Jeffries (D., N.Y.) is set to take the gavel as House speaker in the new Congress. </figcaption> <span>Brendan Smialowski/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Democrats are planning a push to restore enhanced Affordable Care Act subsidies once they take control of Congress, an early test of whether they can put together a bipartisan coalition and ultimately win over President Trump.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Incoming House Speaker Hakeem Jeffries (D., N.Y.) told his caucus in a call Friday that House Democrats would move on extending the subsidies in the first month of the year, according to a leadership aide. In the same call, Jeffries said Democrats also would move to reverse Trump administration cuts to Medicaid in the first 100 hours, the aide said.</p>",
-      "id": "https://www.wsj.com/politics/policy/democrats-prepare-early-push-to-restore-obamacare-subsidies-48d5dab0",
-      "url": "https://www.wsj.com/politics/policy/democrats-prepare-early-push-to-restore-obamacare-subsidies-48d5dab0",
-      "external_url": "https://www.wsj.com/politics/policy/democrats-prepare-early-push-to-restore-obamacare-subsidies-48d5dab0",
-      "image": "https://images.wsj.net/im-27937807?width=700&height=466"
     }
   ]
 }
