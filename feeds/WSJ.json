@@ -7,6 +7,279 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
+      "title": "Exclusive | Emirati Royal Exits Trump Crypto Venture Ahead of Looming Democratic Probes",
+      "date_published": "2026-12-23T10:00:00.0000000+00:00",
+      "date_modified": "2026-12-23T10:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Josh Dawsey",
+          "url": "https://www.wsj.com/news/author/josh-dawsey"
+        },
+        {
+          "name": "Sam Kessler",
+          "url": "https://www.wsj.com/news/author/sam-kessler"
+        },
+        {
+          "name": "Eliot Brown",
+          "url": "https://www.wsj.com/news/author/eliot-brown"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"UAE National Security Advisor Sheikh Tahnoon bin Zayed al Nahyan seated in an armchair with UAE flags in the background.\" src=\"https://images.wsj.net/im-66589419?width=700&height=700\"></picture></figure><figcaption><figcaption>United Arab Emirates national-security adviser Sheikh Tahnoon bin Zayed al Nahyan</figcaption> <span>Evelyn Hockstein/<wbr>Press Pool</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A powerful Emirati royal has backed out of a high-profile investment in a cryptocurrency company co-owned by President Trump, as the Gulf country prepares to face questions from an incoming Democratic Congress about the timing of its investment.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">An entity backed by <a href=\"https://www.wsj.com/topics/place/united-arab-emirates\">United Arab Emirates</a> national-security adviser Sheikh Tahnoon bin Zayed al Nahyan donated its 49% stake in World Liberty Financial to a new charitable trust in the U.S. overseen by <a href=\"https://www.wsj.com/topics/place/iowa\">Iowa</a>’s former Democratic Sen. Tom Harkin.</p>",
+      "id": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be",
+      "url": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be",
+      "external_url": "https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be",
+      "image": "https://images.wsj.net/im-66589419?width=700&height=700"
+    },
+    {
+      "title": "Exclusive | Commerce Balked on Blacklisting Dozens of Firms Including Megaspeed",
+      "date_published": "2026-12-23T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-23T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Robbie Whelan",
+          "url": "https://www.wsj.com/news/author/robbie-whelan"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>Howard Lutnick deflected blame during his hourslong grilling from senators on both sides of the aisle. WSJ’s Amrith Ramkumar explains what’s next for the commerce secretary, Nvidia and the Senate Banking Committee’s probe into the Trump administration’s role in allowing China to access Nvidia’s advanced chips. <span> Photo: Win McNamee/Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The Commerce Department last year failed to blacklist dozens of companies suspected of violating export control laws, declining to take action even as public scrutiny of chip smuggling grew, people involved in the discussions said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The interagency panel tasked with recommending names for Commerce’s roster of companies banned from buying advanced artificial-intelligence chips from companies like <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a></span> suggested that 20 to 30 names be added in the summer of 2025, the people said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Among them were companies, including Megaspeed—the Singapore-based data center operator at the center of Nvidia’s sex-and-spy scandal—and Aolani Cloud, that were later added to the Entity List, some of the people said. The group of entities recommended for inclusion included a range of firms that provide and use cloud computing services. Members of the panel also aimed to restrict certain technology used in chip fabrication.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The diversity of companies on the proposed list highlights the risks federal officials have grappled with as they seek to limit technology transfers that officials say endanger national security interests, while preserving the U.S.’s trade relations with China. Nvidia’s recent scandals have sparked a reckoning in Washington over what more federal officials could have done to limit China’s access to advanced technology in a high-stakes global AI race.</p>",
+      "id": "https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43",
+      "url": "https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43",
+      "external_url": "https://www.wsj.com/politics/national-security/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed-611acc43"
+    },
+    {
+      "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War",
+      "date_published": "2026-12-22T22:32:00.0000000+00:00",
+      "date_modified": "2026-12-23T12:58:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Philip Wegmann",
+          "url": "https://www.wsj.com/news/author/philip-wegmann"
+        },
+        {
+          "name": "Reese Gorman",
+          "url": "https://www.wsj.com/news/author/reese-gorman"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"President Trump\" src=\"https://images.wsj.net/im-88944591?width=700&height=468\"></picture></figure><figcaption><figcaption>The chip act ‘could drive these stocks down,’ President Trump said in an interview.</figcaption> <span>Jacquelyn Martin/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump criticized legislation that Congress passed unanimously this week that would restrict the export of advanced microchips and manufacturing equipment to U.S. adversaries such as China.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In an interview with The Wall Street Journal on Tuesday, Trump said the bill could harm the U.S. chips industry if it becomes law. “That’s the other thing with the chip act—that could drive these stocks down very substantially, which isn’t good for us because we’re making chips.” The passage of the bill led to a <a href=\"https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=article_inline\">slump in tech stocks</a> on Tuesday.</p>",
+      "id": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
+      "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
+      "external_url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
+      "image": "https://images.wsj.net/im-88944591?width=700&height=468"
+    },
+    {
+      "title": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China",
+      "date_published": "2026-12-23T00:00:00.0000000+00:00",
+      "date_modified": "2026-12-23T00:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Stu Woo",
+          "url": "https://www.wsj.com/news/author/stu-woo"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Photo of Andrew Gritsevskiy wearing glasses and a winter jacket outdoors.\" src=\"https://images.wsj.net/im-57419278?width=700&height=744\"></picture></figure><figcaption><figcaption>Andrew Gritsevskiy followed a trail of digital breadcrumbs to discover Nvidia chips in China.</figcaption> <span>Andrew Gritsevskiy</span></figcaption></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">From his <a href=\"https://www.wsj.com/topics/place/san-francisco\">San Francisco</a> office, startup founder Andrew Gritsevskiy dispatched more than 10,000 semiautonomous artificial-intelligence agents to study AI models for ideas about how to make them safer. He also asked them to flag anything weird.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Agent C3494 did just that. While scanning files posted online by Chinese tech company Alibaba, the bot spotted references to an “Nvidia L20D” chip—and told its human master that no such chip exists.</p>",
+      "id": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312",
+      "url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312",
+      "external_url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312",
+      "image": "https://images.wsj.net/im-57419278?width=700&height=744"
+    },
+    {
+      "title": "House Democrats Target Trump Allies, Including Susie Wiles’s Daughters",
+      "date_published": "2026-12-23T09:45:00.0000000+00:00",
+      "date_modified": "2026-12-23T09:45:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Reese Gorman",
+          "url": "https://www.wsj.com/news/author/reese-gorman"
+        },
+        {
+          "name": "Annie Linskey",
+          "url": "https://www.wsj.com/news/author/annie-linskey"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US Rep. Jamie Raskin speaks at a press conference in front of American flags.\" src=\"https://images.wsj.net/im-38876463?width=700&height=466\"></picture></figure><figcaption><figcaption>Democratic Rep. Jamie Raskin will become chairman of the House Judiciary Committee next month.</figcaption> <span>Annabelle Gordon/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Incoming House Judiciary Chairman <a href=\"https://www.wsj.com/topics/person/jamie-raskin\">Jamie Raskin</a> (D., Md.) sent record retention requests to six outside allies of President Trump’s administration ahead of the committee’s planned investigations into corruption next year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The requests were made in letters that were sent to Trump’s personal attorney, Boris Epshteyn; Brad Bondi, an attorney and brother of former Attorney General Pam Bondi; Mike Davis, a pro-Trump lawyer and self-described fixer; Caroline and Katie Wiles, the daughters of Trump’s first chief of staff in his second term, <a href=\"https://www.wsj.com/topics/person/susie-wiles\">Susie Wiles</a>; and Brian Ballard, a top lobbyist who used to employ Susie Wiles.</p>",
+      "id": "https://www.wsj.com/politics/policy/house-democrats-target-trump-allies-including-susie-wiless-daughters-cde2c63b",
+      "url": "https://www.wsj.com/politics/policy/house-democrats-target-trump-allies-including-susie-wiless-daughters-cde2c63b",
+      "external_url": "https://www.wsj.com/politics/policy/house-democrats-target-trump-allies-including-susie-wiless-daughters-cde2c63b",
+      "image": "https://images.wsj.net/im-38876463?width=700&height=466"
+    },
+    {
+      "title": "How Democrats Plan to Turn Trump’s Presidency Upside Down",
+      "date_published": "2026-12-23T11:51:00.0000000+00:00",
+      "date_modified": "2026-12-23T11:51:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Tim Hanrahan",
+          "url": "https://www.wsj.com/news/author/tim-hanrahan"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Protesters hold signs that read &quot;YOU CAN'T HAVE THIS BUILDING&quot; outside the American Red Cross national headquarters in Washington, DC.\" src=\"https://images.wsj.net/im-96530188?width=780&height=516\"></picture></figure><figcaption><figcaption></figcaption> <span>Douliery Olivier/<wbr>Abaca/<wbr>ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Good morning.</strong> I’m Tim Hanrahan, Congress editor, filling in for Damian Paletta.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump is already getting a taste of what the final two years of his presidency will be like.</p>",
+      "id": "https://www.wsj.com/politics/policy/how-democrats-plan-to-turn-trumps-presidency-upside-down-a092b24d",
+      "url": "https://www.wsj.com/politics/policy/how-democrats-plan-to-turn-trumps-presidency-upside-down-a092b24d",
+      "external_url": "https://www.wsj.com/politics/policy/how-democrats-plan-to-turn-trumps-presidency-upside-down-a092b24d",
+      "image": "https://images.wsj.net/im-96530188?width=780&height=516"
+    },
+    {
+      "title": "Wall Street Is Making More Money Than Ever on an Asian Stock Boom",
+      "date_published": "2026-12-23T03:00:00.0000000+00:00",
+      "date_modified": "2026-12-23T03:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Rory Jones",
+          "url": "https://www.wsj.com/news/author/rory-jones"
+        },
+        {
+          "name": "Peter Rudegeair",
+          "url": "https://www.wsj.com/news/author/peter-rudegeair"
+        },
+        {
+          "name": "Jasmine Li",
+          "url": "https://www.wsj.com/news/author/jasmine-li"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A person looking up at the Exchange Square Complex in Hong Kong.\" src=\"https://images.wsj.net/im-89743792?width=700&height=467\"></picture></figure><figcaption><figcaption>The Exchange Square complex, which houses the Hong Kong Stock Exchange.</figcaption> <span>Paul Yeung/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">One of the engines of Wall Street’s booming profits was on display at <a href=\"https://www.wsj.com/topics/place/singapore\">Singapore</a>’s Mandarin Oriental hotel last month.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/ms?mod=article_chiclet\">Morgan Stanley</a></span> booked nearly all of the 500 or so rooms at the luxury property overlooking the city-state’s marina, where suites can go for thousands of dollars a night. The bank was hosting global hedge-fund managers and other investors for meetings with executives from China, India, <a href=\"https://www.wsj.com/topics/place/japan\">Japan</a> and South Korea—and the demand was high.</p>",
+      "id": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6",
+      "url": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6",
+      "external_url": "https://www.wsj.com/finance/wall-street-is-making-more-money-than-ever-on-an-asian-stock-boom-f304d7a6",
+      "image": "https://images.wsj.net/im-89743792?width=700&height=467"
+    },
+    {
+      "title": "Great Investing Expectations Are Boosting America’s Economy",
+      "date_published": "2026-12-23T11:31:00.0000000+00:00",
+      "date_modified": "2026-12-23T11:31:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Spencer Jakab",
+          "url": "https://www.wsj.com/news/author/spencer-jakab"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/spencer-jakab\"><img alt=\"Spencer Jakab\" src=\"https://images.wsj.net/im-96692882\"></a></p><p style=\"margin-top:0;margin-bottom:1.25em;\"><em>Tech stocks well beyond those involved in semiconductor design and manufacturing got spooked by the prospect of stronger U.S. chip export curbs on Tuesday. <a href=\"https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a?mod=article_inline\">The White House is pushing for looser restrictions</a>. Some hard-hit companies are staging a premarket comeback, but futures on major indexes point to a muted open</em>.</p>",
+      "id": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c",
+      "url": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c",
+      "external_url": "https://www.wsj.com/finance/stocks/great-investing-expectations-are-boosting-americas-economy-2ea2b26c",
+      "image": "https://images.wsj.net/im-96692882"
+    },
+    {
+      "title": "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96",
+      "date_published": "2026-12-23T02:11:00.0000000+00:00",
+      "date_modified": "2026-12-23T02:11:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Chris Kornelis",
+          "url": "https://www.wsj.com/news/author/chris-kornelis"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">In his first 30 years in front of the camera, he built an image of masculinity, quiet toughness and the American West. In his last half-century, behind the camera, he was one of Hollywood’s most celebrated filmmakers, making movies that explored war, manhood, mortality and redemption.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In a career that spanned eight decades, that ran from black-and-white television in the 1950s to the streaming era in the 2020s and didn’t end until he died Tuesday at the age of 96, Clint Eastwood’s work resonated far beyond the box office, awards circuit and the cineplex. A representative confirmed his death in a statement.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">From the silhouette he cut as the poncho-wearing Man With No Name in “A Fistful of Dollars” to the words that came out of the mouth of his Magnum-wielding “Dirty Harry,” his movies transcended cinema and became part of the cultural lexicon. Hardly a day goes by that some situation isn’t unpacked under the rubric “The Good, the Bad and the Ugly.” Ronald Reagan channeled Dirty Harry when warning that he’d wield his veto pen against tax increases in a 1985 speech: “Go ahead, make my day.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Far from slowing down as he reached retirement age, Eastwood endured. He earned all 11 of his Oscar nominations after he turned 60, averaging nearly a movie a year in his 70s and 80s and working into his 90s.</p>",
+      "id": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c",
+      "url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c",
+      "external_url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c"
+    },
+    {
+      "title": "Clint Eastwood: The Good, the Never Bad and the Rarely Ugly",
+      "date_published": "2026-12-23T04:14:00.0000000+00:00",
+      "date_modified": "2026-12-23T04:14:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Kyle Smith"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Actor and director Clint Eastwood in 2020.\" src=\"https://opinion-images.wsj.net/im-60793588?width=1280&size=1.451\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Mr. Eastwood’s brand of cool defined his cop movies (five Dirty Harry films), military adventures (“Where Eagles Dare,” “Heartbreak Ridge”) and many more westerns (“Hang ’Em High,” “The Outlaw Josey Wales”). Mentored by the craftsman Don Siegel, he segued into directing with the thriller “Play Misty for Me” in 1971 and went on to direct 40 motion pictures. Some were not great, a few became classics, and almost all were worth seeing. Mr. Eastwood disliked fancy stylings and obsessive fussing, often printing the very first take performed. Actors loved him for his easygoing ways, and five of his performers won Oscars—notably Hilary Swank and Morgan Freeman for “Million Dollar Baby,” still one of the most devastating films of this century.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Mr. Eastwood gained the authority to do whatever he wished, and his interests took him in unexpected directions. A jazz pianist and a composer, he made a film about Charlie Parker (“Bird”), scored several of his own films, and dared, possibly against his best interests, to sing (“Paint Your Wagon,” “Gran Torino”). He made successful forays into orangutan-centered comedy with “Every Which Way but Loose” and “Any Which Way You Can” and into soft-focus romance in “The Bridges of Madison County,” but his strange career as a standup comic mercifully lasted only 11 minutes, when he spoke to an empty chair (an indicator of what he deemed a lack of leadership by then-President Obama) in support of Mitt Romney at the 2012 Republican National Convention. He described himself first as a Republican, then as a libertarian, but though he served a quirky two-year term as mayor of the one-square-mile town of Carmel-by-the-Sea in the 1980s, he largely disdained politics.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">To the extent a social issue intrigued him, it was masculinity and its secrets. The toughest of tough guys, when he was far past the point of needing to prove anything he became fascinated with exploring and even inverting notions of manhood, examining the long-rumored homosexuality of the nation’s leading law-enforcement officer in “J. Edgar,” spoofing the macho director John Huston in “White Hunter Black Heart,” and adapting the book “Flags of Our Fathers” into a film that depicted the heroes of Iwo Jima as wounded by the resultant exploitation and survivors’ guilt. Most famously of all, after the decades he spent sardonically dispatching bad guys, in the 1992 Oscar winner for best picture and best director “Unforgiven” Mr. Eastwood mutated into a walking avatar of the cost of violence and the futility of vengeance. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Yet it’s difficult to find anything like an autobiographical musing in any of his work. Perhaps the most notable exception didn’t appear until he was 88 years old: The unusually frank and penetrating drama “The Mule,” in which he played a drug courier and shared the screen with his daughter Alison, was in its interstices a kind of confession about his own personal wobbles. Mr. Eastwood was always cagey about such matters, but Wikipedia notes that he had “at least eight” children with at least six women. When the ex-wife of Mr. Eastwood’s larkish criminal tells him, “You were the love of my life, and the pain of my life,” it was as if he was getting something off his chest after a long and guilty search for the right means. He never did give us a memoir, and stuck to show business in his interviews, so in a sense the Man With No Name was a man whose core was a secret.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Mr. Smith is the Journal’s film critic. </p>",
+      "id": "https://www.wsj.com/articles/clint-eastwood-the-good-the-never-bad-and-the-rarely-ugly-da218c88",
+      "url": "https://www.wsj.com/articles/clint-eastwood-the-good-the-never-bad-and-the-rarely-ugly-da218c88",
+      "external_url": "https://www.wsj.com/articles/clint-eastwood-the-good-the-never-bad-and-the-rarely-ugly-da218c88",
+      "image": "https://opinion-images.wsj.net/im-60793588?width=1280&size=1.451"
+    },
+    {
+      "title": "They’re Inexperienced and Overwhelmed—and Administering Therapy to Autistic Kids",
+      "date_published": "2026-12-23T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-23T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Anna Wilde Mathews",
+          "url": "https://www.wsj.com/news/author/anna-wilde-mathews"
+        },
+        {
+          "name": "Christopher Weaver",
+          "url": "https://www.wsj.com/news/author/christopher-weaver"
+        },
+        {
+          "name": "Tom McGinty",
+          "url": "https://www.wsj.com/news/author/tom-mcginty"
+        }
+      ],
+      "tags": [],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Jason Welsher needed a more solid income. The line of punk-rock-inspired T-shirts and sweatshirts he started with his brother wasn’t cutting it. He spotted an ad for autism-therapy company Behavioral Health Works on LinkedIn that said “get paid to play,” he recalled, so he applied.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">He was hired as a behavior technician, watched a 40-hour webinar and got two days of on-the-job training observing more experienced technicians. Then Behavioral Health Works assigned the 49-year-old his first patient.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For five months, he visited children in their homes for about $25 an hour, guiding them through therapeutic tasks such as practicing chores and communicating with flashcards. The supervisor overseeing his toughest case, Welsher recalled, rarely came to those sessions to monitor his handling of the 8-year-old and didn’t respond to emails asking for advice.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In August, the boy tried to run away midsession, a situation Welsher’s training hadn’t covered. Welsher tried to block the child’s escape through a doorway and ended up on the floor with an injured knee.</p>",
+      "id": "https://www.wsj.com/health/healthcare/autism-therapy-workers-aba-training-c5345358",
+      "url": "https://www.wsj.com/health/healthcare/autism-therapy-workers-aba-training-c5345358",
+      "external_url": "https://www.wsj.com/health/healthcare/autism-therapy-workers-aba-training-c5345358"
+    },
+    {
+      "title": "She Wears Pink, Once Bit a Cop, and Speaks for a Grieving Brooklyn",
+      "date_published": "2026-12-23T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-23T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Joshua Chaffin",
+          "url": "https://www.wsj.com/news/author/joshua-chaffin"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"New York City Council Member Susan Zhuang speaks into a megaphone at a rally outside City Hall demanding safer subways.\" src=\"https://images.wsj.net/im-97905873?width=700&height=700\"></picture></figure><figcaption><figcaption>Susan Zhuang at a recent rally.</figcaption> <span>Mark J. Sullivan/<wbr>ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">NEW YORK—It was hard to miss Susan Zhuang at the march in honor of Liang “Jacky” Jie Cai. Amid the tide of mourners, the <a href=\"https://www.wsj.com/topics/place/new-york-city\">New York City</a> Council member from south Brooklyn was wearing her trademark pink—in this case, a bright fuchsia blazer.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Then again, it is often hard to miss Zhuang, a woman who presents herself as an affront to the stereotypical demure Chinese woman. She is tall, loud and prone to eruptions of laughter, invariably at her own expense. She also once bit a policeman.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“In Chinese, we say, ‘Mind your own business.’ I’m not that type,” Zhuang said. “I always mind everyone else’s business.” Then she laughed.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Those qualities have made Zhuang, 40, a forceful public spokesperson for a Chinese community that has been grieving ever since <a href=\"https://www.wsj.com/us-news/what-we-know-about-the-fatal-new-york-subway-attack-9b5c503d?mod=article_inline\">Liang, an immigrant chef</a>, was beaten unconscious on a subway platform the night before Thanksgiving while on his way home from work. He was hospitalized for nine days before he was pronounced dead.</p>",
+      "id": "https://www.wsj.com/us-news/she-wears-pink-once-bit-a-cop-and-speaks-for-a-grieving-brooklyn-0bc9edb0",
+      "url": "https://www.wsj.com/us-news/she-wears-pink-once-bit-a-cop-and-speaks-for-a-grieving-brooklyn-0bc9edb0",
+      "external_url": "https://www.wsj.com/us-news/she-wears-pink-once-bit-a-cop-and-speaks-for-a-grieving-brooklyn-0bc9edb0",
+      "image": "https://images.wsj.net/im-97905873?width=700&height=700"
+    },
+    {
+      "title": "The Uncomfortable Economic Truth Behind Medicare-for-All",
+      "date_published": "2026-12-23T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-23T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Greg Ip",
+          "url": "https://www.wsj.com/news/author/greg-ip"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/greg-ip\"><img alt=\"Greg Ip\" src=\"https://images.wsj.net/im-82131306\"></a></p><p style=\"margin-top:0;margin-bottom:1.25em;\">Ask a Medicare-for-all advocate why the cost of healthcare keeps rising and they will point the finger at health insurers. As Sen. Bernie Sanders (I., Vt.) puts it: “Greed, greed, greed.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Their solution: move everyone from private <a href=\"https://www.wsj.com/topics/industry/insurance\">insurance</a> to Medicare. People will pay less and get more care.</p>",
+      "id": "https://www.wsj.com/health/healthcare/the-uncomfortable-economic-truth-behind-medicare-for-all-79c39735",
+      "url": "https://www.wsj.com/health/healthcare/the-uncomfortable-economic-truth-behind-medicare-for-all-79c39735",
+      "external_url": "https://www.wsj.com/health/healthcare/the-uncomfortable-economic-truth-behind-medicare-for-all-79c39735",
+      "image": "https://images.wsj.net/im-82131306"
+    },
+    {
+      "title": "A New Cap on Foreign Athletes Is Sending Shockwaves Through College Sports",
+      "date_published": "2026-12-23T12:00:00.0000000+00:00",
+      "date_modified": "2026-12-23T12:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Amanda Christovich",
+          "url": "https://www.wsj.com/news/author/amanda-christovich"
+        },
+        {
+          "name": "Rachel Bachman",
+          "url": "https://www.wsj.com/news/author/rachel-bachman"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Although about 7% of Division I athletes are international, they play outsize roles in sports like ice hockey—including on the St. Cloud State women’s team.\" src=\"https://images.wsj.net/im-08573550?width=700&height=466\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Then, last weekend, Jalosuo saw the news that the Protect College Sports Act had actually passed. Most of the headlines focused on a radical overhaul of transfers and spending in university athletics that would reshape money-spinning football programs around the country. But a provision on international athletes, added at the 11th hour, also sent shock waves through a range of other sports that have long been magnets for players from abroad.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Starting in 2029, the bill will cap the number of international athletes on each college team to 20% of the roster. It defines international players as anyone without U.S. citizenship, or who received funding from any foreign Olympic governing body. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’s a punch in the gut right now,” said Jalosuo.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"St. Cloud State women's hockey coach Mira Jalosuo has written to her Minnesota senators on her concerns about the Protect College Sports Act.\" src=\"https://images.wsj.net/im-21281554?width=700&height=466\"></picture></figure><figcaption><figcaption>St. Cloud State women's hockey coach Mira Jalosuo has written to her Minnesota senators on her concerns about the Protect College Sports Act.</figcaption> <span>Justin Wolford</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Supporters of the bill viewed it as a major win for American athletes, who will have more roster spots to compete for. Critics, however, warn that shrinking the talent pool could dull the competition that sharpens U.S. Olympians, funnel elite players to a handful of top programs and stunt crucial pipelines to the pros.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Although about 7% of Division I athletes are international, they play outsize roles in sports like tennis, <a href=\"https://www.wsj.com/topics/subject/ice-hockey\">ice hockey</a> and golf. Several top men’s and women’s basketball teams also have rosters with more than 20% foreign-born players.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“We always talk about America being this special place,” said Texas women’s basketball coach Vic Schaefer, who currently has players from Sweden and Luxembourg. “And all we’re doing is limiting the opportunities.”</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Texas forward Isi Etute is from Luxembourg.\" src=\"https://images.wsj.net/im-96376815?width=700&height=466\"></picture></figure><figcaption><figcaption>Texas forward Isi Etute is from Luxembourg.</figcaption> <span>Chase Stevens/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The foreign-athlete cap was a late addition to the PCSA, but the idea isn’t new. Former tennis star and broadcaster Patrick McEnroe has spent months calling for college tennis to cap foreign athletes.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“When I get the argument that it should be about the best of the best, I agree with that argument when it comes to professional sports,” McEnroe said. “But college sports is supposed to be about getting an education.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But others argue the cap could threaten the entire pipeline for certain sports, where American colleges are essentially finishing schools for future Olympians by providing access to world-class coaching and facilities. In Paris two years ago, more than 270 current, former, and incoming NCAA athletes earned <a href=\"https://www.ncaa.org/stories/olympics-paralympics/olympics-ncaa-medal-footprint-at-the-2024-paris-olympics/\">medals</a>. A third of them competed for teams that weren’t the U.S. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Women’s college hockey is considered the most well-resourced developmental league in the world—if international athletes don’t have access to it, they won’t have the ability to field competitive teams. And without a deep field, the sport’s place at the Olympics could come under threat again, as it did in 2010.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The NHL has also come out against the cap, citing “unintended consequences of this provision that will damage American college hockey and negatively impact the hockey ecosystem across the United States.”</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"St. Cloud State goalie Emilia Krykko is from Finland. \" src=\"https://images.wsj.net/im-41129224?width=700&height=466\"></picture></figure><figcaption><figcaption>St. Cloud State goalie Emilia Krykko is from Finland. </figcaption> <span>Michael Turner/<wbr>ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Jalosuo, for her part, has already written to her Minnesota senators.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Women’s hockey has been going in the right direction,” she said. “This is a big step backwards right now.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Republican Sen. Ted Cruz of Texas, one of the bill’s chief architects, said he personally agreed with the provision. But he added that he had promised several concerned senators to revisit it in the next Congress, particularly with regards to hockey. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Without those reassurances,” Cruz said, “the bill would not have passed.”</p>",
+      "id": "https://www.wsj.com/sports/foreign-athletes-protect-college-sports-act-dbab181d",
+      "url": "https://www.wsj.com/sports/foreign-athletes-protect-college-sports-act-dbab181d",
+      "external_url": "https://www.wsj.com/sports/foreign-athletes-protect-college-sports-act-dbab181d",
+      "image": "https://images.wsj.net/im-08573550?width=700&height=466"
+    },
+    {
+      "title": "In Ukraine’s Far West Lies an Island of Normalcy—as Far From Russia as Possible",
+      "date_published": "2026-12-23T03:00:00.0000000+00:00",
+      "date_modified": "2026-12-23T03:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Anastasiia Malenko",
+          "url": "https://www.wsj.com/news/author/anastasiia-malenko"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-12092231/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">UZHHOROD, Ukraine—The most coveted place to live in this war-torn country is a small town on its western edge, almost as far from <a href=\"https://www.wsj.com/topics/place/russia\">Russia</a> as possible.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Around 50,000 new residents have arrived since Russia launched its full-scale invasion of Ukraine, swelling the city’s prewar population of 115,000. This year in particular, thousands have moved to Uzhhorod to escape from Russia’s escalating bombardment of Kyiv and other big cities further east.</p>",
+      "id": "https://www.wsj.com/world/in-ukraines-far-west-lies-an-island-of-normalcyas-far-from-russia-as-possible-c56fb84a",
+      "url": "https://www.wsj.com/world/in-ukraines-far-west-lies-an-island-of-normalcyas-far-from-russia-as-possible-c56fb84a",
+      "external_url": "https://www.wsj.com/world/in-ukraines-far-west-lies-an-island-of-normalcyas-far-from-russia-as-possible-c56fb84a",
+      "image": "https://images.wsj.net/im-12092231/social"
+    },
+    {
       "title": "Exclusive | Trump Says He Plans to Use Red Cross Headquarters for White House Office Space",
       "date_published": "2026-12-22T17:22:00.0000000+00:00",
       "date_modified": "2026-12-22T21:49:00.0000000+00:00",
@@ -27,26 +300,6 @@
       "image": "https://images.wsj.net/im-00178847?width=700&height=467"
     },
     {
-      "title": "Exclusive | Trump Expresses Reservations About Bill Restricting Chip Exports",
-      "date_published": "2026-12-22T22:32:00.0000000+00:00",
-      "date_modified": "2026-12-22T22:40:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Philip Wegmann",
-          "url": "https://www.wsj.com/news/author/philip-wegmann"
-        },
-        {
-          "name": "Reese Gorman",
-          "url": "https://www.wsj.com/news/author/reese-gorman"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"President Trump\" src=\"https://images.wsj.net/im-88944591?width=700&height=468\"></picture></figure><figcaption><figcaption>The chip act ‘could drive these stocks down,’ President Trump said in an interview.</figcaption> <span>Jacquelyn Martin/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump expressed skepticism about legislation that Congress passed unanimously this week that would restrict the export of advanced microchips and manufacturing equipment to U.S. adversaries such as China.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In an interview with The Wall Street Journal, Trump said the bill could harm the U.S. chips industry if it becomes law. “That’s the other thing with the chip act—that could drive these stocks down very substantially, which isn’t good for us because we’re making chips.” The passage of the bill led to a <a href=\"https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=article_inline\">slump in tech stocks</a> on Tuesday.</p>",
-      "id": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
-      "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
-      "external_url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
-      "image": "https://images.wsj.net/im-88944591?width=700&height=468"
-    },
-    {
       "title": "S&P Lowers Nvidia’s Credit Rating",
       "date_published": "2026-12-22T17:47:00.0000000+00:00",
       "date_modified": "2026-12-22T21:45:00.0000000+00:00",
@@ -61,22 +314,6 @@
       "url": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54",
       "external_url": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54",
       "image": "https://images.wsj.net/im-73884720?width=700&height=466"
-    },
-    {
-      "title": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China",
-      "date_published": "2026-12-23T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-23T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Stu Woo",
-          "url": "https://www.wsj.com/news/author/stu-woo"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Photo of Andrew Gritsevskiy wearing glasses and a winter jacket outdoors.\" src=\"https://images.wsj.net/im-57419278?width=700&height=744\"></picture></figure><figcaption><figcaption>Andrew Gritsevskiy followed a trail of digital breadcrumbs to discover Nvidia chips in China.</figcaption> <span>Andrew Gritsevskiy</span></figcaption></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">From his <a href=\"https://www.wsj.com/topics/place/san-francisco\">San Francisco</a> office, startup founder Andrew Gritsevskiy dispatched more than 10,000 semiautonomous artificial-intelligence agents to study AI models for ideas about how to make them safer. He also asked them to flag anything weird.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Agent C3494 did just that. While scanning files posted online by Chinese tech company Alibaba, the bot spotted references to an “Nvidia L20D” chip—and told its human master that no such chip exists.</p>",
-      "id": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312",
-      "url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312",
-      "external_url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312",
-      "image": "https://images.wsj.net/im-57419278?width=700&height=744"
     },
     {
       "title": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
@@ -125,222 +362,6 @@
       "url": "https://www.wsj.com/business/energy-oil/bp-flush-with-war-driven-profits-funds-last-deepwater-horizon-claims-d5ebec91",
       "external_url": "https://www.wsj.com/business/energy-oil/bp-flush-with-war-driven-profits-funds-last-deepwater-horizon-claims-d5ebec91",
       "image": "https://images.wsj.net/im-48942110?width=700&height=526"
-    },
-    {
-      "title": "The Costly Fleets of Retired Nuclear Submarines Clogging Up Docks",
-      "date_published": "2026-12-23T00:01:00.0000000+00:00",
-      "date_modified": "2026-12-23T00:01:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Alistair MacDonald",
-          "url": "https://www.wsj.com/news/author/alistair-macdonald"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A nuclear submarine known as Swiftsure in dry dock in Scotland\" src=\"https://images.wsj.net/im-04857794?width=700&height=466\"></picture></figure><figcaption><figcaption>A nuclear submarine known as Swiftsure in dry dock in Scotland.</figcaption> <span>U.K. Ministry of Defence</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">ROSYTH, Scotland—Under gray winter skies, two workmen sent sparks flying into the air as they cut into metal to complete a task that had eluded the U.K. for almost 50 years: dismantling a nuclear submarine.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Swiftsure, which was torn apart last week in Rosyth, <a href=\"https://www.wsj.com/topics/place/scotland\">Scotland</a>, had sat dormant for over three decades—longer than it spent patrolling the seas for the British navy.</p>",
-      "id": "https://www.wsj.com/world/europe/the-costly-fleets-of-retired-nuclear-submarines-clogging-up-docks-586cd9b7",
-      "url": "https://www.wsj.com/world/europe/the-costly-fleets-of-retired-nuclear-submarines-clogging-up-docks-586cd9b7",
-      "external_url": "https://www.wsj.com/world/europe/the-costly-fleets-of-retired-nuclear-submarines-clogging-up-docks-586cd9b7",
-      "image": "https://images.wsj.net/im-04857794?width=700&height=466"
-    },
-    {
-      "title": "Mentalist Oz Pearlman Guessed the Name of Jeff Bezos’ Childhood Bully",
-      "date_published": "2026-12-22T17:41:00.0000000+00:00",
-      "date_modified": "2026-12-22T17:41:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ellen Gamerman",
-          "url": "https://www.wsj.com/news/author/ellen-gamerman"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-30560967?width=700&amp;height=466\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>During an interview with with the country’s most famous mentalist, reporter Ellen Gamerman experienced one of his tricks. <span> Photo: Netflix ©2026</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’s very similar to sniper training.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That’s how Oz Pearlman describes his work as a mentalist—not like having psychic powers, but like channeling the focus of a marksman. “I’m in a very high pressure situation at times on live TV,” he said, “and there is not an insignificant chance of failure.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Pearlman now stars in the Netflix special, “Oz Pearlman: Magic of the Mind,” taped in front of a live crowd at a Brooklyn theater. His tricks include correctly guessing the amount of money in an audience member’s wallet and pulling off a stunt involving viewers’ birth years that will have some wondering if they’ve been hacked through their TVs. Mentalists use techniques to steer their marks, like asking rapid questions to distract them or mentioning pointless details to mentally overload them. While purporting to read body language—Pearlman makes much in the special of a man licking his lips while thinking of a person’s name—mentalists also use misdirection, sleight of hand and illusion.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Born in Israel and raised in the Detroit suburb of Farmington Hills, Mich., Pearlman was a kid when a cruise-ship magician called him on stage for a trick. He was hooked. While working in technology services at Merrill Lynch, he wowed executives with a stunt transforming $1 bills into $100 bills. He was soon immersed in mentalism, which he likens to magic without props, leaping from children’s parties to third place on the 2015 season of “America’s Got Talent.” He was performing a trick at this year’s White House Correspondents’ Dinner—attempting to guess the baby name chosen by then-White House press secretary Karoline Leavitt, who was pregnant at the time—when gunfire rang out. He hit the ground and found himself eye-to-eye with President Trump.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US Ambassador to the UN Mike Waltz and mentalist Oz Pearlman on stage during the White House Correspondents' Association Dinner, with Donald Trump seated in the background.\" src=\"https://images.wsj.net/im-30560967?width=700&height=466\"></picture></figure><figcaption><figcaption>Mike Waltz (left) took part in Oz Pearlman’s act during the rescheduled White House Correspondents’ Dinner on July 24. </figcaption> <span>Mandel NGAN/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Pearlman, 44, an ultramarathon runner who lives in Brooklyn with his wife and five children, talks about attempting mind-control on Netflix co-chief executive Ted Sarandos, going viral on the Jewish dating site Jdate and correctly guessing the name of a certain tech titan’s childhood bully.</p>",
-      "id": "https://www.wsj.com/arts-culture/television/oz-pearlman-netflix-special-a91b45f9",
-      "url": "https://www.wsj.com/arts-culture/television/oz-pearlman-netflix-special-a91b45f9",
-      "external_url": "https://www.wsj.com/arts-culture/television/oz-pearlman-netflix-special-a91b45f9",
-      "image": "https://images.wsj.net/im-30560967?width=700&height=466"
-    },
-    {
-      "title": "I Slept in Three Mediocre Vegas Hotels and Spent $1,000 to Level Up My Status",
-      "date_published": "2026-12-23T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-23T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Dawn Gilbertson",
-          "url": "https://www.wsj.com/news/author/dawn-gilbertson"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of people struggling to climb a tiered structure toward a guarded, winged airline seat at the top.\" src=\"https://images.wsj.net/im-92995758?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>PETER ARKLE FOR WSJ</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of people struggling to climb a tiered structure toward a guarded, winged airline seat at the top.\" src=\"https://images.wsj.net/im-92995758?width=780&height=780\"></picture></figure><figcaption><figcaption></figcaption> <span>PETER ARKLE FOR WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">“My neighbor’s underwear has better airline status than I do.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The email subject line from a small-business owner in Dallas sucked me in. And it couldn’t have been more timely.</p>",
-      "id": "https://www.wsj.com/lifestyle/travel/i-slept-in-three-mediocre-vegas-hotels-and-spent-1-000-to-level-up-my-status-61042c03",
-      "url": "https://www.wsj.com/lifestyle/travel/i-slept-in-three-mediocre-vegas-hotels-and-spent-1-000-to-level-up-my-status-61042c03",
-      "external_url": "https://www.wsj.com/lifestyle/travel/i-slept-in-three-mediocre-vegas-hotels-and-spent-1-000-to-level-up-my-status-61042c03",
-      "image": "https://images.wsj.net/im-92995758?width=700&height=466"
-    },
-    {
-      "title": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
-      "date_published": "2026-12-23T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-23T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Esther Fung",
-          "url": "https://www.wsj.com/news/author/esther-fung"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A person holding a Pixel 11 Pro Fold smartphone.\" src=\"https://images.wsj.net/im-81373709?width=700&height=700\"></picture></figure><figcaption><figcaption>A Pixel 11 Pro Fold smartphone.</figcaption> <span>Michael Nagle/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">When she picked up the package for her new $523 Google Pixel 11 phone that had just been delivered to her home, Alicia Miller was surprised by the weight. “The box was light,” she said. Then she opened the FedEx shipment and got an even bigger surprise: the phone was missing.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I was completely panicked and freaking out. This is a huge expense,” said Miller, a 54-year-old Denver resident who designs corporate training courses.</p>",
-      "id": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4",
-      "url": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4",
-      "external_url": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4",
-      "image": "https://images.wsj.net/im-81373709?width=700&height=700"
-    },
-    {
-      "title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
-      "date_published": "2026-12-22T18:55:00.0000000+00:00",
-      "date_modified": "2026-12-22T18:55:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ryan Dubé",
-          "url": "https://www.wsj.com/news/author/ryan-dube"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Neurosurgeon Leopoldo Luque sits in a courtroom during the trial regarding the death of Diego Maradona.\" src=\"https://images.wsj.net/im-72514612?width=700&height=466\"></picture></figure><figcaption><figcaption>Neurosurgeon Leopoldo Luque, in court in Buenos Aires province on Tuesday, was found guilty.</figcaption> <span>Juan Mabromata/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">BUENOS AIRES—Six years ago, <a href=\"https://www.wsj.com/topics/place/argentina\">Argentina</a> lost its soccer demigod, Diego Maradona, to cardiac arrest.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">On Tuesday, an Argentine court found six members of Maradona’s medical team criminally responsible for his death, sentencing his doctor to a decade behind bars.</p>",
-      "id": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8",
-      "url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8",
-      "external_url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8",
-      "image": "https://images.wsj.net/im-72514612?width=700&height=466"
-    },
-    {
-      "title": "The Cheating Allegations Rocking One of America’s Most Prestigious Math Tests",
-      "date_published": "2026-12-22T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-22T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Roshan Fernandez",
-          "url": "https://www.wsj.com/news/author/roshan-fernandez"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Students taking the Math Prize for Girls test in a large hall at the Massachusetts Institute of Technology.\" src=\"https://images.wsj.net/im-88519271?width=700&height=466\"></picture></figure><figcaption><figcaption>The Math Prize for Girls test room in October at the Massachusetts Institute of Technology.</figcaption> <span>Jake Belcher</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Cheating allegations are roiling a high-school math competition that’s viewed as a fast-track to elite-college admission.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In this year’s Math Prize for Girls, which promises a $50,000 prize and college-resume gold dust, many of the top scorers had little public track record in established math competitions, parents and competitors said. Their suspicions prompted an investigation, which found the test, held in October at the Massachusetts Institute of Technology, “was vulnerable to irregularities and contestant misconduct.”</p>",
-      "id": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
-      "url": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
-      "external_url": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
-      "image": "https://images.wsj.net/im-88519271?width=700&height=466"
-    },
-    {
-      "title": "They Call Him ‘Tommy Cutlets.’ He Just Saved New England’s Season.",
-      "date_published": "2026-12-22T13:22:00.0000000+00:00",
-      "date_modified": "2026-12-22T13:22:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jason Gay",
-          "url": "https://www.wsj.com/news/author/jason-gay"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"New England Patriots quarterback Tommy DeVito was the hero in a comeback win against the Kansas City Chiefs.\" src=\"https://images.wsj.net/im-62991528?width=700&height=466\"></picture></figure><figcaption><figcaption>New England Patriots quarterback Tommy DeVito was the hero in a comeback win against the Kansas City Chiefs.</figcaption> <span>Reed Hoffmann/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Until Monday it had not been a very merry season for the Patriots. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">The reigning Super Bowl runner-up started 1-2 after an ugly 35-6 thrashing by Jacksonville. Nerdbot critics had their calculators out for the third-year quarterback Drake Maye, who was wobbly early. Maye and New England would stabilize their play and return to respectability, only to get <a href=\"https://www.espn.com/nfl/game/_/gameId/401873049/packers-patriots\">smoked at home</a> by Green Bay on <a href=\"https://sports.yahoo.com/nfl/article/rob-gronkowski-hits-signature-gronk-spike-celebration-during-patriots-hall-of-fame-induction-ceremony-025224526.html\">Gronk Night</a> with gluten skeptic Tom Brady grimacing from the TV booth. </p>",
-      "id": "https://www.wsj.com/sports/football/tommy-cutlets-new-england-patriots-9d22d669",
-      "url": "https://www.wsj.com/sports/football/tommy-cutlets-new-england-patriots-9d22d669",
-      "external_url": "https://www.wsj.com/sports/football/tommy-cutlets-new-england-patriots-9d22d669",
-      "image": "https://images.wsj.net/im-62991528?width=700&height=466"
-    },
-    {
-      "title": "The Home Sellers Who Decked the Halls a Little Too Hard",
-      "date_published": "2026-12-22T21:00:00.0000000+00:00",
-      "date_modified": "2026-12-22T21:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Robyn A. Friedman"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"\" src=\"https://images.wsj.net/im-33097433?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>Kirsten Ulve for wsj</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"\" src=\"https://images.wsj.net/im-33097433?width=700&height=700\"></picture></figure><figcaption><figcaption></figcaption> <span>Kirsten Ulve for wsj</span></figcaption></figure><h3>Q: What’s the quirkiest holiday house setup you’ve encountered?</h3><h4>Chris Wands, a real-estate agent with Douglas Elliman in Miami, Fla.</h4><p style=\"margin-top:0;margin-bottom:1.25em;\">I listed a five-bedroom home in Miami for $1.5 million in December 2025. Since it was the holiday season, I asked the sellers to keep the decorations to a minimum—at least until the professional photographs were taken.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Decorations usually aren’t a problem to edit out of photographs using AI and Photoshop, but they can’t be removed from videos. I didn’t want excessive holiday decorations to take away from the home’s curb appeal.</p>",
-      "id": "https://www.wsj.com/real-estate/luxury-homes/home-listings-holiday-decorations-aea4acfa",
-      "url": "https://www.wsj.com/real-estate/luxury-homes/home-listings-holiday-decorations-aea4acfa",
-      "external_url": "https://www.wsj.com/real-estate/luxury-homes/home-listings-holiday-decorations-aea4acfa",
-      "image": "https://images.wsj.net/im-33097433?width=700&height=466"
-    },
-    {
-      "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
-      "date_published": "2026-12-22T10:48:00.0000000+00:00",
-      "date_modified": "2026-12-22T13:24:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jiyoung Sohn",
-          "url": "https://www.wsj.com/news/author/jiyoung-sohn"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"People attend NVIDIA's GTC developer conference, passing by server racks and a large NVIDIA sign.\" src=\"https://images.wsj.net/im-93053769?width=700&height=466\"></picture></figure><figcaption><figcaption>The legislation comes amid mounting evidence of advanced Nvidia chips being smuggled into China. </figcaption> <span>Brendan Smialowski/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The <a href=\"https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=article_inline\">Nvidia scandal</a> has prompted a rapid and unanimous <a href=\"https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=article_inline\">response from Congress</a>: new legislation that aims to block China from getting advanced artificial-intelligence chips and the equipment to make them. It is one of the most significant moves in U.S.-China relations in recent years and could define superpower competition in the AI age.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s what you need to know about the Export Controls Modernization Act of 2026. One caveat: The bill still needs the signature of President Trump.</p>",
-      "id": "https://www.wsj.com/tech/congress-cracks-down-on-u-s-ai-chips-to-china-what-you-need-to-know-7a1f6790",
-      "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790",
-      "external_url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790",
-      "image": "https://images.wsj.net/im-93053769?width=700&height=466"
-    },
-    {
-      "title": "Trump Says Red Cross Building to Become Part of the White House",
-      "date_published": "2026-12-22T17:22:00.0000000+00:00",
-      "date_modified": "2026-12-22T17:41:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jack Morphet",
-          "url": "https://www.wsj.com/news/author/jack-morphet"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The American Red Cross headquarters in Washington.\" src=\"https://images.wsj.net/im-00178847?width=700&height=467\"></picture></figure><figcaption><figcaption>The American Red Cross headquarters in Washington, D.C.</figcaption> <span>Evelyn Hockstein/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump said he intends to turn the Red Cross building into a part of the White House complex after his presidential library foundation signed a deal to buy it.&nbsp;</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Red Cross would remain in the building, an administration official said, adding that the sale price of $25 million was at least 45% above the appraised value.</p>",
-      "id": "https://www.wsj.com/politics/national-security/trump-says-his-library-foundation-will-buy-red-cross-headquarters-5cc79556",
-      "url": "https://www.wsj.com/politics/national-security/trump-says-his-library-foundation-will-buy-red-cross-headquarters-5cc79556",
-      "external_url": "https://www.wsj.com/politics/national-security/trump-says-his-library-foundation-will-buy-red-cross-headquarters-5cc79556",
-      "image": "https://images.wsj.net/im-00178847?width=700&height=467"
-    },
-    {
-      "title": "The Biden Library Fight Is the Latest Blow to a Presidential Legacy",
-      "date_published": "2026-12-22T10:00:00.0000000+00:00",
-      "date_modified": "2026-12-22T10:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ken Thomas",
-          "url": "https://www.wsj.com/news/author/ken-thomas"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Cars parked in front of the Wilmington Institute Free Library.\" src=\"https://images.wsj.net/im-58104312?width=700&height=466\"></picture></figure><figcaption><figcaption>The Wilmington Public Library in Delaware</figcaption> <span>Mingson Lau/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WILMINGTON, Del.—When Wilmington’s mayor, John Carney, announced that Joe Biden’s presidential library foundation would move forward with a $100 million presidential center at the Wilmington Public Library on Rodney Square, Biden’s allies viewed it as a full-circle moment that would honor his legacy and revitalize the city’s downtown.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But the project quickly faced opposition: Members of the city’s library board said they were “shocked and saddened” by the takeover plan and urged the foundation and local leaders to find another site. Signs posted by the building now urge residents to “save” the public library.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“This is an existential threat to our organization,” said Ellen Barrosse, a board member of the Wilmington Institute Free Library.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The local backlash over Biden’s planned presidential center is <a href=\"https://www.wsj.com/politics/the-week-that-derailed-joe-bidens-post-presidency-1eb0d353?mod=article_inline\">among the challenges</a> facing the 84-year-old former president as he tries to cement his legacy after leaving the White House and battles an aggressive form of prostate cancer.</p>",
-      "id": "https://www.wsj.com/politics/policy/the-biden-library-fight-is-the-latest-blow-to-a-presidential-legacy-2f69392a",
-      "url": "https://www.wsj.com/politics/policy/the-biden-library-fight-is-the-latest-blow-to-a-presidential-legacy-2f69392a",
-      "external_url": "https://www.wsj.com/politics/policy/the-biden-library-fight-is-the-latest-blow-to-a-presidential-legacy-2f69392a",
-      "image": "https://images.wsj.net/im-58104312?width=700&height=466"
-    },
-    {
-      "title": "A Ban on Chinese Cars Challenges U.S. Automakers to Build Affordable Alternatives",
-      "date_published": "2026-12-22T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-22T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Patrick George",
-          "url": "https://www.wsj.com/news/author/patrick-george"
-        },
-        {
-          "name": "Sharon Terlep",
-          "url": "https://www.wsj.com/news/author/sharon-terlep"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"MG cars parked in front of the MG dealership in Ciudad Juarez, Mexico.\" src=\"https://images.wsj.net/im-73966039?width=700&height=466\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Los Angeles resident Michael Kim said the ban denies Americans cheaper alternatives and removes the pressure on legacy automakers to innovate.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’s like we’re afraid to compete, and we just make excuses for our own inability to compete,” said Kim, who works in the radio industry. “It’s kind of a loser mentality.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Josh Feuer, a New Jersey-based executive, said he called his senators to complain about the bill, which bans Chinese cars on U.S. roads through 2042. “Have free-market competition, make better cars, and let’s have this be a real race,” Feuer said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Feuer said the tension over the ban is at the heart of the central issue defining American politics right now: affordability.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">China’s advancements in <a href=\"https://www.wsj.com/business/autos/chinas-geely-unveils-ev-charging-under-five-minutes-2739bc45?mod=article_inline\">electric-vehicle and hybrid technology</a>, low labor costs, <a href=\"https://www.wsj.com/business/autos/china-cars-domestic-sale-declines-983ced7b?mod=article_inline\">intense internal competition</a> and government subsidies have given its automakers a big pricing advantage. In Europe, Chinese electric vehicles are about 21% cheaper than competing models, according to the environmental group Transport &amp; Environment.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">This price gap has eroded the market share of established automakers worldwide and <a href=\"https://www.wsj.com/business/autos/how-a-tearful-chinese-suv-review-became-a-symbol-of-europes-auto-industry-crisis-86f44f72?mod=article_inline\">contributed to factory closures</a> in Europe.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Chinese-made cars stacked in specialized vehicle racks at a port for export.\" src=\"https://images.wsj.net/im-82427104?width=700&height=466\"></picture></figure><figcaption><figcaption>Chinese-made cars waiting to be loaded on to ships at the port in Suzhou&nbsp;in October. </figcaption> <span>CN-STR/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The bill, known as <a href=\"https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046?mod=article_inline\">the Connected Vehicle Security Act of 2026</a>, was passed by Congress last week. Lawmakers and industry executives say the 15-year ban it enacts could buy automakers here time to develop new technologies to compete with Chinese cars—including in other countries where they already square off directly—without threatening the core U.S. market. They also say the ban is necessary to protect Americans from potential spying. It now awaits President Trump’s signature.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Yet people bombarded lawmakers’ social-media accounts saying a U.S. ban will only prop up companies selling pricey, less-advanced vehicles while hurting cash-squeezed consumers.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The average new car price topped $51,000 this year for the first time, according to Kelley Blue Book, up from less than $40,000 before the pandemic. Soaring new-car prices that outpace inflation have sent ripple effects across the industry, leading people to <a href=\"https://www.wsj.com/business/autos/americans-are-keeping-their-cars-longer-than-ever-and-remaking-the-auto-industry-c169e494?mod=article_inline\">hang onto old cars for longer than ever</a>, finance purchases with <a href=\"https://www.wsj.com/business/autos/car-payments-now-average-more-than-750-a-month-enter-the-100-month-car-loan-fcd7d284?mod=article_inline\">nine- and 10-year loans</a> and even <a href=\"https://www.wsj.com/business/autos/cant-buy-a-new-car-fixing-your-old-one-is-pushing-you-into-high-interest-debt-8db6ae7b?mod=article_inline\">borrow money at high interest rates</a> to repair vehicles they can’t afford to replace.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The lawmakers backing the bill say that China’s copious government subsidies for its auto industry have created unfair competition and that the cars are “flooding” overseas markets specifically to wipe out their competition.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But even they said they heard voters’ affordability concerns.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">One of the bill’s sponsors, Michigan Democratic Sen. Elissa Slotkin, urged U.S. automakers to focus on innovation and affordability, noting they now have cover from what would be “an extinction-level event.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Our auto industry has been given a great opportunity with this bill, and they should not mess it up,” Slotkin said. “They have the opportunity to build vehicles and design vehicles that people want, that people can afford, and our automakers need to compete.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Sen. Bernie Moreno (R., Ohio) said automakers now “have a timeline in which they need to take advantage.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Where’s the new modern Model T?” Moreno asked, referring to the bare-bones Ford that got the world motoring a century ago. “Show me that $25,000, affordable car that’s basic.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But delivering cheaper cars is a tall order for U.S. automakers, as well as European and Asian ones that build and sell here.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A blue BYD Shark pickup truck parked in front of an electric charger at a BYD dealership.\" src=\"https://images.wsj.net/im-34678835?width=700&height=466\"></picture></figure><figcaption><figcaption>A BYD vehicle in front of an electric charger at the BYD dealership in Ciudad Juárez, Mexico.</figcaption> <span>Paul Ratje for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Tariffs continue to <a href=\"https://www.wsj.com/business/autos/ford-earnings-q4-2025-f-stock-25dc2378?mod=article_inline\">eat into profits</a> while consumers demand more advanced features, executives say. Cheaper and smaller cars don’t drive the profit margins the industry depends on. And despite high gas prices, demand for large trucks remains strong.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“People are squeezed,” <span><a href=\"https://www.wsj.com/market-data/stock/f?mod=article_chiclet\">Ford Motor</a> <a href=\"https://www.wsj.com/market-data/stock/f?mod=article_chiclet\">F <span>0.20%</span><span><span>increase; green up pointing triangle</span></span></a></span> Chief Executive Jim Farley said in a recent NBC interview. Ford is now racing to turn out cheaper options—including a <a href=\"https://www.wsj.com/business/autos/ford-ev-electric-truck-7fdb0e0a?mod=article_inline\">new electric pickup</a> starting under $30,000.  </p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’s our responsibility to bring more affordable models to the U.S.,” Farley said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/quotes/JP/XTKS/7201?mod=article_chiclet\">Nissan</a> <a href=\"https://www.wsj.com/market-data/quotes/JP/XTKS/7201?mod=article_chiclet\">7201 <span>3.61%</span><span><span>increase; up pointing triangle</span></span></a></span> is removing features it believes customers don’t want while working to drive down design and manufacturing costs, said Christian Meunier, the head of the company’s Americas division, in an interview this month.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“We need to think more toward the customer—what they’re willing to pay for, what they value and what is cost efficient,” he said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For now, Americans continue to deal with sticker shock.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Chris Purcell, a software engineer in Dallas, said that he and his wife are looking to replace their problem-ridden 160,000-mile, 12-year-old Ford Explorer. Yet new-car prices are untenably high in much of car-dependent America, he said, and some lower-cost alternatives from China would come as a relief to many people.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“EVs aren’t at the top of our list,” Purcell said. But a moderately priced option from China’s top-selling automaker might change his calculus.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“If we’re able to purchase a BYD car in the $30,000 range, I think we can take a little bit better look at the trade-offs,” he said.</p>",
-      "id": "https://www.wsj.com/business/autos/a-ban-on-chinese-cars-challenges-u-s-automakers-to-build-affordable-alternatives-64645b21",
-      "url": "https://www.wsj.com/business/autos/a-ban-on-chinese-cars-challenges-u-s-automakers-to-build-affordable-alternatives-64645b21",
-      "external_url": "https://www.wsj.com/business/autos/a-ban-on-chinese-cars-challenges-u-s-automakers-to-build-affordable-alternatives-64645b21",
-      "image": "https://images.wsj.net/im-73966039?width=700&height=466"
-    },
-    {
-      "title": "See How Mexico’s Cartels Broke Into Pieces—and Came Back Deadlier",
-      "date_published": "2026-12-22T03:00:00.0000000+00:00",
-      "date_modified": "2026-12-22T03:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jason French",
-          "url": "https://www.wsj.com/news/author/jason-french"
-        },
-        {
-          "name": "Santiago Pérez",
-          "url": "https://www.wsj.com/news/author/santiago-perez"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-02909525/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">The history of Mexican cartels mirrors the deep ties between <a href=\"https://www.wsj.com/topics/place/mexico\">Mexico</a> and the U.S. that span generations. Smuggling networks, family links among laborers who migrated to the U.S. and the insatiable American demand for drugs led to the creation of agriculture-based businesses focused on the production and export of marijuana and heroin beginning in the mid-20th century.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Mexico’s transnational criminal groups have fragmented from a handful of family clans in the late 1970s into about 30 major criminal organizations, with some 400 in total when smaller ones are included, according to Lantia Intelligence, a Mexican consultancy that monitors organized crime. These groups have evolved into sophisticated global logistics and distribution empires, adapting to drug-consumption patterns and shifts in law enforcement while leaving hundreds of thousands dead in their wake.</p>",
-      "id": "https://www.wsj.com/articles/see-how-mexicos-cartels-broke-into-piecesand-came-back-deadlier-cb9b8846",
-      "url": "https://www.wsj.com/articles/see-how-mexicos-cartels-broke-into-piecesand-came-back-deadlier-cb9b8846",
-      "external_url": "https://www.wsj.com/articles/see-how-mexicos-cartels-broke-into-piecesand-came-back-deadlier-cb9b8846",
-      "image": "https://images.wsj.net/im-02909525/social"
     }
   ]
 }
