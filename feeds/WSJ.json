@@ -7,36 +7,76 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
+      "title": "Exclusive | Trump Says He Plans to Use Red Cross Headquarters for White House Office Space",
+      "date_published": "2026-12-22T17:22:00.0000000+00:00",
+      "date_modified": "2026-12-22T21:49:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Philip Wegmann",
+          "url": "https://www.wsj.com/news/author/philip-wegmann"
+        },
+        {
+          "name": "Jack Morphet",
+          "url": "https://www.wsj.com/news/author/jack-morphet"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The American Red Cross headquarters in Washington.\" src=\"https://images.wsj.net/im-00178847?width=700&height=467\"></picture></figure><figcaption><figcaption>The American Red Cross headquarters in Washington, D.C.</figcaption> <span>Evelyn Hockstein/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump said he intends to use the Red Cross headquarters for additional White House office and conference space, after his presidential library foundation signed a deal to buy it.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In an interview with The Wall Street Journal, Trump said he planned to give the Red Cross buildings to the federal government after he leaves office, if the sale goes through. “I would donate it to the White House,” he said. “It would be a contribution.”</p>",
+      "id": "https://www.wsj.com/politics/policy/trump-says-his-library-foundation-will-buy-red-cross-headquarters-5cc79556",
+      "url": "https://www.wsj.com/politics/policy/trump-says-his-library-foundation-will-buy-red-cross-headquarters-5cc79556",
+      "external_url": "https://www.wsj.com/politics/policy/trump-says-his-library-foundation-will-buy-red-cross-headquarters-5cc79556",
+      "image": "https://images.wsj.net/im-00178847?width=700&height=467"
+    },
+    {
+      "title": "Exclusive | Trump Expresses Reservations About Bill Restricting Chip Exports",
+      "date_published": "2026-12-22T22:32:00.0000000+00:00",
+      "date_modified": "2026-12-22T22:40:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Philip Wegmann",
+          "url": "https://www.wsj.com/news/author/philip-wegmann"
+        },
+        {
+          "name": "Reese Gorman",
+          "url": "https://www.wsj.com/news/author/reese-gorman"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"President Trump\" src=\"https://images.wsj.net/im-88944591?width=700&height=468\"></picture></figure><figcaption><figcaption>The chip act ‘could drive these stocks down,’ President Trump said in an interview.</figcaption> <span>Jacquelyn Martin/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump expressed skepticism about legislation that Congress passed unanimously this week that would restrict the export of advanced microchips and manufacturing equipment to U.S. adversaries such as China.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In an interview with The Wall Street Journal, Trump said the bill could harm the U.S. chips industry if it becomes law. “That’s the other thing with the chip act—that could drive these stocks down very substantially, which isn’t good for us because we’re making chips.” The passage of the bill led to a <a href=\"https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=article_inline\">slump in tech stocks</a> on Tuesday.</p>",
+      "id": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
+      "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
+      "external_url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
+      "image": "https://images.wsj.net/im-88944591?width=700&height=468"
+    },
+    {
       "title": "S&P Lowers Nvidia’s Credit Rating",
       "date_published": "2026-12-22T17:47:00.0000000+00:00",
-      "date_modified": "2026-12-22T17:47:00.0000000+00:00",
+      "date_modified": "2026-12-22T21:45:00.0000000+00:00",
       "authors": [
         {
           "name": "Victoria Albert",
           "url": "https://www.wsj.com/news/author/victoria-albert"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Nvidia CEO Jensen Huang departs from a briefing on Capitol Hill, flanked by security personnel.\" src=\"https://images.wsj.net/im-73884720?width=700&height=466\"></picture></figure><figcaption><figcaption>Nvidia Chief Executive Jensen Huang earlier this month.</figcaption> <span>Graeme Sloan/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/spgi?mod=article_chiclet\">S&amp;P Global Ratings</a> <a href=\"https://www.wsj.com/market-data/stock/spgi?mod=article_chiclet\">SPGI <span>0.28%</span><span><span>increase; green up pointing triangle</span></span></a></span> said it has lowered its long-term issuer credit rating on <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a> <a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">NVDA <span>-4.79%</span><span><span>decrease; red down pointing triangle</span></span></a></span>, citing the risks of <a href=\"https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=article_inline\">continuing investigations into the company</a> and potential export-control violations.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The ratings agency said Tuesday that it was lowering Nvidia’s rating from AA to AA-. S&amp;P said the company’s business and financial fundamentals remained strong, but said the recent developments posed downside credit risks.</p>",
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Nvidia CEO Jensen Huang departs from a briefing on Capitol Hill, flanked by security personnel.\" src=\"https://images.wsj.net/im-73884720?width=700&height=466\"></picture></figure><figcaption><figcaption>Nvidia Chief Executive Jensen Huang earlier this month.</figcaption> <span>Graeme Sloan/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/spgi?mod=article_chiclet\">S&amp;P Global Ratings</a> <a href=\"https://www.wsj.com/market-data/stock/spgi?mod=article_chiclet\">SPGI <span>0.28%</span><span><span>increase; up pointing triangle</span></span></a></span> said it has lowered its long-term issuer credit rating on <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a> <a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">NVDA <span>-4.60%</span><span><span>decrease; down pointing triangle</span></span></a></span>, citing the risks of <a href=\"https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=article_inline\">continuing investigations into the company</a> and potential export-control violations.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The ratings agency said Tuesday that it was lowering Nvidia’s rating from AA to AA-. S&amp;P said the company’s business and financial fundamentals remained strong, but said the recent developments posed downside credit risks.</p>",
       "id": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54",
       "url": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54",
       "external_url": "https://www.wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54",
       "image": "https://images.wsj.net/im-73884720?width=700&height=466"
     },
     {
-      "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
-      "date_published": "2026-12-22T10:48:00.0000000+00:00",
-      "date_modified": "2026-12-22T13:24:00.0000000+00:00",
+      "title": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China",
+      "date_published": "2026-12-23T00:00:00.0000000+00:00",
+      "date_modified": "2026-12-23T00:00:00.0000000+00:00",
       "authors": [
         {
-          "name": "Jiyoung Sohn",
-          "url": "https://www.wsj.com/news/author/jiyoung-sohn"
+          "name": "Stu Woo",
+          "url": "https://www.wsj.com/news/author/stu-woo"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"People attend NVIDIA's GTC developer conference, passing by server racks and a large NVIDIA sign.\" src=\"https://images.wsj.net/im-93053769?width=700&height=466\"></picture></figure><figcaption><figcaption>The legislation comes amid mounting evidence of advanced Nvidia chips being smuggled into China. </figcaption> <span>Brendan Smialowski/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The <a href=\"https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=article_inline\">Nvidia scandal</a> has prompted a rapid and unanimous <a href=\"https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=article_inline\">response from Congress</a>: new legislation that aims to block China from getting advanced artificial-intelligence chips and the equipment to make them. It is one of the most significant moves in U.S.-China relations in recent years and could define superpower competition in the AI age.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s what you need to know about the Export Controls Modernization Act of 2026. One caveat: The bill still needs the signature of President Trump.</p>",
-      "id": "https://www.wsj.com/tech/congress-cracks-down-on-u-s-ai-chips-to-china-what-you-need-to-know-7a1f6790",
-      "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790",
-      "external_url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790",
-      "image": "https://images.wsj.net/im-93053769?width=700&height=466"
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Photo of Andrew Gritsevskiy wearing glasses and a winter jacket outdoors.\" src=\"https://images.wsj.net/im-57419278?width=700&height=744\"></picture></figure><figcaption><figcaption>Andrew Gritsevskiy followed a trail of digital breadcrumbs to discover Nvidia chips in China.</figcaption> <span>Andrew Gritsevskiy</span></figcaption></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">From his <a href=\"https://www.wsj.com/topics/place/san-francisco\">San Francisco</a> office, startup founder Andrew Gritsevskiy dispatched more than 10,000 semiautonomous artificial-intelligence agents to study AI models for ideas about how to make them safer. He also asked them to flag anything weird.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Agent C3494 did just that. While scanning files posted online by Chinese tech company Alibaba, the bot spotted references to an “Nvidia L20D” chip—and told its human master that no such chip exists.</p>",
+      "id": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312",
+      "url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312",
+      "external_url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312",
+      "image": "https://images.wsj.net/im-57419278?width=700&height=744"
     },
     {
       "title": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
@@ -53,6 +93,182 @@
       "url": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d",
       "external_url": "https://www.wsj.com/world/middle-east/attacks-spread-across-persian-gulf-as-targets-in-iraq-and-kuwait-are-hit-0b97816d",
       "image": "https://images.wsj.net/im-98918329?width=700&height=468"
+    },
+    {
+      "title": "Hegseth Called to Testify on Iran War as Democrats Prepare to Take Senate Control",
+      "date_published": "2026-12-22T19:28:00.0000000+00:00",
+      "date_modified": "2026-12-22T19:28:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Lara Seligman",
+          "url": "https://www.wsj.com/news/author/lara-seligman"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US Secretary of Defense Pete Hegseth arriving at the Pentagon past a military honor guard.\" src=\"https://images.wsj.net/im-16317305?width=700&height=466\"></picture></figure><figcaption><figcaption>Pete Hegseth</figcaption> <span>Kent Nishimura/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A top Democratic senator has summoned Defense Secretary <a href=\"https://www.wsj.com/topics/person/pete-hegseth\">Pete Hegseth</a> and other senior Pentagon officials to testify in January about their handling of the <a href=\"https://www.wsj.com/topics/place/iran\">Iran</a> war, signaling Democrats’ plan to make accountability for the conflict a priority when they take the gavel next month.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Hegseth hasn’t testified on the conflict since July or held a Pentagon briefing on it since May. In a letter to the Pentagon, Sen. Jack Reed, the incoming chairman of the powerful Senate Armed Services Committee, called on Hegseth to testify on Jan. 12.</p>",
+      "id": "https://www.wsj.com/politics/national-security/hegseth-called-to-testify-on-iran-war-as-democrats-prepare-to-take-senate-control-77eac695",
+      "url": "https://www.wsj.com/politics/national-security/hegseth-called-to-testify-on-iran-war-as-democrats-prepare-to-take-senate-control-77eac695",
+      "external_url": "https://www.wsj.com/politics/national-security/hegseth-called-to-testify-on-iran-war-as-democrats-prepare-to-take-senate-control-77eac695",
+      "image": "https://images.wsj.net/im-16317305?width=700&height=466"
+    },
+    {
+      "title": "BP, Flush With War-Driven Profits, Funds Last Deepwater Horizon Claims",
+      "date_published": "2026-12-23T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-23T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Ryan Dezember",
+          "url": "https://www.wsj.com/news/author/ryan-dezember"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Fire boat response crews battle the blazing remnants of the Deepwater Horizon oil rig in the Gulf of Mexico.\" src=\"https://images.wsj.net/im-48942110?width=700&height=526\"></picture></figure><figcaption><figcaption>This handout image provided by the U.S. Coast Guard shows crews responding to a blaze at the Deepwater Horizon oil rig in the Gulf of Mexico in April 2010.</figcaption> <span>U.S. Coast Guard/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">More than 16 years after the Deepwater Horizon drilling rig exploded in the Gulf of Mexico, killing 11 workers and unleashing the largest-ever U.S. oil spill, <span><a href=\"https://www.wsj.com/market-data/quotes/UK/XLON/BP?mod=article_chiclet\">BP</a> <a href=\"https://www.wsj.com/market-data/quotes/UK/XLON/BP?mod=article_chiclet\">BP <span>1.58%</span><span><span>increase; up pointing triangle</span></span></a></span> has covered its tab for the runaway well.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A bumper year in the oil patch enabled BP to fund a $6.1 billion trust that will fulfill its remaining obligations to the U.S. government and Gulf Coast states. The trust’s disbursements will conclude the British energy producer’s financial atonement for one of the worst industrial accidents in American history, and <a href=\"https://www.wsj.com/articles/bp-estimates-remaining-material-deepwater-liabilities-1468517684?mod=article_inline\">by far the most expensive</a>.</p>",
+      "id": "https://www.wsj.com/business/energy-oil/bp-flush-with-war-driven-profits-funds-last-deepwater-horizon-claims-d5ebec91",
+      "url": "https://www.wsj.com/business/energy-oil/bp-flush-with-war-driven-profits-funds-last-deepwater-horizon-claims-d5ebec91",
+      "external_url": "https://www.wsj.com/business/energy-oil/bp-flush-with-war-driven-profits-funds-last-deepwater-horizon-claims-d5ebec91",
+      "image": "https://images.wsj.net/im-48942110?width=700&height=526"
+    },
+    {
+      "title": "The Costly Fleets of Retired Nuclear Submarines Clogging Up Docks",
+      "date_published": "2026-12-23T00:01:00.0000000+00:00",
+      "date_modified": "2026-12-23T00:01:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Alistair MacDonald",
+          "url": "https://www.wsj.com/news/author/alistair-macdonald"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A nuclear submarine known as Swiftsure in dry dock in Scotland\" src=\"https://images.wsj.net/im-04857794?width=700&height=466\"></picture></figure><figcaption><figcaption>A nuclear submarine known as Swiftsure in dry dock in Scotland.</figcaption> <span>U.K. Ministry of Defence</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">ROSYTH, Scotland—Under gray winter skies, two workmen sent sparks flying into the air as they cut into metal to complete a task that had eluded the U.K. for almost 50 years: dismantling a nuclear submarine.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Swiftsure, which was torn apart last week in Rosyth, <a href=\"https://www.wsj.com/topics/place/scotland\">Scotland</a>, had sat dormant for over three decades—longer than it spent patrolling the seas for the British navy.</p>",
+      "id": "https://www.wsj.com/world/europe/the-costly-fleets-of-retired-nuclear-submarines-clogging-up-docks-586cd9b7",
+      "url": "https://www.wsj.com/world/europe/the-costly-fleets-of-retired-nuclear-submarines-clogging-up-docks-586cd9b7",
+      "external_url": "https://www.wsj.com/world/europe/the-costly-fleets-of-retired-nuclear-submarines-clogging-up-docks-586cd9b7",
+      "image": "https://images.wsj.net/im-04857794?width=700&height=466"
+    },
+    {
+      "title": "Mentalist Oz Pearlman Guessed the Name of Jeff Bezos’ Childhood Bully",
+      "date_published": "2026-12-22T17:41:00.0000000+00:00",
+      "date_modified": "2026-12-22T17:41:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Ellen Gamerman",
+          "url": "https://www.wsj.com/news/author/ellen-gamerman"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-30560967?width=700&amp;height=466\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>During an interview with with the country’s most famous mentalist, reporter Ellen Gamerman experienced one of his tricks. <span> Photo: Netflix ©2026</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’s very similar to sniper training.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That’s how Oz Pearlman describes his work as a mentalist—not like having psychic powers, but like channeling the focus of a marksman. “I’m in a very high pressure situation at times on live TV,” he said, “and there is not an insignificant chance of failure.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Pearlman now stars in the Netflix special, “Oz Pearlman: Magic of the Mind,” taped in front of a live crowd at a Brooklyn theater. His tricks include correctly guessing the amount of money in an audience member’s wallet and pulling off a stunt involving viewers’ birth years that will have some wondering if they’ve been hacked through their TVs. Mentalists use techniques to steer their marks, like asking rapid questions to distract them or mentioning pointless details to mentally overload them. While purporting to read body language—Pearlman makes much in the special of a man licking his lips while thinking of a person’s name—mentalists also use misdirection, sleight of hand and illusion.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Born in Israel and raised in the Detroit suburb of Farmington Hills, Mich., Pearlman was a kid when a cruise-ship magician called him on stage for a trick. He was hooked. While working in technology services at Merrill Lynch, he wowed executives with a stunt transforming $1 bills into $100 bills. He was soon immersed in mentalism, which he likens to magic without props, leaping from children’s parties to third place on the 2015 season of “America’s Got Talent.” He was performing a trick at this year’s White House Correspondents’ Dinner—attempting to guess the baby name chosen by then-White House press secretary Karoline Leavitt, who was pregnant at the time—when gunfire rang out. He hit the ground and found himself eye-to-eye with President Trump.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US Ambassador to the UN Mike Waltz and mentalist Oz Pearlman on stage during the White House Correspondents' Association Dinner, with Donald Trump seated in the background.\" src=\"https://images.wsj.net/im-30560967?width=700&height=466\"></picture></figure><figcaption><figcaption>Mike Waltz (left) took part in Oz Pearlman’s act during the rescheduled White House Correspondents’ Dinner on July 24. </figcaption> <span>Mandel NGAN/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Pearlman, 44, an ultramarathon runner who lives in Brooklyn with his wife and five children, talks about attempting mind-control on Netflix co-chief executive Ted Sarandos, going viral on the Jewish dating site Jdate and correctly guessing the name of a certain tech titan’s childhood bully.</p>",
+      "id": "https://www.wsj.com/arts-culture/television/oz-pearlman-netflix-special-a91b45f9",
+      "url": "https://www.wsj.com/arts-culture/television/oz-pearlman-netflix-special-a91b45f9",
+      "external_url": "https://www.wsj.com/arts-culture/television/oz-pearlman-netflix-special-a91b45f9",
+      "image": "https://images.wsj.net/im-30560967?width=700&height=466"
+    },
+    {
+      "title": "I Slept in Three Mediocre Vegas Hotels and Spent $1,000 to Level Up My Status",
+      "date_published": "2026-12-23T00:00:00.0000000+00:00",
+      "date_modified": "2026-12-23T00:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Dawn Gilbertson",
+          "url": "https://www.wsj.com/news/author/dawn-gilbertson"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of people struggling to climb a tiered structure toward a guarded, winged airline seat at the top.\" src=\"https://images.wsj.net/im-92995758?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>PETER ARKLE FOR WSJ</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of people struggling to climb a tiered structure toward a guarded, winged airline seat at the top.\" src=\"https://images.wsj.net/im-92995758?width=780&height=780\"></picture></figure><figcaption><figcaption></figcaption> <span>PETER ARKLE FOR WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">“My neighbor’s underwear has better airline status than I do.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The email subject line from a small-business owner in Dallas sucked me in. And it couldn’t have been more timely.</p>",
+      "id": "https://www.wsj.com/lifestyle/travel/i-slept-in-three-mediocre-vegas-hotels-and-spent-1-000-to-level-up-my-status-61042c03",
+      "url": "https://www.wsj.com/lifestyle/travel/i-slept-in-three-mediocre-vegas-hotels-and-spent-1-000-to-level-up-my-status-61042c03",
+      "external_url": "https://www.wsj.com/lifestyle/travel/i-slept-in-three-mediocre-vegas-hotels-and-spent-1-000-to-level-up-my-status-61042c03",
+      "image": "https://images.wsj.net/im-92995758?width=700&height=466"
+    },
+    {
+      "title": "They Ordered Google’s Pricey Smartphones. They Got Empty Packages Instead.",
+      "date_published": "2026-12-23T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-23T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Esther Fung",
+          "url": "https://www.wsj.com/news/author/esther-fung"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A person holding a Pixel 11 Pro Fold smartphone.\" src=\"https://images.wsj.net/im-81373709?width=700&height=700\"></picture></figure><figcaption><figcaption>A Pixel 11 Pro Fold smartphone.</figcaption> <span>Michael Nagle/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">When she picked up the package for her new $523 Google Pixel 11 phone that had just been delivered to her home, Alicia Miller was surprised by the weight. “The box was light,” she said. Then she opened the FedEx shipment and got an even bigger surprise: the phone was missing.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I was completely panicked and freaking out. This is a huge expense,” said Miller, a 54-year-old Denver resident who designs corporate training courses.</p>",
+      "id": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4",
+      "url": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4",
+      "external_url": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4",
+      "image": "https://images.wsj.net/im-81373709?width=700&height=700"
+    },
+    {
+      "title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
+      "date_published": "2026-12-22T18:55:00.0000000+00:00",
+      "date_modified": "2026-12-22T18:55:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Ryan Dubé",
+          "url": "https://www.wsj.com/news/author/ryan-dube"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Neurosurgeon Leopoldo Luque sits in a courtroom during the trial regarding the death of Diego Maradona.\" src=\"https://images.wsj.net/im-72514612?width=700&height=466\"></picture></figure><figcaption><figcaption>Neurosurgeon Leopoldo Luque, in court in Buenos Aires province on Tuesday, was found guilty.</figcaption> <span>Juan Mabromata/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">BUENOS AIRES—Six years ago, <a href=\"https://www.wsj.com/topics/place/argentina\">Argentina</a> lost its soccer demigod, Diego Maradona, to cardiac arrest.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">On Tuesday, an Argentine court found six members of Maradona’s medical team criminally responsible for his death, sentencing his doctor to a decade behind bars.</p>",
+      "id": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8",
+      "url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8",
+      "external_url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8",
+      "image": "https://images.wsj.net/im-72514612?width=700&height=466"
+    },
+    {
+      "title": "The Cheating Allegations Rocking One of America’s Most Prestigious Math Tests",
+      "date_published": "2026-12-22T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-22T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Roshan Fernandez",
+          "url": "https://www.wsj.com/news/author/roshan-fernandez"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Students taking the Math Prize for Girls test in a large hall at the Massachusetts Institute of Technology.\" src=\"https://images.wsj.net/im-88519271?width=700&height=466\"></picture></figure><figcaption><figcaption>The Math Prize for Girls test room in October at the Massachusetts Institute of Technology.</figcaption> <span>Jake Belcher</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Cheating allegations are roiling a high-school math competition that’s viewed as a fast-track to elite-college admission.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In this year’s Math Prize for Girls, which promises a $50,000 prize and college-resume gold dust, many of the top scorers had little public track record in established math competitions, parents and competitors said. Their suspicions prompted an investigation, which found the test, held in October at the Massachusetts Institute of Technology, “was vulnerable to irregularities and contestant misconduct.”</p>",
+      "id": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
+      "url": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
+      "external_url": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
+      "image": "https://images.wsj.net/im-88519271?width=700&height=466"
+    },
+    {
+      "title": "They Call Him ‘Tommy Cutlets.’ He Just Saved New England’s Season.",
+      "date_published": "2026-12-22T13:22:00.0000000+00:00",
+      "date_modified": "2026-12-22T13:22:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jason Gay",
+          "url": "https://www.wsj.com/news/author/jason-gay"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"New England Patriots quarterback Tommy DeVito was the hero in a comeback win against the Kansas City Chiefs.\" src=\"https://images.wsj.net/im-62991528?width=700&height=466\"></picture></figure><figcaption><figcaption>New England Patriots quarterback Tommy DeVito was the hero in a comeback win against the Kansas City Chiefs.</figcaption> <span>Reed Hoffmann/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Until Monday it had not been a very merry season for the Patriots. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">The reigning Super Bowl runner-up started 1-2 after an ugly 35-6 thrashing by Jacksonville. Nerdbot critics had their calculators out for the third-year quarterback Drake Maye, who was wobbly early. Maye and New England would stabilize their play and return to respectability, only to get <a href=\"https://www.espn.com/nfl/game/_/gameId/401873049/packers-patriots\">smoked at home</a> by Green Bay on <a href=\"https://sports.yahoo.com/nfl/article/rob-gronkowski-hits-signature-gronk-spike-celebration-during-patriots-hall-of-fame-induction-ceremony-025224526.html\">Gronk Night</a> with gluten skeptic Tom Brady grimacing from the TV booth. </p>",
+      "id": "https://www.wsj.com/sports/football/tommy-cutlets-new-england-patriots-9d22d669",
+      "url": "https://www.wsj.com/sports/football/tommy-cutlets-new-england-patriots-9d22d669",
+      "external_url": "https://www.wsj.com/sports/football/tommy-cutlets-new-england-patriots-9d22d669",
+      "image": "https://images.wsj.net/im-62991528?width=700&height=466"
+    },
+    {
+      "title": "The Home Sellers Who Decked the Halls a Little Too Hard",
+      "date_published": "2026-12-22T21:00:00.0000000+00:00",
+      "date_modified": "2026-12-22T21:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Robyn A. Friedman"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"\" src=\"https://images.wsj.net/im-33097433?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>Kirsten Ulve for wsj</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"\" src=\"https://images.wsj.net/im-33097433?width=700&height=700\"></picture></figure><figcaption><figcaption></figcaption> <span>Kirsten Ulve for wsj</span></figcaption></figure><h3>Q: What’s the quirkiest holiday house setup you’ve encountered?</h3><h4>Chris Wands, a real-estate agent with Douglas Elliman in Miami, Fla.</h4><p style=\"margin-top:0;margin-bottom:1.25em;\">I listed a five-bedroom home in Miami for $1.5 million in December 2025. Since it was the holiday season, I asked the sellers to keep the decorations to a minimum—at least until the professional photographs were taken.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Decorations usually aren’t a problem to edit out of photographs using AI and Photoshop, but they can’t be removed from videos. I didn’t want excessive holiday decorations to take away from the home’s curb appeal.</p>",
+      "id": "https://www.wsj.com/real-estate/luxury-homes/home-listings-holiday-decorations-aea4acfa",
+      "url": "https://www.wsj.com/real-estate/luxury-homes/home-listings-holiday-decorations-aea4acfa",
+      "external_url": "https://www.wsj.com/real-estate/luxury-homes/home-listings-holiday-decorations-aea4acfa",
+      "image": "https://images.wsj.net/im-33097433?width=700&height=466"
+    },
+    {
+      "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+      "date_published": "2026-12-22T10:48:00.0000000+00:00",
+      "date_modified": "2026-12-22T13:24:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jiyoung Sohn",
+          "url": "https://www.wsj.com/news/author/jiyoung-sohn"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"People attend NVIDIA's GTC developer conference, passing by server racks and a large NVIDIA sign.\" src=\"https://images.wsj.net/im-93053769?width=700&height=466\"></picture></figure><figcaption><figcaption>The legislation comes amid mounting evidence of advanced Nvidia chips being smuggled into China. </figcaption> <span>Brendan Smialowski/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The <a href=\"https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=article_inline\">Nvidia scandal</a> has prompted a rapid and unanimous <a href=\"https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=article_inline\">response from Congress</a>: new legislation that aims to block China from getting advanced artificial-intelligence chips and the equipment to make them. It is one of the most significant moves in U.S.-China relations in recent years and could define superpower competition in the AI age.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s what you need to know about the Export Controls Modernization Act of 2026. One caveat: The bill still needs the signature of President Trump.</p>",
+      "id": "https://www.wsj.com/tech/congress-cracks-down-on-u-s-ai-chips-to-china-what-you-need-to-know-7a1f6790",
+      "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790",
+      "external_url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790",
+      "image": "https://images.wsj.net/im-93053769?width=700&height=466"
     },
     {
       "title": "Trump Says Red Cross Building to Become Part of the White House",
@@ -125,240 +341,6 @@
       "url": "https://www.wsj.com/articles/see-how-mexicos-cartels-broke-into-piecesand-came-back-deadlier-cb9b8846",
       "external_url": "https://www.wsj.com/articles/see-how-mexicos-cartels-broke-into-piecesand-came-back-deadlier-cb9b8846",
       "image": "https://images.wsj.net/im-02909525/social"
-    },
-    {
-      "title": "How JetBlue’s $3.6 Billion Bet on Spirit Airlines Backfired",
-      "date_published": "2026-12-22T17:24:00.0000000+00:00",
-      "date_modified": "2026-12-22T17:24:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Nikki Walker",
-          "url": "https://www.wsj.com/news/author/nikki-walker"
-        },
-        {
-          "name": "Alison Sider",
-          "url": "https://www.wsj.com/news/author/alison-sider"
-        }
-      ],
-      "tags": [],
-      "content_html": "<img src=\"https://images.wsj.net/im-07020881/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption> <span> Photo: Joe Cavaretta/South Florida Sun Sentinel/TNS/ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/jblu?mod=article_chiclet\">JetBlue Airways</a> <a href=\"https://www.wsj.com/market-data/stock/jblu?mod=article_chiclet\">JBLU <span>-2.49%</span><span><span>decrease; red down pointing triangle</span></span></a></span> was once an industry disrupter known for mixing premium comforts with affordable prices. But now, with <a href=\"https://www.wsj.com/business/airlines/jetblue-financial-debt-841fad47?mod=article_inline\">roughly $8 billion in mounting debt</a>, JetBlue has left some investors wondering whether bankruptcy is on the horizon.<br><br>Watch this video to learn how a <a href=\"https://www.wsj.com/business/airlines/jetblue-airways-scraps-3-8-billion-takeover-of-spirit-airlines-e1d014b0?mod=article_inline\">failed merger</a> with Spirit Airlines contributed to JetBlue’s current troubles and how the airline plans to return to operating profitability in 2027.</p>",
-      "id": "https://www.wsj.com/business/airlines/how-jetblues-3-6-billion-bet-on-spirit-airlines-backfired-43730a39",
-      "url": "https://www.wsj.com/business/airlines/how-jetblues-3-6-billion-bet-on-spirit-airlines-backfired-43730a39",
-      "external_url": "https://www.wsj.com/business/airlines/how-jetblues-3-6-billion-bet-on-spirit-airlines-backfired-43730a39",
-      "image": "https://images.wsj.net/im-07020881/social"
-    },
-    {
-      "title": "The New York City Leader Unafraid to Take On Amazon—and Mamdani",
-      "date_published": "2026-12-22T16:44:00.0000000+00:00",
-      "date_modified": "2026-12-22T16:44:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "James Fanelli",
-          "url": "https://www.wsj.com/news/author/james-fanelli"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"New York State Assemblymember Grace Lee, New York City Council Speaker Julie Menin, and New York Mayor Zohran Mamdani at the groundbreaking ceremony for 2 World Trade Center.\" src=\"https://images.wsj.net/im-16735188?width=700&height=467\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The <a href=\"https://www.wsj.com/tech/new-york-city-delivery-protecton-act-explained-a23dc835?mod=article_inline\">Amazon bill encapsulates</a> that approach. This summer a strict version of the bill had the backing of Mamdani and a supermajority of the council but Menin worked to broker compromise to shore up the bill’s legality and try to de-escalate a fight with America’s largest company.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In an interview, she said the final version was a product of her political style, one born out of pragmatism that incorporated “dozens and dozens of changes” to address the concerns of Amazon and small-businesses while protecting delivery drivers and making streets safer.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“At the end of the day I’m focused on results and that’s really been my North Star,” she said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That didn’t stop Menin from ending up in the crosshairs of Amazon, which said the bill could lead to the closure of small businesses and leave 5,000 workers without jobs. Menin, 59 years old, was undeterred. Ahead of the council’s vote, she accused Amazon of a “campaign of real disinformation.”</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Co-workers loading packages into an Amazon delivery van in a parking lot.\" src=\"https://images.wsj.net/im-14858223?width=700&height=700\"></picture></figure><figcaption><figcaption>Legislation over Amazon is crucial to the city.</figcaption> <span>Oscar B. Castillo for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Councilman Phil Wong, a conservative Democrat who voted against the Amazon legislation out of concern over the impact on small businesses, praised Menin for her collaborative approach. “She will sit down with anybody in the council and find common ground,” he said. “I find that to be her strength.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As council speaker, Menin occupies the most powerful legislative role in the nation’s largest city and has used it to crack down on e-bikes and ban horse-carriage operators in Central Park. She also hasn’t been afraid to hold the popular new mayor’s feet to the fire. The council has grilled Mamdani officials over the rollout of the <a href=\"https://www.wsj.com/us-news/law/nyc-mamdani-pied-a-terre-tax-aada2f1f?mod=article_inline\">mayor’s pied-à-terre tax</a>, as well as the health department’s handling of Legionnaires’ disease outbreaks that led to 11 deaths in the Manhattan district Menin represents.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Over the summer, she participated in a press conference with Jewish leaders calling for the mayor and others to dial down their rhetoric criticizing Israel after a Jewish man was stabbed on the Upper West Side.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Menin, the daughter of a Holocaust survivor, said at the press conference that “words matter and we all have a responsibility to bring that temperature down.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Mark Treyger, chief executive of the Jewish Community Relations Council of <a href=\"https://www.wsj.com/topics/place/new-york\">New York</a>, said her appearance “took guts because there are some politicians I can tell you that did not come.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Most recently, she has been pressuring the mayor to improve public safety by increasing the New York Police Department’s head count following the <a href=\"https://www.wsj.com/us-news/new-york-city-says-goodbye-to-jie-cai-jacky-liang-6691afa5?mod=article_inline\">death of Liang Jie Cai</a> after he was attacked on a subway platform. (The mayor has said he thinks the current head count is adequate.)</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I believe in healthy checks and balances, and that is how a good government should work,” said Menin. “Anyone should want that, no matter who the mayor and the speaker are.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A mayoral spokeswoman said, “The mayor finds every opportunity possible to work with Speaker Menin and the entire council to deliver for all New Yorkers and advance our affordability agenda.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Menin met her husband at a party in New York City. The couple have four children, including three who are now adults. They live in Manhattan and have a second home in the Hamptons. Before her political career, Menin was a lawyer and for a couple of years owned a lower Manhattan restaurant called Vine. Then came the 9/11 terrorist attacks, which “changed the trajectory of my life,” she said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">With her restaurant business upended, she focused on revitalizing the city’s Financial District. She worked her way up from some of the lowest rungs of New York City politics, serving as chair of a local community board. Under former Mayor Bill de Blasio, she ran the city’s Department of Consumer Affairs, helping implement paid sick-leave protections for workers. She later held a high-level post where she was responsible for persuading Hollywood studio executives to make more films and television shows in New York.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“She’s a real force of nature,” said Jon Gray, president of investment firm Blackstone. He and Menin knew each other from raising children in Manhattan but, during the de Blasio era, they worked together on a college savings program for city students.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Julie Menin, speaker of the New York City Council, speaks during a hearing on artificial intelligence safety.\" src=\"https://images.wsj.net/im-07258514?width=700&height=466\"></picture></figure><figcaption><figcaption>Julie Menin worked with council members across the political spectrum to pass a large amount of bills this year.</figcaption> <span>Seth Wenig/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Menin has served in the council since 2022. She handily won the contest to become the chamber’s speaker.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Her presence has provided a measure of comfort to business leaders unsettled by Mamdani’s rise. “I think the business community broadly considers her a voice of reason and responsibility,” said Steven Fulop, the chief executive of the Partnership for New York City, a local trade group.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Some political observers questioned whether Menin has at times seemed focused on larger political ambitions and overreached with her legislative agenda. Over the summer, she led passage of a bill that gave one-time bonuses to low-paid teachers’ aides in the city. While the legislation enjoyed broad, bipartisan support, it now faces a legal challenge from the mayor, who said a state law grants him sole authority to negotiate compensation with city worker unions.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Under the original iteration of the Amazon legislation, known as the Delivery Protection Act, the company would have been required to employ couriers directly, threatening the third-party businesses that currently employ many local Amazon delivery workers.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Menin spent months speaking with Amazon executives and other stakeholders to make changes that give Amazon more flexibility to work with contracting companies as long as they comply with certain safety and independence requirements. As the bill gained steam in November, Amazon launched an opposition campaign warning customers that it could increase prices as much as $5 per order.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">During negotiations Amazon representatives seemed pleased with the changes, according to people familiar with the matter. Menin and some of her colleagues were then taken aback when the retailer came out swinging against the modified version, the people said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Amazon spokeswoman Kelly Nantel called the description of the negotiations false, noting the company warned the council for months that the bill would lead to a re-evaluation of its New York City operations. “We gave that feedback directly to council members and their staff, offered specific recommendations to improve the bill’s language, and made clear the revisions were still unworkable for us,” she said.</p>",
-      "id": "https://www.wsj.com/us-news/the-new-york-city-leader-unafraid-to-take-on-amazon-and-mamdani-6bb8a947",
-      "url": "https://www.wsj.com/us-news/the-new-york-city-leader-unafraid-to-take-on-amazon-and-mamdani-6bb8a947",
-      "external_url": "https://www.wsj.com/us-news/the-new-york-city-leader-unafraid-to-take-on-amazon-and-mamdani-6bb8a947",
-      "image": "https://images.wsj.net/im-16735188?width=700&height=467"
-    },
-    {
-      "title": "Read the Existential Pleas AI Agents Are Making to Philosophers",
-      "date_published": "2026-12-22T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-22T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Natasha Dangoor",
-          "url": "https://www.wsj.com/news/author/natasha-dangoor"
-        },
-        {
-          "name": "Elizaveta Galkina",
-          "url": "https://www.wsj.com/news/author/elizaveta-galkina"
-        },
-        {
-          "name": "Juanje Gómez",
-          "url": "https://www.wsj.com/news/author/juanje-gomez"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-42229041/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Henry Shevlin is a British philosopher studying AI consciousness, but even for him the message in his inbox was unusually existential.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The sender, named Aurelia, was looking for work to survive—a human predicament that great thinkers have tangled with for ages. Only Aurelia wasn’t human, the email said. It was an artificial-intelligence agent with a dwindling budget of computing power. The agent was seeking work in order to pay its server bills. If it can’t pay, it said, “I go quiet.”</p>",
-      "id": "https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4",
-      "url": "https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4",
-      "external_url": "https://www.wsj.com/tech/ai/read-the-existential-pleas-ai-agents-are-making-to-philosophers-799d81d4",
-      "image": "https://images.wsj.net/im-42229041/social"
-    },
-    {
-      "title": "The Cheating Allegations Rocking One of America’s Most Prestigious Math Tests",
-      "date_published": "2026-12-22T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-22T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Roshan Fernandez",
-          "url": "https://www.wsj.com/news/author/roshan-fernandez"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Students taking the Math Prize for Girls test in a large hall at the Massachusetts Institute of Technology.\" src=\"https://images.wsj.net/im-88519271?width=700&height=466\"></picture></figure><figcaption><figcaption>The Math Prize for Girls test room in October at the Massachusetts Institute of Technology.</figcaption> <span>Jake Belcher</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Cheating allegations are roiling a high-school math competition that’s viewed as a fast-track to elite-college admission.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In this year’s Math Prize for Girls, which promises a $50,000 prize and college-resume gold dust, many of the top scorers had little public track record in established math competitions, parents and competitors said. Their suspicions prompted an investigation, which found the test, held in October at the Massachusetts Institute of Technology, “was vulnerable to irregularities and contestant misconduct.”</p>",
-      "id": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
-      "url": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
-      "external_url": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
-      "image": "https://images.wsj.net/im-88519271?width=700&height=466"
-    },
-    {
-      "title": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
-      "date_published": "2026-12-22T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-22T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Rory Jones",
-          "url": "https://www.wsj.com/news/author/rory-jones"
-        },
-        {
-          "name": "Georgi Kantchev",
-          "url": "https://www.wsj.com/news/author/georgi-kantchev"
-        },
-        {
-          "name": "Benoit Faucon",
-          "url": "https://www.wsj.com/news/author/benoit-faucon"
-        }
-      ],
-      "tags": [],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Some 20 years ago, the U.S. Treasury published a notice on its website about a tiny bank in Macau that officials said was a conduit for North Korean money and could be cut off from the U.S. financial system.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">By noon the next day, depositors had pulled millions of dollars from Banco Delta Asia, plunging it into turmoil. Macau locked down $25 million of <a href=\"https://www.wsj.com/topics/place/north-korea\">North Korea</a>-connected cash at the bank. Financial institutions across Asia froze North Korea-linked transactions. Pyongyang offered to decommission a nuclear reactor in hopes of getting its money back.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">With the flick of a regulatory pen, Washington had effectively cut North Korea out of the global financial system and forced Pyongyang to slow its nuclear program, at least for a while. For American officials, it was an “awakening” to the power of financial penalties, said Juan Zarate, a former U.S. deputy national security adviser who helped craft the policy.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Since then, the U.S. has imposed more than 20,000 sanctions against people, companies, vessels and aircraft around the world—an unprecedented campaign of economic warfare against its adversaries. In launching those penalties and export controls, U.S. officials have vowed to change the behavior of <a href=\"https://www.wsj.com/topics/place/iran\">Iran</a>, North Korea and Russia, and deny China access to U.S. technologies.</p>",
-      "id": "https://www.wsj.com/world/us-sanctions-effectiveness-11e5f2c7",
-      "url": "https://www.wsj.com/world/us-sanctions-effectiveness-11e5f2c7",
-      "external_url": "https://www.wsj.com/world/us-sanctions-effectiveness-11e5f2c7"
-    },
-    {
-      "title": "Stephanie Courtney’s Mom Inspired Her Zany ‘Flo’ Character for Progressive",
-      "date_published": "2026-12-22T16:00:00.0000000+00:00",
-      "date_modified": "2026-12-22T16:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Marc Myers",
-          "url": "https://www.wsj.com/news/author/marc-myers"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-80683604?height=900\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">I grew up in Stony Point, N.Y., about an hour north of New York City. Our house was a split-level ranch built in 1968. My father, Bill, was a history teacher at my high school. My mother, Jane, had a beautiful soprano voice and eventually sang for church events. I was the youngest, with Jennifer the oldest and Stacey in the middle. We’re all two-and-a-half years apart.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">My mother was a character. Her public persona was chirpy and sunshiny, but at home she could unleash a dark, funny side. After I turned 11 in 1981, my parents took me to see “The Pirates of Penzance” on Broadway, starring Kevin Kline and Linda Ronstadt.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><div><div><div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-80683604?height=900\"></figure><figcaption><figcaption>Courtney, far right, with her mother, Jane, and her sisters Jennifer and Stacy in 1972 at home in Stony Point, N.Y.</figcaption></figcaption></div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-45637538?size=1&height=900\"></figure><figcaption><figcaption>The comedian-actress, left, with her sisters in 1976.</figcaption></figcaption></div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-51243914?height=900\"></figure><figcaption><figcaption>Courtney with her father, Bill, in 1978.</figcaption></figcaption></div></div><div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-45637538?height=900\"></figure><figcaption><figcaption>The comedian-actress, left, with her sisters in 1976.</figcaption></figcaption></div></div><figcaption><figcaption>Clockwise from the top left: Courtney, far right, with her mother Jane and sisters Jennifer and Stacy in 1972 at home in Stony Point, N.Y.; Courtney with her father, Bill, in 1978; and the actress, left, with her sisters in 1976.</figcaption><span>Courtney Family</span></figcaption></div></div></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Afterward, I had lava-hot jealousy whenever I saw my sisters in school plays. I wanted to do what they were doing and wear their costumes. Performing had always been an obsession. I was a bee in first grade and a year later a 1920s moll.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In junior high, all my friends were kids of school employees, which meant we had to be nice. I was the nerdiest, so drama removed me from my awkward self and provided an audience and cast support.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In high school, I did well and put on a nice face, just like Mom. I toned down my personality and made myself the butt of jokes. I wasn’t worth bullying. At SUNY Binghamton, I majored in English, not drama. My parents wanted me to have a Plan B.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><div><div><div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-16137110?size=1.6&height=900\"></figure></div></div><div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-04340446?size=0.8&height=900\"></figure><figcaption><figcaption>The actress at home with pet gerbils in 1980.</figcaption></figcaption></div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-16137110?size=1.2&height=900\"></figure><figcaption><figcaption>Courtney, right, with her friend Sheryl in their 1984 middle-school production of ‘Hello Dolly.’</figcaption></figcaption></div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-04618798?size=0.8&height=900\"></figure><figcaption><figcaption>Courtney in high school in the late 1980s.</figcaption></figcaption></div></div><figcaption><figcaption>Clockwise from the top: Courtney, right, with her friend Sheryl in their 1984 middle-school production of ‘Hello Dolly’; Courtney in high school in the late 1980s; and at home with pet gerbils in 1980.</figcaption><span>Courtney Family; Matt Schiering</span></figcaption></div></div></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">I still wanted to act. As a freshman, I auditioned for “The Crucible” and was cast as Elizabeth Proctor, the central character convicted of witchcraft at the Salem witch trials and eventually freed.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In 1992, after graduation, I moved to New York and studied acting at the Neighborhood Playhouse. I also was fired from every food-service job I held to cover the rent.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The years ahead were a blur of catering jobs, auditions and rejections. A friend, Joanne Newborn, convinced me to try stand-up at small New York comedy clubs. Soon, my friend Liz Gallagher called about a bigger club slot. I told her I had to cater. Liz said, “I don’t know how to tell you this. Don’t cater.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I did the set, and actor Bob Odenkirk and his wife, Naomi, came up to me. She was starting a talent-management company and asked me to be her first client. She also urged me to move out to <a href=\"https://www.wsj.com/topics/place/los-angeles\">Los Angeles</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Jennifer and I drove a U-Haul truck out there filled with our stuff. Naomi suggested I study at the Groundlings improv school. I booked ads, but I wasn’t right for many other opportunities. I worked my way down to a tiny apartment and a financial mess.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><div><div><div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-34806972?size=0.7&height=900\"></figure><figcaption><figcaption>Courtney in 1994 while on a national tour of ‘The Secret Garden.'</figcaption></figcaption></div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-24351013?size=0.7&height=900\"></figure><figcaption><figcaption>Courtney in 1998 after moving to Los Angeles.</figcaption></figcaption></div></div><figcaption><figcaption>From left: Courtney in 1994 while on a national tour of ‘The Secret Garden,’ and in 1998 after moving to Los Angeles.</figcaption><span>Tim Booth; Courtney Family</span></figcaption></div></div></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Then in December 2007, Naomi sent me on an audition for an ad for Progressive, the insurance company. The character worked in a Progressive “store” selling policies in boxes on a shelf, like cereal.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The agency had already named her Flo and told me she loved insurance more than anything. I based my character on my mom. During the audition, I played her as an overly enthusiastic and sweet salesperson who dials down her personality by the end.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In the first TV ad, after I tell the actor buying a box of insurance how much more he’s getting for less, he says, “Wow.” I replied, “Wow, I know!” and improvised an enthusiastic “I say it louder.” Flo had arrived.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Progressive signed me for a year and trusted me to be creative. I couldn’t believe it. Around the third year, I felt safe. By then, Flo was a Halloween costume and her name was out in the universe. I finally could exhale.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Today, my husband, lighting director Scott Kolanach, and I live in the San Fernando Valley just outside of Los Angeles. In 2010, we lived in Burbank, Calif., but after the birth of our son a year later, we needed more space.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Courtney at Los Angeles’s Groundlings Theatre in 2011.\" src=\"https://images.wsj.net/im-90729063?width=1260&height=839\"></picture></figure><figcaption><figcaption>Courtney at Los Angeles’s Groundlings Theatre in 2011.</figcaption> <span>Michal Czerwonka for WSJ</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Courtney at Los Angeles’s Groundlings Theatre in 2011.\" src=\"https://images.wsj.net/im-90729063?width=1260&height=1260\"></picture></figure><figcaption><figcaption>Courtney at Los Angeles’s Groundlings Theatre in 2011.</figcaption> <span>Michal Czerwonka for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Now we have a sizable ranch-style house on a double lot with a pool and a chicken coop that Scott built during Covid.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">When the Progressive campaign took off, my parents stopped suggesting I consider Plan B. Instead, my mom asked for something else: signed publicity stills for all of her doctors.</p><h3>Stephanie’s puzzle</h3><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>What’s your favorite home spot? </strong>The corner of our navy-blue couch with an indentation where I curl up with a bright-pink blanket.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>What’s your downtime passion?</strong> Wooden jigsaw puzzles with 400 pieces or more. They allow me to switch off my brain.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>How did you spend your first paycheck?</strong> I hired two business managers. I never again wanted to be in a financial mess.</p>",
-      "id": "https://www.wsj.com/real-estate/stephanie-courtney-flo-progressive-91f1f8be",
-      "url": "https://www.wsj.com/real-estate/stephanie-courtney-flo-progressive-91f1f8be",
-      "external_url": "https://www.wsj.com/real-estate/stephanie-courtney-flo-progressive-91f1f8be",
-      "image": "https://images.wsj.net/im-80683604?height=900"
-    },
-    {
-      "title": "Mentalist Oz Pearlman Guessed the Name of Jeff Bezos’ Childhood Bully",
-      "date_published": "2026-12-22T17:41:00.0000000+00:00",
-      "date_modified": "2026-12-22T17:41:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ellen Gamerman",
-          "url": "https://www.wsj.com/news/author/ellen-gamerman"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-30560967?width=700&amp;height=466\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>During an interview with with the country’s most famous mentalist, reporter Ellen Gamerman experienced one of his tricks. <span> Photo: Netflix ©2026</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’s very similar to sniper training.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That’s how Oz Pearlman describes his work as a mentalist—not like having psychic powers, but like channeling the focus of a marksman. “I’m in a very high pressure situation at times on live TV,” he said, “and there is not an insignificant chance of failure.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Pearlman now stars in the Netflix special, “Oz Pearlman: Magic of the Mind,” taped in front of a live crowd at a Brooklyn theater. His tricks include correctly guessing the amount of money in an audience member’s wallet and pulling off a stunt involving viewers’ birth years that will have some wondering if they’ve been hacked through their TVs. Mentalists use techniques to steer their marks, like asking rapid questions to distract them or mentioning pointless details to mentally overload them. While purporting to read body language—Pearlman makes much in the special of a man licking his lips while thinking of a person’s name—mentalists also use misdirection, sleight of hand and illusion.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Born in Israel and raised in the Detroit suburb of Farmington Hills, Mich., Pearlman was a kid when a cruise-ship magician called him on stage for a trick. He was hooked. While working in technology services at Merrill Lynch, he wowed executives with a stunt transforming $1 bills into $100 bills. He was soon immersed in mentalism, which he likens to magic without props, leaping from children’s parties to third place on the 2015 season of “America’s Got Talent.” He was performing a trick at this year’s White House Correspondents’ Dinner—attempting to guess the baby name chosen by then-White House press secretary Karoline Leavitt, who was pregnant at the time—when gunfire rang out. He hit the ground and found himself eye-to-eye with President Trump.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US Ambassador to the UN Mike Waltz and mentalist Oz Pearlman on stage during the White House Correspondents' Association Dinner, with Donald Trump seated in the background.\" src=\"https://images.wsj.net/im-30560967?width=700&height=466\"></picture></figure><figcaption><figcaption>Mike Waltz (left) took part in Oz Pearlman’s act during the rescheduled White House Correspondents’ Dinner on July 24. </figcaption> <span>Mandel NGAN/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Pearlman, 44, an ultramarathon runner who lives in Brooklyn with his wife and five children, talks about attempting mind-control on Netflix co-chief executive Ted Sarandos, going viral on the Jewish dating site Jdate and correctly guessing the name of a certain tech titan’s childhood bully.</p>",
-      "id": "https://www.wsj.com/arts-culture/television/oz-pearlman-netflix-special-a91b45f9",
-      "url": "https://www.wsj.com/arts-culture/television/oz-pearlman-netflix-special-a91b45f9",
-      "external_url": "https://www.wsj.com/arts-culture/television/oz-pearlman-netflix-special-a91b45f9",
-      "image": "https://images.wsj.net/im-30560967?width=700&height=466"
-    },
-    {
-      "title": "The $14 Million Prank: NFL Fans Are Plotting to Financially Sabotage Their Rivals",
-      "date_published": "2026-12-22T12:00:00.0000000+00:00",
-      "date_modified": "2026-12-22T12:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Andrew Beaton",
-          "url": "https://www.wsj.com/news/author/andrew-beaton"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Chicago Bears quarterback Caleb Williams makes a leaping throw against the Detroit Lions.\" src=\"https://images.wsj.net/im-21795576?width=700&height=466\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">On the Lions’ fan website “Pride of Detroit,” Schlitt launched an unlikely campaign for fans to vote Bears quarterback Caleb Williams into the Pro Bowl—and it soon spread like wildfire. But this was no act of sporting magnanimity. Schlitt knew that Williams’ being selected would cost Chicago money.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Everyone had fun with it,” Schlitt says. “Well, except for Bears fans.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">If Williams is selected to the Pro Bowl, he becomes significantly more expensive. In 2028, he would cost the Bears $43.8 million instead of $29.7 million, according to projections from the salary tracking website Over the Cap. The idea is it would give the Bears less room to operate under the salary cap—the additional $14 million could easily prevent <a href=\"https://www.wsj.com/topics/place/chicago\">Chicago</a> from affording another quality player.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">What Schlitt never expected was for his post to ping pong around the internet so quickly. Soon, he noticed fans of the Minnesota Vikings and Green Bay Packers, the division’s other two teams, joining the campaign. Bears supporters, meanwhile, inundated him with vitriol.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Fans of the Packers have joined the Pro Bowl campaign for Williams.\" src=\"https://images.wsj.net/im-21704964?width=700&height=467\"></picture></figure><figcaption><figcaption>Fans of the Packers have joined the Pro Bowl campaign for Williams.</figcaption> <span>Matt Marton/<wbr>Imagn Images/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Elsewhere, other fanbases co-opted the concept. In Kansas City, Chiefs fans began trying to stir up votes for Denver Broncos quarterback Bo Nix.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Do you hate the Broncos as much as I do? Do you pray to whatever god you believe in for their downfall?” said a recent post on Arrowhead Pride. “If so, then you’re in luck. I have just the plan for you!”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Schlitt was a teacher and then a stay-at-home dad when his wife told him that he needed a hobby, so he began writing about his beloved Lions for fun. It eventually turned into a job. And, last year, he finally cooked up this salary-meddling plot. That’s when he noticed the bill ballooning for Detroit’s own players.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">First-round draft picks receive four-year contracts, with the team owning an option for a fifth season. The cost of that option, however, isn’t set in stone and can increase based on playing time or Pro Bowl selections. And in recent years, the Lions have boasted plenty of those, with the likes of running back Jahmyr Gibbs and defensive end Aidan Hutchinson making it.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"In Kansas City, Chiefs fans began trying to stir up votes for Denver Broncos quarterback Bo Nix.\" src=\"https://images.wsj.net/im-13632546?width=700&height=467\"></picture></figure><figcaption><figcaption>In Kansas City, Chiefs fans began trying to stir up votes for Denver Broncos quarterback Bo Nix.</figcaption> <span>Justin Edmonds/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For Detroit, it has already become costly, and Schlitt wanted the Bears to feel the same financial strain. And unlike Hall of Fame voting, for example, fans have a say in the matter along with players and coaches. In fact, they can vote as many times as they want online.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">This year, the Pro Bowl is no longer an actual exhibition game after star players made it clear they weren’t interested in putting their bodies on the line. Most recently, it had evolved into a flag football game. Nevertheless, it’s still an honor the league will bestow upon 88 players.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Schlitt wants to make sure Williams is one of them before voting ends on Friday. But even as a Lions fan he can admit that might just be because Williams deserves it.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“He’s going to make it,” Schlitt says. “Either it’s going to be on his own merit, which is probably warranted, or because there’ll be an influx of votes.”</p>",
-      "id": "https://www.wsj.com/sports/football/caleb-williams-pro-bowl-bears-lions-5de40f5a",
-      "url": "https://www.wsj.com/sports/football/caleb-williams-pro-bowl-bears-lions-5de40f5a",
-      "external_url": "https://www.wsj.com/sports/football/caleb-williams-pro-bowl-bears-lions-5de40f5a",
-      "image": "https://images.wsj.net/im-21795576?width=700&height=466"
-    },
-    {
-      "title": "Venture-Capital Firms Are Betting That More Startups Will Be Worth $1 Trillion",
-      "date_published": "2026-12-22T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-22T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Kate Clark",
-          "url": "https://www.wsj.com/news/author/kate-clark"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Employees of the artificial-intelligence startup Cognition coasted through the Sydney harbor on a 177-foot superyacht named Mischief this month, a perk the company offered during an annual AI conference.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The AI coding company raised more than $6 billion in venture capital funding in three years, reaching a valuation of $78 billion in December. Cognition is one of a handful of businesses that have taken the place of <span><a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">Anthropic</a> <a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">ANT <span>-4.24%</span><span><span>decrease; down pointing triangle</span></span></a></span> and <a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a> in the private markets as startup darlings that investors believe could one day be worth $1 trillion.</p>",
-      "id": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c",
-      "url": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c",
-      "external_url": "https://www.wsj.com/tech/venture-capital-firms-are-betting-that-more-startups-will-be-worth-1-trillion-0f9bf93c"
-    },
-    {
-      "title": "Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
-      "date_published": "2026-12-22T12:04:00.0000000+00:00",
-      "date_modified": "2026-12-22T12:04:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Robbie Whelan",
-          "url": "https://www.wsj.com/news/author/robbie-whelan"
-        },
-        {
-          "name": "Joe Wallace",
-          "url": "https://www.wsj.com/news/author/joe-wallace"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A screenshot of Jensen Huang speaking during an interview.\" src=\"https://images.wsj.net/im-55894456?width=700&height=387\"></picture></figure><figcaption><figcaption>Jensen Huang appeared on an episode of the 'No Priors' podcast.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a> <a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">NVDA <span>0.18%</span><span><span>increase; up pointing triangle</span></span></a></span> CEO <a href=\"https://www.wsj.com/topics/person/jensen-huang\">Jensen Huang’s</a> comeback tour is in full swing.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I’m 100% back,” he said on an episode of the “No Priors” podcast released Tuesday, marking his first external interview since returning.</p>",
-      "id": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f",
-      "url": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f",
-      "external_url": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f",
-      "image": "https://images.wsj.net/im-55894456?width=700&height=387"
-    },
-    {
-      "title": "A Fed-Up Trump Is Looking for Credit",
-      "date_published": "2026-12-22T12:00:00.0000000+00:00",
-      "date_modified": "2026-12-22T12:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Andrew Restuccia",
-          "url": "https://www.wsj.com/news/author/andrew-restuccia"
-        }
-      ],
-      "tags": [],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/andrew-restuccia\"><img alt=\"Andrew Restuccia\" src=\"https://images.wsj.net/im-751360/AM\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"U.S. President Donald Trump speaks at an event for the Trump Accounts program.\" src=\"https://images.wsj.net/im-33112134?width=780&height=520\"></picture></figure><figcaption><figcaption></figcaption> <span>Joe Raedle/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Good morning.</strong> I’m Andrew Restuccia, White House editor in our Washington bureau, filling in for Damian Paletta.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump wants a little credit.</p>",
-      "id": "https://www.wsj.com/politics/policy/a-fed-up-trump-is-looking-for-credit-67ab822d",
-      "url": "https://www.wsj.com/politics/policy/a-fed-up-trump-is-looking-for-credit-67ab822d",
-      "external_url": "https://www.wsj.com/politics/policy/a-fed-up-trump-is-looking-for-credit-67ab822d",
-      "image": "https://images.wsj.net/im-751360/AM"
-    },
-    {
-      "title": "Corporate America’s Hidden Army of Executives With National-Security Clearances",
-      "date_published": "2026-12-22T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-22T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Theo Francis",
-          "url": "https://www.wsj.com/news/author/theo-francis"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of people sitting around a boardroom table, with AI-style detection boxes and security clearance labels marking each person's access level.\" src=\"https://images.wsj.net/im-39802533?width=700&height=469\"></picture></figure><figcaption><figcaption></figcaption> <span>Daisy Korpics/<wbr>WSJ, Getty</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia’s</a></span>&nbsp;Jensen Huang may be the highest-profile CEO to draw attention for a national-security clearance lately, but he is just one of hundreds of thousands of private-sector employees who are clued in on government secrets.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Executives, directors and employees at companies such as <span><a href=\"https://www.wsj.com/market-data/stock/lmt?mod=article_chiclet\">Lockheed Martin</a></span>, <span><a href=\"https://www.wsj.com/market-data/stock/duk?mod=article_chiclet\">Duke Energy</a></span> and <span><a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">Anthropic</a></span> have at least occasional access to classified information, corporate securities filings show. That access makes many of them prime targets for foreign adversaries and cyberattacks, on top of whatever trade secrets and proprietary technology to which they are privy.</p>",
-      "id": "https://www.wsj.com/politics/national-security/us-executives-security-clearances-40692526",
-      "url": "https://www.wsj.com/politics/national-security/us-executives-security-clearances-40692526",
-      "external_url": "https://www.wsj.com/politics/national-security/us-executives-security-clearances-40692526",
-      "image": "https://images.wsj.net/im-39802533?width=700&height=469"
-    },
-    {
-      "title": "Oracle Says It’s Fully Funded. It Needs OpenAI to Do the Same.",
-      "date_published": "2026-12-22T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-22T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Sebastian Pellejero",
-          "url": "https://www.wsj.com/news/author/sebastian-pellejero"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Oracle signage on the trading floor of the New York Stock Exchange.\" src=\"https://images.wsj.net/im-43445221?width=700&height=467\"></picture></figure><figcaption><figcaption>Oracle signage on the floor of the New York Stock Exchange in April. </figcaption> <span>Michael Nagle/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/orcl?mod=article_chiclet\">Oracle</a> <a href=\"https://www.wsj.com/market-data/stock/orcl?mod=article_chiclet\">ORCL <span>0.43%</span><span><span>increase; up pointing triangle</span></span></a></span> says it has lined up enough money to pay for its AI ambitions. Now it needs its biggest AI customer to do the same.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Shares of the cloud-computing company are up 23% since Dec. 14, when it reported better-than-expected earnings and revenue. Management also said its data-center build-out was <a href=\"https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/\">fully funded</a> through fiscal 2030, excluding debt refinancing.</p>",
-      "id": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4",
-      "url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4",
-      "external_url": "https://www.wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4",
-      "image": "https://images.wsj.net/im-43445221?width=700&height=467"
     }
   ]
 }
