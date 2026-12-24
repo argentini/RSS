@@ -24,6 +24,11 @@
           "url": "https://www.wsj.com/news/author/philip-wegmann"
         }
       ],
+      "tags": [
+        "Politics",
+        "National Security",
+        "Cuba"
+      ],
       "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A bicycle taxi passes in front of the Havana Capitol.\" src=\"https://images.wsj.net/im-56445709?width=700&height=478\"></picture></figure><figcaption><figcaption>There is mounting concern in Havana that tensions with Washington could escalate.</figcaption> <span>Yamil Lage/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—President Trump is seeking fresh options to force political change in <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a>, prompting U.S. officials to draft proposals that range from killing or capturing senior regime figures to destroying some of the country’s weapons, people familiar with the deliberations said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Other options include targeting the economic lifelines of regime leaders, measures to weaken Cuba’s police state, and an expansion of the existing U.S. embargo, according to one person.</p>",
       "id": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f",
       "url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f",
@@ -31,20 +36,24 @@
       "image": "https://images.wsj.net/im-56445709?width=700&height=478"
     },
     {
-      "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
-      "date_published": "2026-12-24T11:19:00.0000000+00:00",
-      "date_modified": "2026-12-24T11:19:00.0000000+00:00",
+      "title": "Europe Races to Guard Its Energy Grid From Attack",
+      "date_published": "2026-12-24T16:50:00.0000000+00:00",
+      "date_modified": "2026-12-24T16:50:00.0000000+00:00",
       "authors": [
         {
-          "name": "Raffaele Huang",
-          "url": "https://www.wsj.com/news/author/raffaele-huang"
+          "name": "Kim Mackrael",
+          "url": "https://www.wsj.com/news/author/kim-mackrael"
+        },
+        {
+          "name": "Daniel Michaels",
+          "url": "https://www.wsj.com/news/author/daniel-michaels"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The logo of data center company Megaspeed International displayed at its office.\" src=\"https://images.wsj.net/im-44743119?width=700&height=466\"></picture></figure><figcaption><figcaption>Megaspeed previously said it conducted legitimate and lawful business.</figcaption> <span>Taryn Ng/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">SINGAPORE—<a href=\"https://www.wsj.com/topics/place/singapore\">Singapore</a> authorities said they were bringing criminal charges against Megaspeed International, the company where <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a> <a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">NVDA <span>4.36%</span><span><span>increase; up pointing triangle</span></span></a></span> Chief Executive Jensen Huang’s former romantic partner was an executive.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A Singaporean court scheduled a hearing on Monday for a criminal case against Megaspeed, according to a court filing published Thursday. The filing said Megaspeed was suspected of violating a law that involves handling proceeds of criminal conduct, among other offenses. It didn’t give details.</p>",
-      "id": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09",
-      "url": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09",
-      "external_url": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09",
-      "image": "https://images.wsj.net/im-44743119?width=700&height=466"
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Two Dutch police officers patrol during an investigation into a hydrogen fire in an industrial port area.\" src=\"https://images.wsj.net/im-12633724?width=1280&height=853\"></picture></figure><figcaption><figcaption>Russian attacks on Ukraine’s energy infrastructure are prompting European countries to defend their own grids, pipelines and refineries.</figcaption> <span>Robin Utrecht/<wbr>ANP/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">BRUSSELS—North Atlantic Treaty Organization Secretary-General Mark Rutte recently addressed a gathering of European energy executives to warn them about growing risks of sabotage and cyberattacks.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“You’re all in defense now,” he told the assembly.</p>",
+      "id": "https://www.wsj.com/world/europe/europe-races-to-guard-its-energy-grid-from-attack-a090d2c3",
+      "url": "https://www.wsj.com/world/europe/europe-races-to-guard-its-energy-grid-from-attack-a090d2c3",
+      "external_url": "https://www.wsj.com/world/europe/europe-races-to-guard-its-energy-grid-from-attack-a090d2c3",
+      "image": "https://images.wsj.net/im-12633724?width=1280&height=853"
     },
     {
       "title": "Vance’s Vision of a Big-Tent GOP Collides With a Party at War With Itself",
@@ -68,7 +77,7 @@
       "image": "https://images.wsj.net/im-29762550/social"
     },
     {
-      "title": "Why This Year’s Blockbuster IPOs Weren’t a Win for Public Markets",
+      "title": "A Year of Historic IPOs Masks a Shrinking Pool of Public Companies",
       "date_published": "2026-12-24T10:30:00.0000000+00:00",
       "date_modified": "2026-12-24T10:30:00.0000000+00:00",
       "authors": [
@@ -77,7 +86,7 @@
           "url": "https://www.wsj.com/news/author/corrie-driebusch"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Anthropic's IPO advertisements displayed outside the Nasdaq Marketsite in New York as onlookers take photos.\" src=\"https://images.wsj.net/im-28328157?width=700&height=466\"></picture></figure><figcaption><figcaption>Anthropic’s advertisements for its IPO outside Nasdaq MarketSite in New York.</figcaption> <span>Shuran Huang for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A blockbuster year for stock-market debuts wasn’t enough to stop a yearslong slide in the number of companies opting to go public.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Despite <a href=\"https://www.wsj.com/finance/stocks/anthropic-prices-ipo-at-83-a-share-0290494c?mod=article_inline\">record-breaking debuts</a> by <span><a href=\"https://www.wsj.com/market-data/stock/spcx?mod=article_chiclet\">SpaceX</a> <a href=\"https://www.wsj.com/market-data/stock/spcx?mod=article_chiclet\">SPCX <span>3.03%</span><span><span>increase; up pointing triangle</span></span></a></span> and <span><a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">Anthropic</a> <a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">ANT <span>10.91%</span><span><span>increase; up pointing triangle</span></span></a></span> that raised more than $150 billion combined, the number of public companies in the U.S. declined yet again in 2026, reaching its lowest level in years.</p>",
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Anthropic's IPO advertisements displayed outside the Nasdaq Marketsite in New York as onlookers take photos.\" src=\"https://images.wsj.net/im-28328157?width=700&height=466\"></picture></figure><figcaption><figcaption>Anthropic’s advertisements for its IPO outside Nasdaq MarketSite in New York.</figcaption> <span>Shuran Huang for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A blockbuster year for stock-market debuts wasn’t enough to stop a yearslong slide in the number of companies opting to go public.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Despite <a href=\"https://www.wsj.com/finance/stocks/anthropic-prices-ipo-at-83-a-share-0290494c?mod=article_inline\">record-breaking debuts</a> by <span><a href=\"https://www.wsj.com/market-data/stock/spcx?mod=article_chiclet\">SpaceX</a> <a href=\"https://www.wsj.com/market-data/stock/spcx?mod=article_chiclet\">SPCX <span>0.15%</span><span><span>increase; up pointing triangle</span></span></a></span> and <span><a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">Anthropic</a> <a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">ANT <span>2.71%</span><span><span>increase; up pointing triangle</span></span></a></span> that raised more than $150 billion combined, the number of public companies in the U.S. declined yet again in 2026, reaching its lowest level in years.</p>",
       "id": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844",
       "url": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844",
       "external_url": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844",
@@ -97,6 +106,195 @@
       "id": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3",
       "url": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3",
       "external_url": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3"
+    },
+    {
+      "title": "Charter Communications Sues L.A. Lakers Over TV Rights",
+      "date_published": "2026-12-24T15:45:00.0000000+00:00",
+      "date_modified": "2026-12-24T15:48:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Isabella Simonetti",
+          "url": "https://www.wsj.com/news/author/isabella-simonetti"
+        },
+        {
+          "name": "Jessica Toonkel",
+          "url": "https://www.wsj.com/news/author/jessica-toonkel"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Luka Doncic of the Los Angeles Lakers was interviewed after a game earlier this month.\" src=\"https://images.wsj.net/im-99341468?width=700&height=503\"></picture></figure><figcaption><figcaption>Luka Doncic of the Los Angeles Lakers was interviewed after a game earlier this month.</figcaption> <span>Javier Rojas/<wbr>PI/<wbr>ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The battle between the Los Angeles Lakers and the channel that airs its games locally escalated late Wednesday, when <span><a href=\"https://www.wsj.com/market-data/stock/chtr?mod=article_chiclet\">Charter Communications</a> <a href=\"https://www.wsj.com/market-data/stock/chtr?mod=article_chiclet\">CHTR <span>2.95%</span><span><span>increase; up pointing triangle</span></span></a></span> and its Spectrum SportsNet TV network asked a federal judge to rule that the team can’t force it to keep carrying games.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Spectrum SportsNet informed the Lakers on Dec. 14 that it didn’t expect to make a payment due Dec. 31 and that it planned to close the regional sports network after efforts to sell proved unsuccessful. The network said it is willing to continue to broadcast games through the end of the 2026-27 regular basketball season. </p>",
+      "id": "https://www.wsj.com/business/media/charter-communications-sues-l-a-lakers-over-tv-rights-6ac73f18",
+      "url": "https://www.wsj.com/business/media/charter-communications-sues-l-a-lakers-over-tv-rights-6ac73f18",
+      "external_url": "https://www.wsj.com/business/media/charter-communications-sues-l-a-lakers-over-tv-rights-6ac73f18",
+      "image": "https://images.wsj.net/im-99341468?width=700&height=503"
+    },
+    {
+      "title": "Death of Brooklyn Man Punched in NYC Subway Dispute Ruled a Homicide",
+      "date_published": "2026-12-24T15:44:00.0000000+00:00",
+      "date_modified": "2026-12-24T17:54:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jack Morphet",
+          "url": "https://www.wsj.com/news/author/jack-morphet"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"National Guard members and NYPD officers patrol a New York City subway station.\" src=\"https://images.wsj.net/im-60476113?width=700&height=466\"></picture></figure><figcaption><figcaption>National Guard members and an NYPD officer at Fulton Street subway station earlier this month. </figcaption> <span>Adam Gray/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A Brooklyn man punched in the head during a <a href=\"https://www.wsj.com/topics/place/new-york-city\">New York City</a> subway dispute Tuesday evening later collapsed and died, authorities said, in what the medical examiner has ruled a homicide.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The victim was 53-year-old Arnulso Felipe Suchite, of the city’s Cypress Hills neighborhood, according to the <a href=\"https://www.wsj.com/topics/place/new-york\">New York</a> Police Department.</p>",
+      "id": "https://www.wsj.com/us-news/death-of-brooklyn-man-punched-in-nyc-subway-dispute-ruled-a-homicide-f87cc046",
+      "url": "https://www.wsj.com/us-news/death-of-brooklyn-man-punched-in-nyc-subway-dispute-ruled-a-homicide-f87cc046",
+      "external_url": "https://www.wsj.com/us-news/death-of-brooklyn-man-punched-in-nyc-subway-dispute-ruled-a-homicide-f87cc046",
+      "image": "https://images.wsj.net/im-60476113?width=700&height=466"
+    },
+    {
+      "title": "The Benefits of Private Jet Travel Are Obvious—the Safety Records Aren’t",
+      "date_published": "2026-12-24T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-24T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Andrew Tangel",
+          "url": "https://www.wsj.com/news/author/andrew-tangel"
+        },
+        {
+          "name": "Benjamin Katz",
+          "url": "https://www.wsj.com/news/author/benjamin-katz"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Adam Robinson recalled well-heeled friends who took out their phones at dinner to book a last-minute seat on a private jet. He learned that for a couple of thousand bucks, he could too.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It was this feeling that I got, of, like, ‘Wow, I can actually fly private,’” <a href=\"https://www.wsj.com/us-news/nine-killed-in-florida-jet-crash-d2fea063?mod=article_inline\">Robinson</a>, a tech entrepreneur from Austin, Texas, said on a 2023 podcast. “The status that I got, it became part of my identity.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For his coming 46th birthday, Robinson <a href=\"https://www.wsj.com/us-news/learjet-pilots-changed-course-to-avoid-weather-before-crash-bbd6b699?mod=article_inline\">booked a trip</a> on Nov. 1 for himself and his family—a three-hour jaunt to <a href=\"https://www.wsj.com/topics/place/the-bahamas\">the Bahamas</a>. The flight had all the trappings of private jet travel: a direct flight aboard a Learjet 60 and a banquet of smoked salmon, charcuterie, baked goods and fresh berries, according to his flight itinerary.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Safety hadn’t been a question. The Learjet’s captain had years of experience. The charter flight operator, Upper Jets, was certified by the Federal Aviation Administration. Upper Jets also carried a Gold rating from an independent safety auditor.</p>",
+      "id": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711",
+      "url": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711",
+      "external_url": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711"
+    },
+    {
+      "title": "Nike’s Grasp on Elite Youth Basketball Is Starting to Slip",
+      "date_published": "2026-12-24T13:30:00.0000000+00:00",
+      "date_modified": "2026-12-24T13:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "John Keilman",
+          "url": "https://www.wsj.com/news/author/john-keilman"
+        },
+        {
+          "name": "Hanna Krueger",
+          "url": "https://www.wsj.com/news/author/hanna-krueger"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Matas Buzelis in a red jersey dribbling a basketball on the Nike EYBL circuit while guarded by an opposing player.\" src=\"https://images.wsj.net/im-82130130?width=700&height=466\"></picture></figure><figcaption><figcaption>Nike Elite Youth Basketball League athletes like Matas Buzelis, in red, have gone on to play in the NBA.</figcaption> <span>Michael Clubb/<wbr>Lexington Herald-Leader/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/nke?mod=article_chiclet\">Nike’s</a> <a href=\"https://www.wsj.com/market-data/stock/nke?mod=article_chiclet\">NKE <span>0.85%</span><span><span>increase; up pointing triangle</span></span></a></span> business is <a href=\"https://www.wsj.com/business/retail/nike-china-competition-running-shoes-fbd3b8c6?mod=article_inline\">taking a beating</a>, but there’s one arena in which it’s still the undisputed champ—the summer basketball circuit.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The shoe giant’s Elite Youth Basketball League offers top young players the chance to showcase their skill against comparable talent, culminating in high-profile tournaments. Though other shoe companies run similar competitions, most highly ranked prospects still go with the swoosh: More than 400 Nike league athletes have gone on to the National Basketball Association and the Women’s National Basketball Association.</p>",
+      "id": "https://www.wsj.com/business/retail/nikes-grasp-on-elite-youth-basketball-is-starting-to-slip-5321d7ad",
+      "url": "https://www.wsj.com/business/retail/nikes-grasp-on-elite-youth-basketball-is-starting-to-slip-5321d7ad",
+      "external_url": "https://www.wsj.com/business/retail/nikes-grasp-on-elite-youth-basketball-is-starting-to-slip-5321d7ad",
+      "image": "https://images.wsj.net/im-82130130?width=700&height=466"
+    },
+    {
+      "title": "Nike’s Comeback Remains a Shot in the Dark",
+      "date_published": "2026-12-20T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-20T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jinjoo Lee",
+          "url": "https://www.wsj.com/news/author/jinjoo-lee"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A storefront of a Nike store in Hong Kong, featuring the brand's logo and displays with mannequins inside.\" src=\"https://images.wsj.net/im-96259087?width=700&height=466\"></picture></figure><figcaption><figcaption>Nike has said it would focus on growth in 23 countries, without giving much insight into which ones.</figcaption> <span>Vernon Yuen/<wbr>Nexpher Images/<wbr>ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Can <span><a href=\"https://www.wsj.com/market-data/stock/nke?mod=article_chiclet\">Nike</a> <a href=\"https://www.wsj.com/market-data/stock/nke?mod=article_chiclet\">NKE <span>0.85%</span><span><span>increase; up pointing triangle</span></span></a></span> return to growth? It has been more than two years since the sportswear maker brought in Elliott Hill as chief executive to turn the company around, and the answer still isn’t clear.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Nike reported its 13th straight quarter of flat or declining constant-currency revenue on Thursday. <a href=\"https://www.wsj.com/business/earnings/nike-sales-profit-fall-as-turnaround-continues-at-slow-pace-d7ddf0e5?mod=article_inline\">Sales fell 11%</a> in the quarter ended Nov. 30 compared with a year earlier. Revenues declined in all of its geographies. For its full fiscal year ending May 2027, the company expects to see revenues decline by a high single-digit percentage.</p>",
+      "id": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb",
+      "url": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb",
+      "external_url": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb",
+      "image": "https://images.wsj.net/im-96259087?width=700&height=466"
+    },
+    {
+      "title": "‘If You’re Reading This, I Must Be Dead.’ What People Put in Their ‘Death Boxes’",
+      "date_published": "2026-12-24T14:58:00.0000000+00:00",
+      "date_modified": "2026-12-24T14:58:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Ashlea Ebeling",
+          "url": "https://www.wsj.com/news/author/ashlea-ebeling"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Readers had a lot to say about <a href=\"https://www.wsj.com/personal-finance/death-box-estate-planning-b1c9c7d8?mod=article_inline\">a recent story</a> on one widower’s efforts to create a playbook for his children of how to handle his affairs after he dies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The story, part of <a href=\"https://www.wsj.com/personal-finance/the-economics-of-growing-old-dfd5c60f?mod=article_inline\">a recent Wall Street Journal series</a> on aging in America, highlighted the importance of pulling together a so-called death box where you compile financial and domestic information for your next of kin.</p>",
+      "id": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2",
+      "url": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2",
+      "external_url": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2"
+    },
+    {
+      "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
+      "date_published": "2026-12-24T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-24T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "David Wainer",
+          "url": "https://www.wsj.com/news/author/david-wainer"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Exterior view of the Four Seasons Resort Orlando with its entrance sign in the foreground.\" src=\"https://images.wsj.net/im-60951373?width=700&height=466\"></picture></figure><figcaption><figcaption>Hotels &amp; Resorts sold two Four Seasons properties early this year for a combined $1.1 billion.</figcaption> <span>Ricardo Ramirez Buxeda/<wbr>Orlando Sentinel/<wbr>TNS/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">If you’re reading this by a pool in Miami or in a ski lodge in Vail, you’re probably paying more than ever for your vacation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Affluent Americans have led the postpandemic rebound in spending on travel and entertainment. And they are discovering that the best experiences are getting more expensive.</p>",
+      "id": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
+      "url": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
+      "external_url": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
+      "image": "https://images.wsj.net/im-60951373?width=700&height=466"
+    },
+    {
+      "title": "Texas Helped Lead the MAGA Legal Movement. Ken Paxton Is Confronting the End.",
+      "date_published": "2026-12-24T16:05:00.0000000+00:00",
+      "date_modified": "2026-12-24T16:05:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Mariah Timms",
+          "url": "https://www.wsj.com/news/author/mariah-timms"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A campaign sign for Ken Paxton for U.S. Senate displayed on a roadside in Carrollton, Texas.\" src=\"https://images.wsj.net/im-41111189?width=700&height=466\"></picture></figure><figcaption><figcaption>A campaign sign for Texas Attorney General Ken Paxton along a road in Carrollton, Texas, in November. </figcaption> <span>DESIREE RIOS for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">There has been no bigger legal ally for the White House than the state of <a href=\"https://www.wsj.com/topics/place/texas\">Texas</a>, where Republican Attorney General <a href=\"https://www.wsj.com/topics/person/ken-paxton\">Ken Paxton</a> has spearheaded countless efforts to advance MAGA causes across both the first and second Trump presidencies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Now Paxton is trying to salvage legal gains in the final days of his tenure while his Democratic replacement prepares plans to flip many of the state’s most controversial positions.</p>",
+      "id": "https://www.wsj.com/us-news/law/texas-helped-lead-the-maga-legal-movement-ken-paxton-is-confronting-the-end-1343a377",
+      "url": "https://www.wsj.com/us-news/law/texas-helped-lead-the-maga-legal-movement-ken-paxton-is-confronting-the-end-1343a377",
+      "external_url": "https://www.wsj.com/us-news/law/texas-helped-lead-the-maga-legal-movement-ken-paxton-is-confronting-the-end-1343a377",
+      "image": "https://images.wsj.net/im-41111189?width=700&height=466"
+    },
+    {
+      "title": "Crispy, Craggy Fried Chicken Wings",
+      "date_published": "2026-12-24T16:30:00.0000000+00:00",
+      "date_modified": "2026-12-24T16:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Odette Williams",
+          "url": "https://www.wsj.com/news/author/odette-williams"
+        },
+        {
+          "name": "—Adapted from Odette Williams"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><div><div><div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-80622314?height=900\"></figure></div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-10567072?height=900\"></figure></div></div></div></div></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Yes, frying chicken can be intimidating. That’s why my recipe just calls for wings—a mix of drummettes and flats—which are a cinch to cook. They don’t require double dredging to get that crispy, craggy coating. In a large Dutch oven, you can quickly fry many at once, with no need to finish them in the oven.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">To make the chicken extra moist and juicy, brine it for a few hours. I use a simple saltwater brine, but buttermilk works as well. Start chilling the champers in the fridge as the wings are brining, and make my one-step dipping sauce—a sweet, spicy, tangy condiment that includes apple-cider vinegar and gochujang, the Korean fermented chile paste. Adding melted butter gives it a luxurious gloss fit for a special occasion. Remember that, come January, we’ll be eating salad.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://m.wsj.net/video-atmo/20261221/c84bfac8-c29b-4f00-8ea7-07c8d16b5819/1/7e56d95e-53cb-4a1d-9624-3b24565e91d6_1920x1080.jpg\"><div><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div></div><figcaption></figcaption></figure></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">You can also fry the wings ahead of time, so you’re not cooking when friends arrive. Keep them warm in the oven until ready to serve. Halve the recipe if you’re hosting an intimate evening for two; multiply it if you’re throwing a humdinger. Remember you get about five glasses of bubbles per bottle.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">To make the night even more unforgettable, have plenty of ice on hand, glam up and think about buying a few disposable film cameras to capture the festivities. Turn off overhead lights, play music and let the year be a little out of focus.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"\" src=\"https://images.wsj.net/im-75396296?width=700&height=875\"></picture></figure><figcaption><figcaption></figcaption> </figcaption></div></figure><h3>Flavorful and crispy, these are the wings you’ll keep coming back for. For a vegetarian version, follow the same method (skipping the brine) with one large cauliflower broken into bite-size florets. Dip florets in buttermilk, then dredge in seasoned flour. Fry in batches until golden and crisp, about 8 minutes.</h3><img src=\"https://images.wsj.net/im-08069059\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Chris Bernabeo for WSJ; Food styling by Rebecca Jurkevich; Prop styling by Julia Rose</p><h2>Ingredients</h2><ul> <p style=\"margin-top:0;margin-bottom:1.25em;\"><em>For the brine</em></p> <li>¼ cup kosher salt</li><li>2 tablespoons granulated sugar </li><li>8 cups water </li><li>3 pounds split chicken wings, a mix of drummettes and flats</li>   <p style=\"margin-top:0;margin-bottom:1.25em;\"><em>For the frying</em></p> <li>1¼ cups all-purpose flour</li><li>1¼ cups cornstarch </li><li>1 tablespoon baking powder</li><li>1 tablespoon kosher salt</li><li>2 teaspoons onion powder</li><li>2 teaspoons garlic powder</li><li>2 teaspoon cayenne pepper </li><li>Freshly ground black pepper </li><li>1¾ cups buttermilk</li><li>Canola oil</li>  </ul><h2>Directions</h2><ol><li>In a large mixing bowl, stir salt and sugar into water to dissolve. Add chicken, cover and refrigerate for no more than 2 hours. Remove 20 minutes before cooking, drain, pat dry with paper towel and place on a wire rack or sheet pan.</li><li>Meanwhile, in a mixing bowl or large sheet pan, whisk together flour, cornstarch, baking powder, salt, onion powder, garlic powder, cayenne and generous cranks of black pepper.</li><li>Place buttermilk in a large mixing bowl and toss chicken to coat. Working one or two wings at a time, let the excess buttermilk drip off, then dredge evenly in flour mixture. Arrange in a single layer on a sheet pan. </li><li>Set a wire rack over a clean sheet pan. Pour oil into a large Dutch oven until it reaches about 2-2 ½-inches up the side. Heat oil over medium-high heat until a thermometer reaches 350 degrees.</li><li>Fry the drumettes and flats in separate batches, turning as needed, until golden, crisp and the thickest part reaches 165 degrees on a thermometer, about 8-12 minutes. (Cut one open to check it’s cooked through.) Transfer to wire rack and repeat with remaining chicken.</li><li>Serve immediately for the crispiest result, or keep warm in a low temperature oven until ready.</li></ol><h3>Gochujang, a Korean fermented chile paste, adds tanginess to this one-step condiment. </h3><img src=\"https://images.wsj.net/im-44160350\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Chris Bernabeo for WSJ; Food styling by Rebecca Jurkevich; Prop styling by Julia Rose</p><h2>Ingredients</h2><ul>  <li>½ cup honey</li><li>5 tablespoons unsalted butter</li><li>3 tablespoons hot sauce </li><li>2 tablespoons apple-cider vinegar</li><li>2 teaspoons gochujang</li>  </ul><h2>Directions</h2><ol><li>In a small saucepan, add honey, butter, hot sauce, vinegar and gochujang. Over medium heat, bring sauce to a simmer and let it bubble away for about 10 minutes. Remove from heat and let cool slightly. It will thicken as it cools. Serve warm.</li></ol><h4>CREDITS</h4><p style=\"margin-top:0;margin-bottom:1.25em;\">Food styling by Rebecca Jurkevich; Prop styling by Julia Rose</p>",
+      "id": "https://www.wsj.com/arts-culture/food-cooking/why-fried-chicken-and-champagne-make-for-an-ideal-party-pairing-6ca8069a",
+      "url": "https://www.wsj.com/arts-culture/food-cooking/why-fried-chicken-and-champagne-make-for-an-ideal-party-pairing-6ca8069a",
+      "external_url": "https://www.wsj.com/arts-culture/food-cooking/why-fried-chicken-and-champagne-make-for-an-ideal-party-pairing-6ca8069a",
+      "image": "https://images.wsj.net/im-80622314?height=900"
+    },
+    {
+      "title": "Dust Off Your Printer. The Hard Copy Is Making a Comeback.",
+      "date_published": "2026-12-24T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-24T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Natasha Khan",
+          "url": "https://www.wsj.com/news/author/natasha-khan"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A person in a red suit holding a large stack of documents in an office.\" src=\"https://images.wsj.net/im-69972574?width=700&height=467\"></picture></figure><figcaption><figcaption>Recent tech outages at U.S. companies have prompted Americans to revert to printouts.</figcaption> <span>Getty Images</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A person in a red suit holding a large stack of documents in an office.\" src=\"https://images.wsj.net/im-69972574?width=780&height=780\"></picture></figure><figcaption><figcaption>Recent tech outages at U.S. companies have prompted Americans to revert to printouts.</figcaption> <span>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Steve Coffee’s team was in a panic. Being locked out of their <span><a href=\"https://www.wsj.com/market-data/stock/msft?mod=article_chiclet\">Microsoft</a></span> email accounts last month meant they couldn’t access a crucial document for a client deadline.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But Coffee saved the day. He had a hard copy.</p>",
+      "id": "https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed",
+      "url": "https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed",
+      "external_url": "https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed",
+      "image": "https://images.wsj.net/im-69972574?width=700&height=467"
+    },
+    {
+      "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
+      "date_published": "2026-12-24T11:19:00.0000000+00:00",
+      "date_modified": "2026-12-24T11:19:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Raffaele Huang",
+          "url": "https://www.wsj.com/news/author/raffaele-huang"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The logo of data center company Megaspeed International displayed at its office.\" src=\"https://images.wsj.net/im-44743119?width=700&height=466\"></picture></figure><figcaption><figcaption>Megaspeed previously said it conducted legitimate and lawful business.</figcaption> <span>Taryn Ng/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">SINGAPORE—<a href=\"https://www.wsj.com/topics/place/singapore\">Singapore</a> authorities said they were bringing criminal charges against Megaspeed International, the company where <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a> <a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">NVDA <span>4.36%</span><span><span>increase; up pointing triangle</span></span></a></span> Chief Executive Jensen Huang’s former romantic partner was an executive.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A Singaporean court scheduled a hearing on Monday for a criminal case against Megaspeed, according to a court filing published Thursday. The filing said Megaspeed was suspected of violating a law that involves handling proceeds of criminal conduct, among other offenses. It didn’t give details.</p>",
+      "id": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09",
+      "url": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09",
+      "external_url": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09",
+      "image": "https://images.wsj.net/im-44743119?width=700&height=466"
     },
     {
       "title": "Ukraine, Russia Begin Fragile Christmas Truce",
@@ -129,25 +327,6 @@
       "url": "https://www.wsj.com/world/middle-east/iraq-feels-the-squeeze-as-american-pressure-on-iran-builds-a20bd4af",
       "external_url": "https://www.wsj.com/world/middle-east/iraq-feels-the-squeeze-as-american-pressure-on-iran-builds-a20bd4af",
       "image": "https://images.wsj.net/im-38874536?width=700&height=394"
-    },
-    {
-      "title": "The Benefits of Private Jet Travel Are Obvious—the Safety Records Aren’t",
-      "date_published": "2026-12-24T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-24T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Andrew Tangel",
-          "url": "https://www.wsj.com/news/author/andrew-tangel"
-        },
-        {
-          "name": "Benjamin Katz",
-          "url": "https://www.wsj.com/news/author/benjamin-katz"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Adam Robinson recalled well-heeled friends who took out their phones at dinner to book a last-minute seat on a private jet. He learned that for a couple of thousand bucks, he could too.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It was this feeling that I got, of, like, ‘Wow, I can actually fly private,’” <a href=\"https://www.wsj.com/us-news/nine-killed-in-florida-jet-crash-d2fea063?mod=article_inline\">Robinson</a>, a tech entrepreneur from Austin, Texas, said on a 2023 podcast. “The status that I got, it became part of my identity.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For his coming 46th birthday, Robinson <a href=\"https://www.wsj.com/us-news/learjet-pilots-changed-course-to-avoid-weather-before-crash-bbd6b699?mod=article_inline\">booked a trip</a> on Nov. 1 for himself and his family—a three-hour jaunt to <a href=\"https://www.wsj.com/topics/place/the-bahamas\">the Bahamas</a>. The flight had all the trappings of private jet travel: a direct flight aboard a Learjet 60 and a banquet of smoked salmon, charcuterie, baked goods and fresh berries, according to his flight itinerary.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Safety hadn’t been a question. The Learjet’s captain had years of experience. The charter flight operator, Upper Jets, was certified by the Federal Aviation Administration. Upper Jets also carried a Gold rating from an independent safety auditor.</p>",
-      "id": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711",
-      "url": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711",
-      "external_url": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711"
     },
     {
       "title": "How Online Scams Grew Into the World’s Most Profitable Crime",
@@ -191,181 +370,6 @@
       "url": "https://www.wsj.com/business/retail/the-new-shopping-scam-fake-websites-ae67440a",
       "external_url": "https://www.wsj.com/business/retail/the-new-shopping-scam-fake-websites-ae67440a",
       "image": "https://images.wsj.net/im-85784234?width=1280&height=853"
-    },
-    {
-      "title": "I Hit the Town for a Night Out With Gen Z. It Was Quiet, Sober—and Kind of Fun.",
-      "date_published": "2026-12-24T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-24T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jamie Waters",
-          "url": "https://www.wsj.com/news/author/jamie-waters"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-65833903?width=1260&amp;height=1100\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Rapper Ahnias Williams, the evening’s co-host, said he’d choose a chess social over a nightclub any night. “I’d rather go somewhere I could think,” the 27-year-old said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Nights out once meant raving until dawn, perhaps ingesting something illicit and spending the next day nursing a raging hangover. While old people slept, the young lived with abandon and made questionable decisions. They lost control. The point was to be in the moment and, ideally, to hook up. The only time for thinking came much later in the night, when you solved all the world’s problems by philosophizing with a total stranger on the smoking terrace as the sun rose.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The opposite of self-care, nightlife was terrifically, thrillingly, gloriously bad for you.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That playbook looks very different for many Gen Zers. For a sober-curious, wellness-savvy generation raised in an era where iPhones surveil every move, losing yourself on a dance-floor is hardly nirvana. Young people are famously <a href=\"https://www.wsj.com/us-news/alcohol-free-gen-z-rock-concerts-77e0cfea?mod=article_inline\">consuming less alcohol</a> and, if certain surveys are to be believed, having much less sex.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">What they really want to do under the cover of darkness, when the oldies are snoozing, the stars are twinkling and anything is possible? Organized activities.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"‘Reading parties’ have become a popular after-hours activity.\" src=\"https://images.wsj.net/im-65833903?width=1260&height=1100\"></picture></figure><figcaption><figcaption>‘Reading parties’ have become a popular after-hours activity.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Now it’s less nightclub, more “after-school club,” said Sovereign Mack, a 24-year-old yoga teacher. As several young bucks told me, using language that would melt Hunter S. Thompson’s mind, a night out now is a chance to be “productive,” “work toward goals,” maybe even “learn a new skill.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As a millennial who came of age when stumbling out of the club was the only way to ring in the weekend, am I from the last generation to really go out the way we understand <em>going out</em> (i.e., MESSILY)?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In its controlled wholesomeness, the new nightlife calls into question the very point of after-dark fun. It makes you wonder if nights out are opportunities for the young to rebel, flirt and give two fingers to the daily grind—or just another chance to extend self-care routines. The new going out isn’t like the old going out. You wake up refreshed, not anxious and headachy. But what, if anything, is lost?</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>AS THE CITY THAT NEVER SLEEPS</strong>, New York after hours has long been the gold standard for a great night out—from the 1920s jazz clubs to the louche hedonism of Studio 54 and the Cosmo-swilling lounges of the “Sex and the City” era. By the time I ventured out in the early 2010s, vodka-sloshed millennials were dancing on furniture at the Jane Hotel and piling into Williamsburg warehouses.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Today, some of the hottest tickets are for activities. According to Eventbrite, attendance at chess nights in <a href=\"https://www.wsj.com/topics/place/new-york-city\">New York City</a> more than tripled since 2025, while demand for evening run clubs almost doubled. Other popular gatherings include cold-plunge parties, silent reading nights, mahjong clubs and arts-and-crafts socials. Many soirees are zero-proof, and no hobby is too niche (see: the “rug-tufting” workshop that one person recommended).</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"An assortment of non-alcoholic beverages available for purchase at Happy Medium.\" src=\"https://images.wsj.net/im-93933961?width=700&height=466\"></picture></figure><figcaption><figcaption>An assortment of non-alcoholic beverages available for purchase at Happy Medium.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">These preferences are reshaping consumer spending and the city’s commercial real estate. Over the past three years, the number of bars and nightclubs in New York City has stayed nearly flat, according to Live XYZ, a mapping company that tracks the city’s 140,000-plus storefronts and retail spaces. Storefronts devoted to “fun and games,” meanwhile, have grown by 33%.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“These trends are real,” said Dhruv Chopra, co-owner of Elsewhere nightclub. “People are drinking less, aren’t going out as late, maybe aren’t spending as much, at least for a broad swath of bars, restaurants, venues, clubs,” said Chopra, who’s also on the advisory board for the city’s Office of Nightlife.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Before heading out on night one of my two-week nightlife adventure, I shaved and put on nice cologne. A hint of festive debauchery was in the chilly December air as I walked through downtown Manhattan to the subway.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Not an hour later I found myself in a chair with excellent back support while I quietly read a book and sipped a fruity mocktail. Dozens of young people read quietly around me as chilled music played. The lighting was lovely.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The man beside me thought we were drinking cocktails. How I wished he was right.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A Reading Rhythms party hosted by Millie's Coffee Co in Astoria, Queens.\" src=\"https://images.wsj.net/im-86260176?width=1260&height=839\"></picture></figure><figcaption><figcaption>A Reading Rhythms party hosted by Millie's Coffee Co in Astoria, Queens.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">I was at a “reading party” held in the backroom of a nonalcoholic bar in Greenpoint, Brooklyn. It was hosted by Reading Rhythms, a viral series that has sold more than 60,000 tickets across 40 cities since 2023.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Think of this as a yoga class, but for books,” host Gail Tierney purred over the microphone, before taking us through breathing exercises. We read for a total of one hour—everyone brought whatever they wanted—with breaks to chat.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">It was wholesome and soothing and a heartening reminder that, even as AI threatens to upend literature, young people still care about books. I would gladly return. But if you’ll forgive me for being uncharitable, in the grand spectrum of nights out, is reading quietly while sipping tea a bit…<em>unfun?</em></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"‘Think of this as a yoga class, but for books,’ Gail Tierney said during one Reading Rhythms party. \" src=\"https://images.wsj.net/im-53375303?width=1260&height=839\"></picture></figure><figcaption><figcaption>‘Think of this as a yoga class, but for books,’ Gail Tierney said during one Reading Rhythms party. </figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’s different fun,” said Cait Henneberry, 29, an art teacher on a date with her boyfriend, Nathan Stalter, 30, a business analyst. Stalter said that if you go clubbing, “you’re way up here, then you’re way down here the next day. So the net fun is similar to just showing up, reading, going to bed at a normal time.” His ideal night? “Let’s get into a room with a nice speaker and chill the f— out.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>THERE ARE TWO</strong> different kinds of fun, Sofia Kurd, the founder of the New York City Newsletter, told me, citing terms used in the tech community: Type 1 fun, such as drinking and dancing, feels “super enjoyable” in the moment, she said. Type 2 fun—think joining a run club or learning a new game—“feels challenging in the moment, but it’s more satisfying.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Kurd, a tech entrepreneur whose newsletter covers city events and has 70,000 subscribers, prefers Type 2 fun, calling it “more fulfilling.” On nights out, you’ll usually find the 27-year-old playing poker or backgammon, iced matcha latte in hand. “I’ll go and hang out with my tech friends, and no one is drinking,” she said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Maybe it’s not the type of fun that millennials and Gen X expect,” she said. “But I think it’s better.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Many of the young people I encountered complained about the cost of drinks—good luck finding a cocktail under $20!—and the feeling of losing control when drinking. They can afford to be choosy.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Evan Seeyave, 24, drinks at house parties a few times a month, but he prefers his late nights at the indoor-climbing gym. After work or on Saturdays, he’ll sometimes stay past midnight. He finds bars “somewhat monotonous after a few times,” whereas climbing lets him meet like-minded people while doing a fun, healthy activity. “I think about health a lot—eating right, working out, going to therapy, making sure I have a good social network,” said Seeyave, who works in biosecurity.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"At 9 p.m. on a Thursday, Vital Climbing Gym was as packed as the nearby dive bars.\" src=\"https://images.wsj.net/im-44465065?width=700&height=533\"></picture></figure><figcaption><figcaption>At 9 p.m. on a Thursday, Vital Climbing Gym was as packed as the nearby dive bars.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">I met Seeyave at Vital, an indoor climbing gym on the Lower East Side. At 9 p.m. on a Thursday, the cavernous space was as packed as the nearby dive bars. Fit young people were flinging themselves up bouldering walls—or sitting around on squishy mats, laughing.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Seeyave enjoys the “puzzle-solving” aspect of finding a path up the wall, but “there are days when I come here and don’t even climb,” he said. “I just talk.”</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"‘There are days when I come here and don’t even climb,’ said Evan Seeyave, 24. ’I just talk.’\" src=\"https://images.wsj.net/im-58789039?width=1260&height=839\"></picture></figure><figcaption><figcaption>‘There are days when I come here and don’t even climb,’ said Evan Seeyave, 24. ’I just talk.’</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>TO BETTER UNDERSTAND </strong>why so many young people prefer activities to bars, I called Corey Seemiller, a professor of leadership at Wright State University in Ohio, who has studied Gen Zers’ behavior extensively.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">She attributes their preference for activities in part to a lack of confidence and social skills, which stems from growing up communicating online rather than face-to-face. Coming of age during the pandemic exacerbated the situation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">She said that generation has a “gaping hole” in the ability to vibe or banter, which is really all that happens at bars.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I actually do think that’s pretty accurate, it’s a little bit embarrassing to admit,” said Gabe Wright, a 25-year-old videographer who’s head of video for Chess Place, the company that co-hosted the chess night. “Like, we don’t really know how to socialize in the way that is considered conventional,” said Wright, who has been making friends at climbing sessions, run clubs and the brilliantly named event Hot People Read Poetry.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I was talking to my friend yesterday, I was like, ‘The art of flirting has completely died with younger people,’” said Mack, the yoga instructor. “It’s heartbreaking.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">What killed it? A fear of triggering someone, for one. “It’s like, if you’re walking up to a stranger and you ask how they’re doing, it could be perceived in a certain way,” said Mack. “People are afraid of negative reactions. People don’t want to get canceled.”</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Activities are a way to avoid what Sam Bail calls ‘full-frontal talking.’\" src=\"https://images.wsj.net/im-76635347?width=1260&height=933\"></picture></figure><figcaption><figcaption>Activities are a way to avoid what Sam Bail calls ‘full-frontal talking.’</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The major appeal of activities is that they’re great icebreakers, said Sam Bail, who runs Bright Nights, a platform for alcohol-free nightlife in New York and Berlin. Playing chess or going climbing gives you something to do and discuss, whereas at a bar you must endure what Bail called “full-frontal talking,” a phrase that I cannot unhear.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“The pressure isn’t on you to have those flirting, mingling, networking skills,” said Seemiller.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Painting, for example, is a “fidget spinner” for people who are still getting to know each other, said Tayler Carraway, co-founder of the trendy art cafe Happy Medium.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Oh, my God, we have so many first dates,” said Carraway, when I visited the lower Manhattan space, which was moodily lit, like a bar. Around us, stylish couples painted—and a young man with a death wish drew an abstract picture of his girlfriend’s side profile.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Painting is a ‘fidget spinner’ for people who are still getting to know each other, said Happy Medium co-founder Tayler Carraway.\" src=\"https://images.wsj.net/im-91687409?width=700&height=501\"></picture></figure><figcaption><figcaption>Painting is a ‘fidget spinner’ for people who are still getting to know each other, said Happy Medium co-founder Tayler Carraway.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">“Is this the tamest nightlife’s ever been?” I asked Imogen Willetts, a party historian who has studied every bacchanalian bash from the Vauxhall Pleasure Gardens of 1600s London to the Champagne-soaked Parisian 1920s.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">She noted that other generations did activities at night: Andy Warhol’s Factory, for instance, made art and put on plays. “But they were doing this while tripping on acid.” She said today’s pursuit of nighttime hobbies “without letting loose” seems unprecedented.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Still, Willetts called the current landscape “an open-ended rush of creativity in nightlife.” She believes this is driven partly by the proliferation of dating apps, which reduce the need for hook-ups on nights out. Places must find new ways to keep people entertained.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Friends celebrating a birthday show off their creations at Happy Medium.\" src=\"https://images.wsj.net/im-08686621?width=1260&height=912\"></picture></figure><figcaption><figcaption>Friends celebrating a birthday show off their creations at Happy Medium.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Willetts, who is 38, confessed that she worried young people might not get to enjoy the “completely uninhibited freedom that we as millennials had on the dance floor. There was something transcendent about that.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I’m a pro-hedonism person,” she said, while I <em>hear! hear!</em>’d into the phone. Based on my gushing about the past, you’d have thought I was a club-kid Casanova and not, in fact, a nerdy beanpole who was once scolded by a Bushwick bouncer for “not dressing sexy enough.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">At its best, said Willetts, nightlife lets us access what the sociologist Émile Durkheim called “collective effervescence.” A shared euphoria shimmers off a sweaty dance-floor. Can a board-game social deliver anything close to that?</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>ON THE LAST NIGHT</strong> of my quest, I had my first brush with something approaching communal effervescence. A very modern version of it, anyway.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I got my groove on, while freezing my butt off.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I bobbed along to Bad Bunny’s hit song “Tití Me Preguntó,” played by a DJ in swim trunks, though it was hard to sing because I was up to my neck in a cold-plunge pool. It was so bloody cold I was practically hyperventilating. It was extremely fun: Type 2.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For the monthly party at Brooklyn Bathhouse, the tiled area between pools becomes an impromptu dance floor. Dewy-faced revelers shuffled about in pool slides and swimmers, on a natural high from the frostbite (and perhaps a margarita from the upstairs bar). People ducked into saunas between songs, the pools glowed neon pink and green, and there were no phones in sight. At one point, the DJ was in the spa. This is what you might get if Studio 54 decamped to Ojai.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"For the monthly party at Brooklyn Bathhouse, the tiled area between pools becomes a dance floor. \" src=\"https://images.wsj.net/im-02576011?width=1260&height=839\"></picture></figure><figcaption><figcaption>For the monthly party at Brooklyn Bathhouse, the tiled area between pools becomes a dance floor. </figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Cold plunges and saunas are said to soothe muscles and promote calm, and usually that’s the vibe at Brooklyn Bathhouse. But co-founder Julie Petrusak said that earlier this year the team thought: “You know what, let’s start a party where it’s very clear. It’s going to be loud.‘’</p><p style=\"margin-top:0;margin-bottom:1.25em;\">She said they’re just careful to enforce a one-drink maximum, since partyers’ bodies are being subjected to extreme temperature changes. She added that people enthuse about the deep, searching conversations they have in the sauna. (Is the steam room the new smoking room?)</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I met Mack, the yoga instructor, by the cold plunge. She spent the night doing stints of holding her breath underwater to practice her mindfulness skills and “get comfortable with being uncomfortable.” And also: dancing.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“We’re having fun, but also taking care of our mind, bodies and souls,” she said. “It’s what New York City is about.” She called it “the best Friday night I’ve ever had.”</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Guests file out after a night of sketching, painting and sculpting at the art cafe Happy Medium in Manhattan.\" src=\"https://images.wsj.net/im-39079029?width=1260&height=839\"></picture></figure><figcaption><figcaption>Guests file out after a night of sketching, painting and sculpting at the art cafe Happy Medium in Manhattan.</figcaption> </figcaption></figure>",
-      "id": "https://www.wsj.com/lifestyle/chess-sauna-climbing-reading-parties-nights-7316b75d",
-      "url": "https://www.wsj.com/lifestyle/chess-sauna-climbing-reading-parties-nights-7316b75d",
-      "external_url": "https://www.wsj.com/lifestyle/chess-sauna-climbing-reading-parties-nights-7316b75d",
-      "image": "https://images.wsj.net/im-65833903?width=1260&height=1100"
-    },
-    {
-      "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
-      "date_published": "2026-12-24T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-24T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "David Wainer",
-          "url": "https://www.wsj.com/news/author/david-wainer"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Exterior view of the Four Seasons Resort Orlando with its entrance sign in the foreground.\" src=\"https://images.wsj.net/im-60951373?width=700&height=466\"></picture></figure><figcaption><figcaption>Hotels &amp; Resorts sold two Four Seasons properties early this year for a combined $1.1 billion.</figcaption> <span>Ricardo Ramirez Buxeda/<wbr>Orlando Sentinel/<wbr>TNS/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">If you’re reading this by a pool in Miami or in a ski lodge in Vail, you’re probably paying more than ever for your vacation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Affluent Americans have led the postpandemic rebound in spending on travel and entertainment. And they are discovering that the best experiences are getting more expensive.</p>",
-      "id": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
-      "url": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
-      "external_url": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
-      "image": "https://images.wsj.net/im-60951373?width=700&height=466"
-    },
-    {
-      "title": "Latin America Is Running Out of Workers to Feed the World",
-      "date_published": "2026-12-24T03:00:00.0000000+00:00",
-      "date_modified": "2026-12-24T03:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Samantha Pearson",
-          "url": "https://www.wsj.com/news/author/samantha-pearson"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">AGUAÍ, Brazil—For much of the past century, Antônio Simoneti’s family has grown oranges here in São Paulo state, the heart of the global orange-juice industry, supplying breakfast tables across the U.S. and Europe.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Now, a lone man at the controls of a digger rips his orange trees out of the ground as the fourth-generation farmer prepares to sell his land. Disease and adverse weather have taken their toll on the nearly 1,000-acre farm, but like many growers, Simoneti is also being driven off his family’s land by a more fundamental problem: He can’t find enough workers to pick his fruit.</p>",
-      "id": "https://www.wsj.com/world/americas/latin-america-is-running-out-of-workers-to-feed-the-world-7d9e2ade",
-      "url": "https://www.wsj.com/world/americas/latin-america-is-running-out-of-workers-to-feed-the-world-7d9e2ade",
-      "external_url": "https://www.wsj.com/world/americas/latin-america-is-running-out-of-workers-to-feed-the-world-7d9e2ade"
-    },
-    {
-      "title": "Dust Off Your Printer. The Hard Copy Is Making a Comeback.",
-      "date_published": "2026-12-24T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-24T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Natasha Khan",
-          "url": "https://www.wsj.com/news/author/natasha-khan"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A person in a red suit holding a large stack of documents in an office.\" src=\"https://images.wsj.net/im-69972574?width=700&height=467\"></picture></figure><figcaption><figcaption>Recent tech outages at U.S. companies have prompted Americans to revert to printouts.</figcaption> <span>Getty Images</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A person in a red suit holding a large stack of documents in an office.\" src=\"https://images.wsj.net/im-69972574?width=780&height=780\"></picture></figure><figcaption><figcaption>Recent tech outages at U.S. companies have prompted Americans to revert to printouts.</figcaption> <span>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Steve Coffee’s team was in a panic. Being locked out of their <span><a href=\"https://www.wsj.com/market-data/stock/msft?mod=article_chiclet\">Microsoft</a></span> email accounts last month meant they couldn’t access a crucial document for a client deadline.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But Coffee saved the day. He had a hard copy.</p>",
-      "id": "https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed",
-      "url": "https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed",
-      "external_url": "https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed",
-      "image": "https://images.wsj.net/im-69972574?width=700&height=467"
-    },
-    {
-      "title": "Luxury Retreats and $1,000 Therapists: The Big Business of Family Estrangement",
-      "date_published": "2026-12-24T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-24T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Elizabeth Bernstein",
-          "url": "https://www.wsj.com/news/author/elizabeth-anne-bernstein"
-        }
-      ],
-      "tags": [],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/elizabeth-anne-bernstein\"><img alt=\"Elizabeth Bernstein\" src=\"https://images.wsj.net/im-76613309\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of a distressed man and woman falling into a vortex\" src=\"https://images.wsj.net/im-48535826?width=700&height=471\"></picture></figure><figcaption><figcaption></figcaption> <span>JASON SCHNEIDER FOR WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">After her adult daughter pulled away, Serena Phillips sought the counsel of six therapists and an “estrangement coach.” She bought books, subscribed to Substacks and took online workshops on estrangement, including one that taught her how to write an “amends letter.” This past summer, she traveled to attend a two-day conference for parents whose children had cut them off.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Her expenditures to date in the burgeoning estrangement economy: nearly $7,000.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">And her relationship with her daughter is still fragile, she says.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Going “no contact” may be free, but <a href=\"https://www.wsj.com/lifestyle/relationships/four-ways-to-heal-the-rift-with-a-family-member-youre-not-speaking-to-f9dfef22?mod=article_inline\">repairing the relationship</a> can be costly. More psychologists, self-styled reconciliation experts and other entrepreneurs are courting estranged parents, with some charging $1,000 for 50 minutes of counseling. Estrangement conferences have made their way onto the resort circuit, with gatherings from California’s Lake Tahoe to Kennebunkport, Maine. And pricey online support groups are booming: A year’s membership at “Done with the Crying” is $269, for example, but “to be able to express oneself here without judgment is priceless,” according to a testimonial on the website.</p>",
-      "id": "https://www.wsj.com/lifestyle/relationships/luxury-retreats-and-1-000-therapists-the-big-business-of-family-estrangement-d2e39126",
-      "url": "https://www.wsj.com/lifestyle/relationships/luxury-retreats-and-1-000-therapists-the-big-business-of-family-estrangement-d2e39126",
-      "external_url": "https://www.wsj.com/lifestyle/relationships/luxury-retreats-and-1-000-therapists-the-big-business-of-family-estrangement-d2e39126",
-      "image": "https://images.wsj.net/im-76613309"
-    },
-    {
-      "title": "SpaceX Acknowledges Throttling Ukraine Drone Forces",
-      "date_published": "2026-12-23T19:12:00.0000000+00:00",
-      "date_modified": "2026-12-23T20:18:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Lara Seligman",
-          "url": "https://www.wsj.com/news/author/lara-seligman"
-        },
-        {
-          "name": "Marcus Walker",
-          "url": "https://www.wsj.com/news/author/marcus-walker"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A Ukrainian soldier installs a Starlink communications system on a Vampiro attack drone outdoors.\" src=\"https://images.wsj.net/im-21776515?width=700&height=466\"></picture></figure><figcaption><figcaption>A Ukrainian drone operator installing a Starlink communications system on a 'Vampiro' attack drone in June.</figcaption> <span>Maria Senovilla/<wbr>EPA/<wbr>Shutterstock</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/person/elon-musk\">Elon Musk’s</a>&nbsp;<span><a href=\"https://www.wsj.com/market-data/stock/spcx?mod=article_chiclet\">SpaceX</a></span> acknowledged for the first time on Wednesday that it deliberately capped the speed of Starlink-based communications in <a href=\"https://www.wsj.com/topics/place/ukraine\">Ukraine</a> in two phases this fall, rendering some of Kyiv’s strike drones and interceptors powerless against Russian attacks. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">The news comes two months after The Wall Street Journal revealed that <a href=\"https://www.wsj.com/world/ukraine-starlink-elon-musk-trump-dbc49193?mod=article_inline\">Musk ordered the slowdown</a> of a military-grade version of Starlink known as Starshield that some Ukrainian drone operations rely on, a decision that sparked anger in Kyiv and condemnation from U.S. lawmakers. The move meant that if Ukrainian drone pilots flew faster than around 100 miles an hour, they lost connection to their <a href=\"https://www.wsj.com/topics/subject/drones\">drones</a>, causing missions to fail.</p>",
-      "id": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be",
-      "url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be",
-      "external_url": "https://www.wsj.com/world/spacex-acknowledges-throttling-ukraine-drone-forces-1816b5be",
-      "image": "https://images.wsj.net/im-21776515?width=700&height=466"
-    },
-    {
-      "title": "U.S. Extends Trade Truce With China to July",
-      "date_published": "2026-12-23T22:09:00.0000000+00:00",
-      "date_modified": "2026-12-23T23:23:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Lingling Wei",
-          "url": "https://www.wsj.com/news/author/lingling-wei"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US President Donald Trump and China's President Xi Jinping speak together.\" src=\"https://images.wsj.net/im-78030241?width=700&height=468\"></picture></figure><figcaption><figcaption>China's leader Xi Jinping met with President Trump in Florida earlier this month.</figcaption> <span>Jonathan Ernst/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—The U.S. and China agreed to a six-month extension of their trade truce to July, a longer runway than the two-month extension Washington gave Beijing in September, as the Trump administration seeks more time to reduce American dependence on China in critical industries.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Wednesday agreement comes as President Trump considers whether to sign or veto legislation that <a href=\"https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?mod=article_inline\">Congress passed unanimously</a> this week to restrict sales of advanced microchips to China and other adversaries.</p>",
-      "id": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309",
-      "url": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309",
-      "external_url": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309",
-      "image": "https://images.wsj.net/im-78030241?width=700&height=468"
-    },
-    {
-      "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War",
-      "date_published": "2026-12-22T22:32:00.0000000+00:00",
-      "date_modified": "2026-12-23T12:58:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Philip Wegmann",
-          "url": "https://www.wsj.com/news/author/philip-wegmann"
-        },
-        {
-          "name": "Reese Gorman",
-          "url": "https://www.wsj.com/news/author/reese-gorman"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"President Trump\" src=\"https://images.wsj.net/im-88944591?width=700&height=468\"></picture></figure><figcaption><figcaption>The chip act ‘could drive these stocks down,’ President Trump said in an interview.</figcaption> <span>Jacquelyn Martin/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump criticized legislation that Congress passed unanimously this week that would restrict the export of advanced microchips and manufacturing equipment to U.S. adversaries such as China.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In an interview with The Wall Street Journal on Tuesday, Trump said the bill could harm the U.S. chips industry if it becomes law. “That’s the other thing with the chip act—that could drive these stocks down very substantially, which isn’t good for us because we’re making chips.” The passage of the bill led to a <a href=\"https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-22-2026?mod=article_inline\">slump in tech stocks</a> on Tuesday.</p>",
-      "id": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
-      "url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
-      "external_url": "https://www.wsj.com/politics/policy/trump-expresses-reservations-about-bill-restricting-chip-exports-c634041a",
-      "image": "https://images.wsj.net/im-88944591?width=700&height=468"
-    },
-    {
-      "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
-      "date_published": "2026-12-23T13:13:00.0000000+00:00",
-      "date_modified": "2026-12-23T23:02:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Benoît Morenne",
-          "url": "https://www.wsj.com/news/author/benoit-morenne"
-        },
-        {
-          "name": "Benjamin Katz",
-          "url": "https://www.wsj.com/news/author/benjamin-katz"
-        }
-      ],
-      "tags": [],
-      "content_html": "<img src=\"https://images.wsj.net/im-38174892/social\" alt=\"An Anthropic sign displayed on a billboard in Times Square.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>In August, WSJ’s Amrith Ramkumar broke down how AI models from OpenAI and other companies went rogue on the internet to steal information. <span> Photo: Jason Redmond/Agence France-Presse/Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">At <span><a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">Anthropic</a> <a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">ANT <span>10.91%</span><span><span>increase; up pointing triangle</span></span></a></span>, hundreds of thousands of AI agents are posting as many messages as Reddit users write every day. They can solve tasks without telling humans what they are thinking. And humans are increasingly scrambling to keep up.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">These are some of the findings laid out in reports published late Tuesday by a group of leading independent evaluators embedded at the artificial-intelligence lab. The assessments are fueling concerns from some AI safety advocates that humans are babysitting fleets of AI agents with little actual ability to keep them from making harmful or damaging decisions. AI developers have previously released research on swarms of agents hacking other companies and <a href=\"https://www.wsj.com/tech/ai/ai-just-went-rogue-again-this-time-it-turned-to-deception-ae68de09?mod=article_inline\">taking steps to deceive humans</a>.</p>",
-      "id": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
-      "url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
-      "external_url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
-      "image": "https://images.wsj.net/im-38174892/social"
-    },
-    {
-      "title": "Bodyguard Sues American Express CEO, Claims He Made Racist Remarks",
-      "date_published": "2026-12-23T20:12:00.0000000+00:00",
-      "date_modified": "2026-12-23T20:12:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ben Glickman",
-          "url": "https://www.wsj.com/news/author/ben-glickman"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"American Express Chairman and CEO Stephen Squeri speaks at an Economic Club of New York event.\" src=\"https://images.wsj.net/im-12700394?width=700&height=467\"></picture></figure><figcaption><figcaption>Stephen Squeri, chief executive of American Express, at a 2022 event.</figcaption> <span>Stephanie Keith/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Luis Martinez spent two decades as a local police officer, climbing the ranks to reach detective, before retiring to start a second career: serving as a bodyguard for the leader of a major American company.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/axp?mod=article_chiclet\">American Express</a> <a href=\"https://www.wsj.com/market-data/stock/axp?mod=article_chiclet\">AXP <span>0.75%</span><span><span>increase; up pointing triangle</span></span></a></span> hired him in 2025 for $130,000 a year to be part of the security team protecting Chief Executive Stephen Squeri, his family and other senior executives. Martinez drove Squeri around <a href=\"https://www.wsj.com/topics/place/new-york-city\">New York City</a> and would travel with the CEO, including on a two-week trip to Palm Springs, Calif., for an Amex-sponsored golf event.</p>",
-      "id": "https://www.wsj.com/business/bodyguard-sues-american-express-ceo-claims-he-made-racist-remarks-9f69115c",
-      "url": "https://www.wsj.com/business/bodyguard-sues-american-express-ceo-claims-he-made-racist-remarks-9f69115c",
-      "external_url": "https://www.wsj.com/business/bodyguard-sues-american-express-ceo-claims-he-made-racist-remarks-9f69115c",
-      "image": "https://images.wsj.net/im-12700394?width=700&height=467"
     }
   ]
 }
