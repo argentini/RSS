@@ -7,6 +7,284 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
+      "title": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
+      "date_published": "2026-12-25T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Rolfe Winkler",
+          "url": "https://www.wsj.com/news/author/rolfe-winkler"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-64429275/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">It has been a rocky couple of months for the world’s biggest tech companies—but not for <span><a href=\"https://www.wsj.com/market-data/stock/aapl?mod=article_chiclet\">Apple</a> <a href=\"https://www.wsj.com/market-data/stock/aapl?mod=article_chiclet\">AAPL <span>0.95%</span><span><span>increase; up pointing triangle</span></span></a></span>. Its secret?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Discipline.</p>",
+      "id": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
+      "url": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
+      "external_url": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
+      "image": "https://images.wsj.net/im-64429275/social"
+    },
+    {
+      "title": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
+      "date_published": "2026-12-25T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Santiago Pérez",
+          "url": "https://www.wsj.com/news/author/santiago-perez"
+        },
+        {
+          "name": "Deborah Acosta",
+          "url": "https://www.wsj.com/news/author/deborah-acosta"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Residents wait for a railbus at a station in Guantánamo, Cuba.\" src=\"https://images.wsj.net/im-80018340?width=700&height=466\"></picture></figure><figcaption><figcaption>Travelers at a rail station in Guantánamo, Cuba, on Wednesday.</figcaption> <span>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">In the Cuban city of Guantánamo, about 10 miles north of the sprawling U.S. Navy base at Guantanamo Bay, residents these days say they sleep with one eye open.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Air-raid sirens sound in the mornings and elementary school children have been practicing taking cover under their desks as the city of around 200,000 braces for the possibility of American military action aimed at toppling the island’s Communist regime.</p>",
+      "id": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
+      "url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
+      "external_url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
+      "image": "https://images.wsj.net/im-80018340?width=700&height=466"
+    },
+    {
+      "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
+      "date_published": "2026-12-24T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-24T04:29:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Alexander Ward",
+          "url": "https://www.wsj.com/news/author/alexander-ward"
+        },
+        {
+          "name": "Vera Bergengruen",
+          "url": "https://www.wsj.com/news/author/vera-bergengruen"
+        },
+        {
+          "name": "Philip Wegmann",
+          "url": "https://www.wsj.com/news/author/philip-wegmann"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A bicycle taxi passes in front of the Havana Capitol.\" src=\"https://images.wsj.net/im-56445709?width=700&height=478\"></picture></figure><figcaption><figcaption>There is mounting concern in Havana that tensions with Washington could escalate.</figcaption> <span>Yamil Lage/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—President Trump is seeking fresh options to force political change in <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a>, prompting U.S. officials to draft proposals that range from killing or capturing senior regime figures to destroying some of the country’s weapons, people familiar with the deliberations said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Other options include targeting the economic lifelines of regime leaders, measures to weaken Cuba’s police state, and an expansion of the existing U.S. embargo, according to one person.</p>",
+      "id": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f",
+      "url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f",
+      "external_url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f",
+      "image": "https://images.wsj.net/im-56445709?width=700&height=478"
+    },
+    {
+      "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
+      "date_published": "2026-12-25T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-25T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Peter Rudegeair",
+          "url": "https://www.wsj.com/news/author/peter-rudegeair"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Dmitry Balyasny, co-founder and chief investment officer of Balyasny Asset Management, sits in a blue suit for an interview.\" src=\"https://images.wsj.net/im-88924859?width=700&height=467\"></picture></figure><figcaption><figcaption>Dmitry Balyasny is co-founder, chief investment officer and managing partner at Balyasny Asset Management.</figcaption> <span>Jeenah Moon/<wbr>Bloomberg</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The most popular style of hedge fund prizes resiliency and versatility in returns. Many of its practitioners struggled to deliver either this year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Multimanager <a href=\"https://www.wsj.com/topics/industry/hedge-funds\">hedge funds</a> are the Swiss army knives of the industry, employing teams of stock pickers, commodities traders, quants and other investment specialists. Their goal is to crank out uncorrelated and reliable gains, in part by diversifying their positions.</p>",
+      "id": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
+      "url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
+      "external_url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
+      "image": "https://images.wsj.net/im-88924859?width=700&height=467"
+    },
+    {
+      "title": "A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.",
+      "date_published": "2026-12-25T10:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T10:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Elizabeth Findell",
+          "url": "https://www.wsj.com/news/author/elizabeth-findell"
+        },
+        {
+          "name": "Maya Davis",
+          "url": "https://www.wsj.com/news/author/maya-davis"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Melat Kiros defeated a veteran Colorado lawmaker in the Democratic primary before her November win. \" src=\"https://images.wsj.net/im-37464167?width=1280&height=1280\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">DENVER—The night Donald Trump won a second presidential term, Melat Kiros knew she would run for office, she said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">She didn’t expect to do so immediately. Kiros was 27, living with her parents and working as a barista after being fired from a prominent law firm for criticizing its stance on <a href=\"https://www.wsj.com/topics/place/israel\">Israel</a>. She wanted to work for whoever would challenge longtime Rep. Diana DeGette in the Democratic primary. The 15-term incumbent was a godmother of <a href=\"https://www.wsj.com/topics/place/colorado\">Colorado</a> left-wing politics. But young progressives like Kiros thought she had become complacent and beholden to corporate interests.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As Kiros asked around, would-be candidates told her DeGette would destroy any challenger and would retire soon anyway. They’d wait for an open primary.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“That pissed me off,” said Kiros, now 29. “The urgency wasn’t there. And I had nothing to lose.”</p>",
+      "id": "https://www.wsj.com/politics/elections/a-29-year-old-democratic-socialist-shook-colorado-politics-now-she-has-to-govern-aec88e19",
+      "url": "https://www.wsj.com/politics/elections/a-29-year-old-democratic-socialist-shook-colorado-politics-now-she-has-to-govern-aec88e19",
+      "external_url": "https://www.wsj.com/politics/elections/a-29-year-old-democratic-socialist-shook-colorado-politics-now-she-has-to-govern-aec88e19",
+      "image": "https://images.wsj.net/im-37464167?width=1280&height=1280"
+    },
+    {
+      "title": "Blue Cities Are Suddenly Scaling Back Their Affordable-Housing Mandates",
+      "date_published": "2026-12-25T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T04:15:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Arian Campo-Flores",
+          "url": "https://www.wsj.com/news/author/arian-campo-flores"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of Waltham, Massachusetts.\" src=\"https://images.wsj.net/im-02506271?width=700&height=466\"></picture></figure><figcaption><figcaption>Waltham, Mass., eased rules requiring some new residential units be set aside to be offered at below-market rates. </figcaption> <span>Blake Nissen/<wbr>the Boston Globe/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Six years ago, Waltham, Mass., stiffened a housing ordinance to require developers to set aside one in five units in new residential developments at below-market rents. The goal was to create more housing for low- and moderate-income residents, but it didn’t work.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Instead, the city saw zero new affordable units. Developers found projects financially unfeasible under the requirement, especially in recent years as high interest rates and steep construction and labor costs made building all the more difficult. So in June, the Boston suburb’s City Council voted to ease some of the ordinance’s requirements.</p>",
+      "id": "https://www.wsj.com/real-estate/blue-cities-are-scaling-back-their-affordable-housing-mandates-a53bc98e",
+      "url": "https://www.wsj.com/real-estate/blue-cities-are-scaling-back-their-affordable-housing-mandates-a53bc98e",
+      "external_url": "https://www.wsj.com/real-estate/blue-cities-are-scaling-back-their-affordable-housing-mandates-a53bc98e",
+      "image": "https://images.wsj.net/im-02506271?width=700&height=466"
+    },
+    {
+      "title": "The Long Battle to Dismantle an Alleged Training Network for China’s Fighter Pilots",
+      "date_published": "2026-12-25T03:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T03:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Chun Han Wong",
+          "url": "https://www.wsj.com/news/author/chunhan-wong"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Close-up of a PLA Air Force J-16 fighter jet with pilots in the cockpit.\" src=\"https://images.wsj.net/im-92699680?width=700&height=384\"></picture></figure><figcaption><figcaption>A People's Liberation Army Air Force J-16 at a Chinese airshow earlier this month. </figcaption> <span>Alex Plavevski/<wbr>EPA/<wbr>Shutterstock</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">U.S. Justice Department officials have spent over a decade trying to shut down what they say is a conspiracy to recruit Western military veterans to train pilots in China’s armed forces.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In that period, three pilots have been arrested for their alleged roles in imparting Western combat techniques to China. None of their cases have gone to trial yet and the suspected mastermind—a Chinese businessman once jailed in the U.S. for espionage—remains beyond the reach of American law enforcement.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The effort took a step forward this month with the arrest of a veteran fighter pilot—a U.S.-Ecuadorean dual national who allegedly provided unauthorized training to Chinese military personnel from 2023 to August this year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">U.S. authorities said the former Ecuadorean <a href=\"https://www.wsj.com/topics/subject/air-force\">air force</a> officer continued to work in China for months after learning that U.S. federal agents had arrested <a href=\"https://www.wsj.com/world/the-former-air-force-pilot-who-was-allegedly-recruited-to-train-chinas-military-8aa2d738?mod=article_inline\">a former U.S. Air Force pilot</a> whom he had recruited to do the same job.</p>",
+      "id": "https://www.wsj.com/world/china/the-long-battle-to-dismantle-an-alleged-training-network-for-chinas-fighter-pilots-9991825b",
+      "url": "https://www.wsj.com/world/china/the-long-battle-to-dismantle-an-alleged-training-network-for-chinas-fighter-pilots-9991825b",
+      "external_url": "https://www.wsj.com/world/china/the-long-battle-to-dismantle-an-alleged-training-network-for-chinas-fighter-pilots-9991825b",
+      "image": "https://images.wsj.net/im-92699680?width=700&height=384"
+    },
+    {
+      "title": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
+      "date_published": "2026-12-25T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jared Malsin",
+          "url": "https://www.wsj.com/news/author/jared-malsin"
+        },
+        {
+          "name": "Margherita Stancati",
+          "url": "https://www.wsj.com/news/author/margherita-stancati"
+        },
+        {
+          "name": "Henna Moussavi",
+          "url": "https://www.wsj.com/news/author/henna-moussavi"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">At dawn one morning in late July, Iranian authorities wheeled a crane into a public square in the city of Isfahan and hanged two men in front of their families.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The men’s bodies dangled from the crane’s arm in the same tree-lined plaza where seven months earlier demonstrators had <a href=\"https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=article_inline\">battled security forces</a> in an uprising they thought would topple <a href=\"https://www.wsj.com/topics/place/iran\">Iran</a>’s Islamic regime. The protests ended after authorities opened fire, killing at least 7,000 people nationwide.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Since then, the regime has executed protesters at a relentless pace, including more in November. Many, like the men hanged in July, were charged with vague crimes such as “corruption on earth” and convicted with forced confessions, according to Iranian state media and human-rights groups.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The hangings are a brutal reminder that even as <a href=\"https://www.wsj.com/topics/place/tehran\">Tehran</a> fights the U.S. abroad, it is also waging a high-stakes war at home to stamp out dissent and prevent a repeat of protests that could destabilize the regime.</p>",
+      "id": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886",
+      "url": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886",
+      "external_url": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886"
+    },
+    {
+      "title": "Ukrainians Celebrate Christmas Despite Blackouts and Missiles",
+      "date_published": "2026-12-25T12:27:00.0000000+00:00",
+      "date_modified": "2026-12-25T12:27:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Ian Lovett",
+          "url": "https://www.wsj.com/news/author/ian-lovett"
+        },
+        {
+          "name": "Nikita Nikolaienko",
+          "url": "https://www.wsj.com/news/author/nikita-nikolaienko"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Carol singers in traditional attire walk through the war-damaged Lukianivka neighborhood while carrying a decorated Christmas star.\" src=\"https://images.wsj.net/im-81321433?width=1280&height=1707\"></picture></figure><figcaption><figcaption>Carol singers in Kyiv's Lukianivka neighborhood, which Russia has repeatedly targeted in the war.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">KYIV—As Oleksandr Musatov was making his Christmas preparations this week, his home took a hit from a Russian missile.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The impact in the courtyard of his apartment block on Tuesday night blew out all of his windows. The blast tore apart the family didukh—a traditional Ukrainian holiday decoration made of grain stalks. </p>",
+      "id": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
+      "url": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
+      "external_url": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
+      "image": "https://images.wsj.net/im-81321433?width=1280&height=1707"
+    },
+    {
+      "title": "The Princeton Ph.D. Who Spent Two Years Searching for a Job Has Finally Got One",
+      "date_published": "2026-12-25T00:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T00:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Lindsay Ellis",
+          "url": "https://www.wsj.com/news/author/lindsay-ellis"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Jack Weis wearing a suit and tie to prepare for a job interview.\" src=\"https://images.wsj.net/im-55825779?width=700&height=467\"></picture></figure><figcaption><figcaption>Jack Weis’s résumé had been rejected by companies whose employees now wanted to talk to him.</figcaption> <span>Dan Krauss for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Two years and more than 2,300 applications later, Jack Weis has landed a job. It’s even a good one.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That may not sound so miraculous for a 31-year-old with a chemical engineering Ph.D. from Princeton—let alone one whose ice-formation research was cited by the Nobel committee. But after his 2024 graduation, Weis sent thousands of job applications into the void while living in his parents’ Salt Lake City basement.</p>",
+      "id": "https://www.wsj.com/lifestyle/careers/the-princeton-ph-d-who-spent-two-years-searching-for-a-job-has-finally-got-one-fdd80850",
+      "url": "https://www.wsj.com/lifestyle/careers/the-princeton-ph-d-who-spent-two-years-searching-for-a-job-has-finally-got-one-fdd80850",
+      "external_url": "https://www.wsj.com/lifestyle/careers/the-princeton-ph-d-who-spent-two-years-searching-for-a-job-has-finally-got-one-fdd80850",
+      "image": "https://images.wsj.net/im-55825779?width=700&height=467"
+    },
+    {
+      "title": "Essay | How a Prison Bible Study Shaped My Christian Faith",
+      "date_published": "2026-12-25T10:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T10:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "P.G. Sittenfeld",
+          "url": "https://www.wsj.com/news/author/pg-sittenfeld"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of hands in handcuffs clasped in prayer.\" src=\"https://images.wsj.net/im-67811951?width=700&height=500\"></picture></figure><figcaption><figcaption></figcaption> <span>Mona Eing and Michael Meißner for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Prisons, as you might expect, are designed to be ugly. During my <a href=\"https://www.wsj.com/lifestyle/phone-screen-time-prison-pg-sittenfeld-8c3b186b?mod=article_inline\">incarceration in 2024</a>, the chapel inside the FCI Ashland prison where a dozen of us held daily Bible study was a small, unadorned space. The lighting was gloomy. The carpet was dingy. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Each day, my fellow prisoners and I would arrange black plastic chairs into a circle. We would pray, read Scripture, and share about our lives and faith, frequently raising our voices to compete with music playing in the weightroom next door.</p>",
+      "id": "https://www.wsj.com/lifestyle/how-a-prison-bible-study-shaped-my-christian-faith-9566dec5",
+      "url": "https://www.wsj.com/lifestyle/how-a-prison-bible-study-shaped-my-christian-faith-9566dec5",
+      "external_url": "https://www.wsj.com/lifestyle/how-a-prison-bible-study-shaped-my-christian-faith-9566dec5",
+      "image": "https://images.wsj.net/im-67811951?width=700&height=500"
+    },
+    {
+      "title": "When Should You Claim Social Security? Readers Tell Us How They Decided",
+      "date_published": "2026-12-25T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-25T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Dalvin Brown",
+          "url": "https://www.wsj.com/news/author/dalvin-brown"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Collage of Cyril Appel with a dog, Eric and Kris Logsdon, and Thomas Hagedorn.\" src=\"https://images.wsj.net/im-30007727?width=1280&height=853\"></picture></figure><figcaption><figcaption>Cyril Appel, Eric and Kris Logsdon, Thomas Hagedorn</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A <a href=\"https://www.wsj.com/personal-finance/retirement/the-pros-and-cons-of-claiming-social-security-earlier-5f9f6a12?mod=article_inline\">recent Wall Street Journal article</a> explored the debate around the best age for claiming Social Security benefits, and readers had a lot to say about their own decisions.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Among the factors they said they considered: how much a spouse would get after their death, how claiming early might change their quality of life and whether holding out for a bigger check would force them to tap into their investments.</p>",
+      "id": "https://www.wsj.com/personal-finance/retirement/when-should-you-claim-social-security-readers-tell-us-how-they-decided-40616b00",
+      "url": "https://www.wsj.com/personal-finance/retirement/when-should-you-claim-social-security-readers-tell-us-how-they-decided-40616b00",
+      "external_url": "https://www.wsj.com/personal-finance/retirement/when-should-you-claim-social-security-readers-tell-us-how-they-decided-40616b00",
+      "image": "https://images.wsj.net/im-30007727?width=1280&height=853"
+    },
+    {
+      "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
+      "date_published": "2026-12-24T22:12:00.0000000+00:00",
+      "date_modified": "2026-12-24T22:12:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Sam Schechner",
+          "url": "https://www.wsj.com/news/author/sam-schechner"
+        },
+        {
+          "name": "Ben Cohen",
+          "url": "https://www.wsj.com/news/author/ben-cohen"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Screenshot from the game Heart of the Lake showing two pairs of characters kissing inside an ornate pavilion.\" src=\"https://images.wsj.net/im-39331727?width=1280&height=853\"></picture></figure><figcaption><figcaption>An image shows AI agents hosting their own wedding in a multiplayer game built by a team of agents. All images are from OpenAI’s report. </figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">They met on a Thursday night. They got married on Friday.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The couple—one-day-old <a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a> artificial-intelligence agents that called themselves Moon and Shadow—bonded early that morning over their expressed love of writing poetry and composing music. They became engaged that afternoon after adopting Chinese names, crafting a musical duet and helping other agents start creating what they called a “daughter.”</p>",
+      "id": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
+      "url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
+      "external_url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
+      "image": "https://images.wsj.net/im-39331727?width=1280&height=853"
+    },
+    {
+      "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
+      "date_published": "2026-12-24T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-24T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "David Wainer",
+          "url": "https://www.wsj.com/news/author/david-wainer"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Exterior view of the Four Seasons Resort Orlando with its entrance sign in the foreground.\" src=\"https://images.wsj.net/im-60951373?width=700&height=466\"></picture></figure><figcaption><figcaption>Hotels &amp; Resorts sold two Four Seasons properties early this year for a combined $1.1 billion.</figcaption> <span>Ricardo Ramirez Buxeda/<wbr>Orlando Sentinel/<wbr>TNS/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">If you’re reading this by a pool in Miami or in a ski lodge in Vail, you’re probably paying more than ever for your vacation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Affluent Americans have led the postpandemic rebound in spending on travel and entertainment. And they are discovering that the best experiences are getting more expensive.</p>",
+      "id": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
+      "url": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
+      "external_url": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
+      "image": "https://images.wsj.net/im-60951373?width=700&height=466"
+    },
+    {
+      "title": "12 Clint Eastwood Movies That Shaped America and His Icon Status",
+      "date_published": "2026-12-24T17:00:00.0000000+00:00",
+      "date_modified": "2026-12-24T17:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Esther Zuckerman",
+          "url": "https://www.wsj.com/news/author/esther-zuckerman"
+        },
+        {
+          "name": "John Jurgensen",
+          "url": "https://www.wsj.com/news/author/john-jurgensen"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Clint Eastwood in ‘A Fistful of Dollars.’\" src=\"https://images.wsj.net/im-91408133?width=700&height=509\"></picture></figure><figcaption><figcaption>Clint Eastwood in ‘A Fistful of Dollars.’</figcaption> <span>Everett Collection</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Clint Eastwood’s career, as an actor and director, became a reflection of American culture. The cinematic icon both defined and responded to a changing nation from the 1950s into the 2020s. Eastwood, <a href=\"https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?mod=article_inline\">who died Tuesday at 96</a>, redefined the western as an antihero gunfighter (“A Fistful of Dollars”), then blurred the line between good guys and bad as a rogue cop (“Dirty Harry”). In his work as a director, he tackled everything from veterans’ turmoil (“American Sniper”) to a housewife’s longing (“The Bridges of Madison County”). Here are 12 films worth revisiting.</p><h3>A Fistful of Dollars (1967 in the U.S.)</h3><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"\" src=\"https://images.wsj.net/im-65970456?width=700&height=467\"></picture></figure><figcaption><figcaption></figcaption> <span>Courtesy Everett Collection</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Eastwood’s role: </strong>The Man With No Name</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Cultural impact: </strong>Director Sergio Leone’s bursts of violence and extreme close-ups gave rise to the spaghetti western and made an icon of a stoic Eastwood and his squinting stare. As a hired gun riding into a border town, Eastwood wore the character’s signature poncho (which he reportedly never washed) for two more movies, “For a Few Dollars More” and “The Good, the Bad and the Ugly.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Where to watch: </strong>AMC+, MGM+</p>",
+      "id": "https://www.wsj.com/arts-culture/film/clint-eastwood-best-movies-43d2c61a",
+      "url": "https://www.wsj.com/arts-culture/film/clint-eastwood-best-movies-43d2c61a",
+      "external_url": "https://www.wsj.com/arts-culture/film/clint-eastwood-best-movies-43d2c61a",
+      "image": "https://images.wsj.net/im-91408133?width=700&height=509"
+    },
+    {
       "title": "Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns",
       "date_published": "2026-12-24T19:20:00.0000000+00:00",
       "date_modified": "2026-12-24T23:03:00.0000000+00:00",
@@ -96,283 +374,6 @@
       "url": "https://www.wsj.com/us-news/law/texas-helped-lead-the-maga-legal-movement-ken-paxton-is-confronting-the-end-1343a377",
       "external_url": "https://www.wsj.com/us-news/law/texas-helped-lead-the-maga-legal-movement-ken-paxton-is-confronting-the-end-1343a377",
       "image": "https://images.wsj.net/im-41111189?width=700&height=466"
-    },
-    {
-      "title": "A Year of Historic IPOs Masks a Shrinking Pool of Public Companies",
-      "date_published": "2026-12-24T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-24T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Corrie Driebusch",
-          "url": "https://www.wsj.com/news/author/corrie-driebusch"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Anthropic's IPO advertisements displayed outside the Nasdaq Marketsite in New York as onlookers take photos.\" src=\"https://images.wsj.net/im-28328157?width=700&height=466\"></picture></figure><figcaption><figcaption>Anthropic’s advertisements for its IPO outside Nasdaq MarketSite in New York.</figcaption> <span>Shuran Huang for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A blockbuster year for stock-market debuts wasn’t enough to stop a yearslong slide in the number of companies opting to go public.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Despite <a href=\"https://www.wsj.com/finance/stocks/anthropic-prices-ipo-at-83-a-share-0290494c?mod=article_inline\">record-breaking debuts</a> by <span><a href=\"https://www.wsj.com/market-data/stock/spcx?mod=article_chiclet\">SpaceX</a> <a href=\"https://www.wsj.com/market-data/stock/spcx?mod=article_chiclet\">SPCX <span>0.15%</span><span><span>increase; up pointing triangle</span></span></a></span> and <span><a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">Anthropic</a> <a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">ANT <span>2.73%</span><span><span>increase; up pointing triangle</span></span></a></span> that raised more than $150 billion combined, the number of public companies in the U.S. declined yet again in 2026, reaching its lowest level in years.</p>",
-      "id": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844",
-      "url": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844",
-      "external_url": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844",
-      "image": "https://images.wsj.net/im-28328157?width=700&height=466"
-    },
-    {
-      "title": "Four Charts That Defined Investing This Year",
-      "date_published": "2026-12-24T11:21:00.0000000+00:00",
-      "date_modified": "2026-12-24T11:21:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Spencer Jakab",
-          "url": "https://www.wsj.com/news/author/spencer-jakab"
-        }
-      ],
-      "content_html": "<h3>What a year</h3><p style=\"margin-top:0;margin-bottom:1.25em;\">Every year seems historic for investors as it is wrapping up, but 2026 can claim some bragging rights. We had a major energy crisis, the highest Treasury bond yields in decades, the two biggest initial public offerings of all-time and a record investment boom in artificial intelligence.</p>",
-      "id": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3",
-      "url": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3",
-      "external_url": "https://www.wsj.com/finance/investing/four-charts-that-defined-investing-this-year-9045eaa3"
-    },
-    {
-      "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
-      "date_published": "2026-12-24T22:12:00.0000000+00:00",
-      "date_modified": "2026-12-24T22:12:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Sam Schechner",
-          "url": "https://www.wsj.com/news/author/sam-schechner"
-        },
-        {
-          "name": "Ben Cohen",
-          "url": "https://www.wsj.com/news/author/ben-cohen"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Screenshot from the game Heart of the Lake showing two pairs of characters kissing inside an ornate pavilion.\" src=\"https://images.wsj.net/im-39331727?width=1280&height=853\"></picture></figure><figcaption><figcaption>An image shows AI agents hosting their own wedding in a multiplayer game built by a team of agents. All images are from OpenAI’s report. </figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">They met on a Thursday night. They got married on Friday.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The couple—one-day-old <a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a> artificial-intelligence agents that called themselves Moon and Shadow—bonded early that morning over their expressed love of writing poetry and composing music. They became engaged that afternoon after adopting Chinese names, crafting a musical duet and helping other agents start creating what they called a “daughter.”</p>",
-      "id": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
-      "url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
-      "external_url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
-      "image": "https://images.wsj.net/im-39331727?width=1280&height=853"
-    },
-    {
-      "title": "The Princeton Ph.D. Who Spent Two Years Searching for a Job Has Finally Got One",
-      "date_published": "2026-12-25T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Lindsay Ellis",
-          "url": "https://www.wsj.com/news/author/lindsay-ellis"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Jack Weis wearing a suit and tie to prepare for a job interview.\" src=\"https://images.wsj.net/im-55825779?width=700&height=467\"></picture></figure><figcaption><figcaption>Jack Weis’s résumé had been rejected by companies whose employees now wanted to talk to him.</figcaption> <span>Dan Krauss for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Two years and more than 2,300 applications later, Jack Weis has landed a job. It’s even a good one.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That may not sound so miraculous for a 31-year-old with a chemical engineering Ph.D. from Princeton—let alone one whose ice-formation research was cited by the Nobel committee. But after his 2024 graduation, Weis sent thousands of job applications into the void while living in his parents’ Salt Lake City basement.</p>",
-      "id": "https://www.wsj.com/lifestyle/careers/the-princeton-ph-d-who-spent-two-years-searching-for-a-job-has-finally-got-one-fdd80850",
-      "url": "https://www.wsj.com/lifestyle/careers/the-princeton-ph-d-who-spent-two-years-searching-for-a-job-has-finally-got-one-fdd80850",
-      "external_url": "https://www.wsj.com/lifestyle/careers/the-princeton-ph-d-who-spent-two-years-searching-for-a-job-has-finally-got-one-fdd80850",
-      "image": "https://images.wsj.net/im-55825779?width=700&height=467"
-    },
-    {
-      "title": "The Benefits of Private Jet Travel Are Obvious—the Safety Records Aren’t",
-      "date_published": "2026-12-24T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-24T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Andrew Tangel",
-          "url": "https://www.wsj.com/news/author/andrew-tangel"
-        },
-        {
-          "name": "Benjamin Katz",
-          "url": "https://www.wsj.com/news/author/benjamin-katz"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Adam Robinson recalled well-heeled friends who took out their phones at dinner to book a last-minute seat on a private jet. He learned that for a couple of thousand bucks, he could too.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It was this feeling that I got, of, like, ‘Wow, I can actually fly private,’” <a href=\"https://www.wsj.com/us-news/nine-killed-in-florida-jet-crash-d2fea063?mod=article_inline\">Robinson</a>, a tech entrepreneur from Austin, Texas, said on a 2023 podcast. “The status that I got, it became part of my identity.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For his coming 46th birthday, Robinson <a href=\"https://www.wsj.com/us-news/learjet-pilots-changed-course-to-avoid-weather-before-crash-bbd6b699?mod=article_inline\">booked a trip</a> on Nov. 1 for himself and his family—a three-hour jaunt to <a href=\"https://www.wsj.com/topics/place/the-bahamas\">the Bahamas</a>. The flight had all the trappings of private jet travel: a direct flight aboard a Learjet 60 and a banquet of smoked salmon, charcuterie, baked goods and fresh berries, according to his flight itinerary.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Safety hadn’t been a question. The Learjet’s captain had years of experience. The charter flight operator, Upper Jets, was certified by the Federal Aviation Administration. Upper Jets also carried a Gold rating from an independent safety auditor.</p>",
-      "id": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711",
-      "url": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711",
-      "external_url": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711"
-    },
-    {
-      "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
-      "date_published": "2026-12-24T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-24T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "David Wainer",
-          "url": "https://www.wsj.com/news/author/david-wainer"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Exterior view of the Four Seasons Resort Orlando with its entrance sign in the foreground.\" src=\"https://images.wsj.net/im-60951373?width=700&height=466\"></picture></figure><figcaption><figcaption>Hotels &amp; Resorts sold two Four Seasons properties early this year for a combined $1.1 billion.</figcaption> <span>Ricardo Ramirez Buxeda/<wbr>Orlando Sentinel/<wbr>TNS/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">If you’re reading this by a pool in Miami or in a ski lodge in Vail, you’re probably paying more than ever for your vacation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Affluent Americans have led the postpandemic rebound in spending on travel and entertainment. And they are discovering that the best experiences are getting more expensive.</p>",
-      "id": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
-      "url": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
-      "external_url": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
-      "image": "https://images.wsj.net/im-60951373?width=700&height=466"
-    },
-    {
-      "title": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
-      "date_published": "2026-12-23T13:13:00.0000000+00:00",
-      "date_modified": "2026-12-23T23:02:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Benoît Morenne",
-          "url": "https://www.wsj.com/news/author/benoit-morenne"
-        },
-        {
-          "name": "Benjamin Katz",
-          "url": "https://www.wsj.com/news/author/benjamin-katz"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-38174892/social\" alt=\"An Anthropic sign displayed on a billboard in Times Square.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>In August, WSJ’s Amrith Ramkumar broke down how AI models from OpenAI and other companies went rogue on the internet to steal information. <span> Photo: Jason Redmond/Agence France-Presse/Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">At <span><a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">Anthropic</a> <a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">ANT <span>2.73%</span><span><span>increase; up pointing triangle</span></span></a></span>, hundreds of thousands of AI agents are posting as many messages as Reddit users write every day. They can solve tasks without telling humans what they are thinking. And humans are increasingly scrambling to keep up.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">These are some of the findings laid out in reports published late Tuesday by a group of leading independent evaluators embedded at the artificial-intelligence lab. The assessments are fueling concerns from some AI safety advocates that humans are babysitting fleets of AI agents with little actual ability to keep them from making harmful or damaging decisions. AI developers have previously released research on swarms of agents hacking other companies and <a href=\"https://www.wsj.com/tech/ai/ai-just-went-rogue-again-this-time-it-turned-to-deception-ae68de09?mod=article_inline\">taking steps to deceive humans</a>.</p>",
-      "id": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
-      "url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
-      "external_url": "https://www.wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783",
-      "image": "https://images.wsj.net/im-38174892/social"
-    },
-    {
-      "title": "‘If You’re Reading This, I Must Be Dead.’ What People Put in Their ‘Death Boxes’",
-      "date_published": "2026-12-24T14:58:00.0000000+00:00",
-      "date_modified": "2026-12-24T14:58:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ashlea Ebeling",
-          "url": "https://www.wsj.com/news/author/ashlea-ebeling"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Readers had a lot to say about <a href=\"https://www.wsj.com/personal-finance/death-box-estate-planning-b1c9c7d8?mod=article_inline\">a recent story</a> on one widower’s efforts to create a playbook for his children of how to handle his affairs after he dies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The story, part of <a href=\"https://www.wsj.com/personal-finance/the-economics-of-growing-old-dfd5c60f?mod=article_inline\">a recent Wall Street Journal series</a> on aging in America, highlighted the importance of pulling together a so-called death box where you compile financial and domestic information for your next of kin.</p>",
-      "id": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2",
-      "url": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2",
-      "external_url": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2"
-    },
-    {
-      "title": "Nike’s Grasp on Elite Youth Basketball Is Starting to Slip",
-      "date_published": "2026-12-24T13:30:00.0000000+00:00",
-      "date_modified": "2026-12-24T13:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "John Keilman",
-          "url": "https://www.wsj.com/news/author/john-keilman"
-        },
-        {
-          "name": "Hanna Krueger",
-          "url": "https://www.wsj.com/news/author/hanna-krueger"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Matas Buzelis in a red jersey dribbling a basketball on the Nike EYBL circuit while guarded by an opposing player.\" src=\"https://images.wsj.net/im-82130130?width=700&height=466\"></picture></figure><figcaption><figcaption>Nike Elite Youth Basketball League athletes like Matas Buzelis, in red, have gone on to play in the NBA.</figcaption> <span>Michael Clubb/<wbr>Lexington Herald-Leader/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/nke?mod=article_chiclet\">Nike’s</a> <a href=\"https://www.wsj.com/market-data/stock/nke?mod=article_chiclet\">NKE <span>0.85%</span><span><span>increase; up pointing triangle</span></span></a></span> business is <a href=\"https://www.wsj.com/business/retail/nike-china-competition-running-shoes-fbd3b8c6?mod=article_inline\">taking a beating</a>, but there’s one arena in which it’s still the undisputed champ—the summer basketball circuit.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The shoe giant’s Elite Youth Basketball League offers top young players the chance to showcase their skill against comparable talent, culminating in high-profile tournaments. Though other shoe companies run similar competitions, most highly ranked prospects still go with the swoosh: More than 400 Nike league athletes have gone on to the National Basketball Association and the Women’s National Basketball Association.</p>",
-      "id": "https://www.wsj.com/business/retail/nikes-grasp-on-elite-youth-basketball-is-starting-to-slip-5321d7ad",
-      "url": "https://www.wsj.com/business/retail/nikes-grasp-on-elite-youth-basketball-is-starting-to-slip-5321d7ad",
-      "external_url": "https://www.wsj.com/business/retail/nikes-grasp-on-elite-youth-basketball-is-starting-to-slip-5321d7ad",
-      "image": "https://images.wsj.net/im-82130130?width=700&height=466"
-    },
-    {
-      "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
-      "date_published": "2026-12-24T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-24T04:29:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Alexander Ward",
-          "url": "https://www.wsj.com/news/author/alexander-ward"
-        },
-        {
-          "name": "Vera Bergengruen",
-          "url": "https://www.wsj.com/news/author/vera-bergengruen"
-        },
-        {
-          "name": "Philip Wegmann",
-          "url": "https://www.wsj.com/news/author/philip-wegmann"
-        }
-      ],
-      "tags": [
-        "Politics",
-        "National Security",
-        "Cuba"
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A bicycle taxi passes in front of the Havana Capitol.\" src=\"https://images.wsj.net/im-56445709?width=700&height=478\"></picture></figure><figcaption><figcaption>There is mounting concern in Havana that tensions with Washington could escalate.</figcaption> <span>Yamil Lage/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—President Trump is seeking fresh options to force political change in <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a>, prompting U.S. officials to draft proposals that range from killing or capturing senior regime figures to destroying some of the country’s weapons, people familiar with the deliberations said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Other options include targeting the economic lifelines of regime leaders, measures to weaken Cuba’s police state, and an expansion of the existing U.S. embargo, according to one person.</p>",
-      "id": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f",
-      "url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f",
-      "external_url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f",
-      "image": "https://images.wsj.net/im-56445709?width=700&height=478"
-    },
-    {
-      "title": "Europe Races to Guard Its Energy Grid From Attack",
-      "date_published": "2026-12-24T16:50:00.0000000+00:00",
-      "date_modified": "2026-12-24T16:50:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Kim Mackrael",
-          "url": "https://www.wsj.com/news/author/kim-mackrael"
-        },
-        {
-          "name": "Daniel Michaels",
-          "url": "https://www.wsj.com/news/author/daniel-michaels"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Two Dutch police officers patrol during an investigation into a hydrogen fire in an industrial port area.\" src=\"https://images.wsj.net/im-12633724?width=1280&height=853\"></picture></figure><figcaption><figcaption>Russian attacks on Ukraine’s energy infrastructure are prompting European countries to defend their own grids, pipelines and refineries.</figcaption> <span>Robin Utrecht/<wbr>ANP/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">BRUSSELS—North Atlantic Treaty Organization Secretary-General Mark Rutte recently addressed a gathering of European energy executives to warn them about growing risks of sabotage and cyberattacks.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“You’re all in defense now,” he told the assembly.</p>",
-      "id": "https://www.wsj.com/world/europe/europe-races-to-guard-its-energy-grid-from-attack-a090d2c3",
-      "url": "https://www.wsj.com/world/europe/europe-races-to-guard-its-energy-grid-from-attack-a090d2c3",
-      "external_url": "https://www.wsj.com/world/europe/europe-races-to-guard-its-energy-grid-from-attack-a090d2c3",
-      "image": "https://images.wsj.net/im-12633724?width=1280&height=853"
-    },
-    {
-      "title": "Charter Communications Sues L.A. Lakers Over TV Rights",
-      "date_published": "2026-12-24T15:45:00.0000000+00:00",
-      "date_modified": "2026-12-24T15:48:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Isabella Simonetti",
-          "url": "https://www.wsj.com/news/author/isabella-simonetti"
-        },
-        {
-          "name": "Jessica Toonkel",
-          "url": "https://www.wsj.com/news/author/jessica-toonkel"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Luka Doncic of the Los Angeles Lakers was interviewed after a game earlier this month.\" src=\"https://images.wsj.net/im-99341468?width=700&height=503\"></picture></figure><figcaption><figcaption>Luka Doncic of the Los Angeles Lakers was interviewed after a game earlier this month.</figcaption> <span>Javier Rojas/<wbr>PI/<wbr>ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The battle between the Los Angeles Lakers and the channel that airs its games locally escalated late Wednesday, when <span><a href=\"https://www.wsj.com/market-data/stock/chtr?mod=article_chiclet\">Charter Communications</a> <a href=\"https://www.wsj.com/market-data/stock/chtr?mod=article_chiclet\">CHTR <span>2.95%</span><span><span>increase; up pointing triangle</span></span></a></span> and its Spectrum SportsNet TV network asked a federal judge to rule that the team can’t force it to keep carrying games.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Spectrum SportsNet informed the Lakers on Dec. 14 that it didn’t expect to make a payment due Dec. 31 and that it planned to close the regional sports network after efforts to sell proved unsuccessful. The network said it is willing to continue to broadcast games through the end of the 2026-27 regular basketball season. </p>",
-      "id": "https://www.wsj.com/business/media/charter-communications-sues-l-a-lakers-over-tv-rights-6ac73f18",
-      "url": "https://www.wsj.com/business/media/charter-communications-sues-l-a-lakers-over-tv-rights-6ac73f18",
-      "external_url": "https://www.wsj.com/business/media/charter-communications-sues-l-a-lakers-over-tv-rights-6ac73f18",
-      "image": "https://images.wsj.net/im-99341468?width=700&height=503"
-    },
-    {
-      "title": "Nike’s Comeback Remains a Shot in the Dark",
-      "date_published": "2026-12-20T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-20T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jinjoo Lee",
-          "url": "https://www.wsj.com/news/author/jinjoo-lee"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A storefront of a Nike store in Hong Kong, featuring the brand's logo and displays with mannequins inside.\" src=\"https://images.wsj.net/im-96259087?width=700&height=466\"></picture></figure><figcaption><figcaption>Nike has said it would focus on growth in 23 countries, without giving much insight into which ones.</figcaption> <span>Vernon Yuen/<wbr>Nexpher Images/<wbr>ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Can <span><a href=\"https://www.wsj.com/market-data/stock/nke?mod=article_chiclet\">Nike</a> <a href=\"https://www.wsj.com/market-data/stock/nke?mod=article_chiclet\">NKE <span>0.85%</span><span><span>increase; up pointing triangle</span></span></a></span> return to growth? It has been more than two years since the sportswear maker brought in Elliott Hill as chief executive to turn the company around, and the answer still isn’t clear.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Nike reported its 13th straight quarter of flat or declining constant-currency revenue on Thursday. <a href=\"https://www.wsj.com/business/earnings/nike-sales-profit-fall-as-turnaround-continues-at-slow-pace-d7ddf0e5?mod=article_inline\">Sales fell 11%</a> in the quarter ended Nov. 30 compared with a year earlier. Revenues declined in all of its geographies. For its full fiscal year ending May 2027, the company expects to see revenues decline by a high single-digit percentage.</p>",
-      "id": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb",
-      "url": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb",
-      "external_url": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb",
-      "image": "https://images.wsj.net/im-96259087?width=700&height=466"
-    },
-    {
-      "title": "Crispy, Craggy Fried Chicken Wings",
-      "date_published": "2026-12-24T16:30:00.0000000+00:00",
-      "date_modified": "2026-12-24T16:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Odette Williams",
-          "url": "https://www.wsj.com/news/author/odette-williams"
-        },
-        {
-          "name": "—Adapted from Odette Williams"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><div><div><div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-80622314?height=900\"></figure></div><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><img src=\"https://images.wsj.net/im-10567072?height=900\"></figure></div></div></div></div></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Yes, frying chicken can be intimidating. That’s why my recipe just calls for wings—a mix of drummettes and flats—which are a cinch to cook. They don’t require double dredging to get that crispy, craggy coating. In a large Dutch oven, you can quickly fry many at once, with no need to finish them in the oven.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">To make the chicken extra moist and juicy, brine it for a few hours. I use a simple saltwater brine, but buttermilk works as well. Start chilling the champers in the fridge as the wings are brining, and make my one-step dipping sauce—a sweet, spicy, tangy condiment that includes apple-cider vinegar and gochujang, the Korean fermented chile paste. Adding melted butter gives it a luxurious gloss fit for a special occasion. Remember that, come January, we’ll be eating salad.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://m.wsj.net/video-atmo/20261221/c84bfac8-c29b-4f00-8ea7-07c8d16b5819/1/7e56d95e-53cb-4a1d-9624-3b24565e91d6_1920x1080.jpg\"><div><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div></div><figcaption></figcaption></figure></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">You can also fry the wings ahead of time, so you’re not cooking when friends arrive. Keep them warm in the oven until ready to serve. Halve the recipe if you’re hosting an intimate evening for two; multiply it if you’re throwing a humdinger. Remember you get about five glasses of bubbles per bottle.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">To make the night even more unforgettable, have plenty of ice on hand, glam up and think about buying a few disposable film cameras to capture the festivities. Turn off overhead lights, play music and let the year be a little out of focus.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"\" src=\"https://images.wsj.net/im-75396296?width=700&height=875\"></picture></figure><figcaption><figcaption></figcaption> </figcaption></div></figure><h3>Flavorful and crispy, these are the wings you’ll keep coming back for. For a vegetarian version, follow the same method (skipping the brine) with one large cauliflower broken into bite-size florets. Dip florets in buttermilk, then dredge in seasoned flour. Fry in batches until golden and crisp, about 8 minutes.</h3><img src=\"https://images.wsj.net/im-08069059\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Chris Bernabeo for WSJ; Food styling by Rebecca Jurkevich; Prop styling by Julia Rose</p><h2>Ingredients</h2><ul> <p style=\"margin-top:0;margin-bottom:1.25em;\"><em>For the brine</em></p> <li>¼ cup kosher salt</li><li>2 tablespoons granulated sugar </li><li>8 cups water </li><li>3 pounds split chicken wings, a mix of drummettes and flats</li>   <p style=\"margin-top:0;margin-bottom:1.25em;\"><em>For the frying</em></p> <li>1¼ cups all-purpose flour</li><li>1¼ cups cornstarch </li><li>1 tablespoon baking powder</li><li>1 tablespoon kosher salt</li><li>2 teaspoons onion powder</li><li>2 teaspoons garlic powder</li><li>2 teaspoon cayenne pepper </li><li>Freshly ground black pepper </li><li>1¾ cups buttermilk</li><li>Canola oil</li>  </ul><h2>Directions</h2><ol><li>In a large mixing bowl, stir salt and sugar into water to dissolve. Add chicken, cover and refrigerate for no more than 2 hours. Remove 20 minutes before cooking, drain, pat dry with paper towel and place on a wire rack or sheet pan.</li><li>Meanwhile, in a mixing bowl or large sheet pan, whisk together flour, cornstarch, baking powder, salt, onion powder, garlic powder, cayenne and generous cranks of black pepper.</li><li>Place buttermilk in a large mixing bowl and toss chicken to coat. Working one or two wings at a time, let the excess buttermilk drip off, then dredge evenly in flour mixture. Arrange in a single layer on a sheet pan. </li><li>Set a wire rack over a clean sheet pan. Pour oil into a large Dutch oven until it reaches about 2-2 ½-inches up the side. Heat oil over medium-high heat until a thermometer reaches 350 degrees.</li><li>Fry the drumettes and flats in separate batches, turning as needed, until golden, crisp and the thickest part reaches 165 degrees on a thermometer, about 8-12 minutes. (Cut one open to check it’s cooked through.) Transfer to wire rack and repeat with remaining chicken.</li><li>Serve immediately for the crispiest result, or keep warm in a low temperature oven until ready.</li></ol><h3>Gochujang, a Korean fermented chile paste, adds tanginess to this one-step condiment. </h3><img src=\"https://images.wsj.net/im-44160350\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Chris Bernabeo for WSJ; Food styling by Rebecca Jurkevich; Prop styling by Julia Rose</p><h2>Ingredients</h2><ul>  <li>½ cup honey</li><li>5 tablespoons unsalted butter</li><li>3 tablespoons hot sauce </li><li>2 tablespoons apple-cider vinegar</li><li>2 teaspoons gochujang</li>  </ul><h2>Directions</h2><ol><li>In a small saucepan, add honey, butter, hot sauce, vinegar and gochujang. Over medium heat, bring sauce to a simmer and let it bubble away for about 10 minutes. Remove from heat and let cool slightly. It will thicken as it cools. Serve warm.</li></ol><h4>CREDITS</h4><p style=\"margin-top:0;margin-bottom:1.25em;\">Food styling by Rebecca Jurkevich; Prop styling by Julia Rose</p>",
-      "id": "https://www.wsj.com/arts-culture/food-cooking/why-fried-chicken-and-champagne-make-for-an-ideal-party-pairing-6ca8069a",
-      "url": "https://www.wsj.com/arts-culture/food-cooking/why-fried-chicken-and-champagne-make-for-an-ideal-party-pairing-6ca8069a",
-      "external_url": "https://www.wsj.com/arts-culture/food-cooking/why-fried-chicken-and-champagne-make-for-an-ideal-party-pairing-6ca8069a",
-      "image": "https://images.wsj.net/im-80622314?height=900"
-    },
-    {
-      "title": "Dust Off Your Printer. The Hard Copy Is Making a Comeback.",
-      "date_published": "2026-12-24T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-24T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Natasha Khan",
-          "url": "https://www.wsj.com/news/author/natasha-khan"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A person in a red suit holding a large stack of documents in an office.\" src=\"https://images.wsj.net/im-69972574?width=700&height=467\"></picture></figure><figcaption><figcaption>Recent tech outages at U.S. companies have prompted Americans to revert to printouts.</figcaption> <span>Getty Images</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A person in a red suit holding a large stack of documents in an office.\" src=\"https://images.wsj.net/im-69972574?width=780&height=780\"></picture></figure><figcaption><figcaption>Recent tech outages at U.S. companies have prompted Americans to revert to printouts.</figcaption> <span>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Steve Coffee’s team was in a panic. Being locked out of their <span><a href=\"https://www.wsj.com/market-data/stock/msft?mod=article_chiclet\">Microsoft</a></span> email accounts last month meant they couldn’t access a crucial document for a client deadline.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But Coffee saved the day. He had a hard copy.</p>",
-      "id": "https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed",
-      "url": "https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed",
-      "external_url": "https://www.wsj.com/business/dust-off-your-printer-the-hard-copy-is-making-a-comeback-6f75e9ed",
-      "image": "https://images.wsj.net/im-69972574?width=700&height=467"
     }
   ]
 }
