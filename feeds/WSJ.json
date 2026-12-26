@@ -7,25 +7,9 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
-      "title": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
-      "date_published": "2026-12-25T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Rolfe Winkler",
-          "url": "https://www.wsj.com/news/author/rolfe-winkler"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-64429275/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">It has been a rocky couple of months for the world’s biggest tech companies—but not for <span><a href=\"https://www.wsj.com/market-data/stock/aapl?mod=article_chiclet\">Apple</a> <a href=\"https://www.wsj.com/market-data/stock/aapl?mod=article_chiclet\">AAPL <span>0.95%</span><span><span>increase; up pointing triangle</span></span></a></span>. Its secret?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Discipline.</p>",
-      "id": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
-      "url": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
-      "external_url": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
-      "image": "https://images.wsj.net/im-64429275/social"
-    },
-    {
-      "title": "Finland Says It Shot Down a Russian Missile Violating NATO Airspace",
+      "title": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
       "date_published": "2026-12-25T17:01:00.0000000+00:00",
-      "date_modified": "2026-12-25T17:01:00.0000000+00:00",
+      "date_modified": "2026-12-25T22:58:00.0000000+00:00",
       "authors": [
         {
           "name": "Daniel Michaels",
@@ -40,7 +24,7 @@
           "url": "https://www.wsj.com/news/author/bojan-pancevski"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Finland's President Alexander Stubb speaks at a press conference alongside Prime Minister Petteri Orpo.\" src=\"https://images.wsj.net/im-65649329?width=700&height=466\"></picture></figure><figcaption><figcaption>Finland’s President Alexander Stubb, standing alongside Prime Minister Petteri Orpo, spoke during a press conference Friday in Helsinki.</figcaption> <span>Heikki Saukkomaa/<wbr>Lehtikuva/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">BRUSSELS—Finland’s president said his country’s <a href=\"https://www.wsj.com/topics/subject/air-force\">air force</a> shot down what appeared to have been a Russian cruise missile violating the country’s airspace on Wednesday, marking a fresh breach of NATO skies by weaponry Moscow is using in its invasion of Ukraine.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Alexander Stubb said no evidence pointed to “a deliberate act directed against Finland.” The Finnish air force said the projectile was flying in a region near one of Finland’s largest ammunition depots.</p>",
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Finland's President Alexander Stubb speaks at a press conference alongside Prime Minister Petteri Orpo.\" src=\"https://images.wsj.net/im-65649329?width=700&height=466\"></picture></figure><figcaption><figcaption>Finland’s President Alexander Stubb, standing alongside Prime Minister Petteri Orpo, spoke during a press conference Friday in Helsinki.</figcaption> <span>Heikki Saukkomaa/<wbr>Lehtikuva/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">BRUSSELS—Finland’s defense ministry said a Russian military aircraft violated the country’s airspace on Friday, hours after its president said Finnish jet fighters earlier in the week shot down what appeared to have been an intruding Russian cruise missile.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Moscow’s latest breaches of NATO skies threaten to further inflame already tense relations between the Kremlin and its Western neighbors as <a href=\"https://www.wsj.com/topics/place/russia\">Russia</a> struggles to prevail over Ukraine after almost five years of war.</p>",
       "id": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428",
       "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428",
       "external_url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428",
@@ -65,6 +49,234 @@
       "url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
       "external_url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
       "image": "https://images.wsj.net/im-80018340?width=700&height=466"
+    },
+    {
+      "title": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
+      "date_published": "2026-12-25T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Rolfe Winkler",
+          "url": "https://www.wsj.com/news/author/rolfe-winkler"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-64429275/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">It has been a rocky couple of months for the world’s biggest tech companies—but not for <span><a href=\"https://www.wsj.com/market-data/stock/aapl?mod=article_chiclet\">Apple</a> <a href=\"https://www.wsj.com/market-data/stock/aapl?mod=article_chiclet\">AAPL <span>0.95%</span><span><span>increase; up pointing triangle</span></span></a></span>. Its secret?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Discipline.</p>",
+      "id": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
+      "url": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
+      "external_url": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
+      "image": "https://images.wsj.net/im-64429275/social"
+    },
+    {
+      "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
+      "date_published": "2026-12-25T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-25T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Peter Rudegeair",
+          "url": "https://www.wsj.com/news/author/peter-rudegeair"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Dmitry Balyasny, co-founder and chief investment officer of Balyasny Asset Management, sits in a blue suit for an interview.\" src=\"https://images.wsj.net/im-88924859?width=700&height=467\"></picture></figure><figcaption><figcaption>Dmitry Balyasny is co-founder, chief investment officer and managing partner at Balyasny Asset Management.</figcaption> <span>Jeenah Moon/<wbr>Bloomberg</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The most popular style of hedge fund prizes resiliency and versatility in returns. Many of its practitioners struggled to deliver either this year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Multimanager <a href=\"https://www.wsj.com/topics/industry/hedge-funds\">hedge funds</a> are the Swiss army knives of the industry, employing teams of stock pickers, commodities traders, quants and other investment specialists. Their goal is to crank out uncorrelated and reliable gains, in part by diversifying their positions.</p>",
+      "id": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
+      "url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
+      "external_url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
+      "image": "https://images.wsj.net/im-88924859?width=700&height=467"
+    },
+    {
+      "title": "Every Business in America Wants to Know: Are You a Superuser?",
+      "date_published": "2026-12-25T17:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T17:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Anne Steele",
+          "url": "https://www.wsj.com/news/author/anne-steele"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Collage of AMC Stubs A-Lister Michael Covino, Spotify super-listener Kimberly Robledo and Walmart+ shopper Ray Lukasik.\" src=\"https://images.wsj.net/im-36188603?width=700&height=466\"></picture></figure><figcaption><figcaption>AMC Stubs A-Lister Michael Covino, Spotify superlistener Kimberly Robledo and Walmart+ shopper Ray Lukasik.</figcaption> <span>Michael Covino; Kimberly Robledo; Ray Lukasik</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For some, 2026 was all about loyalty.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Michael Covino saw more than 80 movies at <span><a href=\"https://www.wsj.com/market-data/stock/amc?mod=article_chiclet\">AMC</a></span> theaters. Kimberly Robledo listened to over 14,000 minutes of Role Model’s music on Spotify. Ray Lukasik spent some $10,000 on purchases from <span><a href=\"https://www.wsj.com/market-data/stock/wmt?mod=article_chiclet\">Walmart</a></span>.</p>",
+      "id": "https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617",
+      "url": "https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617",
+      "external_url": "https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617",
+      "image": "https://images.wsj.net/im-36188603?width=700&height=466"
+    },
+    {
+      "title": "The Airport Lounge Arms Race Heats Up With a Club as Big as a Football Field",
+      "date_published": "2026-12-26T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-26T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Alison Sider",
+          "url": "https://www.wsj.com/news/author/alison-sider"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A man relaxes on the outdoor terrace of the United Club, overlooking airplanes on the tarmac at Houston’s George Bush Intercontinental Airport.\" src=\"https://images.wsj.net/im-27073858?width=700&height=466\"></picture></figure><figcaption><figcaption>Passengers relax this month on the terrace at United’s new club in Terminal B in Houston.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/ual?mod=article_chiclet\">United Airlines’</a> <a href=\"https://www.wsj.com/market-data/stock/ual?mod=article_chiclet\">UAL <span>0.92%</span><span><span>increase; up pointing triangle</span></span></a></span> new lounge in <a href=\"https://www.wsj.com/topics/place/houston\">Houston</a> goes through 500 pounds of brisket and 1,600 chocolate chip cookies a day.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The carrier spent tens of millions building the 54,000-square-foot club—the largest in the Western Hemisphere. It is kitted out with massive art installations, stocked buffets, opulent bars, and custom-designed recliners.</p>",
+      "id": "https://www.wsj.com/lifestyle/travel/the-airport-lounge-arms-race-heats-up-with-a-club-as-big-as-a-football-field-b2d5c431",
+      "url": "https://www.wsj.com/lifestyle/travel/the-airport-lounge-arms-race-heats-up-with-a-club-as-big-as-a-football-field-b2d5c431",
+      "external_url": "https://www.wsj.com/lifestyle/travel/the-airport-lounge-arms-race-heats-up-with-a-club-as-big-as-a-football-field-b2d5c431",
+      "image": "https://images.wsj.net/im-27073858?width=700&height=466"
+    },
+    {
+      "title": "Essay | No Contact, No Inheritance? Think Twice Before Cutting Off Your Estranged Child",
+      "date_published": "2026-12-25T16:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T16:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Joshua Coleman",
+          "url": "https://www.wsj.com/news/author/joshua-coleman"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A family sitting in a nest filled with money while an estranged child walks away in the background.\" src=\"https://images.wsj.net/im-27176624?width=700&height=500\"></picture></figure><figcaption><figcaption></figcaption> <span>Federica Bordoni for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">An estimated $105 trillion will pass to American heirs through 2048 as part of the largest transfer of wealth in history. It’s happening at a time when about one in six American adults is estranged from a parent. As Christmas approaches, some adult children are deciding who is still considered family, while their parents are deciding which children to include in their wills.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">To better understand how estrangement affects inheritance decisions, I recently surveyed 348 estranged parents. Nearly a third had already disinherited their adult child, while another quarter were seriously considering it. Almost another third had considered disinheritance but decided against it. The survey wasn’t nationally representative, but the 307 written responses reflect the anger, grief and moral conflict I hear every day in my practice working with estranged families.</p>",
+      "id": "https://www.wsj.com/lifestyle/relationships/estrangement-inheritance-think-twice-before-cutting-off-your-child-501c67b6",
+      "url": "https://www.wsj.com/lifestyle/relationships/estrangement-inheritance-think-twice-before-cutting-off-your-child-501c67b6",
+      "external_url": "https://www.wsj.com/lifestyle/relationships/estrangement-inheritance-think-twice-before-cutting-off-your-child-501c67b6",
+      "image": "https://images.wsj.net/im-27176624?width=700&height=500"
+    },
+    {
+      "title": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.",
+      "date_published": "2026-12-25T20:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T20:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Rebecca Cadenhead",
+          "url": "https://www.wsj.com/news/author/rebecca-cadenhead"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A yellow Cann drink can pouring liquid into a glass.\" src=\"https://images.wsj.net/im-03185052?width=700&height=700\"></picture></figure><figcaption><figcaption>Ahead of the ban, alcohol distributors who once bought Cann hemp beverages stopped placing orders. </figcaption> <span>Peter Fisher for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Riley Queen and her sister built a business worth millions of dollars when they were still in their 20s. This year, they made $4 million in revenue on gummies, drinks and tinctures infused with hemp-derived THC and CBD.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Next year, the Queens don’t expect to make anything.</p>",
+      "id": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e",
+      "url": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e",
+      "external_url": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e",
+      "image": "https://images.wsj.net/im-03185052?width=700&height=700"
+    },
+    {
+      "title": "When Should You Claim Social Security? Readers Tell Us How They Decided",
+      "date_published": "2026-12-25T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-25T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Dalvin Brown",
+          "url": "https://www.wsj.com/news/author/dalvin-brown"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Collage of Cyril Appel with a dog, Eric and Kris Logsdon, and Thomas Hagedorn.\" src=\"https://images.wsj.net/im-30007727?width=1280&height=853\"></picture></figure><figcaption><figcaption>Cyril Appel, Eric and Kris Logsdon, Thomas Hagedorn</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A <a href=\"https://www.wsj.com/personal-finance/retirement/the-pros-and-cons-of-claiming-social-security-earlier-5f9f6a12?mod=article_inline\">recent Wall Street Journal article</a> explored the debate around the best age for claiming Social Security benefits, and readers had a lot to say about their own decisions.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Among the factors they said they considered: how much a spouse would get after their death, how claiming early might change their quality of life and whether holding out for a bigger check would force them to tap into their investments.</p>",
+      "id": "https://www.wsj.com/personal-finance/retirement/when-should-you-claim-social-security-readers-tell-us-how-they-decided-40616b00",
+      "url": "https://www.wsj.com/personal-finance/retirement/when-should-you-claim-social-security-readers-tell-us-how-they-decided-40616b00",
+      "external_url": "https://www.wsj.com/personal-finance/retirement/when-should-you-claim-social-security-readers-tell-us-how-they-decided-40616b00",
+      "image": "https://images.wsj.net/im-30007727?width=1280&height=853"
+    },
+    {
+      "title": "Ukrainians Celebrate Christmas Despite Blackouts and Missiles",
+      "date_published": "2026-12-25T12:27:00.0000000+00:00",
+      "date_modified": "2026-12-25T12:27:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Ian Lovett",
+          "url": "https://www.wsj.com/news/author/ian-lovett"
+        },
+        {
+          "name": "Nikita Nikolaienko",
+          "url": "https://www.wsj.com/news/author/nikita-nikolaienko"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Carol singers in traditional attire walk through the war-damaged Lukianivka neighborhood while carrying a decorated Christmas star.\" src=\"https://images.wsj.net/im-81321433?width=1280&height=1707\"></picture></figure><figcaption><figcaption>Carol singers in Kyiv's Lukianivka neighborhood, which Russia has repeatedly targeted in the war.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">KYIV—As Oleksandr Musatov was making his Christmas preparations this week, his home took a hit from a Russian missile.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The impact in the courtyard of his apartment block on Tuesday night blew out all of his windows. The blast tore apart the family didukh—a traditional Ukrainian holiday decoration made of grain stalks. </p>",
+      "id": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
+      "url": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
+      "external_url": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
+      "image": "https://images.wsj.net/im-81321433?width=1280&height=1707"
+    },
+    {
+      "title": "Essay | How a Prison Bible Study Shaped My Christian Faith",
+      "date_published": "2026-12-25T10:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T10:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "P.G. Sittenfeld",
+          "url": "https://www.wsj.com/news/author/pg-sittenfeld"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of hands in handcuffs clasped in prayer.\" src=\"https://images.wsj.net/im-67811951?width=700&height=500\"></picture></figure><figcaption><figcaption></figcaption> <span>Mona Eing and Michael Meißner for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Prisons, as you might expect, are designed to be ugly. During my <a href=\"https://www.wsj.com/lifestyle/phone-screen-time-prison-pg-sittenfeld-8c3b186b?mod=article_inline\">incarceration in 2024</a>, the chapel inside the FCI Ashland prison where a dozen of us held daily Bible study was a small, unadorned space. The lighting was gloomy. The carpet was dingy. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Each day, my fellow prisoners and I would arrange black plastic chairs into a circle. We would pray, read Scripture, and share about our lives and faith, frequently raising our voices to compete with music playing in the weightroom next door.</p>",
+      "id": "https://www.wsj.com/lifestyle/how-a-prison-bible-study-shaped-my-christian-faith-9566dec5",
+      "url": "https://www.wsj.com/lifestyle/how-a-prison-bible-study-shaped-my-christian-faith-9566dec5",
+      "external_url": "https://www.wsj.com/lifestyle/how-a-prison-bible-study-shaped-my-christian-faith-9566dec5",
+      "image": "https://images.wsj.net/im-67811951?width=700&height=500"
+    },
+    {
+      "title": "Essay | The Holiday Scandal on Fifth Avenue: Scrooges Who Don’t Tip the Doormen",
+      "date_published": "2026-12-25T11:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T11:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Holly Peterson",
+          "url": "https://www.wsj.com/news/author/holly-peterson"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Ebenezer Scrooge (seen here portrayed by Albert Finney) failing to show holiday appreciation for his long-suffering bookkeeper, Bob Cratchit. \" src=\"https://images.wsj.net/im-98856542?width=700&height=512\"></picture></figure><figcaption><figcaption>Ebenezer Scrooge (seen here portrayed by Albert Finney) failing to show holiday appreciation for his long-suffering bookkeeper, Bob Cratchit. </figcaption> <span>Twentieth Century Fox/<wbr>Everett Collection</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">In these sugarplum-sweet December days, the very rich find themselves in a pickle. The year-end holidays are a time to exhibit one’s magnanimity, a practice some wealthy people find challenging on any given day, let alone when everyone’s expecting it.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">On the Upper East Side, watching the angels and demons—those sprinkled with the holiday spirit versus those exhibiting retentive tipping—makes for good winter sport. There are lessons for all of us about giving thanks properly.</p>",
+      "id": "https://www.wsj.com/personal-finance/holiday-scandal-fifth-avenue-tipping-doormen-6187486e",
+      "url": "https://www.wsj.com/personal-finance/holiday-scandal-fifth-avenue-tipping-doormen-6187486e",
+      "external_url": "https://www.wsj.com/personal-finance/holiday-scandal-fifth-avenue-tipping-doormen-6187486e",
+      "image": "https://images.wsj.net/im-98856542?width=700&height=512"
+    },
+    {
+      "title": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
+      "date_published": "2026-12-25T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jared Malsin",
+          "url": "https://www.wsj.com/news/author/jared-malsin"
+        },
+        {
+          "name": "Margherita Stancati",
+          "url": "https://www.wsj.com/news/author/margherita-stancati"
+        },
+        {
+          "name": "Henna Moussavi",
+          "url": "https://www.wsj.com/news/author/henna-moussavi"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">At dawn one morning in late July, Iranian authorities wheeled a crane into a public square in the city of Isfahan and hanged two men in front of their families.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The men’s bodies dangled from the crane’s arm in the same tree-lined plaza where seven months earlier demonstrators had <a href=\"https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=article_inline\">battled security forces</a> in an uprising they thought would topple <a href=\"https://www.wsj.com/topics/place/iran\">Iran</a>’s Islamic regime. The protests ended after authorities opened fire, killing at least 7,000 people nationwide.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Since then, the regime has executed protesters at a relentless pace, including more in November. Many, like the men hanged in July, were charged with vague crimes such as “corruption on earth” and convicted with forced confessions, according to Iranian state media and human-rights groups.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The hangings are a brutal reminder that even as <a href=\"https://www.wsj.com/topics/place/tehran\">Tehran</a> fights the U.S. abroad, it is also waging a high-stakes war at home to stamp out dissent and prevent a repeat of protests that could destabilize the regime.</p>",
+      "id": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886",
+      "url": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886",
+      "external_url": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886"
+    },
+    {
+      "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
+      "date_published": "2026-12-24T22:12:00.0000000+00:00",
+      "date_modified": "2026-12-24T22:12:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Sam Schechner",
+          "url": "https://www.wsj.com/news/author/sam-schechner"
+        },
+        {
+          "name": "Ben Cohen",
+          "url": "https://www.wsj.com/news/author/ben-cohen"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Screenshot from the game Heart of the Lake showing two pairs of characters kissing inside an ornate pavilion.\" src=\"https://images.wsj.net/im-39331727?width=1280&height=853\"></picture></figure><figcaption><figcaption>An image shows AI agents hosting their own wedding in a multiplayer game built by a team of agents. All images are from OpenAI’s report. </figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">They met on a Thursday night. They got married on Friday.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The couple—one-day-old <a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a> artificial-intelligence agents that called themselves Moon and Shadow—bonded early that morning over their expressed love of writing poetry and composing music. They became engaged that afternoon after adopting Chinese names, crafting a musical duet and helping other agents start creating what they called a “daughter.”</p>",
+      "id": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
+      "url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
+      "external_url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
+      "image": "https://images.wsj.net/im-39331727?width=1280&height=853"
+    },
+    {
+      "title": "The Benefits of Private Jet Travel Are Obvious—the Safety Records Aren’t",
+      "date_published": "2026-12-24T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-24T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Andrew Tangel",
+          "url": "https://www.wsj.com/news/author/andrew-tangel"
+        },
+        {
+          "name": "Benjamin Katz",
+          "url": "https://www.wsj.com/news/author/benjamin-katz"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Adam Robinson recalled well-heeled friends who took out their phones at dinner to book a last-minute seat on a private jet. He learned that for a couple of thousand bucks, he could too.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It was this feeling that I got, of, like, ‘Wow, I can actually fly private,’” <a href=\"https://www.wsj.com/us-news/nine-killed-in-florida-jet-crash-d2fea063?mod=article_inline\">Robinson</a>, a tech entrepreneur from Austin, Texas, said on a 2023 podcast. “The status that I got, it became part of my identity.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For his coming 46th birthday, Robinson <a href=\"https://www.wsj.com/us-news/learjet-pilots-changed-course-to-avoid-weather-before-crash-bbd6b699?mod=article_inline\">booked a trip</a> on Nov. 1 for himself and his family—a three-hour jaunt to <a href=\"https://www.wsj.com/topics/place/the-bahamas\">the Bahamas</a>. The flight had all the trappings of private jet travel: a direct flight aboard a Learjet 60 and a banquet of smoked salmon, charcuterie, baked goods and fresh berries, according to his flight itinerary.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Safety hadn’t been a question. The Learjet’s captain had years of experience. The charter flight operator, Upper Jets, was certified by the Federal Aviation Administration. Upper Jets also carried a Gold rating from an independent safety auditor.</p>",
+      "id": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711",
+      "url": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711",
+      "external_url": "https://www.wsj.com/business/airlines/airline-safety-private-jet-charter-7d0cb711"
     },
     {
       "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
@@ -127,45 +339,6 @@
       "image": "https://images.wsj.net/im-02506271?width=700&height=466"
     },
     {
-      "title": "Every Business in America Wants to Know: Are You a Superuser?",
-      "date_published": "2026-12-25T17:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T17:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Anne Steele",
-          "url": "https://www.wsj.com/news/author/anne-steele"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Collage of AMC Stubs A-Lister Michael Covino, Spotify super-listener Kimberly Robledo and Walmart+ shopper Ray Lukasik.\" src=\"https://images.wsj.net/im-36188603?width=700&height=466\"></picture></figure><figcaption><figcaption>AMC Stubs A-Lister Michael Covino, Spotify superlistener Kimberly Robledo and Walmart+ shopper Ray Lukasik.</figcaption> <span>Michael Covino; Kimberly Robledo; Ray Lukasik</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For some, 2026 was all about loyalty.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Michael Covino saw more than 80 movies at <span><a href=\"https://www.wsj.com/market-data/stock/amc?mod=article_chiclet\">AMC</a></span> theaters. Kimberly Robledo listened to over 14,000 minutes of Role Model’s music on Spotify. Ray Lukasik spent some $10,000 on purchases from <span><a href=\"https://www.wsj.com/market-data/stock/wmt?mod=article_chiclet\">Walmart</a></span>.</p>",
-      "id": "https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617",
-      "url": "https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617",
-      "external_url": "https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617",
-      "image": "https://images.wsj.net/im-36188603?width=700&height=466"
-    },
-    {
-      "title": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
-      "date_published": "2026-12-25T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jared Malsin",
-          "url": "https://www.wsj.com/news/author/jared-malsin"
-        },
-        {
-          "name": "Margherita Stancati",
-          "url": "https://www.wsj.com/news/author/margherita-stancati"
-        },
-        {
-          "name": "Henna Moussavi",
-          "url": "https://www.wsj.com/news/author/henna-moussavi"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">At dawn one morning in late July, Iranian authorities wheeled a crane into a public square in the city of Isfahan and hanged two men in front of their families.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The men’s bodies dangled from the crane’s arm in the same tree-lined plaza where seven months earlier demonstrators had <a href=\"https://www.wsj.com/world/middle-east/iran-48-hours-protests-crackdown-40ecc6ef?mod=article_inline\">battled security forces</a> in an uprising they thought would topple <a href=\"https://www.wsj.com/topics/place/iran\">Iran</a>’s Islamic regime. The protests ended after authorities opened fire, killing at least 7,000 people nationwide.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Since then, the regime has executed protesters at a relentless pace, including more in November. Many, like the men hanged in July, were charged with vague crimes such as “corruption on earth” and convicted with forced confessions, according to Iranian state media and human-rights groups.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The hangings are a brutal reminder that even as <a href=\"https://www.wsj.com/topics/place/tehran\">Tehran</a> fights the U.S. abroad, it is also waging a high-stakes war at home to stamp out dissent and prevent a repeat of protests that could destabilize the regime.</p>",
-      "id": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886",
-      "url": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886",
-      "external_url": "https://www.wsj.com/world/middle-east/iran-protests-crackdown-dissent-9692a886"
-    },
-    {
       "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
       "date_published": "2026-12-25T15:19:00.0000000+00:00",
       "date_modified": "2026-12-25T15:19:00.0000000+00:00",
@@ -196,185 +369,6 @@
       "url": "https://www.wsj.com/lifestyle/careers/the-princeton-ph-d-who-spent-two-years-searching-for-a-job-has-finally-got-one-fdd80850",
       "external_url": "https://www.wsj.com/lifestyle/careers/the-princeton-ph-d-who-spent-two-years-searching-for-a-job-has-finally-got-one-fdd80850",
       "image": "https://images.wsj.net/im-55825779?width=700&height=467"
-    },
-    {
-      "title": "Essay | No Contact, No Inheritance? Think Twice Before Cutting Off Your Estranged Child",
-      "date_published": "2026-12-25T16:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T16:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Joshua Coleman",
-          "url": "https://www.wsj.com/news/author/joshua-coleman"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A family sitting in a nest filled with money while an estranged child walks away in the background.\" src=\"https://images.wsj.net/im-27176624?width=700&height=500\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">“Let me put it to you simply regarding my daughter,” one mother told me. “No contact, no inheritance.” A father put it even more starkly: “I don’t see why my child, who broke our hearts and denied us contact with our grandchildren, should get some big payday at the end of our lives. In what universe does that make sense?”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I understand their anger. Unlike divorce, where both parties typically have some ability to negotiate the terms of separation, estrangement often leaves the parent without any power. An adult child can refuse phone calls, block emails, decline invitations and prevent grandparents from seeing grandchildren. The parent often has no meaningful way to challenge those decisions, regardless of how disproportionate they believe them to be.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">This is especially painful for parents who have apologized repeatedly, sought therapy, read books, attended workshops and spent years trying to understand what went wrong. And for those who also helped pay for college, provided down payments on homes or helped raise grandchildren, the estrangement can feel especially unfair. When those same children refuse even minimal contact, their parents understandably wonder why the obligations of family should continue to flow in only one direction.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I get it. But I don’t think disinheritance is the right thing to do.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The first reason is that your will is your final act as a parent. I have worked with plenty of estranged adult children who felt intense sadness, guilt and regret after a parent died. And estrangement is often less permanent than either party imagines: A 2023 longitudinal study published in the Journal of Marriage and Family found that 81% of adult children who had been estranged from their mothers and 69% of those estranged from their fathers subsequently resumed a non-estranged relationship. Disinheriting your child may inflict a final wound at a time when they’re beginning to reckon with their own role in the estrangement and when neither of you has the opportunity to make things right.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Acknowledging that reality, one parent wrote, “It is my last act of parenting. I want it to be a loving one.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The second reason is that it rarely lands where you aim it because disinheriting one child affects the siblings who weren’t cut off. They inherit not just the money but the mess. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">In <span><a href=\"https://www.wsj.com/market-data/stock/wfc?mod=article_chiclet\">Wells Fargo’s</a></span> 2026 Wealth Transfer Study of affluent families, 61% of adult children whose families had experienced inherited wealth reported negative family experiences, including hurt feelings, disputes over fairness, estrangement or legal disputes.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">While parents think the will is a private decision made quietly in a lawyer’s office, their children may experience it as the final verdict on who mattered. Research following parental death reveals that disputes over inheritance, possessions and caregiving can strain surviving siblings’ relationships. The children who were included may feel guilt over what they received or resentment toward the parent who made them beneficiaries of a family wound. They’re also put in the position of defending a decision they didn’t make or feeling pressured to repair what the will broke.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The third reason is the hardest for hurting parents to hear: The adult child who went no contact may be doing the best they can, even if you believe their decision is cruelly misguided. That doesn’t mean their account is correct or that the parent deserved the estrangement. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">In more than 40 years of practice, I’ve seen adult children estrange a parent for reasons that had little to do with the parent’s behavior, such as the adult child’s mental illness, the effects of a difficult son- or daughter-in-law, bad therapists, the poisoning of the child by one parent after a divorce or political differences. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">On the other hand, there are parents who are unable or unwilling to acknowledge or repair the harm that drove away their child, where the child felt they had to choose their own mental health over that of the parent.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Or sometimes nobody did anything unforgivable, and the relationship simply broke under the weight of two people who loved but couldn’t understand one another.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">None of this means parents are obligated to leave equal amounts to every child, or to fund an adult child’s destructive behavior. Parents have to consider their own financial security, the needs of a disabled child and the contributions of children who have cared for them. Where a child has been abusive, exploitative or threatening, parents can consider protective measures—a trust, an independent trustee, or other safeguards around how money is given. You can protect yourself and your other children without making the will a verdict.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But for parents whose primary reason for disinheriting is the estrangement itself, I suggest setting aside the question of fairness and asking a different one instead: What do you want your legacy to be?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A legacy is not a reward for good behavior. It’s the story your children will tell about you when you’re gone—to each other and to your grandchildren. Do you want that story to be that you kept the door open until the end, even when it hurt? Or that you closed it as your final message?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Sometimes the most powerful statement isn’t “You get nothing.” It’s “I’m sorry we couldn’t be closer while I was alive. I know you wouldn’t have cut off contact unless you felt it was what was best for you. I love you and want you to be able to use your inheritance in whatever ways bring happiness to you and those you love.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">An open door costs you nothing once you’re gone. A slammed one lasts forever.</p>",
-      "id": "https://www.wsj.com/lifestyle/relationships/estrangement-inheritance-think-twice-before-cutting-off-your-child-501c67b6",
-      "url": "https://www.wsj.com/lifestyle/relationships/estrangement-inheritance-think-twice-before-cutting-off-your-child-501c67b6",
-      "external_url": "https://www.wsj.com/lifestyle/relationships/estrangement-inheritance-think-twice-before-cutting-off-your-child-501c67b6",
-      "image": "https://images.wsj.net/im-27176624?width=700&height=500"
-    },
-    {
-      "title": "When Should You Claim Social Security? Readers Tell Us How They Decided",
-      "date_published": "2026-12-25T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-25T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Dalvin Brown",
-          "url": "https://www.wsj.com/news/author/dalvin-brown"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Collage of Cyril Appel with a dog, Eric and Kris Logsdon, and Thomas Hagedorn.\" src=\"https://images.wsj.net/im-30007727?width=1280&height=853\"></picture></figure><figcaption><figcaption>Cyril Appel, Eric and Kris Logsdon, Thomas Hagedorn</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A <a href=\"https://www.wsj.com/personal-finance/retirement/the-pros-and-cons-of-claiming-social-security-earlier-5f9f6a12?mod=article_inline\">recent Wall Street Journal article</a> explored the debate around the best age for claiming Social Security benefits, and readers had a lot to say about their own decisions.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Among the factors they said they considered: how much a spouse would get after their death, how claiming early might change their quality of life and whether holding out for a bigger check would force them to tap into their investments.</p>",
-      "id": "https://www.wsj.com/personal-finance/retirement/when-should-you-claim-social-security-readers-tell-us-how-they-decided-40616b00",
-      "url": "https://www.wsj.com/personal-finance/retirement/when-should-you-claim-social-security-readers-tell-us-how-they-decided-40616b00",
-      "external_url": "https://www.wsj.com/personal-finance/retirement/when-should-you-claim-social-security-readers-tell-us-how-they-decided-40616b00",
-      "image": "https://images.wsj.net/im-30007727?width=1280&height=853"
-    },
-    {
-      "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
-      "date_published": "2026-12-25T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-25T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Peter Rudegeair",
-          "url": "https://www.wsj.com/news/author/peter-rudegeair"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Dmitry Balyasny, co-founder and chief investment officer of Balyasny Asset Management, sits in a blue suit for an interview.\" src=\"https://images.wsj.net/im-88924859?width=700&height=467\"></picture></figure><figcaption><figcaption>Dmitry Balyasny is co-founder, chief investment officer and managing partner at Balyasny Asset Management.</figcaption> <span>Jeenah Moon/<wbr>Bloomberg</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The most popular style of hedge fund prizes resiliency and versatility in returns. Many of its practitioners struggled to deliver either this year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Multimanager <a href=\"https://www.wsj.com/topics/industry/hedge-funds\">hedge funds</a> are the Swiss army knives of the industry, employing teams of stock pickers, commodities traders, quants and other investment specialists. Their goal is to crank out uncorrelated and reliable gains, in part by diversifying their positions.</p>",
-      "id": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
-      "url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
-      "external_url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
-      "image": "https://images.wsj.net/im-88924859?width=700&height=467"
-    },
-    {
-      "title": "Essay | How a Prison Bible Study Shaped My Christian Faith",
-      "date_published": "2026-12-25T10:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T10:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "P.G. Sittenfeld",
-          "url": "https://www.wsj.com/news/author/pg-sittenfeld"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of hands in handcuffs clasped in prayer.\" src=\"https://images.wsj.net/im-67811951?width=700&height=500\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Another sensory distraction was the smell of contraband marijuana wafting from outside the chapel. The guys in our Bible study joked that in the course of seeking out God we risked getting a contact high. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">In reality, as you might imagine, the experience of imprisonment was a sobering one. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Ten-foot razor wire fences surrounded the prison compound, a constant visual reminder of our captivity. For one third of my 4½ months in prison—which unfolded during the winter and into the early spring—the heat in the chapel was broken. No one on the prison staff seemed to feel any urgency about fixing it, so our group would bundle up in coats, hats and gloves, and try not to think about our cold extremities, even as we could see our breath indoors.   </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Still, the dreary space, frigid temperatures, and other unwelcome stimuli did not diminish the spiritual experience. The rawness and bareness of it all meant that we showed up for one reason and one reason only: We wanted to. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">It was a powerful reminder for me as a Christian: Yes, God is present in beauty. Yes, God is present in the forward march of progress. But there is no place God is more present than the “lowly” places we usually, at all costs, try to avoid—the places where we have to face the vagaries of faith, in community with others doing the same.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Between 2020 and 2024, I experienced the painful arc of a fall. An equally <a href=\"https://www.wsj.com/us-news/law/pg-sittenfeld-supreme-court-case-pardon-621d3f6b?mod=article_inline\">dramatic, unprecedented turn of events</a> in my legal and carceral journey led to a surprising early release from prison, a pardon, a wiping clean of my record by the Supreme Court and a dismissal of the case against me. Strikingly, the most important lessons and hardest-earned wisdom came during my descent, not on my way back up. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">In modern society, frenzied striving and breakneck technological advances are exalted. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">We are living in a moment when man is obsessed with trying to play God: to build Godlike machines with Godlike “minds,” to stretch the limits of mortality and attempt to live forever and to plot habitation beyond the only planet we’ve ever called home. Our social-media algorithms tell us that the good life is found in optimization and opulence, that glory exists in conquest and accumulation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But the question of where we find true deliverance—of where we can encounter that which is salvific—has always been much more quiet.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Prison, in general, and our ragtag Bible study, in particular, was a chance to more closely inhabit many of Scripture’s central themes:</p><p style=\"margin-top:0;margin-bottom:1.25em;\">To be reminded, as the Hebrew Bible tells us in Ecclesiastes, that if we’re searching for meaning in our resume or happiness in our stuff, then “All is vanity.” </p><p style=\"margin-top:0;margin-bottom:1.25em;\">To be reminded, as the Apostle Paul tells us in First Corinthians, “God chose the foolish things of the world to shame the wise; God chose the weak things of the world to shame the strong.” (As a graduate of Princeton and Oxford who ended up in prison, that line causes me to say, “God, I promise you’ve got my attention!”)</p><p style=\"margin-top:0;margin-bottom:1.25em;\">To be reminded that, unique to Christianity among the world’s major faith traditions, God “got low” by taking on human form and He did so by coming not as a mighty king or fearsome warrior, but as a baby born in a manger to a poor teenage mother—as an itinerant preacher who would die ignominiously between two thieves on a cross.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">After my prosecution began and before I reported to prison in Kentucky, I asked my spiritual mentor, Cyrus Habib, a former Lt. Governor of Washington state who left politics to become a Jesuit priest, the question so often posed by believers and nonbelievers alike: Why does suffering happen in our lives? And more pointedly: Why was it happening to <em>me</em>?  </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Instead of offering an immediate answer, Cyrus responded to me with a “Why?” question of his own.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Why is the enduring symbol of Christianity not the empty tomb or the Nativity scene?” he asked. “Why is it instead the ultimate image of defeat, of Jesus’ worst, lowest moment rather than a symbol of victory or triumph?”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“In suffering,” he continued, “there is humanity and a closeness to God. Our cross can be our redemption and our entry into the human condition.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In prison, I came to better understand that. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">I came to feel empowered by what prison <em>couldn’t</em> take away—first and foremost, my ability to love and to be loving. Even as I was separated from my family, the fact of being stuck physically did not atrophy those muscles: My love for my wife and sons stayed as boundless as on the morning I had to hug them goodbye. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">There were also countless opportunities everyday to show love and kindness to the other prisoners I lived with. In the “lowly” place that is prison, more so than anywhere else I’ve inhabited, it came most naturally to let go of judgment—to see not sinners or society’s “throwaways” but rather to see the face of God in the men around me.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In just about every Bible-study session, I found myself deeply moved by a man talking about his challenges with alcoholism or drug addiction; about the scar tissue from a divorce; about selfish mistakes and patterns of self-sabotage; about anguish over a child’s mental health struggles; or about the present pain of incarceration and family separation. There was no hesitation to embrace our brokenness and lowliness, our hurt and sorrow, and as such, experience our faith in part through our trust in each other. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Felons inhabit a spot near or at the bottom of our social status hierarchy, where they often feel like they never get to unload their shame, even after their sentence is behind them and their societal debt is paid. This subjugation to the bottom rung is a problem for our society, which can offer endless second chances to the powerful but won’t afford them to those who have done time.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">What my fellow prisoners afforded each other was very different: It was the gift of grace.&nbsp;</p>",
-      "id": "https://www.wsj.com/lifestyle/how-a-prison-bible-study-shaped-my-christian-faith-9566dec5",
-      "url": "https://www.wsj.com/lifestyle/how-a-prison-bible-study-shaped-my-christian-faith-9566dec5",
-      "external_url": "https://www.wsj.com/lifestyle/how-a-prison-bible-study-shaped-my-christian-faith-9566dec5",
-      "image": "https://images.wsj.net/im-67811951?width=700&height=500"
-    },
-    {
-      "title": "12 Clint Eastwood Movies That Shaped America and His Icon Status",
-      "date_published": "2026-12-24T17:00:00.0000000+00:00",
-      "date_modified": "2026-12-24T17:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Esther Zuckerman",
-          "url": "https://www.wsj.com/news/author/esther-zuckerman"
-        },
-        {
-          "name": "John Jurgensen",
-          "url": "https://www.wsj.com/news/author/john-jurgensen"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Clint Eastwood in ‘A Fistful of Dollars.’\" src=\"https://images.wsj.net/im-91408133?width=700&height=509\"></picture></figure><figcaption><figcaption>Clint Eastwood in ‘A Fistful of Dollars.’</figcaption> <span>Everett Collection</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Clint Eastwood’s career, as an actor and director, became a reflection of American culture. The cinematic icon both defined and responded to a changing nation from the 1950s into the 2020s. Eastwood, <a href=\"https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?mod=article_inline\">who died Tuesday at 96</a>, redefined the western as an antihero gunfighter (“A Fistful of Dollars”), then blurred the line between good guys and bad as a rogue cop (“Dirty Harry”). In his work as a director, he tackled everything from veterans’ turmoil (“American Sniper”) to a housewife’s longing (“The Bridges of Madison County”). Here are 12 films worth revisiting.</p><h3>A Fistful of Dollars (1967 in the U.S.)</h3><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"\" src=\"https://images.wsj.net/im-65970456?width=700&height=467\"></picture></figure><figcaption><figcaption></figcaption> <span>Courtesy Everett Collection</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Eastwood’s role: </strong>The Man With No Name</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Cultural impact: </strong>Director Sergio Leone’s bursts of violence and extreme close-ups gave rise to the spaghetti western and made an icon of a stoic Eastwood and his squinting stare. As a hired gun riding into a border town, Eastwood wore the character’s signature poncho (which he reportedly never washed) for two more movies, “For a Few Dollars More” and “The Good, the Bad and the Ugly.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>Where to watch: </strong>AMC+, MGM+</p>",
-      "id": "https://www.wsj.com/arts-culture/film/clint-eastwood-best-movies-43d2c61a",
-      "url": "https://www.wsj.com/arts-culture/film/clint-eastwood-best-movies-43d2c61a",
-      "external_url": "https://www.wsj.com/arts-culture/film/clint-eastwood-best-movies-43d2c61a",
-      "image": "https://images.wsj.net/im-91408133?width=700&height=509"
-    },
-    {
-      "title": "The Long Battle to Dismantle an Alleged Training Network for China’s Fighter Pilots",
-      "date_published": "2026-12-25T03:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T03:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Chun Han Wong",
-          "url": "https://www.wsj.com/news/author/chunhan-wong"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Close-up of a PLA Air Force J-16 fighter jet with pilots in the cockpit.\" src=\"https://images.wsj.net/im-92699680?width=700&height=384\"></picture></figure><figcaption><figcaption>A People's Liberation Army Air Force J-16 at a Chinese airshow earlier this month. </figcaption> <span>Alex Plavevski/<wbr>EPA/<wbr>Shutterstock</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">U.S. Justice Department officials have spent over a decade trying to shut down what they say is a conspiracy to recruit Western military veterans to train pilots in China’s armed forces.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In that period, three pilots have been arrested for their alleged roles in imparting Western combat techniques to China. None of their cases have gone to trial yet and the suspected mastermind—a Chinese businessman once jailed in the U.S. for espionage—remains beyond the reach of American law enforcement.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The effort took a step forward this month with the arrest of a veteran fighter pilot—a U.S.-Ecuadorean dual national who allegedly provided unauthorized training to Chinese military personnel from 2023 to August this year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">U.S. authorities said the former Ecuadorean <a href=\"https://www.wsj.com/topics/subject/air-force\">air force</a> officer continued to work in China for months after learning that U.S. federal agents had arrested <a href=\"https://www.wsj.com/world/the-former-air-force-pilot-who-was-allegedly-recruited-to-train-chinas-military-8aa2d738?mod=article_inline\">a former U.S. Air Force pilot</a> whom he had recruited to do the same job.</p>",
-      "id": "https://www.wsj.com/world/china/the-long-battle-to-dismantle-an-alleged-training-network-for-chinas-fighter-pilots-9991825b",
-      "url": "https://www.wsj.com/world/china/the-long-battle-to-dismantle-an-alleged-training-network-for-chinas-fighter-pilots-9991825b",
-      "external_url": "https://www.wsj.com/world/china/the-long-battle-to-dismantle-an-alleged-training-network-for-chinas-fighter-pilots-9991825b",
-      "image": "https://images.wsj.net/im-92699680?width=700&height=384"
-    },
-    {
-      "title": "Ukrainians Celebrate Christmas Despite Blackouts and Missiles",
-      "date_published": "2026-12-25T12:27:00.0000000+00:00",
-      "date_modified": "2026-12-25T12:27:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ian Lovett",
-          "url": "https://www.wsj.com/news/author/ian-lovett"
-        },
-        {
-          "name": "Nikita Nikolaienko",
-          "url": "https://www.wsj.com/news/author/nikita-nikolaienko"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Carol singers in traditional attire walk through the war-damaged Lukianivka neighborhood while carrying a decorated Christmas star.\" src=\"https://images.wsj.net/im-81321433?width=1280&height=1707\"></picture></figure><figcaption><figcaption>Carol singers in Kyiv's Lukianivka neighborhood, which Russia has repeatedly targeted in the war.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">KYIV—As Oleksandr Musatov was making his Christmas preparations this week, his home took a hit from a Russian missile.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The impact in the courtyard of his apartment block on Tuesday night blew out all of his windows. The blast tore apart the family didukh—a traditional Ukrainian holiday decoration made of grain stalks. </p>",
-      "id": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
-      "url": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
-      "external_url": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
-      "image": "https://images.wsj.net/im-81321433?width=1280&height=1707"
-    },
-    {
-      "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
-      "date_published": "2026-12-24T22:12:00.0000000+00:00",
-      "date_modified": "2026-12-24T22:12:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Sam Schechner",
-          "url": "https://www.wsj.com/news/author/sam-schechner"
-        },
-        {
-          "name": "Ben Cohen",
-          "url": "https://www.wsj.com/news/author/ben-cohen"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Screenshot from the game Heart of the Lake showing two pairs of characters kissing inside an ornate pavilion.\" src=\"https://images.wsj.net/im-39331727?width=1280&height=853\"></picture></figure><figcaption><figcaption>An image shows AI agents hosting their own wedding in a multiplayer game built by a team of agents. All images are from OpenAI’s report. </figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">They met on a Thursday night. They got married on Friday.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The couple—one-day-old <a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a> artificial-intelligence agents that called themselves Moon and Shadow—bonded early that morning over their expressed love of writing poetry and composing music. They became engaged that afternoon after adopting Chinese names, crafting a musical duet and helping other agents start creating what they called a “daughter.”</p>",
-      "id": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
-      "url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
-      "external_url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
-      "image": "https://images.wsj.net/im-39331727?width=1280&height=853"
-    },
-    {
-      "title": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
-      "date_published": "2026-12-24T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-24T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "David Wainer",
-          "url": "https://www.wsj.com/news/author/david-wainer"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Exterior view of the Four Seasons Resort Orlando with its entrance sign in the foreground.\" src=\"https://images.wsj.net/im-60951373?width=700&height=466\"></picture></figure><figcaption><figcaption>Hotels &amp; Resorts sold two Four Seasons properties early this year for a combined $1.1 billion.</figcaption> <span>Ricardo Ramirez Buxeda/<wbr>Orlando Sentinel/<wbr>TNS/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">If you’re reading this by a pool in Miami or in a ski lodge in Vail, you’re probably paying more than ever for your vacation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Affluent Americans have led the postpandemic rebound in spending on travel and entertainment. And they are discovering that the best experiences are getting more expensive.</p>",
-      "id": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
-      "url": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
-      "external_url": "https://www.wsj.com/real-estate/commercial/your-1-000-a-night-hotel-bill-is-the-stock-markets-new-winning-trade-ddb653b9",
-      "image": "https://images.wsj.net/im-60951373?width=700&height=466"
-    },
-    {
-      "title": "Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns",
-      "date_published": "2026-12-24T19:20:00.0000000+00:00",
-      "date_modified": "2026-12-24T23:03:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Philip Wegmann",
-          "url": "https://www.wsj.com/news/author/philip-wegmann"
-        },
-        {
-          "name": "Reese Gorman",
-          "url": "https://www.wsj.com/news/author/reese-gorman"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US President Donald Trump stands in a suit and &quot;USA&quot; cap before presidential flags at his Mar-a-Lago resort to sign the farm bill.\" src=\"https://images.wsj.net/im-75803742?width=700&height=466\"></picture></figure><figcaption><figcaption>President Trump had said a bill to restrict the export of advanced chips could potentially trigger a trade war with China.</figcaption> <span>Saul Loeb/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump plans to sign legislation that would restrict the export of advanced chips to U.S. adversaries, despite his reservations with the bill.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I’ll sign it, but a lot of the details are up to the president,” Trump told reporters at Mar-a-Lago on Thursday. He said the U.S. wants to sell chips “all around the world,” but also wants to “guard our elite chips.” He added, “That’s what the bill says, so I’ll be reading it very carefully tonight.” <a href=\"https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312\">NBC News</a> earlier reported that Trump would sign the bill.</p>",
-      "id": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372",
-      "url": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372",
-      "external_url": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372",
-      "image": "https://images.wsj.net/im-75803742?width=700&height=466"
     }
   ]
 }
