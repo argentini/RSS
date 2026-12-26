@@ -27,6 +27,26 @@
       "image": "https://images.wsj.net/im-86518029?width=700&height=466"
     },
     {
+      "title": "Houthi Attack Kills 2 in Saudi Capital",
+      "date_published": "2026-12-26T16:49:00.0000000+00:00",
+      "date_modified": "2026-12-26T16:49:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jon Gambrell",
+          "url": "https://www.wsj.com/news/author/jon-gambrell"
+        },
+        {
+          "name": "Saleh al-Batati",
+          "url": "https://www.wsj.com/news/author/saleh-al-batati"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Vehicles drive on a highway in Riyadh, Saudi Arabia, with the city skyline in the background.\" src=\"https://images.wsj.net/im-56308915?width=700&height=394\"></picture></figure><figcaption><figcaption>Riyadh, Saudi Arabia, earlier this month.</figcaption> <span>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A strike by <a href=\"https://www.wsj.com/topics/place/yemen\">Yemen</a>’s Iranian-backed Houthi rebels targeting <a href=\"https://www.wsj.com/topics/place/saudi-arabia?mod=article_inline\">Saudi Arabia</a>’s capital killed at least two people and wounded 24 others, marking the first fatal attack in Riyadh in months as the war further escalates.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Houthi attack on Saturday came as <a href=\"https://www.wsj.com/topics/place/saudi-arabia\">Saudi Arabia</a> said it separately attacked four tankers trying to dock at a Houthi-controlled port in Yemen, part of the kingdom’s campaign to target oil and gas shipments to the rebels.</p>",
+      "id": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a",
+      "url": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a",
+      "external_url": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a",
+      "image": "https://images.wsj.net/im-56308915?width=700&height=394"
+    },
+    {
       "title": "Who Is Actually Running Cuba? These Are the Key Figures to Know",
       "date_published": "2026-12-26T03:00:00.0000000+00:00",
       "date_modified": "2026-12-26T03:00:00.0000000+00:00",
@@ -41,26 +61,6 @@
       "url": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048",
       "external_url": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048",
       "image": "https://images.wsj.net/im-23334457?width=1280&height=846"
-    },
-    {
-      "title": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
-      "date_published": "2026-12-25T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Santiago Pérez",
-          "url": "https://www.wsj.com/news/author/santiago-perez"
-        },
-        {
-          "name": "Deborah Acosta",
-          "url": "https://www.wsj.com/news/author/deborah-acosta"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Residents wait for a railbus at a station in Guantánamo, Cuba.\" src=\"https://images.wsj.net/im-80018340?width=700&height=466\"></picture></figure><figcaption><figcaption>Travelers at a rail station in Guantánamo, Cuba, on Wednesday.</figcaption> <span>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">In the Cuban city of Guantánamo, about 10 miles north of the sprawling U.S. Navy base at Guantanamo Bay, residents these days say they sleep with one eye open.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Air-raid sirens sound in the mornings and elementary school children have been practicing taking cover under their desks as the city of around 200,000 braces for the possibility of American military action aimed at toppling the island’s Communist regime.</p>",
-      "id": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
-      "url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
-      "external_url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
-      "image": "https://images.wsj.net/im-80018340?width=700&height=466"
     },
     {
       "title": "Sarah Huckabee Sanders Says Tax Cuts, Not Populism, Are the GOP’s Way Back",
@@ -95,44 +95,51 @@
       "image": "https://images.wsj.net/im-39056880?width=700&height=466"
     },
     {
-      "title": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.",
-      "date_published": "2026-12-25T20:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T20:00:00.0000000+00:00",
+      "title": "Big Tech’s Worst Nightmare Is a Lawyer From New Mexico",
+      "date_published": "2026-12-26T11:00:00.0000000+00:00",
+      "date_modified": "2026-12-26T11:00:00.0000000+00:00",
       "authors": [
         {
-          "name": "Rebecca Cadenhead",
-          "url": "https://www.wsj.com/news/author/rebecca-cadenhead"
+          "name": "Jim Carlton",
+          "url": "https://www.wsj.com/news/author/jim-carlton"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A yellow Cann drink can pouring liquid into a glass.\" src=\"https://images.wsj.net/im-03185052?width=700&height=700\"></picture></figure><figcaption><figcaption>Ahead of the ban, alcohol distributors who once bought Cann hemp beverages stopped placing orders. </figcaption> <span>Peter Fisher for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Riley Queen and her sister built a business worth millions of dollars when they were still in their 20s. This year, they made $4 million in revenue on gummies, drinks and tinctures infused with hemp-derived THC and CBD.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Next year, the Queens don’t expect to make anything.</p>",
-      "id": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e",
-      "url": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e",
-      "external_url": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e",
-      "image": "https://images.wsj.net/im-03185052?width=700&height=700"
+      "content_html": "<img src=\"https://images.wsj.net/im-38823110/social\" alt=\"New Mexico Attorney General Ra&#250;l Torrez listens during a community meeting.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">SANTA FE, N. M.—<a href=\"https://www.wsj.com/topics/place/new-mexico\">New Mexico</a> Attorney General Raúl Torrez won nearly $26 billion in landmark judgments against <span><a href=\"https://www.wsj.com/market-data/stock/meta?mod=article_chiclet\">Meta Platforms</a> <a href=\"https://www.wsj.com/market-data/stock/meta?mod=article_chiclet\">META <span>0.91%</span><span><span>increase; up pointing triangle</span></span></a></span> this year over child safety, data privacy and content moderation. The tech giant isn’t taking it quietly.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Meta says it will win on appeal and accuses the state of “cherry-picking” evidence. “This ruling, and the Attorney General’s approach to enforcement, makes it all but impossible to do business in the state of New Mexico,” said C.J. Mahoney, the company’s chief legal officer.</p>",
+      "id": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
+      "url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
+      "external_url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
+      "image": "https://images.wsj.net/im-38823110/social"
     },
     {
-      "title": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
-      "date_published": "2026-12-25T17:01:00.0000000+00:00",
-      "date_modified": "2026-12-25T22:58:00.0000000+00:00",
+      "title": "Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers",
+      "date_published": "2026-12-26T15:00:00.0000000+00:00",
+      "date_modified": "2026-12-26T15:00:00.0000000+00:00",
       "authors": [
         {
-          "name": "Daniel Michaels",
-          "url": "https://www.wsj.com/news/author/daniel-michaels"
-        },
-        {
-          "name": "Matthew Luxmoore",
-          "url": "https://www.wsj.com/news/author/matthew-luxmoore"
-        },
-        {
-          "name": "Bojan Pancevski",
-          "url": "https://www.wsj.com/news/author/bojan-pancevski"
+          "name": "Arian Campo-Flores",
+          "url": "https://www.wsj.com/news/author/arian-campo-flores"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Finland's President Alexander Stubb speaks at a press conference alongside Prime Minister Petteri Orpo.\" src=\"https://images.wsj.net/im-65649329?width=700&height=466\"></picture></figure><figcaption><figcaption>Finland’s President Alexander Stubb, standing alongside Prime Minister Petteri Orpo, spoke during a press conference Friday in Helsinki.</figcaption> <span>Heikki Saukkomaa/<wbr>Lehtikuva/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">BRUSSELS—Finland’s defense ministry said a Russian military aircraft violated the country’s airspace on Friday, hours after its president said Finnish jet fighters earlier in the week shot down what appeared to have been an intruding Russian cruise missile.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Moscow’s latest breaches of NATO skies threaten to further inflame already tense relations between the Kremlin and its Western neighbors as <a href=\"https://www.wsj.com/topics/place/russia\">Russia</a> struggles to prevail over Ukraine after almost five years of war.</p>",
-      "id": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428",
-      "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428",
-      "external_url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428",
-      "image": "https://images.wsj.net/im-65649329?width=700&height=466"
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"People walking, dining, and an artist painting along Fifth Avenue South in Naples, Fla.\" src=\"https://images.wsj.net/im-56597137?width=700&height=468\"></picture></figure><figcaption><figcaption>Employers in the Naples, Fla., area are struggling to recruit and retain working-age people who can’t afford to live in expensive areas on service-sector wages.</figcaption> <span>James Jackman for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">NAPLES, Fla.—Jonathan Enright felt good about his job making $20 an hour as a security guard in a luxury high-rise in Naples filled with retirees. But not his commute: about 35 miles each way to less-pricey Fort Myers in bumper-to-bumper traffic after a 12-hour shift. The drive time jacked up his gas expenses, and his 5-year-old son was sometimes fast asleep by the time he got home.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Naples is contending with a problem that is spreading across <a href=\"https://www.wsj.com/topics/place/florida\">Florida</a>—an influx of wealthy people, many of them older, who drive up prices and demand for services, and an <a href=\"https://www.wsj.com/economy/floridas-population-boom-fizzles-as-high-costs-drive-away-middle-class-fbc6a345?mod=article_inline\">exodus of working-age people</a> who can’t afford to live in expensive areas on service-sector wages. The dueling trends are unbalancing Naples’ economy with an oversupply of consumers and an undersupply of producers.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“There’s a lot of money moving into the state, but a lot of people aren’t working,” said Ron Hetrick, principal economist at Lightcast, a labor-market data firm. “You are walking into a crisis.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Employers large and small in the Naples area are struggling to recruit and retain. That is prompting some to add sweeteners such as sign-on bonuses for new hires and pay raises for existing employees. It is also spurring the area’s most aggressive push in decades to build affordable housing.</p>",
+      "id": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0",
+      "url": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0",
+      "external_url": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0",
+      "image": "https://images.wsj.net/im-56597137?width=700&height=468"
+    },
+    {
+      "title": "DOGE Left Him Jobless. Now He Scours Africa for America’s Next Basketball Star.",
+      "date_published": "2026-12-26T17:00:00.0000000+00:00",
+      "date_modified": "2026-12-26T17:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Caroline Kimeu",
+          "url": "https://www.wsj.com/news/author/caroline-kimeu"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">KAKUMA REFUGEE CAMP, Kenya—Michael Nicholson is betting the next U.S. college basketball star is living unnoticed in one of Africa’s sprawling refugee camps or bustling cities.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The 52-year-old from basketball-crazed Kentucky has pivoted sharply since President Trump and Elon Musk’s DOGE shake-up put him out of a job last year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Instead of working as an economist for the now-defunct U.S. Agency for International Development, Nicholson is scouring hard-to-reach corners of Africa for its tall, talented and overlooked.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Anyone with the skills in the U.S. is eventually going to be found,” he said. “That’s not always true around the rest of the world. So that’s why people like me are going out there to see how many people 7-foot-5 are out there that can hit a three-point shot.”</p>",
+      "id": "https://www.wsj.com/sports/basketball/doge-left-him-jobless-now-he-scours-africa-for-americas-next-basketball-star-bc728890",
+      "url": "https://www.wsj.com/sports/basketball/doge-left-him-jobless-now-he-scours-africa-for-americas-next-basketball-star-bc728890",
+      "external_url": "https://www.wsj.com/sports/basketball/doge-left-him-jobless-now-he-scours-africa-for-americas-next-basketball-star-bc728890"
     },
     {
       "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
@@ -186,52 +193,19 @@
       "image": "https://images.wsj.net/im-27073858?width=700&height=466"
     },
     {
-      "title": "A Migrant Family Returned to Trump’s New Venezuela—and Soon Left",
-      "date_published": "2026-12-26T03:00:00.0000000+00:00",
-      "date_modified": "2026-12-26T03:00:00.0000000+00:00",
+      "title": "A $177,000 Music Room Renovation that Hits All the Right Notes",
+      "date_published": "2026-12-26T16:00:00.0000000+00:00",
+      "date_modified": "2026-12-26T16:00:00.0000000+00:00",
       "authors": [
         {
-          "name": "Kejal Vyas",
-          "url": "https://www.wsj.com/news/author/kejal-vyas"
+          "name": "Kris Frieswick"
         }
       ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">SINCELEJO, Colombia—On a sweltering night in August, César Atencio and Lina Arias, their two small boys and the family’s puppy hopped on a bus in this poor city in <a href=\"https://www.wsj.com/topics/place/colombia\">Colombia</a>’s cattle-ranching countryside.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Destination: <a href=\"https://www.wsj.com/topics/place/venezuela\">Venezuela</a>—Atencio’s home country, where the couple hoped to fulfill what Arias once called their “Latin American Dream.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The couple had already given up on the American dream. More than two years earlier, they had set off from Colombia on a 2,500-mile trek by foot, van and railroad boxcar to the U.S. border, joining a wave of migrants seeking work and a better life.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump shut the border before they reached Juárez, across the Rio Grande from El Paso, Texas. After months <a href=\"https://www.wsj.com/world/they-set-out-to-find-the-american-dream-theyre-stuck-in-a-mexican-nightmare-a9aeb59d?mod=article_inline\">stranded in Mexico</a>, the family eventually made its way back here to Sincelejo, Arias’s hometown, in December 2025.</p>",
-      "id": "https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422",
-      "url": "https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422",
-      "external_url": "https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422"
-    },
-    {
-      "title": "Big Tech’s Worst Nightmare Is a Lawyer From New Mexico",
-      "date_published": "2026-12-26T11:00:00.0000000+00:00",
-      "date_modified": "2026-12-26T11:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jim Carlton",
-          "url": "https://www.wsj.com/news/author/jim-carlton"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-38823110/social\" alt=\"New Mexico Attorney General Ra&#250;l Torrez listens during a community meeting.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">SANTA FE, N. M.—<a href=\"https://www.wsj.com/topics/place/new-mexico\">New Mexico</a> Attorney General Raúl Torrez won nearly $26 billion in landmark judgments against <span><a href=\"https://www.wsj.com/market-data/stock/meta?mod=article_chiclet\">Meta Platforms</a> <a href=\"https://www.wsj.com/market-data/stock/meta?mod=article_chiclet\">META <span>0.91%</span><span><span>increase; up pointing triangle</span></span></a></span> this year over child safety, data privacy and content moderation. The tech giant isn’t taking it quietly.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Meta says it will win on appeal and accuses the state of “cherry-picking” evidence. “This ruling, and the Attorney General’s approach to enforcement, makes it all but impossible to do business in the state of New Mexico,” said C.J. Mahoney, the company’s chief legal officer.</p>",
-      "id": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
-      "url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
-      "external_url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
-      "image": "https://images.wsj.net/im-38823110/social"
-    },
-    {
-      "title": "Silicon Valley’s ‘Willy Wonka’ Helps Tech Founders Escape AI Angst",
-      "date_published": "2026-12-26T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-26T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Kate Clark",
-          "url": "https://www.wsj.com/news/author/kate-clark"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Mike Wang, head of product, poses in the Thrift Store at Long Journey headquarters in San Francisco, next to a giant pink flower sculpture and clothing racks.\" src=\"https://images.wsj.net/im-69723098?width=700&height=700\"></picture></figure><figcaption><figcaption>Mike Wang,  the former chief product officer at Long Journey Ventures, at the firm’s headquarters in San Francisco</figcaption> <span>Jason Henry for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Silicon Valley’s founders are in a race to build the next great artificial-intelligence company—and it’s burning them out.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Mike Wang has some extreme ideas to give them a break.</p>",
-      "id": "https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af",
-      "url": "https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af",
-      "external_url": "https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af",
-      "image": "https://images.wsj.net/im-69723098?width=700&height=700"
+      "content_html": "<img src=\"https://images.wsj.net/im-42354845/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">When John and Jessica Wood bought their roughly 10,000-square-foot home in Great Falls, Va., in 2013, they loved the property’s expansive outdoor space, but “the internals needed upgrades,” John says. After replacing windows and doors in 2021, the couple realized they needed some help for anything more ambitious, designwise. They met their interior designer and architect, Andrew Suvalsky of Andrew Suvalsky Designs, when visiting John’s parents in <a href=\"https://www.wsj.com/topics/place/new-jersey\">New Jersey</a>, before his parents died. Suvalsky lives next door. The couple flew Suvalsky down to take a look at their property, and they eventually hired him for a whole-house renovation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Suvalsky says his background as a singer and musician helps inform his design decisions. Like jazz, he says, “creating the order that appears from disorder is my reason for loving design.”</p>",
+      "id": "https://www.wsj.com/real-estate/luxury-homes/music-room-renovation-virginia-e27f4d6c",
+      "url": "https://www.wsj.com/real-estate/luxury-homes/music-room-renovation-virginia-e27f4d6c",
+      "external_url": "https://www.wsj.com/real-estate/luxury-homes/music-room-renovation-virginia-e27f4d6c",
+      "image": "https://images.wsj.net/im-42354845/social"
     },
     {
       "title": "It’s All Finally Coming Together for the NFL’s Most Tortured Team",
@@ -250,105 +224,128 @@
       "image": "https://images.wsj.net/im-85433776?width=700&height=466"
     },
     {
-      "title": "Essay | No Contact, No Inheritance? Think Twice Before Cutting Off Your Estranged Child",
-      "date_published": "2026-12-25T16:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T16:00:00.0000000+00:00",
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A family sitting in a nest filled with money while an estranged child walks away in the background.\" src=\"https://images.wsj.net/im-27176624?width=700&height=500\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">“Let me put it to you simply regarding my daughter,” one mother told me. “No contact, no inheritance.” A father put it even more starkly: “I don’t see why my child, who broke our hearts and denied us contact with our grandchildren, should get some big payday at the end of our lives. In what universe does that make sense?”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I understand their anger. Unlike divorce, where both parties typically have some ability to negotiate the terms of separation, estrangement often leaves the parent without any power. An adult child can refuse phone calls, block emails, decline invitations and prevent grandparents from seeing grandchildren. The parent often has no meaningful way to challenge those decisions, regardless of how disproportionate they believe them to be.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">This is especially painful for parents who have apologized repeatedly, sought therapy, read books, attended workshops and spent years trying to understand what went wrong. And for those who also helped pay for college, provided down payments on homes or helped raise grandchildren, the estrangement can feel especially unfair. When those same children refuse even minimal contact, their parents understandably wonder why the obligations of family should continue to flow in only one direction.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">I get it. But I don’t think disinheritance is the right thing to do.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The first reason is that your will is your final act as a parent. I have worked with plenty of estranged adult children who felt intense sadness, guilt and regret after a parent died. And estrangement is often less permanent than either party imagines: A 2023 longitudinal study published in the Journal of Marriage and Family found that 81% of adult children who had been estranged from their mothers and 69% of those estranged from their fathers subsequently resumed a non-estranged relationship. Disinheriting your child may inflict a final wound at a time when they’re beginning to reckon with their own role in the estrangement and when neither of you has the opportunity to make things right.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Acknowledging that reality, one parent wrote, “It is my last act of parenting. I want it to be a loving one.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The second reason is that it rarely lands where you aim it because disinheriting one child affects the siblings who weren’t cut off. They inherit not just the money but the mess. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">In <span><a href=\"https://www.wsj.com/market-data/stock/wfc?mod=article_chiclet\">Wells Fargo’s</a></span> 2026 Wealth Transfer Study of affluent families, 61% of adult children whose families had experienced inherited wealth reported negative family experiences, including hurt feelings, disputes over fairness, estrangement or legal disputes.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">While parents think the will is a private decision made quietly in a lawyer’s office, their children may experience it as the final verdict on who mattered. Research following parental death reveals that disputes over inheritance, possessions and caregiving can strain surviving siblings’ relationships. The children who were included may feel guilt over what they received or resentment toward the parent who made them beneficiaries of a family wound. They’re also put in the position of defending a decision they didn’t make or feeling pressured to repair what the will broke.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The third reason is the hardest for hurting parents to hear: The adult child who went no contact may be doing the best they can, even if you believe their decision is cruelly misguided. That doesn’t mean their account is correct or that the parent deserved the estrangement. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">In more than 40 years of practice, I’ve seen adult children estrange a parent for reasons that had little to do with the parent’s behavior, such as the adult child’s mental illness, the effects of a difficult son- or daughter-in-law, bad therapists, the poisoning of the child by one parent after a divorce or political differences. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">On the other hand, there are parents who are unable or unwilling to acknowledge or repair the harm that drove away their child, where the child felt they had to choose their own mental health over that of the parent.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Or sometimes nobody did anything unforgivable, and the relationship simply broke under the weight of two people who loved but couldn’t understand one another.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">None of this means parents are obligated to leave equal amounts to every child, or to fund an adult child’s destructive behavior. Parents have to consider their own financial security, the needs of a disabled child and the contributions of children who have cared for them. Where a child has been abusive, exploitative or threatening, parents can consider protective measures—a trust, an independent trustee, or other safeguards around how money is given. You can protect yourself and your other children without making the will a verdict.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But for parents whose primary reason for disinheriting is the estrangement itself, I suggest setting aside the question of fairness and asking a different one instead: What do you want your legacy to be?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A legacy is not a reward for good behavior. It’s the story your children will tell about you when you’re gone—to each other and to your grandchildren. Do you want that story to be that you kept the door open until the end, even when it hurt? Or that you closed it as your final message?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Sometimes the most powerful statement isn’t “You get nothing.” It’s “I’m sorry we couldn’t be closer while I was alive. I know you wouldn’t have cut off contact unless you felt it was what was best for you. I love you and want you to be able to use your inheritance in whatever ways bring happiness to you and those you love.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">An open door costs you nothing once you’re gone. A slammed one lasts forever.</p>",
+      "title": "‘If You’re Reading This, I Must Be Dead.’ What People Put in Their ‘Death Boxes’",
+      "date_published": "2026-12-24T14:58:00.0000000+00:00",
+      "date_modified": "2026-12-24T14:58:00.0000000+00:00",
       "authors": [
         {
-          "name": "Joshua Coleman",
-          "url": "https://www.wsj.com/news/author/joshua-coleman"
-        }
-      ],
-      "id": "https://www.wsj.com/lifestyle/relationships/estrangement-inheritance-think-twice-before-cutting-off-your-child-501c67b6",
-      "url": "https://www.wsj.com/lifestyle/relationships/estrangement-inheritance-think-twice-before-cutting-off-your-child-501c67b6",
-      "external_url": "https://www.wsj.com/lifestyle/relationships/estrangement-inheritance-think-twice-before-cutting-off-your-child-501c67b6",
-      "image": "https://images.wsj.net/im-27176624?width=700&height=500"
-    },
-    {
-      "title": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
-      "date_published": "2026-12-25T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Rolfe Winkler",
-          "url": "https://www.wsj.com/news/author/rolfe-winkler"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-64429275/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">It has been a rocky couple of months for the world’s biggest tech companies—but not for <span><a href=\"https://www.wsj.com/market-data/stock/aapl?mod=article_chiclet\">Apple</a> <a href=\"https://www.wsj.com/market-data/stock/aapl?mod=article_chiclet\">AAPL <span>0.95%</span><span><span>increase; up pointing triangle</span></span></a></span>. Its secret?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Discipline.</p>",
-      "id": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
-      "url": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
-      "external_url": "https://www.wsj.com/tech/how-apple-beat-its-rivals-during-a-turbulent-year-in-tech-f5fe94aa",
-      "image": "https://images.wsj.net/im-64429275/social"
-    },
-    {
-      "title": "How Hedge Funds Built to Be Weatherproof Got Hit in the Market’s AI Storms",
-      "date_published": "2026-12-25T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-25T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Peter Rudegeair",
-          "url": "https://www.wsj.com/news/author/peter-rudegeair"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Dmitry Balyasny, co-founder and chief investment officer of Balyasny Asset Management, sits in a blue suit for an interview.\" src=\"https://images.wsj.net/im-88924859?width=700&height=467\"></picture></figure><figcaption><figcaption>Dmitry Balyasny is co-founder, chief investment officer and managing partner at Balyasny Asset Management.</figcaption> <span>Jeenah Moon/<wbr>Bloomberg</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The most popular style of hedge fund prizes resiliency and versatility in returns. Many of its practitioners struggled to deliver either this year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Multimanager <a href=\"https://www.wsj.com/topics/industry/hedge-funds\">hedge funds</a> are the Swiss army knives of the industry, employing teams of stock pickers, commodities traders, quants and other investment specialists. Their goal is to crank out uncorrelated and reliable gains, in part by diversifying their positions.</p>",
-      "id": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
-      "url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
-      "external_url": "https://www.wsj.com/finance/investing/this-years-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-2ec096bf",
-      "image": "https://images.wsj.net/im-88924859?width=700&height=467"
-    },
-    {
-      "title": "Every Business in America Wants to Know: Are You a Superuser?",
-      "date_published": "2026-12-25T17:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T17:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Anne Steele",
-          "url": "https://www.wsj.com/news/author/anne-steele"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Collage of AMC Stubs A-Lister Michael Covino, Spotify super-listener Kimberly Robledo and Walmart+ shopper Ray Lukasik.\" src=\"https://images.wsj.net/im-36188603?width=700&height=466\"></picture></figure><figcaption><figcaption>AMC Stubs A-Lister Michael Covino, Spotify superlistener Kimberly Robledo and Walmart+ shopper Ray Lukasik.</figcaption> <span>Michael Covino; Kimberly Robledo; Ray Lukasik</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For some, 2026 was all about loyalty.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Michael Covino saw more than 80 movies at <span><a href=\"https://www.wsj.com/market-data/stock/amc?mod=article_chiclet\">AMC</a></span> theaters. Kimberly Robledo listened to over 14,000 minutes of Role Model’s music on Spotify. Ray Lukasik spent some $10,000 on purchases from <span><a href=\"https://www.wsj.com/market-data/stock/wmt?mod=article_chiclet\">Walmart</a></span>.</p>",
-      "id": "https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617",
-      "url": "https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617",
-      "external_url": "https://www.wsj.com/tech/personal-tech/super-users-tech-and-media-walmart-spotify-amc-ca288617",
-      "image": "https://images.wsj.net/im-36188603?width=700&height=466"
-    },
-    {
-      "title": "When Should You Claim Social Security? Readers Tell Us How They Decided",
-      "date_published": "2026-12-25T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-25T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Dalvin Brown",
-          "url": "https://www.wsj.com/news/author/dalvin-brown"
+          "name": "Ashlea Ebeling",
+          "url": "https://www.wsj.com/news/author/ashlea-ebeling"
         }
       ],
       "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Collage of Cyril Appel with a dog, Eric and Kris Logsdon, and Thomas Hagedorn.\" src=\"https://images.wsj.net/im-30007727?width=1280&height=853\"></picture></figure><figcaption><figcaption>Cyril Appel, Eric and Kris Logsdon, Thomas Hagedorn</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A <a href=\"https://www.wsj.com/personal-finance/retirement/the-pros-and-cons-of-claiming-social-security-earlier-5f9f6a12?mod=article_inline\">recent Wall Street Journal article</a> explored the debate around the best age for claiming Social Security benefits, and readers had a lot to say about their own decisions.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Among the factors they said they considered: how much a spouse would get after their death, how claiming early might change their quality of life and whether holding out for a bigger check would force them to tap into their investments.</p>",
-      "id": "https://www.wsj.com/personal-finance/retirement/when-should-you-claim-social-security-readers-tell-us-how-they-decided-40616b00",
-      "url": "https://www.wsj.com/personal-finance/retirement/when-should-you-claim-social-security-readers-tell-us-how-they-decided-40616b00",
-      "external_url": "https://www.wsj.com/personal-finance/retirement/when-should-you-claim-social-security-readers-tell-us-how-they-decided-40616b00",
-      "image": "https://images.wsj.net/im-30007727?width=1280&height=853"
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Readers had a lot to say about <a href=\"https://www.wsj.com/personal-finance/death-box-estate-planning-b1c9c7d8?mod=article_inline\">a recent story</a> on one widower’s efforts to create a playbook for his children of how to handle his affairs after he dies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The story, part of <a href=\"https://www.wsj.com/personal-finance/the-economics-of-growing-old-dfd5c60f?mod=article_inline\">a recent Wall Street Journal series</a> on aging in America, highlighted the importance of pulling together a so-called death box where you compile financial and domestic information for your next of kin.</p>",
+      "id": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2",
+      "url": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2",
+      "external_url": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2"
     },
     {
-      "title": "Ukrainians Celebrate Christmas Despite Blackouts and Missiles",
-      "date_published": "2026-12-25T12:27:00.0000000+00:00",
-      "date_modified": "2026-12-25T12:27:00.0000000+00:00",
+      "title": "The Cheating Allegations Rocking One of America’s Most Prestigious Math Tests",
+      "date_published": "2026-12-22T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-22T10:30:00.0000000+00:00",
       "authors": [
         {
-          "name": "Ian Lovett",
-          "url": "https://www.wsj.com/news/author/ian-lovett"
-        },
-        {
-          "name": "Nikita Nikolaienko",
-          "url": "https://www.wsj.com/news/author/nikita-nikolaienko"
+          "name": "Roshan Fernandez",
+          "url": "https://www.wsj.com/news/author/roshan-fernandez"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Carol singers in traditional attire walk through the war-damaged Lukianivka neighborhood while carrying a decorated Christmas star.\" src=\"https://images.wsj.net/im-81321433?width=1280&height=1707\"></picture></figure><figcaption><figcaption>Carol singers in Kyiv's Lukianivka neighborhood, which Russia has repeatedly targeted in the war.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">KYIV—As Oleksandr Musatov was making his Christmas preparations this week, his home took a hit from a Russian missile.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The impact in the courtyard of his apartment block on Tuesday night blew out all of his windows. The blast tore apart the family didukh—a traditional Ukrainian holiday decoration made of grain stalks. </p>",
-      "id": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
-      "url": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
-      "external_url": "https://www.wsj.com/world/europe/ukrainians-celebrate-christmas-despite-blackouts-and-missiles-368aff51",
-      "image": "https://images.wsj.net/im-81321433?width=1280&height=1707"
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Students taking the Math Prize for Girls test in a large hall at the Massachusetts Institute of Technology.\" src=\"https://images.wsj.net/im-88519271?width=700&height=466\"></picture></figure><figcaption><figcaption>The Math Prize for Girls test room in October at the Massachusetts Institute of Technology.</figcaption> <span>Jake Belcher</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Cheating allegations are roiling a high-school math competition that’s viewed as a fast-track to elite-college admission.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In this year’s Math Prize for Girls, which promises a $50,000 prize and college-resume gold dust, many of the top scorers had little public track record in established math competitions, parents and competitors said. Their suspicions prompted an investigation, which found the test, held in October at the Massachusetts Institute of Technology, “was vulnerable to irregularities and contestant misconduct.”</p>",
+      "id": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
+      "url": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
+      "external_url": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
+      "image": "https://images.wsj.net/im-88519271?width=700&height=466"
+    },
+    {
+      "title": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
+      "date_published": "2026-12-25T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Santiago Pérez",
+          "url": "https://www.wsj.com/news/author/santiago-perez"
+        },
+        {
+          "name": "Deborah Acosta",
+          "url": "https://www.wsj.com/news/author/deborah-acosta"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Residents wait for a railbus at a station in Guantánamo, Cuba.\" src=\"https://images.wsj.net/im-80018340?width=700&height=466\"></picture></figure><figcaption><figcaption>Travelers at a rail station in Guantánamo, Cuba, on Wednesday.</figcaption> <span>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">In the Cuban city of Guantánamo, about 10 miles north of the sprawling U.S. Navy base at Guantanamo Bay, residents these days say they sleep with one eye open.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Air-raid sirens sound in the mornings and elementary school children have been practicing taking cover under their desks as the city of around 200,000 braces for the possibility of American military action aimed at toppling the island’s Communist regime.</p>",
+      "id": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
+      "url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
+      "external_url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
+      "image": "https://images.wsj.net/im-80018340?width=700&height=466"
+    },
+    {
+      "title": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.",
+      "date_published": "2026-12-25T20:00:00.0000000+00:00",
+      "date_modified": "2026-12-25T20:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Rebecca Cadenhead",
+          "url": "https://www.wsj.com/news/author/rebecca-cadenhead"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A yellow Cann drink can pouring liquid into a glass.\" src=\"https://images.wsj.net/im-03185052?width=700&height=700\"></picture></figure><figcaption><figcaption>Ahead of the ban, alcohol distributors who once bought Cann hemp beverages stopped placing orders. </figcaption> <span>Peter Fisher for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Riley Queen and her sister built a business worth millions of dollars when they were still in their 20s. This year, they made $4 million in revenue on gummies, drinks and tinctures infused with hemp-derived THC and CBD.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Next year, the Queens don’t expect to make anything.</p>",
+      "id": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e",
+      "url": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e",
+      "external_url": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e",
+      "image": "https://images.wsj.net/im-03185052?width=700&height=700"
+    },
+    {
+      "title": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
+      "date_published": "2026-12-25T17:01:00.0000000+00:00",
+      "date_modified": "2026-12-25T22:58:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Daniel Michaels",
+          "url": "https://www.wsj.com/news/author/daniel-michaels"
+        },
+        {
+          "name": "Matthew Luxmoore",
+          "url": "https://www.wsj.com/news/author/matthew-luxmoore"
+        },
+        {
+          "name": "Bojan Pancevski",
+          "url": "https://www.wsj.com/news/author/bojan-pancevski"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Finland's President Alexander Stubb speaks at a press conference alongside Prime Minister Petteri Orpo.\" src=\"https://images.wsj.net/im-65649329?width=700&height=466\"></picture></figure><figcaption><figcaption>Finland’s President Alexander Stubb, standing alongside Prime Minister Petteri Orpo, spoke during a press conference Friday in Helsinki.</figcaption> <span>Heikki Saukkomaa/<wbr>Lehtikuva/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">BRUSSELS—Finland’s defense ministry said a Russian military aircraft violated the country’s airspace on Friday, hours after its president said Finnish jet fighters earlier in the week shot down what appeared to have been an intruding Russian cruise missile.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Moscow’s latest breaches of NATO skies threaten to further inflame already tense relations between the Kremlin and its Western neighbors as <a href=\"https://www.wsj.com/topics/place/russia\">Russia</a> struggles to prevail over Ukraine after almost five years of war.</p>",
+      "id": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428",
+      "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428",
+      "external_url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428",
+      "image": "https://images.wsj.net/im-65649329?width=700&height=466"
+    },
+    {
+      "title": "A Migrant Family Returned to Trump’s New Venezuela—and Soon Left",
+      "date_published": "2026-12-26T03:00:00.0000000+00:00",
+      "date_modified": "2026-12-26T03:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Kejal Vyas",
+          "url": "https://www.wsj.com/news/author/kejal-vyas"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">SINCELEJO, Colombia—On a sweltering night in August, César Atencio and Lina Arias, their two small boys and the family’s puppy hopped on a bus in this poor city in <a href=\"https://www.wsj.com/topics/place/colombia\">Colombia</a>’s cattle-ranching countryside.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Destination: <a href=\"https://www.wsj.com/topics/place/venezuela\">Venezuela</a>—Atencio’s home country, where the couple hoped to fulfill what Arias once called their “Latin American Dream.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The couple had already given up on the American dream. More than two years earlier, they had set off from Colombia on a 2,500-mile trek by foot, van and railroad boxcar to the U.S. border, joining a wave of migrants seeking work and a better life.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump shut the border before they reached Juárez, across the Rio Grande from El Paso, Texas. After months <a href=\"https://www.wsj.com/world/they-set-out-to-find-the-american-dream-theyre-stuck-in-a-mexican-nightmare-a9aeb59d?mod=article_inline\">stranded in Mexico</a>, the family eventually made its way back here to Sincelejo, Arias’s hometown, in December 2025.</p>",
+      "id": "https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422",
+      "url": "https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422",
+      "external_url": "https://www.wsj.com/articles/a-migrant-family-returned-to-trumps-new-venezuelaand-soon-left-cba2e422"
+    },
+    {
+      "title": "Silicon Valley’s ‘Willy Wonka’ Helps Tech Founders Escape AI Angst",
+      "date_published": "2026-12-26T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-26T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Kate Clark",
+          "url": "https://www.wsj.com/news/author/kate-clark"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Mike Wang, head of product, poses in the Thrift Store at Long Journey headquarters in San Francisco, next to a giant pink flower sculpture and clothing racks.\" src=\"https://images.wsj.net/im-69723098?width=700&height=700\"></picture></figure><figcaption><figcaption>Mike Wang,  the former chief product officer at Long Journey Ventures, at the firm’s headquarters in San Francisco</figcaption> <span>Jason Henry for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Silicon Valley’s founders are in a race to build the next great artificial-intelligence company—and it’s burning them out.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Mike Wang has some extreme ideas to give them a break.</p>",
+      "id": "https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af",
+      "url": "https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af",
+      "external_url": "https://www.wsj.com/tech/ai/silicon-valley-burnout-996-mike-wang-559de0af",
+      "image": "https://images.wsj.net/im-69723098?width=700&height=700"
     }
   ]
 }
