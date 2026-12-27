@@ -7,6 +7,263 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
+      "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+      "date_published": "2026-12-27T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-27T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Hannah Erin Lang",
+          "url": "https://www.wsj.com/news/author/hannah-erin-lang"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of an Amazon Web Services data center under construction.\" src=\"https://images.wsj.net/im-81556387?width=700&height=466\"></picture></figure><figcaption><figcaption>An Amazon data center under construction in Canton, Miss. </figcaption> <span>Vincent Alban/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Megacap tech stocks are back on top. Just don’t call them the Magnificent Seven.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Mag Seven had their moment a few years ago, and chip stocks have faded badly after an electric start to 2026. But for 2027, Wall Street analysts have anointed a new group of tech giants to benefit from the artificial-intelligence boom and pace the market in the new year: the AI hyperscalers. </p>",
+      "id": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826",
+      "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826",
+      "external_url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826",
+      "image": "https://images.wsj.net/im-81556387?width=700&height=466"
+    },
+    {
+      "title": "Democrats Have a Fresh Opening on Immigration—and an Early Dilemma",
+      "date_published": "2026-12-27T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-27T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Marianne LeVine",
+          "url": "https://www.wsj.com/news/author/marianne-levine"
+        },
+        {
+          "name": "Michelle Hackman",
+          "url": "https://www.wsj.com/news/author/michelle-hackman"
+        },
+        {
+          "name": "Sabrina Rodriguez",
+          "url": "https://www.wsj.com/news/author/sabrina-rodriguez"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Silhouette of a crane lifting a new section of border wall in Arizona at sunset.\" src=\"https://images.wsj.net/im-35676796?width=700&height=466\"></picture></figure><figcaption><figcaption>A section of the U.S. border wall under construction in Arizona last year.</figcaption> <span>Cheney Orr/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Democrats are heading back into power on Capitol Hill and eyeing the 2028 presidential race with a fresh political opening on immigration—and an early debate over what to do with it.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As Democrats prepare to retake Congress, lawmakers and potential presidential contenders are discussing how best to tackle and talk about the issue without repeating the mistakes that hurt the party in 2020 and 2024.</p>",
+      "id": "https://www.wsj.com/politics/policy/democrats-have-a-fresh-opening-on-immigrationand-an-early-dilemma-f0e3884c",
+      "url": "https://www.wsj.com/politics/policy/democrats-have-a-fresh-opening-on-immigrationand-an-early-dilemma-f0e3884c",
+      "external_url": "https://www.wsj.com/politics/policy/democrats-have-a-fresh-opening-on-immigrationand-an-early-dilemma-f0e3884c",
+      "image": "https://images.wsj.net/im-35676796?width=700&height=466"
+    },
+    {
+      "title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
+      "date_published": "2026-12-27T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-27T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "AnnaMaria Andriotis",
+          "url": "https://www.wsj.com/news/author/annamaria-andriotis"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Ian Ziering struggles to escape a car as sharks fly past in a scene from &quot;Sharknado 3: Oh Hell No!&quot;\" src=\"https://images.wsj.net/im-59597120?width=700&height=394\"></picture></figure><figcaption><figcaption>The low-budget movie studio behind the ‘Sharknado’ series turned to private credit to finance its films.</figcaption> <span>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">When low-budget movie studio the Asylum needed money to produce more films, it turned to the private-credit industry. There, it found lenders willing to take as collateral its library of cult-favorite films such as the “Sharknado” series featuring airborne sharks.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Asylum was able to borrow roughly $35 million in two batches from MEP Capital, an investment-management firm that pools investors’ money to fund loans.</p>",
+      "id": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e",
+      "url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e",
+      "external_url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e",
+      "image": "https://images.wsj.net/im-59597120?width=700&height=394"
+    },
+    {
+      "title": "Trump’s Right-Wing Allies in South America Hit a Wall of Discontent",
+      "date_published": "2026-12-27T03:00:00.0000000+00:00",
+      "date_modified": "2026-12-27T03:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Ryan Dubé",
+          "url": "https://www.wsj.com/news/author/ryan-dube"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Argentinian President Javier Milei against a blue background.\" src=\"https://images.wsj.net/im-25674692?width=700&height=466\"></picture></figure><figcaption><figcaption>Argentine President Javier Milei faces a high-stakes vote next October.</figcaption> <span>Chandan Khanna/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Argentine President <a href=\"https://www.wsj.com/topics/person/javier-milei\">Javier Milei</a>’s free-market economy is mired in a recession. Approval for <a href=\"https://www.wsj.com/topics/place/chile\">Chile</a>’s conservative leader, José Antonio Kast, has plummeted amid an unemployment crisis. And in Ecuador, right-wing President Daniel Noboa struggled in recent local elections as a brutal drug war drags on.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Across South America, right-wing leaders allied with the Trump administration came to power promising to fix broken economies and violent crime. They are finding out just how difficult it is to tackle some of the region’s most formidable challenges.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“They’re falling short,” said Michael Shifter, a senior fellow at the Inter-American Dialogue policy group in Washington. “In all these countries, the electorates are impatient and increasingly frustrated.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The discontent poses a risk to the political stability of the Trump administration’s right-wing coalition in <a href=\"https://www.wsj.com/topics/place/latin-america\">Latin America</a>, which Washington wants to use to deepen security cooperation, curb immigration and limit China’s inroads into the region.</p>",
+      "id": "https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4",
+      "url": "https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4",
+      "external_url": "https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4",
+      "image": "https://images.wsj.net/im-25674692?width=700&height=466"
+    },
+    {
+      "title": "The Clue Linking a Chain of European Disasters to Sabotage",
+      "date_published": "2026-12-27T03:00:00.0000000+00:00",
+      "date_modified": "2026-12-27T03:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Karolina Jeznach"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of a devastated ammunition plant and surrounding rubble after an explosion near Belgrade, Serbia.\" src=\"https://images.wsj.net/im-92338146?width=700&height=393\"></picture></figure><figcaption><figcaption>Explosions that took place at around 3 a.m. destroyed an ammunition factory near Belgrade, Serbia, this month.</figcaption> <span>EPA/<wbr>Shutterstock</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WARSAW—Among the explosions and fires engulfing factories, stores and warehouses across Europe, many share a common factor that is unusual for industrial accidents: they happened in predawn hours.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Western officials say they suspect <a href=\"https://www.wsj.com/topics/place/russia\">Russia</a> is behind a string of attacks, which they say is aimed at undermining support for Ukraine and shaking the NATO alliance. Moscow denies that it is carrying out such a campaign.</p>",
+      "id": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b",
+      "url": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b",
+      "external_url": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b",
+      "image": "https://images.wsj.net/im-92338146?width=700&height=393"
+    },
+    {
+      "title": "AI Is Helping Junior Hires Do More. So Why Are They Losing Ground on Pay?",
+      "date_published": "2026-12-27T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-27T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Te-Ping Chen",
+          "url": "https://www.wsj.com/news/author/te-ping-chen"
+        },
+        {
+          "name": "Lindsay Ellis",
+          "url": "https://www.wsj.com/news/author/lindsay-ellis"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A businessman working alone at a small desk in an empty corner of an office.\" src=\"https://images.wsj.net/im-93822211?width=700&height=466\"></picture></figure><figcaption><figcaption>AI has turbocharged some workers’ capabilities, but that hasn’t necessarily resulted in a pay boost.</figcaption> <span>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Entry-level hires are getting the shorter end of the stick.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Artificial intelligence is transforming the work that early-career workers can do, letting them accomplish mundane tasks faster and focus more on higher-level problem-solving. Yet companies are paying their newest junior hires less than colleagues doing the same job, new pay data show.</p>",
+      "id": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3",
+      "url": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3",
+      "external_url": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3",
+      "image": "https://images.wsj.net/im-93822211?width=700&height=466"
+    },
+    {
+      "title": "It’s the Hottest Sport for Girls—and a Gold Rush for Private Equity",
+      "date_published": "2026-12-27T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-27T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Harriet Ryan",
+          "url": "https://www.wsj.com/news/author/harriet-ryan"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">MCKINNEY, Texas—Victoria Gonzalez and her parents this month drove eight hours from their home in the Rio Grande Valley for the kind of athletic recruiting showcase that has become commonplace in the pressurized world of youth sports.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The 16-year-old high school junior and scores of other girls from as far away as <a href=\"https://www.wsj.com/topics/place/kansas\">Kansas</a> and Arizona spent hundreds of dollars for the opportunity to sprint, jump and perform skill drills under the gaze of 20 coaches, all in hopes of securing a college scholarship. Friends and relatives pitched in to help the Gonzalez family defray the costs.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“We’re in it to win it and to get scouted,” said Victoria, who aspires to be a trauma surgeon.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">This is not lacrosse, volleyball, soccer or any of the other sports that have become notorious for breaking family budgets and fraying nerves. It’s flag football, a sport that barely existed as an organized high school activity at the end of the pandemic and which is now exploding in popularity.</p>",
+      "id": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74",
+      "url": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74",
+      "external_url": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74"
+    },
+    {
+      "title": "The Bitter Breakup That Uprooted Idaho’s Annual Potato Drop",
+      "date_published": "2026-12-27T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-27T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jim Carlton",
+          "url": "https://www.wsj.com/news/author/jim-carlton"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://m.wsj.net/video-atmo/20261224/ee76362f-eaf3-4075-b401-7f6be66bdcc9/2/5d71e263-f205-46af-9241-1cf8084a743b_1920x1080.jpg\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div><figcaption>VIDEO: IDAHO POTATO DROP </figcaption></figure></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">CALDWELL, Idaho—Dylan Cline rolled up to the downtown plaza here last month, unhitched his 3,200-pound potato and used a hand controller to make it light up and ooze fog.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I thought it was gonna start flying,” Caldwell Mayor Eric Phillips recalls.</p>",
+      "id": "https://www.wsj.com/us-news/idaho-potato-drop-new-years-boise-caldwell-6e469591",
+      "url": "https://www.wsj.com/us-news/idaho-potato-drop-new-years-boise-caldwell-6e469591",
+      "external_url": "https://www.wsj.com/us-news/idaho-potato-drop-new-years-boise-caldwell-6e469591",
+      "image": "https://m.wsj.net/video-atmo/20261224/ee76362f-eaf3-4075-b401-7f6be66bdcc9/2/5d71e263-f205-46af-9241-1cf8084a743b_1920x1080.jpg"
+    },
+    {
+      "title": "Your Home Insurance Claim Was Denied. Here’s What to Do Next.",
+      "date_published": "2026-12-27T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-27T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jean Eaglesham",
+          "url": "https://www.wsj.com/news/author/jean-eaglesham"
+        },
+        {
+          "name": "Veronica Dagher",
+          "url": "https://www.wsj.com/news/author/veronica-dagher"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration collage of a home insurance claim form and a damaged house.\" src=\"https://images.wsj.net/im-50802219?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>Rachel Mendelson/<wbr>WSJ; iStock, Getty Images</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration collage of a home insurance claim form and a damaged house.\" src=\"https://images.wsj.net/im-50802219?width=780&height=780\"></picture></figure><figcaption><figcaption></figcaption> <span>Rachel Mendelson/<wbr>WSJ; iStock, Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">How do you fight back when you believe a home insurer wrongly denied or lowballed a claim? For Peter Hellman, it involved a lot of time and perseverance.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The retired manufacturing executive’s five-bedroom waterfront home in Boca Grande, Fla., was soaked inside by Hurricane Ian in 2022. His home insurer, <span><a href=\"https://www.wsj.com/market-data/quotes/AU/XASX/QBE?mod=article_chiclet\">QBE Insurance</a> <a href=\"https://www.wsj.com/market-data/quotes/AU/XASX/QBE?mod=article_chiclet\">QBE <span>0.24%</span><span><span>increase; up pointing triangle</span></span></a></span>, said just $3,388 of damage was covered by his policy—less than his deductible.</p>",
+      "id": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40",
+      "url": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40",
+      "external_url": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40",
+      "image": "https://images.wsj.net/im-50802219?width=700&height=466"
+    },
+    {
+      "title": "Luxury’s Hottest Growth Trend Is Off-Limits to Investors",
+      "date_published": "2026-12-27T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-27T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Carol Ryan",
+          "url": "https://www.wsj.com/news/author/carol-ryan"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Zendaya at the UK premiere of the film ‘Dune: Part Three’ in London earlier in December.\" src=\"https://images.wsj.net/im-96085203?width=700&height=466\"></picture></figure><figcaption><figcaption>Zendaya at the U.K. premiere of the film ‘Dune: Part Three’ earlier in December.</figcaption> <span>Ben Stansall/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The actress Zendaya wore an outfit from Alexander McQueen’s 2009 Plato’s Atlantis fashion show to the London premier of “Dune: Part Three” this month. A few days later, a bidder paid $330,000 for a dress from the same McQueen collection at a <span><a href=\"https://www.wsj.com/market-data/quotes/UK/XLON/CTG?mod=article_chiclet\">Christie’s</a> <a href=\"https://www.wsj.com/market-data/quotes/UK/XLON/CTG?mod=article_chiclet\">CTG <span>0.00%</span><span><span>increase; up pointing triangle</span></span></a></span> auction.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For the ultrawealthy who increasingly dominate luxury spending, finding one-off luxury items is all the rage. Rather than wearing visible logos, the new status symbol is to understand fashion history and to collect items from important past collections such as Tom Ford’s 1995 Autumn Winter collection for Gucci.</p>",
+      "id": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb",
+      "url": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb",
+      "external_url": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb",
+      "image": "https://images.wsj.net/im-96085203?width=700&height=466"
+    },
+    {
+      "title": "This Quarterback Gave Up Millions. It’s College Football’s Smartest Career Plan",
+      "date_published": "2026-12-27T12:00:00.0000000+00:00",
+      "date_modified": "2026-12-27T12:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Robert O’Connell",
+          "url": "https://www.wsj.com/news/author/robert-oconnell"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Wake Forest quarterback Gio Lopez threw for 25 touchdowns and ran for 12 more, finishing as a Heisman Trophy finalist.\" src=\"https://images.wsj.net/im-71561214?width=700&height=467\"></picture></figure><figcaption><figcaption>Wake Forest quarterback Gio Lopez threw for 25 touchdowns and ran for 12 more, finishing as a Heisman Trophy finalist.</figcaption> <span>Jacob Kupferman/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Twelve months before he became the best quarterback in college football, Gio Lopez was stuck in the worst season of his life.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Lopez had gone to <a href=\"https://www.wsj.com/topics/place/north-carolina\">North Carolina</a> to be the first signal-caller of <a href=\"https://www.wsj.com/topics/person/bill-belichick\">Bill Belichick’s</a> foray into college and learn from the man who built Tom Brady. More than that, he was playing under an NIL contract worth approximately $4 million over two years, according to a person familiar with the deal. But that dreamy setup soon turned into a nightmare. The Tar Heels limped to a 4-8 record, while Lopez struggled in Belichick’s rigid system.</p>",
+      "id": "https://www.wsj.com/sports/football/gio-lopez-wake-forest-belichick-unc-fa09a33e",
+      "url": "https://www.wsj.com/sports/football/gio-lopez-wake-forest-belichick-unc-fa09a33e",
+      "external_url": "https://www.wsj.com/sports/football/gio-lopez-wake-forest-belichick-unc-fa09a33e",
+      "image": "https://images.wsj.net/im-71561214?width=700&height=467"
+    },
+    {
+      "title": "The 11 Winter Movies You Need to Know About",
+      "date_published": "2026-12-27T12:16:00.0000000+00:00",
+      "date_modified": "2026-12-27T12:16:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Esther Zuckerman",
+          "url": "https://www.wsj.com/news/author/esther-zuckerman"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Elle and Dakota Fanning star in ‘The Nightingale,’ out March 19, an adaptation of Kristin Hannah’s novel about siblings in Nazi-occupied France during WWII.\" src=\"https://images.wsj.net/im-73007638?width=700&height=466\"></picture></figure><figcaption><figcaption>Elle and Dakota Fanning star in ‘The Nightingale,’ out March 19, an adaptation of Kristin Hannah’s novel about siblings in Nazi-occupied France during WWII.</figcaption> <span>Katalin Vermes</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The early months of the year used to be the doldrums for movies. Not anymore. Even while 2026’s films are still vying for Oscars, a thrilling 2027 slate is hitting screens. Options range from tantalizing horror, a new action classic in the making, and one of Netflix’s biggest swings yet with director Greta Gerwig’s take on Narnia. Here’s what to watch.</p><h3>‘Children of Blood and Bone’ (Jan. 15)</h3><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Amandla Stenberg in ‘Children of Blood and Bone.’ \" src=\"https://images.wsj.net/im-26434684?width=700&height=514\"></picture></figure><figcaption><figcaption>Amandla Stenberg in ‘Children of Blood and Bone.’ </figcaption> <span>Paramount/<wbr>Everett Collection</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>What it is:</strong> An all-star ensemble including Cynthia Erivo, Regina King, Idris Elba and Viola Davis takes on this young-adult story about the fictional land of Orïsha, where magic-possessing people are oppressed and a young woman (Thuso Mbedu) seeks to change the status quo.</p>",
+      "id": "https://www.wsj.com/arts-culture/film/the-11-winter-movies-you-need-to-know-about-73791c13",
+      "url": "https://www.wsj.com/arts-culture/film/the-11-winter-movies-you-need-to-know-about-73791c13",
+      "external_url": "https://www.wsj.com/arts-culture/film/the-11-winter-movies-you-need-to-know-about-73791c13",
+      "image": "https://images.wsj.net/im-73007638?width=700&height=466"
+    },
+    {
+      "title": "How HBO Began Its Decadelong Adaptation of ‘Harry Potter’",
+      "date_published": "2026-12-26T20:24:00.0000000+00:00",
+      "date_modified": "2026-12-26T20:24:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "John Jurgensen",
+          "url": "https://www.wsj.com/news/author/john-jurgensen"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Francesca Gardiner on set interacting with young actors in Hogwarts robes.\" src=\"https://images.wsj.net/im-43642861?width=700&height=394\"></picture></figure><figcaption><figcaption>Francesca Gardiner, showrunner of HBO’s ‘Harry Potter’ TV series, with the cast.</figcaption> <span>Aidan Monaghan/<wbr>HBO</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">With the premiere of its new “Harry Potter” TV series, HBO unveiled one of the biggest commitments in TV history: a decadelong plan to adapt each of J.K. Rowling’s seven books.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">At Warner Bros. Studios Leavesden, near London, the production built more than 200 sets across about 15 acres, many re-creating the interiors of Hogwarts School of Witchcraft and Wizardry. An accredited school on site allows the hundreds of children appearing in the show to keep up with their real-life studies while filming is under way.</p>",
+      "id": "https://www.wsj.com/arts-culture/television/harry-potter-series-hbo-1d61c3ad",
+      "url": "https://www.wsj.com/arts-culture/television/harry-potter-series-hbo-1d61c3ad",
+      "external_url": "https://www.wsj.com/arts-culture/television/harry-potter-series-hbo-1d61c3ad",
+      "image": "https://images.wsj.net/im-43642861?width=700&height=394"
+    },
+    {
+      "title": "Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers",
+      "date_published": "2026-12-26T15:00:00.0000000+00:00",
+      "date_modified": "2026-12-26T15:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Arian Campo-Flores",
+          "url": "https://www.wsj.com/news/author/arian-campo-flores"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"People walking, dining, and an artist painting along Fifth Avenue South in Naples, Fla.\" src=\"https://images.wsj.net/im-56597137?width=700&height=468\"></picture></figure><figcaption><figcaption>Employers in the Naples, Fla., area are struggling to recruit and retain working-age people who can’t afford to live in expensive areas on service-sector wages.</figcaption> <span>James Jackman for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">NAPLES, Fla.—Jonathan Enright felt good about his job making $20 an hour as a security guard in a luxury high-rise in Naples filled with retirees. But not his commute: about 35 miles each way to less-pricey Fort Myers in bumper-to-bumper traffic after a 12-hour shift. The drive time jacked up his gas expenses, and his 5-year-old son was sometimes fast asleep by the time he got home.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Naples is contending with a problem that is spreading across <a href=\"https://www.wsj.com/topics/place/florida\">Florida</a>—an influx of wealthy people, many of them older, who drive up prices and demand for services, and an <a href=\"https://www.wsj.com/economy/floridas-population-boom-fizzles-as-high-costs-drive-away-middle-class-fbc6a345?mod=article_inline\">exodus of working-age people</a> who can’t afford to live in expensive areas on service-sector wages. The dueling trends are unbalancing Naples’ economy with an oversupply of consumers and an undersupply of producers.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“There’s a lot of money moving into the state, but a lot of people aren’t working,” said Ron Hetrick, principal economist at Lightcast, a labor-market data firm. “You are walking into a crisis.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Employers large and small in the Naples area are struggling to recruit and retain. That is prompting some to add sweeteners such as sign-on bonuses for new hires and pay raises for existing employees. It is also spurring the area’s most aggressive push in decades to build affordable housing.</p>",
+      "id": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0",
+      "url": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0",
+      "external_url": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0",
+      "image": "https://images.wsj.net/im-56597137?width=700&height=468"
+    },
+    {
+      "title": "Why the Year Ahead in Cars Looks Stranger Than You Think",
+      "date_published": "2026-12-26T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-26T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Dan Neil",
+          "url": "https://www.wsj.com/news/author/dan-neil"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"With the Jaguar Type 01, the company is going through a ground-up, soul-deep reimagining of the brand.\" src=\"https://images.wsj.net/im-91120419?width=1280&height=960\"></picture></figure><figcaption><figcaption>With the Jaguar Type 01, the company is going through a ground-up, soul-deep reimagining of the brand.</figcaption> <span>Jaguar</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Ahoy, travelers! This is your humble narrator of things automotive, speaking to you from across the gulf of time, the year 2027. I’m waiting for you.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Don’t look back. 2026 was a singularly awful time to buy, own, or even make automobiles. In fact, some of the cars listed here represent drastic, Hail Mary efforts to save beloved brands from the abyss. In order to survive, these legends will have to perform a multibillion-dollar magic act known as rebranding. It’s a hell of a trick.</p>",
+      "id": "https://www.wsj.com/lifestyle/cars/why-the-year-ahead-in-cars-looks-stranger-than-you-think-37b2b257",
+      "url": "https://www.wsj.com/lifestyle/cars/why-the-year-ahead-in-cars-looks-stranger-than-you-think-37b2b257",
+      "external_url": "https://www.wsj.com/lifestyle/cars/why-the-year-ahead-in-cars-looks-stranger-than-you-think-37b2b257",
+      "image": "https://images.wsj.net/im-91120419?width=1280&height=960"
+    },
+    {
       "title": "Corporate America Keeps Raising Prices—and Customers Are Paying",
       "date_published": "2026-12-26T02:00:00.0000000+00:00",
       "date_modified": "2026-12-26T02:00:00.0000000+00:00",
@@ -93,263 +350,6 @@
       "url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
       "external_url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
       "image": "https://images.wsj.net/im-38823110/social"
-    },
-    {
-      "title": "Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers",
-      "date_published": "2026-12-26T15:00:00.0000000+00:00",
-      "date_modified": "2026-12-26T15:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Arian Campo-Flores",
-          "url": "https://www.wsj.com/news/author/arian-campo-flores"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"People walking, dining, and an artist painting along Fifth Avenue South in Naples, Fla.\" src=\"https://images.wsj.net/im-56597137?width=700&height=468\"></picture></figure><figcaption><figcaption>Employers in the Naples, Fla., area are struggling to recruit and retain working-age people who can’t afford to live in expensive areas on service-sector wages.</figcaption> <span>James Jackman for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">NAPLES, Fla.—Jonathan Enright felt good about his job making $20 an hour as a security guard in a luxury high-rise in Naples filled with retirees. But not his commute: about 35 miles each way to less-pricey Fort Myers in bumper-to-bumper traffic after a 12-hour shift. The drive time jacked up his gas expenses, and his 5-year-old son was sometimes fast asleep by the time he got home.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Naples is contending with a problem that is spreading across <a href=\"https://www.wsj.com/topics/place/florida\">Florida</a>—an influx of wealthy people, many of them older, who drive up prices and demand for services, and an <a href=\"https://www.wsj.com/economy/floridas-population-boom-fizzles-as-high-costs-drive-away-middle-class-fbc6a345?mod=article_inline\">exodus of working-age people</a> who can’t afford to live in expensive areas on service-sector wages. The dueling trends are unbalancing Naples’ economy with an oversupply of consumers and an undersupply of producers.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“There’s a lot of money moving into the state, but a lot of people aren’t working,” said Ron Hetrick, principal economist at Lightcast, a labor-market data firm. “You are walking into a crisis.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Employers large and small in the Naples area are struggling to recruit and retain. That is prompting some to add sweeteners such as sign-on bonuses for new hires and pay raises for existing employees. It is also spurring the area’s most aggressive push in decades to build affordable housing.</p>",
-      "id": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0",
-      "url": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0",
-      "external_url": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0",
-      "image": "https://images.wsj.net/im-56597137?width=700&height=468"
-    },
-    {
-      "title": "DOGE Left Him Jobless. Now He Scours Africa for America’s Next Basketball Star.",
-      "date_published": "2026-12-26T17:00:00.0000000+00:00",
-      "date_modified": "2026-12-26T17:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Caroline Kimeu",
-          "url": "https://www.wsj.com/news/author/caroline-kimeu"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">KAKUMA REFUGEE CAMP, Kenya—Michael Nicholson is betting the next U.S. college basketball star is living unnoticed in one of Africa’s sprawling refugee camps or bustling cities.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The 52-year-old from basketball-crazed Kentucky has pivoted sharply since President Trump and Elon Musk’s DOGE shake-up put him out of a job last year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Instead of working as an economist for the now-defunct U.S. Agency for International Development, Nicholson is scouring hard-to-reach corners of Africa for its tall, talented and overlooked.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Anyone with the skills in the U.S. is eventually going to be found,” he said. “That’s not always true around the rest of the world. So that’s why people like me are going out there to see how many people 7-foot-5 are out there that can hit a three-point shot.”</p>",
-      "id": "https://www.wsj.com/sports/basketball/doge-left-him-jobless-now-he-scours-africa-for-americas-next-basketball-star-bc728890",
-      "url": "https://www.wsj.com/sports/basketball/doge-left-him-jobless-now-he-scours-africa-for-americas-next-basketball-star-bc728890",
-      "external_url": "https://www.wsj.com/sports/basketball/doge-left-him-jobless-now-he-scours-africa-for-americas-next-basketball-star-bc728890"
-    },
-    {
-      "title": "How HBO Began Its Decadelong Adaptation of ‘Harry Potter’",
-      "date_published": "2026-12-26T20:24:00.0000000+00:00",
-      "date_modified": "2026-12-26T20:24:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "John Jurgensen",
-          "url": "https://www.wsj.com/news/author/john-jurgensen"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Francesca Gardiner on set interacting with young actors in Hogwarts robes.\" src=\"https://images.wsj.net/im-43642861?width=700&height=394\"></picture></figure><figcaption><figcaption>Francesca Gardiner, showrunner of HBO’s ‘Harry Potter’ TV series, with the cast.</figcaption> <span>Aidan Monaghan/<wbr>HBO</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">With the premiere of its new “Harry Potter” TV series, HBO unveiled one of the biggest commitments in TV history: a decadelong plan to adapt each of J.K. Rowling’s seven books.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">At Warner Bros. Studios Leavesden, near London, the production built more than 200 sets across about 15 acres, many re-creating the interiors of Hogwarts School of Witchcraft and Wizardry. An accredited school on site allows the hundreds of children appearing in the show to keep up with their real-life studies while filming is under way.</p>",
-      "id": "https://www.wsj.com/arts-culture/television/harry-potter-series-hbo-1d61c3ad",
-      "url": "https://www.wsj.com/arts-culture/television/harry-potter-series-hbo-1d61c3ad",
-      "external_url": "https://www.wsj.com/arts-culture/television/harry-potter-series-hbo-1d61c3ad",
-      "image": "https://images.wsj.net/im-43642861?width=700&height=394"
-    },
-    {
-      "title": "Thanks to Multitasking, We Now Live a 32-Hour Day. Our Brains Are Exhausted.",
-      "date_published": "2026-12-26T12:00:00.0000000+00:00",
-      "date_modified": "2026-12-26T12:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Julie Jargon",
-          "url": "https://www.wsj.com/news/author/julie-jargon"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://images.wsj.net/im-40215235?width=1920&height=1080\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div><figcaption>JON KRAUSE FOR WSJ  <span> Illustration: JON KRAUSE FOR WSJ</span></figcaption></figure></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">You’re watching <span><a href=\"https://www.wsj.com/market-data/stock/nflx?mod=article_chiclet\">Netflix</a></span> while checking out an Instagram reel your friend sent. You’re talking to Claude while streaming Bad Bunny. You’re texting the group chat while fixing up your house in “GTA VI.” During the day, our digital feeds are so nonstop that they overlap. We spend an average of 13.5 hours a day on tech and media use.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">When combined with sleep, work, household tasks and nondigital leisure, that adds up to a 32-hour day.</p>",
-      "id": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8",
-      "url": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8",
-      "external_url": "https://www.wsj.com/tech/ai/digital-multitasking-32-hour-day-burnout-109462a8",
-      "image": "https://images.wsj.net/im-40215235?width=1920&height=1080"
-    },
-    {
-      "title": "A $177,000 Music Room Renovation that Hits All the Right Notes",
-      "date_published": "2026-12-26T16:00:00.0000000+00:00",
-      "date_modified": "2026-12-26T16:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Kris Frieswick"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-42354845/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">When John and Jessica Wood bought their roughly 10,000-square-foot home in Great Falls, Va., in 2013, they loved the property’s expansive outdoor space, but “the internals needed upgrades,” John says. After replacing windows and doors in 2021, the couple realized they needed some help for anything more ambitious, designwise. They met their interior designer and architect, Andrew Suvalsky of Andrew Suvalsky Designs, when visiting John’s parents in <a href=\"https://www.wsj.com/topics/place/new-jersey\">New Jersey</a>, before his parents died. Suvalsky lives next door. The couple flew Suvalsky down to take a look at their property, and they eventually hired him for a whole-house renovation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Suvalsky says his background as a singer and musician helps inform his design decisions. Like jazz, he says, “creating the order that appears from disorder is my reason for loving design.”</p>",
-      "id": "https://www.wsj.com/real-estate/luxury-homes/music-room-renovation-virginia-e27f4d6c",
-      "url": "https://www.wsj.com/real-estate/luxury-homes/music-room-renovation-virginia-e27f4d6c",
-      "external_url": "https://www.wsj.com/real-estate/luxury-homes/music-room-renovation-virginia-e27f4d6c",
-      "image": "https://images.wsj.net/im-42354845/social"
-    },
-    {
-      "title": "The Premium Card War Is Coming With a Steep Price Tag for American Express",
-      "date_published": "2026-12-25T15:19:00.0000000+00:00",
-      "date_modified": "2026-12-25T15:19:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ben Glickman",
-          "url": "https://www.wsj.com/news/author/ben-glickman"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A person pulling an American Express Platinum credit card from a wallet.\" src=\"https://images.wsj.net/im-39056880?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>Matthias Balk/<wbr>dpa/<wbr>ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A $600 credit for luxury hotels, $400 for Resy restaurants and $200 for an Oura ring.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">They are among the perks <span><a href=\"https://www.wsj.com/market-data/stock/axp?mod=article_chiclet\">American Express</a> <a href=\"https://www.wsj.com/market-data/stock/axp?mod=article_chiclet\">AXP <span>1.36%</span><span><span>increase; up pointing triangle</span></span></a></span> tacked on to its Platinum credit card in <a href=\"https://www.wsj.com/personal-finance/amex-revamps-its-platinum-card-raises-fee-to-895-5c32cb3b?mod=article_inline\">a revamp last year</a> as competition among premium cards intensified, with <span><a href=\"https://www.wsj.com/market-data/stock/jpm?mod=article_chiclet\">JPMorgan Chase</a></span> overhauling its Sapphire Reserve card and <span><a href=\"https://www.wsj.com/market-data/stock/c?mod=article_chiclet\">Citi</a></span> launching its Strata Elite card. Amex’s juiced rewards appear to have gone over well with its cardholders, but have helped drive up its costs for such card benefits by more than $1 billion.</p>",
-      "id": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5",
-      "url": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5",
-      "external_url": "https://www.wsj.com/finance/the-premium-card-war-is-coming-with-a-steep-price-tag-for-american-express-f94a3bf5",
-      "image": "https://images.wsj.net/im-39056880?width=700&height=466"
-    },
-    {
-      "title": "The Airport Lounge Arms Race Heats Up With a Club as Big as a Football Field",
-      "date_published": "2026-12-26T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-26T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Alison Sider",
-          "url": "https://www.wsj.com/news/author/alison-sider"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A man relaxes on the outdoor terrace of the United Club, overlooking airplanes on the tarmac at Houston’s George Bush Intercontinental Airport.\" src=\"https://images.wsj.net/im-27073858?width=700&height=466\"></picture></figure><figcaption><figcaption>Passengers relax this month on the terrace at United’s new club in Terminal B in Houston.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/ual?mod=article_chiclet\">United Airlines’</a> <a href=\"https://www.wsj.com/market-data/stock/ual?mod=article_chiclet\">UAL <span>0.92%</span><span><span>increase; up pointing triangle</span></span></a></span> new lounge in <a href=\"https://www.wsj.com/topics/place/houston\">Houston</a> goes through 500 pounds of brisket and 1,600 chocolate chip cookies a day.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The carrier spent tens of millions building the 54,000-square-foot club—the largest in the Western Hemisphere. It is kitted out with massive art installations, stocked buffets, opulent bars, and custom-designed recliners.</p>",
-      "id": "https://www.wsj.com/lifestyle/travel/the-airport-lounge-arms-race-heats-up-with-a-club-as-big-as-a-football-field-b2d5c431",
-      "url": "https://www.wsj.com/lifestyle/travel/the-airport-lounge-arms-race-heats-up-with-a-club-as-big-as-a-football-field-b2d5c431",
-      "external_url": "https://www.wsj.com/lifestyle/travel/the-airport-lounge-arms-race-heats-up-with-a-club-as-big-as-a-football-field-b2d5c431",
-      "image": "https://images.wsj.net/im-27073858?width=700&height=466"
-    },
-    {
-      "title": "‘If You’re Reading This, I Must Be Dead.’ What People Put in Their ‘Death Boxes’",
-      "date_published": "2026-12-24T14:58:00.0000000+00:00",
-      "date_modified": "2026-12-24T14:58:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ashlea Ebeling",
-          "url": "https://www.wsj.com/news/author/ashlea-ebeling"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Readers had a lot to say about <a href=\"https://www.wsj.com/personal-finance/death-box-estate-planning-b1c9c7d8?mod=article_inline\">a recent story</a> on one widower’s efforts to create a playbook for his children of how to handle his affairs after he dies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The story, part of <a href=\"https://www.wsj.com/personal-finance/the-economics-of-growing-old-dfd5c60f?mod=article_inline\">a recent Wall Street Journal series</a> on aging in America, highlighted the importance of pulling together a so-called death box where you compile financial and domestic information for your next of kin.</p>",
-      "id": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2",
-      "url": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2",
-      "external_url": "https://www.wsj.com/personal-finance/if-youre-reading-this-i-must-be-dead-what-people-put-in-their-death-boxes-772c95e2"
-    },
-    {
-      "title": "North Korea’s Hackers Used American AI to Steal Faces, Files and Crypto",
-      "date_published": "2026-12-26T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-26T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Sam Kessler",
-          "url": "https://www.wsj.com/news/author/sam-kessler"
-        },
-        {
-          "name": "Emma Scott",
-          "url": "https://www.wsj.com/news/author/emma-scott"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">October’s $6 billion Binance heist wasn’t the first time North Korean operatives breached the world’s largest cryptocurrency exchange, a Wall Street Journal investigation found.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Even before <a href=\"https://www.wsj.com/finance/currencies/binance-founder-says-exchange-may-be-victim-of-biggest-ever-crypto-heist-24a82e5f?mod=article_inline\">that record theft</a>—which happened after employees were lured into downloading malware on their corporate laptops—a separate North Korean crew had compromised the computers of at least five Binance workers, including two executives, in previously undisclosed intrusions dating back nearly a year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Journal uncovered the breaches in a trove of data from servers tied to the North Korean operation, containing files stolen from more than 1,400 victims and a year of the hackers’ own web history, search queries and AI chat titles.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Their activity shows the operation was powered in part by American artificial-intelligence tools, including Google’s Gemini, <span><a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">Anthropic’s</a> <a href=\"https://www.wsj.com/market-data/stock/ant?mod=article_chiclet\">ANT <span>2.73%</span><span><span>increase; up pointing triangle</span></span></a></span> Claude, <a href=\"https://www.wsj.com/topics/subject/openai\">OpenAI</a>’s ChatGPT and xAI’s Grok. The operatives used AI at nearly every stage of their scheme, from luring victims and writing malware to sifting through stolen data for money and targets.</p>",
-      "id": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
-      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b",
-      "external_url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
-    },
-    {
-      "title": "A 29-Year-Old Democratic Socialist Shook Colorado Politics. Now She Has to Govern.",
-      "date_published": "2026-12-25T10:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T10:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Elizabeth Findell",
-          "url": "https://www.wsj.com/news/author/elizabeth-findell"
-        },
-        {
-          "name": "Maya Davis",
-          "url": "https://www.wsj.com/news/author/maya-davis"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Melat Kiros defeated a veteran Colorado lawmaker in the Democratic primary before her November win. \" src=\"https://images.wsj.net/im-37464167?width=1280&height=1280\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">DENVER—The night Donald Trump won a second presidential term, Melat Kiros knew she would run for office, she said.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">She didn’t expect to do so immediately. Kiros was 27, living with her parents and working as a barista after being fired from a prominent law firm for criticizing its stance on <a href=\"https://www.wsj.com/topics/place/israel\">Israel</a>. She wanted to work for whoever would challenge longtime Rep. Diana DeGette in the Democratic primary. The 15-term incumbent was a godmother of <a href=\"https://www.wsj.com/topics/place/colorado\">Colorado</a> left-wing politics. But young progressives like Kiros thought she had become complacent and beholden to corporate interests.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As Kiros asked around, would-be candidates told her DeGette would destroy any challenger and would retire soon anyway. They’d wait for an open primary.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“That pissed me off,” said Kiros, now 29. “The urgency wasn’t there. And I had nothing to lose.”</p>",
-      "id": "https://www.wsj.com/politics/elections/a-29-year-old-democratic-socialist-shook-colorado-politics-now-she-has-to-govern-aec88e19",
-      "url": "https://www.wsj.com/politics/elections/a-29-year-old-democratic-socialist-shook-colorado-politics-now-she-has-to-govern-aec88e19",
-      "external_url": "https://www.wsj.com/politics/elections/a-29-year-old-democratic-socialist-shook-colorado-politics-now-she-has-to-govern-aec88e19",
-      "image": "https://images.wsj.net/im-37464167?width=1280&height=1280"
-    },
-    {
-      "title": "It’s All Finally Coming Together for the NFL’s Most Tortured Team",
-      "date_published": "2026-12-26T12:00:00.0000000+00:00",
-      "date_modified": "2026-12-26T12:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Andrew Beaton",
-          "url": "https://www.wsj.com/news/author/andrew-beaton"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Buffalo Bills quarterback Josh Allen points during the second half of an NFL football game against the Denver Broncos in Denver, Friday, Dec. 25, 2026. (AP Photo/David Dermer)\" src=\"https://images.wsj.net/im-85433776?width=700&height=466\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">But at that moment, the Bills of Christmas present showed they might just be built differently than their predecessors. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Down 20-17 with 90 seconds to play, it took quarterback Josh Allen just three plays to find the end zone after he uncorked a moonball for a 46-yard score. On the ensuing possession, the Broncos—masters of late comebacks this year—looked  they might just do it again until Buffalo forced a fumble to seal a 24-20 win. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">With a 13-2 record, the Bills are now virtual locks to receive their first No. 1 seed since 1993 along with a valuable first-round bye. And even though Buffalo has consistently been among the NFL’s top teams in the Allen era, it finally seems that the stars are aligning for them to make a run at the first Super Bowl title in franchise history. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">“To have these moments and be in the fourth quarter on Christmas Day down a score, throw a bomb touchdown,” Allen said, “I mean, that’s literally what dreams are made of.” </p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Buffalo Bills linebacker Terrel Bernard and cornerback Davison Igbinosun celebrate after the Bills recovered a key Broncos fumble.\" src=\"https://images.wsj.net/im-86988438?width=700&height=466\"></picture></figure><figcaption><figcaption>Buffalo Bills linebacker Terrel Bernard and cornerback Davison Igbinosun celebrate after the Bills recovered a key Broncos fumble.</figcaption> <span>David Dermer/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The Bills Mafia, as the team’s supporters are known, has experienced this feeling before. Instead, the early 1990s turned into a lesson about how painful rooting for Buffalo can be when they became the first NFL franchise to lose in three consecutive Super Bowls—before adding a fourth for good measure. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Three decades later, Allen’s tenure has often felt just as maddening. Something always seemed to pop in time to derail the team’s season—such as the mere existence of Patrick Mahomes. His Kansas City Chiefs have knocked the Bills out of the playoffs four times. Last season, in a rare year when the Chiefs weren’t even in the playoffs to dash the dreams of Buffalonians, it was the Broncos. That defeat was so devastating that Allen was left sobbing after it ended.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But this time, the Bills are peaking at the right time of year—right as their top competitors are wobbling. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">There was widespread concern over Allen’s play earlier this season when he was uncharacteristically throwing interception after interception. But over the past three weeks he has thrown 11 touchdown passes in victories against elite teams, capped by the Christmas comeback against the Broncos that was something of an exorcism. The win also marked the first game since October without a pick from Allen. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">At the same time, Allen is receiving more support than he’s accustomed to. Wide receiver DJ Moore, an offseason trade acquisition, made an extremely difficult catch on the go-ahead score. Fellow receiver Khalil Shakir is on track for his first 1,000-yard season. And a Buffalo defense that has been spotty at times came through by forcing the fumble that sealed the game. </p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Buffalo Bills wide receiver DJ Moore catches a 46-yard touchdown pass.\" src=\"https://images.wsj.net/im-18347930?width=700&height=466\"></picture></figure><figcaption><figcaption>Buffalo Bills wide receiver DJ Moore catches a 46-yard touchdown pass.</figcaption> <span>David Dermer/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">They can take heart, too, from a collective swoon by their biggest rivals. Denver had survived all season by escaping with late comebacks—until that luck ran out against Buffalo. The Chiefs offense has looked shaky and the team enters this weekend having lost two straight games. The Cincinnati Bengals, meanwhile, have lost three of their last five. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Bills will worry about those teams in a few weeks. For now, they are just one win away from the greatest prize the NFL’s regular season offers: the right to take off the first weekend of the playoffs.</p>",
-      "id": "https://www.wsj.com/sports/football/buffalo-bills-josh-allen-denver-broncos-b2a62508",
-      "url": "https://www.wsj.com/sports/football/buffalo-bills-josh-allen-denver-broncos-b2a62508",
-      "external_url": "https://www.wsj.com/sports/football/buffalo-bills-josh-allen-denver-broncos-b2a62508",
-      "image": "https://images.wsj.net/im-85433776?width=700&height=466"
-    },
-    {
-      "title": "The Cheating Allegations Rocking One of America’s Most Prestigious Math Tests",
-      "date_published": "2026-12-22T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-22T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Roshan Fernandez",
-          "url": "https://www.wsj.com/news/author/roshan-fernandez"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Students taking the Math Prize for Girls test in a large hall at the Massachusetts Institute of Technology.\" src=\"https://images.wsj.net/im-88519271?width=700&height=466\"></picture></figure><figcaption><figcaption>The Math Prize for Girls test room in October at the Massachusetts Institute of Technology.</figcaption> <span>Jake Belcher</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Cheating allegations are roiling a high-school math competition that’s viewed as a fast-track to elite-college admission.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In this year’s Math Prize for Girls, which promises a $50,000 prize and college-resume gold dust, many of the top scorers had little public track record in established math competitions, parents and competitors said. Their suspicions prompted an investigation, which found the test, held in October at the Massachusetts Institute of Technology, “was vulnerable to irregularities and contestant misconduct.”</p>",
-      "id": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
-      "url": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
-      "external_url": "https://www.wsj.com/us-news/education/the-cheating-allegations-rocking-one-of-americas-most-prestigious-math-tests-84b1b23f",
-      "image": "https://images.wsj.net/im-88519271?width=700&height=466"
-    },
-    {
-      "title": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
-      "date_published": "2026-12-25T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Santiago Pérez",
-          "url": "https://www.wsj.com/news/author/santiago-perez"
-        },
-        {
-          "name": "Deborah Acosta",
-          "url": "https://www.wsj.com/news/author/deborah-acosta"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Residents wait for a railbus at a station in Guantánamo, Cuba.\" src=\"https://images.wsj.net/im-80018340?width=700&height=466\"></picture></figure><figcaption><figcaption>Travelers at a rail station in Guantánamo, Cuba, on Wednesday.</figcaption> <span>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">In the Cuban city of Guantánamo, about 10 miles north of the sprawling U.S. Navy base at Guantanamo Bay, residents these days say they sleep with one eye open.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Air-raid sirens sound in the mornings and elementary school children have been practicing taking cover under their desks as the city of around 200,000 braces for the possibility of American military action aimed at toppling the island’s Communist regime.</p>",
-      "id": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
-      "url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
-      "external_url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346",
-      "image": "https://images.wsj.net/im-80018340?width=700&height=466"
-    },
-    {
-      "title": "These Companies Bet Everything on a Farm Bill Loophole. Then, It Vanished.",
-      "date_published": "2026-12-25T20:00:00.0000000+00:00",
-      "date_modified": "2026-12-25T20:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Rebecca Cadenhead",
-          "url": "https://www.wsj.com/news/author/rebecca-cadenhead"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A yellow Cann drink can pouring liquid into a glass.\" src=\"https://images.wsj.net/im-03185052?width=700&height=700\"></picture></figure><figcaption><figcaption>Ahead of the ban, alcohol distributors who once bought Cann hemp beverages stopped placing orders. </figcaption> <span>Peter Fisher for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Riley Queen and her sister built a business worth millions of dollars when they were still in their 20s. This year, they made $4 million in revenue on gummies, drinks and tinctures infused with hemp-derived THC and CBD.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Next year, the Queens don’t expect to make anything.</p>",
-      "id": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e",
-      "url": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e",
-      "external_url": "https://www.wsj.com/business/these-companies-bet-everything-on-a-farm-bill-loophole-then-it-vanished-92a3378e",
-      "image": "https://images.wsj.net/im-03185052?width=700&height=700"
-    },
-    {
-      "title": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
-      "date_published": "2026-12-25T17:01:00.0000000+00:00",
-      "date_modified": "2026-12-25T22:58:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Daniel Michaels",
-          "url": "https://www.wsj.com/news/author/daniel-michaels"
-        },
-        {
-          "name": "Matthew Luxmoore",
-          "url": "https://www.wsj.com/news/author/matthew-luxmoore"
-        },
-        {
-          "name": "Bojan Pancevski",
-          "url": "https://www.wsj.com/news/author/bojan-pancevski"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Finland's President Alexander Stubb speaks at a press conference alongside Prime Minister Petteri Orpo.\" src=\"https://images.wsj.net/im-65649329?width=700&height=466\"></picture></figure><figcaption><figcaption>Finland’s President Alexander Stubb, standing alongside Prime Minister Petteri Orpo, spoke during a press conference Friday in Helsinki.</figcaption> <span>Heikki Saukkomaa/<wbr>Lehtikuva/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">BRUSSELS—Finland’s defense ministry said a Russian military aircraft violated the country’s airspace on Friday, hours after its president said Finnish jet fighters earlier in the week shot down what appeared to have been an intruding Russian cruise missile.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Moscow’s latest breaches of NATO skies threaten to further inflame already tense relations between the Kremlin and its Western neighbors as <a href=\"https://www.wsj.com/topics/place/russia\">Russia</a> struggles to prevail over Ukraine after almost five years of war.</p>",
-      "id": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428",
-      "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428",
-      "external_url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428",
-      "image": "https://images.wsj.net/im-65649329?width=700&height=466"
     }
   ]
 }
