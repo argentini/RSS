@@ -7,6 +7,26 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
+      "title": "Bar Exam Scandal Throws Arkansas Into Legal Chaos",
+      "date_published": "2026-12-27T16:13:00.0000000+00:00",
+      "date_modified": "2026-12-27T16:13:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Joe Barrett",
+          "url": "https://www.wsj.com/news/author/joe-barrett"
+        },
+        {
+          "name": "C. Ryan Barber",
+          "url": "https://www.wsj.com/news/author/cryan-barber"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Badria Mrryan, a Little Rock attorney whose license is about to be suspended.\" src=\"https://images.wsj.net/im-02640216?width=700&height=525\"></picture></figure><figcaption><figcaption>Badria Mryyan, a Little Rock attorney whose license is about to be suspended.</figcaption> <span>Joe Barrett/<wbr>WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">LITTLE ROCK, Ark.—Badria Mryyan and a law partner last month hosted 70 people over homemade dips, meat pies and wine to celebrate the launch of their civil-rights and immigration practice, a highlight of her five-year legal career.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Then a four-paragraph email landed in her inbox on a December Monday and threw her entire future in doubt. “I couldn’t believe what I was reading,” she said. “It was this sort of unfathomable experience.”</p>",
+      "id": "https://www.wsj.com/us-news/law/bar-exam-scandal-throws-arkansas-into-legal-chaos-fb481de1",
+      "url": "https://www.wsj.com/us-news/law/bar-exam-scandal-throws-arkansas-into-legal-chaos-fb481de1",
+      "external_url": "https://www.wsj.com/us-news/law/bar-exam-scandal-throws-arkansas-into-legal-chaos-fb481de1",
+      "image": "https://images.wsj.net/im-02640216?width=700&height=525"
+    },
+    {
       "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
       "date_published": "2026-12-27T02:00:00.0000000+00:00",
       "date_modified": "2026-12-27T02:00:00.0000000+00:00",
@@ -21,6 +41,22 @@
       "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826",
       "external_url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826",
       "image": "https://images.wsj.net/im-81556387?width=700&height=466"
+    },
+    {
+      "title": "Israel Kills Top Hezbollah Military Commander in Lebanon",
+      "date_published": "2026-12-27T14:37:00.0000000+00:00",
+      "date_modified": "2026-12-27T14:37:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jon Gambrell",
+          "url": "https://www.wsj.com/news/author/jon-gambrell"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A woman holds a portrait of senior Hezbollah commander Hajj Abu Issa during his funeral in Beirut, surrounded by mourning women in black.\" src=\"https://images.wsj.net/im-53478494?width=700&height=466\"></picture></figure><figcaption><figcaption>People gathered in a suburb of Beirut to mourn senior Hezbollah commander Mohammad Ali Sharaf, also known as Hajj Abu Issa, during his funeral Sunday.</figcaption> <span>Hussein Malla/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A series of Israeli strikes killed the top military commander of <a href=\"https://www.wsj.com/topics/place/lebanon\">Lebanon</a>’s Hezbollah and later targeted alleged weapons depots for the militant group, the first such strikes under <a href=\"https://www.wsj.com/world/middle-east/the-man-who-unseated-israels-longest-serving-leader-28f7f1ca?mod=article_inline\">Israel’s new Prime Minister</a> Gadi Eisenkot.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The strikes came as Hezbollah has launched days of protests disrupting life in <a href=\"https://www.wsj.com/topics/place/beirut\">Beirut</a>, sparked over <a href=\"https://www.wsj.com/world/middle-east/hezbollah-tells-the-lebanese-government-it-wants-its-explosives-back-45b8902e?mod=article_inline\">an explosives seizure</a> and a decision to prosecute its members in the case—signaling a new effort by Lebanon’s government to rein in the Iranian-backed group.</p>",
+      "id": "https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301",
+      "url": "https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301",
+      "external_url": "https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301",
+      "image": "https://images.wsj.net/im-53478494?width=700&height=466"
     },
     {
       "title": "Democrats Have a Fresh Opening on Immigration—and an Early Dilemma",
@@ -40,7 +76,6 @@
           "url": "https://www.wsj.com/news/author/sabrina-rodriguez"
         }
       ],
-      "tags": [],
       "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Silhouette of a crane lifting a new section of border wall in Arizona at sunset.\" src=\"https://images.wsj.net/im-35676796?width=700&height=466\"></picture></figure><figcaption><figcaption>A section of the U.S. border wall under construction in Arizona last year.</figcaption> <span>Cheney Orr/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Democrats are heading back into power on Capitol Hill and eyeing the 2028 presidential race with a fresh political opening on immigration—and an early debate over what to do with it.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As Democrats prepare to retake Congress, lawmakers and potential presidential contenders are discussing how best to tackle and talk about the issue without repeating the mistakes that hurt the party in 2020 and 2024.</p>",
       "id": "https://www.wsj.com/politics/policy/democrats-have-a-fresh-opening-on-immigrationand-an-early-dilemma-f0e3884c",
       "url": "https://www.wsj.com/politics/policy/democrats-have-a-fresh-opening-on-immigrationand-an-early-dilemma-f0e3884c",
@@ -57,7 +92,7 @@
           "url": "https://www.wsj.com/news/author/annamaria-andriotis"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Ian Ziering struggles to escape a car as sharks fly past in a scene from &quot;Sharknado 3: Oh Hell No!&quot;\" src=\"https://images.wsj.net/im-59597120?width=700&height=394\"></picture></figure><figcaption><figcaption>The low-budget movie studio behind the ‘Sharknado’ series turned to private credit to finance its films.</figcaption> <span>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">When low-budget movie studio the Asylum needed money to produce more films, it turned to the private-credit industry. There, it found lenders willing to take as collateral its library of cult-favorite films such as the “Sharknado” series featuring airborne sharks.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Asylum was able to borrow roughly $35 million in two batches from MEP Capital, an investment-management firm that pools investors’ money to fund loans.</p>",
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Ian Ziering struggles to escape a car as sharks fly past in a scene from &quot;Sharknado 3: Oh Hell No!&quot;\" src=\"https://images.wsj.net/im-59597120?width=700&height=394\"></picture></figure><figcaption><figcaption>The low-budget movie studio behind the ‘Sharknado’ series turned to private credit to finance its films.</figcaption> <span>Syfy/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">When low-budget movie studio the Asylum needed money to produce more films, it turned to the private-credit industry. There, it found lenders willing to take as collateral its library of cult-favorite films such as the “Sharknado” series featuring airborne sharks.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Asylum was able to borrow roughly $35 million in two batches from MEP Capital, an investment-management firm that pools investors’ money to fund loans.</p>",
       "id": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e",
       "url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e",
       "external_url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e",
@@ -80,56 +115,6 @@
       "image": "https://images.wsj.net/im-25674692?width=700&height=466"
     },
     {
-      "title": "The Clue Linking a Chain of European Disasters to Sabotage",
-      "date_published": "2026-12-27T03:00:00.0000000+00:00",
-      "date_modified": "2026-12-27T03:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Karolina Jeznach"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of a devastated ammunition plant and surrounding rubble after an explosion near Belgrade, Serbia.\" src=\"https://images.wsj.net/im-92338146?width=700&height=393\"></picture></figure><figcaption><figcaption>Explosions that took place at around 3 a.m. destroyed an ammunition factory near Belgrade, Serbia, this month.</figcaption> <span>EPA/<wbr>Shutterstock</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WARSAW—Among the explosions and fires engulfing factories, stores and warehouses across Europe, many share a common factor that is unusual for industrial accidents: they happened in predawn hours.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Western officials say they suspect <a href=\"https://www.wsj.com/topics/place/russia\">Russia</a> is behind a string of attacks, which they say is aimed at undermining support for Ukraine and shaking the NATO alliance. Moscow denies that it is carrying out such a campaign.</p>",
-      "id": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b",
-      "url": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b",
-      "external_url": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b",
-      "image": "https://images.wsj.net/im-92338146?width=700&height=393"
-    },
-    {
-      "title": "AI Is Helping Junior Hires Do More. So Why Are They Losing Ground on Pay?",
-      "date_published": "2026-12-27T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-27T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Te-Ping Chen",
-          "url": "https://www.wsj.com/news/author/te-ping-chen"
-        },
-        {
-          "name": "Lindsay Ellis",
-          "url": "https://www.wsj.com/news/author/lindsay-ellis"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A businessman working alone at a small desk in an empty corner of an office.\" src=\"https://images.wsj.net/im-93822211?width=700&height=466\"></picture></figure><figcaption><figcaption>AI has turbocharged some workers’ capabilities, but that hasn’t necessarily resulted in a pay boost.</figcaption> <span>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Entry-level hires are getting the shorter end of the stick.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Artificial intelligence is transforming the work that early-career workers can do, letting them accomplish mundane tasks faster and focus more on higher-level problem-solving. Yet companies are paying their newest junior hires less than colleagues doing the same job, new pay data show.</p>",
-      "id": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3",
-      "url": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3",
-      "external_url": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3",
-      "image": "https://images.wsj.net/im-93822211?width=700&height=466"
-    },
-    {
-      "title": "It’s the Hottest Sport for Girls—and a Gold Rush for Private Equity",
-      "date_published": "2026-12-27T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-27T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Harriet Ryan",
-          "url": "https://www.wsj.com/news/author/harriet-ryan"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">MCKINNEY, Texas—Victoria Gonzalez and her parents this month drove eight hours from their home in the Rio Grande Valley for the kind of athletic recruiting showcase that has become commonplace in the pressurized world of youth sports.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The 16-year-old high school junior and scores of other girls from as far away as <a href=\"https://www.wsj.com/topics/place/kansas\">Kansas</a> and Arizona spent hundreds of dollars for the opportunity to sprint, jump and perform skill drills under the gaze of 20 coaches, all in hopes of securing a college scholarship. Friends and relatives pitched in to help the Gonzalez family defray the costs.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“We’re in it to win it and to get scouted,” said Victoria, who aspires to be a trauma surgeon.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">This is not lacrosse, volleyball, soccer or any of the other sports that have become notorious for breaking family budgets and fraying nerves. It’s flag football, a sport that barely existed as an organized high school activity at the end of the pandemic and which is now exploding in popularity.</p>",
-      "id": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74",
-      "url": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74",
-      "external_url": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74"
-    },
-    {
       "title": "The Bitter Breakup That Uprooted Idaho’s Annual Potato Drop",
       "date_published": "2026-12-27T10:30:00.0000000+00:00",
       "date_modified": "2026-12-27T10:30:00.0000000+00:00",
@@ -147,6 +132,21 @@
       "image": "https://m.wsj.net/video-atmo/20261224/ee76362f-eaf3-4075-b401-7f6be66bdcc9/2/5d71e263-f205-46af-9241-1cf8084a743b_1920x1080.jpg"
     },
     {
+      "title": "It’s the Hottest Sport for Girls—and a Gold Rush for Private Equity",
+      "date_published": "2026-12-27T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-27T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Harriet Ryan",
+          "url": "https://www.wsj.com/news/author/harriet-ryan"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">MCKINNEY, Texas—Victoria Gonzalez and her parents this month drove eight hours from their home in the Rio Grande Valley for the kind of athletic recruiting showcase that has become commonplace in the pressurized world of youth sports.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The 16-year-old high-school junior and scores of other girls from as far away as <a href=\"https://www.wsj.com/topics/place/kansas\">Kansas</a> and Arizona spent hundreds of dollars for the opportunity to sprint, jump and perform skill drills under the gaze of 20 coaches, all in hopes of securing a college scholarship. Friends and relatives pitched in to help the Gonzalez family defray the costs.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“We’re in it to win it and to get scouted,” said Victoria, who aspires to be a trauma surgeon.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">This is not lacrosse, volleyball, soccer or any of the other sports that have become notorious for breaking family budgets and fraying nerves. It’s flag football, a sport that barely existed as an organized high-school activity at the end of the pandemic and which is now exploding in popularity.</p>",
+      "id": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74",
+      "url": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74",
+      "external_url": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74"
+    },
+    {
       "title": "Your Home Insurance Claim Was Denied. Here’s What to Do Next.",
       "date_published": "2026-12-27T02:00:00.0000000+00:00",
       "date_modified": "2026-12-27T02:00:00.0000000+00:00",
@@ -160,7 +160,6 @@
           "url": "https://www.wsj.com/news/author/veronica-dagher"
         }
       ],
-      "tags": [],
       "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration collage of a home insurance claim form and a damaged house.\" src=\"https://images.wsj.net/im-50802219?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>Rachel Mendelson/<wbr>WSJ; iStock, Getty Images</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration collage of a home insurance claim form and a damaged house.\" src=\"https://images.wsj.net/im-50802219?width=780&height=780\"></picture></figure><figcaption><figcaption></figcaption> <span>Rachel Mendelson/<wbr>WSJ; iStock, Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">How do you fight back when you believe a home insurer wrongly denied or lowballed a claim? For Peter Hellman, it involved a lot of time and perseverance.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The retired manufacturing executive’s five-bedroom waterfront home in Boca Grande, Fla., was soaked inside by Hurricane Ian in 2022. His home insurer, <span><a href=\"https://www.wsj.com/market-data/quotes/AU/XASX/QBE?mod=article_chiclet\">QBE Insurance</a> <a href=\"https://www.wsj.com/market-data/quotes/AU/XASX/QBE?mod=article_chiclet\">QBE <span>0.24%</span><span><span>increase; up pointing triangle</span></span></a></span>, said just $3,388 of damage was covered by his policy—less than his deductible.</p>",
       "id": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40",
       "url": "https://www.wsj.com/finance/your-home-insurance-claim-was-denied-heres-what-to-do-next-9dd5ce40",
@@ -177,6 +176,7 @@
           "url": "https://www.wsj.com/news/author/carol-ryan"
         }
       ],
+      "tags": [],
       "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Zendaya at the UK premiere of the film ‘Dune: Part Three’ in London earlier in December.\" src=\"https://images.wsj.net/im-96085203?width=700&height=466\"></picture></figure><figcaption><figcaption>Zendaya at the U.K. premiere of the film ‘Dune: Part Three’ earlier in December.</figcaption> <span>Ben Stansall/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The actress Zendaya wore an outfit from Alexander McQueen’s 2009 Plato’s Atlantis fashion show to the London premier of “Dune: Part Three” this month. A few days later, a bidder paid $330,000 for a dress from the same McQueen collection at a <span><a href=\"https://www.wsj.com/market-data/quotes/UK/XLON/CTG?mod=article_chiclet\">Christie’s</a> <a href=\"https://www.wsj.com/market-data/quotes/UK/XLON/CTG?mod=article_chiclet\">CTG <span>0.00%</span><span><span>increase; up pointing triangle</span></span></a></span> auction.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For the ultrawealthy who increasingly dominate luxury spending, finding one-off luxury items is all the rage. Rather than wearing visible logos, the new status symbol is to understand fashion history and to collect items from important past collections such as Tom Ford’s 1995 Autumn Winter collection for Gucci.</p>",
       "id": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb",
       "url": "https://www.wsj.com/finance/investing/luxurys-hottest-growth-trend-is-off-limits-to-investors-27da6fdb",
@@ -184,7 +184,7 @@
       "image": "https://images.wsj.net/im-96085203?width=700&height=466"
     },
     {
-      "title": "This Quarterback Gave Up Millions. It’s College Football’s Smartest Career Plan",
+      "title": "The Massive Pay Cut Behind College Football’s Best Quarterback",
       "date_published": "2026-12-27T12:00:00.0000000+00:00",
       "date_modified": "2026-12-27T12:00:00.0000000+00:00",
       "authors": [
@@ -193,7 +193,7 @@
           "url": "https://www.wsj.com/news/author/robert-oconnell"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Wake Forest quarterback Gio Lopez threw for 25 touchdowns and ran for 12 more, finishing as a Heisman Trophy finalist.\" src=\"https://images.wsj.net/im-71561214?width=700&height=467\"></picture></figure><figcaption><figcaption>Wake Forest quarterback Gio Lopez threw for 25 touchdowns and ran for 12 more, finishing as a Heisman Trophy finalist.</figcaption> <span>Jacob Kupferman/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Twelve months before he became the best quarterback in college football, Gio Lopez was stuck in the worst season of his life.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Lopez had gone to <a href=\"https://www.wsj.com/topics/place/north-carolina\">North Carolina</a> to be the first signal-caller of <a href=\"https://www.wsj.com/topics/person/bill-belichick\">Bill Belichick’s</a> foray into college and learn from the man who built Tom Brady. More than that, he was playing under an NIL contract worth approximately $4 million over two years, according to a person familiar with the deal. But that dreamy setup soon turned into a nightmare. The Tar Heels limped to a 4-8 record, while Lopez struggled in Belichick’s rigid system.</p>",
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Wake Forest quarterback Gio Lopez threw for 25 touchdowns and ran for 12 more, finishing as a Heisman Trophy finalist.\" src=\"https://images.wsj.net/im-71561214?width=700&height=467\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">As if to add injury to insult, Lopez broke his leg on the last day of the season</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Having an opportunity to go play for a legendary head coach, and just to fail at such a high level,” Lopez said, “was something I never had to deal with.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">So Lopez made a bold decision. He gave up millions of dollars to try his luck at a small college with an even smaller budget. Lopez bet that tiny Wake Forest—which paid him less than $700,000 this season—was his path to superstardom.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The gamble has paid off handsomely. As the beating heart of the Demon Deacons’ offense, Lopez threw for 25 touchdowns and ran for 12 more, finishing as a Heisman Trophy finalist. Now, Lopez will lead No. 4 Wake Forest into the College Football Playoff for the first time in school history on New Year’s Day.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“If you feel like you’re just a number somewhere or you’re chasing financial gain, then that’s maybe your thing,” Lopez said. “I say go somewhere you feel truly comfortable.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The best season of Lopez’s career actually began during the most uncomfortable days of his football life. Lopez was honored to be handpicked by Belichick, but shortly after he transferred to North Carolina he was stunned.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Heisman Trophy finalists pose for a photo: Utah quarterback Devon Dampier, Wake Forest quarterback Gio Lopez, Miami quarterback Darian Mensah and Ohio State wider receiver Jeremiah Smith.\" src=\"https://images.wsj.net/im-68268322?width=700&height=483\"></picture></figure><figcaption><figcaption>Heisman Trophy finalists pose for a photo: Utah quarterback Devon Dampier, Wake Forest quarterback Gio Lopez, Miami quarterback Darian Mensah and Ohio State wider receiver Jeremiah Smith.</figcaption> <span>Noah K. Murray/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The plays that had made him a sought-after transfer target at South Alabama, using his twitchy speed and cannon arm, were nowhere to be found. Instead, Lopez was expected to line up under center, meticulously read a defense and play with machinelike efficiency. It didn’t work at all. His yardage cratered by more than 100 yards per game, and his touchdown count shrank from 25 to 13.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“How do you take this guy, pay him all this money, and not know what he’s good at?” said Major Applewhite, Lopez’s former coach at South Alabama. “It was like taking a sports car off-roading in the mud.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But there was a silver lining to this maddening football boot camp. Lopez regularly had meetings with Belichick where they broke down film from the best passers the sport has ever seen: Joe Montana, Peyton Manning and, of course, Brady. If Lopez was struggling on the field, he was being offered a Ph.D. away from it.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I’m not going to let the failure of this team define me,” Lopez told his father, Barney. “I’m going to push on.”</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Lopez transferred to Wake Forest after playing for North Carolina last season.\" src=\"https://images.wsj.net/im-43270488?width=700&height=466\"></picture></figure><figcaption><figcaption>Lopez transferred to Wake Forest after playing for North Carolina last season.</figcaption> <span>Lance King/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">When the offseason arrived, Lopez knew just where to take his new knowledge. Rob Ezell, his former offensive coordinator at South Alabama, had landed at Wake Forest, and Lopez predicted he would fit like a glove in Ezell’s wide-open system. If he could bring Belichick’s advanced football science to the system that let him show off his athleticism, the sky was the limit.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The tradeoff was in his bank account. To land a quarterback who was leaving a $4 million deal, Wake Forest couldn’t even offer a million dollars a year. The Lopez family decided the gamble was worth it.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Gio took a sizable pay cut,” Barney said, “to get back to playing the football he loved.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A year later, there is no doubt he made the right decision. Twelve months after breaking his leg for North Carolina, Lopez was leading Wake Forest on a game-winning drive in the ACC championship game to beat Miami, 34-31. The win didn’t just take the Demon Deacons to their first College Football Playoff berth—it gave them a first-round bye, launching them past heavyweights like Texas and Alabama.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">However this season ends for Wake Forest, Lopez’s career might have one final twist. Wake Forest coach Jake Dickert left for Michigan this month, and Lopez could follow in his old coach’s tracks—for a payday near $10 million. It’s all part of the savviest career planning in college football.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“In the United States, everybody changes jobs,” Barney Lopez said. “Same with quarterbacks.”</p>",
       "id": "https://www.wsj.com/sports/football/gio-lopez-wake-forest-belichick-unc-fa09a33e",
       "url": "https://www.wsj.com/sports/football/gio-lopez-wake-forest-belichick-unc-fa09a33e",
       "external_url": "https://www.wsj.com/sports/football/gio-lopez-wake-forest-belichick-unc-fa09a33e",
@@ -232,6 +232,63 @@
       "image": "https://images.wsj.net/im-43642861?width=700&height=394"
     },
     {
+      "title": "AI Is Helping Junior Hires Do More. So Why Are They Losing Ground on Pay?",
+      "date_published": "2026-12-27T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-27T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Te-Ping Chen",
+          "url": "https://www.wsj.com/news/author/te-ping-chen"
+        },
+        {
+          "name": "Lindsay Ellis",
+          "url": "https://www.wsj.com/news/author/lindsay-ellis"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A businessman working alone at a small desk in an empty corner of an office.\" src=\"https://images.wsj.net/im-93822211?width=700&height=466\"></picture></figure><figcaption><figcaption>AI has turbocharged some workers’ capabilities, but that hasn’t necessarily resulted in a pay boost.</figcaption> <span>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Entry-level hires are getting the shorter end of the stick.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Artificial intelligence is transforming the work that early-career workers can do, letting them accomplish mundane tasks faster and focus more on higher-level problem-solving. Yet companies are paying their newest junior hires less than colleagues doing the same job, new pay data show.</p>",
+      "id": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3",
+      "url": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3",
+      "external_url": "https://www.wsj.com/lifestyle/careers/ai-is-helping-junior-hires-do-more-so-why-are-they-losing-ground-on-pay-0c52d8a3",
+      "image": "https://images.wsj.net/im-93822211?width=700&height=466"
+    },
+    {
+      "title": "Why the Year Ahead in Cars Looks Stranger Than You Think",
+      "date_published": "2026-12-26T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-26T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Dan Neil",
+          "url": "https://www.wsj.com/news/author/dan-neil"
+        }
+      ],
+      "tags": [
+        "Rumble Seat",
+        "Autos",
+        "Electric Vehicles"
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"With the Jaguar Type 01, the company is going through a ground-up, soul-deep reimagining of the brand.\" src=\"https://images.wsj.net/im-91120419?width=1280&height=960\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Depending on your age and mental plasticity, the future may leave you temporarily disoriented. It will pass. Remember, change is good. Believe me, what’s bugging the U.S. light-vehicle segment—carmakers and carbuyers alike—isn’t too much change but too little.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Example: For years a portion of American truck-intenders found themselves being herded into full-size, gas-powered pickups, simply for want of suitable alternatives on the market. After spending the last year in final development, several right-sized, compact or alt-energy trucks are at last hitting the streets.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The leader of that pack is the Ford Fathom. Developed at Ford’s West Coast design studio and, as of 2027, built at Ford’s advanced manufacturing facility in Louisville, Ky., this midsize, four-door, all-electric pickup starts under $30,000 (including delivery) and targets up to 300 miles of range. The Fathom—great name, by the way—will offer a choice of single-rear or dual-motor all-wheel-drive, and includes many human-facing niceties, including BlueCruise hands-free assisted driving. Fun fact: The Fathom’s charging system is bidirectional, meaning that it can be used to power electric equipment or even your home in case of power outage. We get them all the time, here in the future.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">At the other end of the Zeitgeist is <a href=\"https://www.wsj.com/lifestyle/cars/slate-truck-ev-dan-neil-review-00c5339a?mod=article_inline\">the Slate Truck</a>. Now in early production, the Slate Truck is so bereft of comforts it would make Diogenes weep. Compared to the aero-sleek Fathom, the Slate Truck looks primitive, even naive—like the box the Fathom was shipped in. Given the nearness in price between the two, future me is intently curious to see if the Slate’s industrial—if not penitential—minimalism finds an audience.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Oddsmakers will also be watching Telo, the Bay Area maker of adorable, cabover-like EV minitrucks. <a href=\"https://www.wsj.com/lifestyle/cars/ev-pickups-telo-mt1-ford-f150-lightning-review-04ecbb6d?mod=article_inline\">The Telo MT1 </a>is small but mighty, with single-motor rear-wheel or dual-motor, all-wheel-drive (300 hp/500 hp) and up to 350 miles range. The MT1 boasts a 5-foot cargo bed, a 6,600/8,000-pound towing capacity (2WD/4WD) and 2,000/1,700 pounds of hauling. That’s a lot of swagger for a trucklet the size of a Mini Cooper S. Will the future approve?</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Telo MT1 is small but mighty, with a 6,600/8,000-pound towing capacity (2WD/4WD). \" src=\"https://images.wsj.net/im-58824364?width=700&height=466\"></picture></figure><figcaption><figcaption>The Telo MT1 is small but mighty, with a 6,600/8,000-pound towing capacity (2WD/4WD). </figcaption> <span>Telo</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The thing to remember about the global auto industry is that it is global. It is in the nature of the enterprise for product styling to appeal to the broadest audience and widest sensibilities, from New York to Jakarta. Please keep that in mind as we turn now to the Jaguar Type 01, and remember, no spitting.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The revered British brand—part of Jaguar Land Rover, owned by India’s Tata Group—is in big trouble, financially. It’s a long story, going all the way back to 2026. But the bottom line is, Jaguar needs to sell a hell of a lot more cars. But how?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">With a reboot: a ground-up, soul-deep reimagining of the brand—its intellectual property, its mythopoetics—right down to the typography. Ontologically, the new Jaguar was born yesterday. Dude, these people have never even heard of Sir William Lyons! But they know what time it is in Shanghai well enough.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The face of Jaguar’s reinvention is the audacious, desperately chic Jaguar Type 01 fastback sedan, which debuted in production form in October in New York City. Having seen it in concept-car form, I knew it to be a brilliant design and immediately recognized its appeal for younger buyers in global centers of affluence.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But not everyone was so keen. In fact, the Type 01 was lustily booed from the instant it broke cover in prototype form in 2024—a public ire comparable with Robert Pattinson’s reception as the new James Bond. Anyone with a living memory of the old Jaguar objected, as if through a mustache frothy with beer, “That’s no Jaguar!” As a Facebook friend noted, the Type 01 serves as an infallible old-fart detector.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">However, in the fullness of time, opinions of the Type 01 have softened and people are beginning to appreciate its awesomeness. Let that be a lesson to you. Due to the lead times in car manufacturing, product styling often lands just ahead of public acceptance. A few years ago, BMW enthusiasts were fainting in the crosswalk, clutching their pearls, at the sight of BMW’s gigantic front grilles. It will kill the company, they wailed. Sales went up instead.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Audi, the premium-luxury outlet under the VW Group aegis, also has a lot of reimagining to do. Its latest halo-maker is the Nuvolari, a mid-engine, hybrid-V8 powered supercar limited to 499 copies, every one museum quality. I don’t think I’ll be testing one in the near future. They are sold out forever.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Audi’s Nuvolari is a limited production, mid-engine, hybrid-V8 powered supercar. \" src=\"https://images.wsj.net/im-45308333?width=700&height=466\"></picture></figure><figcaption><figcaption>Audi’s Nuvolari is a limited production, mid-engine, hybrid-V8 powered supercar. </figcaption> <span>Audi</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The future will ask you to remain flexible. One of the biggest stories of 2027 is the debut of the Scout brand, created out of whole cloth by VW Group in 2022 to compete in the U.S. It’s been a long hard trail so far. Originally to be an EV-only brand, Scout had to change course when the EV market softened. The company took the unusual step of re-engineering the vehicle platform to accommodate a small battery-charging gas generator. Scout buyers will have the option of a pure EV with 350 miles nominal range or an extended-range electric vehicle (EREV), with a range of 500 miles.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"2027 will see the debut of the Scout, a new brand created by VW Group.\" src=\"https://images.wsj.net/im-17016336?width=700&height=467\"></picture></figure><figcaption><figcaption>2027 will see the debut of the Scout, a new brand created by VW Group.</figcaption> <span>Scout</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">I have nothing but love for vintage Porsche cars but I understand that the company has to evolve. I’m intrigued by human-factors technology that seeks to bridge the experiential gap between the petroleum past and electrified future. Circled on my January calendar is a test drive of Porsche’s virtualized six-speed manual transmission, which is supposed to mimic the sounds and feels, the emotions, of a traditional, three-pedal Porsche gearbox.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Now that is a good trick.</p>",
+      "id": "https://www.wsj.com/lifestyle/cars/why-the-year-ahead-in-cars-looks-stranger-than-you-think-37b2b257",
+      "url": "https://www.wsj.com/lifestyle/cars/why-the-year-ahead-in-cars-looks-stranger-than-you-think-37b2b257",
+      "external_url": "https://www.wsj.com/lifestyle/cars/why-the-year-ahead-in-cars-looks-stranger-than-you-think-37b2b257",
+      "image": "https://images.wsj.net/im-91120419?width=1280&height=960"
+    },
+    {
+      "title": "The Clue Linking a Chain of European Disasters to Sabotage",
+      "date_published": "2026-12-27T03:00:00.0000000+00:00",
+      "date_modified": "2026-12-27T03:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Karolina Jeznach"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of a devastated ammunition plant and surrounding rubble after an explosion near Belgrade, Serbia.\" src=\"https://images.wsj.net/im-92338146?width=700&height=393\"></picture></figure><figcaption><figcaption>Explosions that took place at around 3 a.m. destroyed an ammunition factory near Belgrade, Serbia, this month.</figcaption> <span>EPA/<wbr>Shutterstock</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WARSAW—Among the explosions and fires engulfing factories, stores and warehouses across Europe, many share a common factor that is unusual for industrial accidents: they happened in predawn hours.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Western officials say they suspect <a href=\"https://www.wsj.com/topics/place/russia\">Russia</a> is behind a string of attacks, which they say is aimed at undermining support for Ukraine and shaking the NATO alliance. Moscow denies that it is carrying out such a campaign.</p>",
+      "id": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b",
+      "url": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b",
+      "external_url": "https://www.wsj.com/world/europe/the-clue-linking-a-chain-of-european-disasters-to-sabotage-2e34073b",
+      "image": "https://images.wsj.net/im-92338146?width=700&height=393"
+    },
+    {
       "title": "Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers",
       "date_published": "2026-12-26T15:00:00.0000000+00:00",
       "date_modified": "2026-12-26T15:00:00.0000000+00:00",
@@ -246,22 +303,6 @@
       "url": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0",
       "external_url": "https://www.wsj.com/economy/housing/rich-retirees-are-flooding-this-florida-townand-pricing-out-workers-cdc0def0",
       "image": "https://images.wsj.net/im-56597137?width=700&height=468"
-    },
-    {
-      "title": "Why the Year Ahead in Cars Looks Stranger Than You Think",
-      "date_published": "2026-12-26T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-26T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Dan Neil",
-          "url": "https://www.wsj.com/news/author/dan-neil"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"With the Jaguar Type 01, the company is going through a ground-up, soul-deep reimagining of the brand.\" src=\"https://images.wsj.net/im-91120419?width=1280&height=960\"></picture></figure><figcaption><figcaption>With the Jaguar Type 01, the company is going through a ground-up, soul-deep reimagining of the brand.</figcaption> <span>Jaguar</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Ahoy, travelers! This is your humble narrator of things automotive, speaking to you from across the gulf of time, the year 2027. I’m waiting for you.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Don’t look back. 2026 was a singularly awful time to buy, own, or even make automobiles. In fact, some of the cars listed here represent drastic, Hail Mary efforts to save beloved brands from the abyss. In order to survive, these legends will have to perform a multibillion-dollar magic act known as rebranding. It’s a hell of a trick.</p>",
-      "id": "https://www.wsj.com/lifestyle/cars/why-the-year-ahead-in-cars-looks-stranger-than-you-think-37b2b257",
-      "url": "https://www.wsj.com/lifestyle/cars/why-the-year-ahead-in-cars-looks-stranger-than-you-think-37b2b257",
-      "external_url": "https://www.wsj.com/lifestyle/cars/why-the-year-ahead-in-cars-looks-stranger-than-you-think-37b2b257",
-      "image": "https://images.wsj.net/im-91120419?width=1280&height=960"
     },
     {
       "title": "Corporate America Keeps Raising Prices—and Customers Are Paying",
@@ -318,38 +359,6 @@
       "url": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048",
       "external_url": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048",
       "image": "https://images.wsj.net/im-23334457?width=1280&height=846"
-    },
-    {
-      "title": "Sarah Huckabee Sanders Says Tax Cuts, Not Populism, Are the GOP’s Way Back",
-      "date_published": "2026-12-26T10:00:00.0000000+00:00",
-      "date_modified": "2026-12-26T10:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "John McCormick",
-          "url": "https://www.wsj.com/news/author/john-mccormick-1"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Arkansas Governor Sarah Huckabee Sanders wearing a magenta dress at the Governor's Mansion.\" src=\"https://images.wsj.net/im-07676183?width=1280&height=854\"></picture></figure><figcaption><figcaption>Arkansas Gov. Sarah Huckabee Sanders</figcaption> <span>Gage Skidmore/<wbr>Zuma Press Wire/<wbr>Reuters Connect</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/place/arkansas\">Arkansas</a> Gov. Sarah Huckabee Sanders, in the wake of an election that left Republicans reeling, is trying to help her party chart a path forward as her name has moved into the mix of possible candidates for a potentially wide open 2028 GOP presidential primary.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For Sanders, a former adviser and White House press secretary for President Trump, the recipe for a national GOP resurgence lies in remaking government, creating jobs, cutting taxes, overhauling education and deliberately returning to more traditional conservatism.</p>",
-      "id": "https://www.wsj.com/politics/policy/sarah-huckabee-sanders-says-tax-cuts-not-populism-are-the-gops-way-back-8f7bf0d0",
-      "url": "https://www.wsj.com/politics/policy/sarah-huckabee-sanders-says-tax-cuts-not-populism-are-the-gops-way-back-8f7bf0d0",
-      "external_url": "https://www.wsj.com/politics/policy/sarah-huckabee-sanders-says-tax-cuts-not-populism-are-the-gops-way-back-8f7bf0d0",
-      "image": "https://images.wsj.net/im-07676183?width=1280&height=854"
-    },
-    {
-      "title": "Big Tech’s Worst Nightmare Is a Lawyer From New Mexico",
-      "date_published": "2026-12-26T11:00:00.0000000+00:00",
-      "date_modified": "2026-12-26T11:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jim Carlton",
-          "url": "https://www.wsj.com/news/author/jim-carlton"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-38823110/social\" alt=\"New Mexico Attorney General Ra&#250;l Torrez listens during a community meeting.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">SANTA FE, N. M.—<a href=\"https://www.wsj.com/topics/place/new-mexico\">New Mexico</a> Attorney General Raúl Torrez won nearly $26 billion in landmark judgments against <span><a href=\"https://www.wsj.com/market-data/stock/meta?mod=article_chiclet\">Meta Platforms</a> <a href=\"https://www.wsj.com/market-data/stock/meta?mod=article_chiclet\">META <span>0.91%</span><span><span>increase; up pointing triangle</span></span></a></span> this year over child safety, data privacy and content moderation. The tech giant isn’t taking it quietly.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Meta says it will win on appeal and accuses the state of “cherry-picking” evidence. “This ruling, and the Attorney General’s approach to enforcement, makes it all but impossible to do business in the state of New Mexico,” said C.J. Mahoney, the company’s chief legal officer.</p>",
-      "id": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
-      "url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
-      "external_url": "https://www.wsj.com/us-news/law/big-techs-worst-nightmare-is-a-lawyer-from-new-mexico-84b8e3cb",
-      "image": "https://images.wsj.net/im-38823110/social"
     }
   ]
 }
