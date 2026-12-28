@@ -7,6 +7,108 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
+      "title": "What Trump Told WSJ About the Strikes on Cuba",
+      "date_published": "2026-12-28T12:09:00.0000000+00:00",
+      "date_modified": "2026-12-28T12:09:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Philip Wegmann",
+          "url": "https://www.wsj.com/news/author/philip-wegmann"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"President Trump speaks in front of an American flag.\" src=\"https://images.wsj.net/im-96163768?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>Nathan Howard/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—President Trump detailed the first direct military confrontation between the U.S. and <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a>’s military on the island nation during a Monday morning telephone interview with The Wall Street Journal.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">At Trump’s direction, the U.S. <a href=\"https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news?mod=article_inline\">launched a strike against a Cuban naval shipyard</a> in <a href=\"https://www.wsj.com/topics/place/havana\">Havana</a> that the president said was aimed at eliminating drone and missile programs.</p>",
+      "id": "https://www.wsj.com/politics/national-security/what-trump-told-wsj-about-the-strikes-on-cuba-5e858f5a",
+      "url": "https://www.wsj.com/politics/national-security/what-trump-told-wsj-about-the-strikes-on-cuba-5e858f5a",
+      "external_url": "https://www.wsj.com/politics/national-security/what-trump-told-wsj-about-the-strikes-on-cuba-5e858f5a",
+      "image": "https://images.wsj.net/im-96163768?width=700&height=466"
+    },
+    {
+      "title": "Health Costs Are Skyrocketing—and Companies Are Facing Brutal Choices",
+      "date_published": "2026-12-28T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-28T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Ruth Simon",
+          "url": "https://www.wsj.com/news/author/ruth-simon"
+        },
+        {
+          "name": "Anna Wilde Mathews",
+          "url": "https://www.wsj.com/news/author/anna-wilde-mathews"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A nurse walks down a hospital corridor, pulling an IV pole.\" src=\"https://images.wsj.net/im-40677577?width=700&height=467\"></picture></figure><figcaption><figcaption>Employers expect their healthcare costs to rise next year by 11%, the steepest increase in more than two decades.</figcaption> <span>Lauren Petracca for WSJ</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A nurse walks down a hospital corridor, pulling an IV pole.\" src=\"https://images.wsj.net/im-40677577?width=780&height=780\"></picture></figure><figcaption><figcaption>Employers expect their healthcare costs to rise next year by 11%, the steepest increase in more than two decades.</figcaption> <span>Lauren Petracca for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Healthcare costs are dragging down American business.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Employers are taking drastic steps—from laying off workers and slowing hiring to scaling back raises and bonuses—to pay their ever rising <a href=\"https://www.wsj.com/topics/industry/health-insurance\">health insurance</a> bills.</p>",
+      "id": "https://www.wsj.com/health/healthcare/health-costs-are-skyrocketingand-companies-are-facing-brutal-choices-8154e966",
+      "url": "https://www.wsj.com/health/healthcare/health-costs-are-skyrocketingand-companies-are-facing-brutal-choices-8154e966",
+      "external_url": "https://www.wsj.com/health/healthcare/health-costs-are-skyrocketingand-companies-are-facing-brutal-choices-8154e966",
+      "image": "https://images.wsj.net/im-40677577?width=700&height=467"
+    },
+    {
+      "title": "Munis Are Now Offering Stock-Like Returns—at a Fraction of the Risk",
+      "date_published": "2026-12-28T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-28T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Miriam Gottfried",
+          "url": "https://www.wsj.com/news/author/miriam-gottfried"
+        }
+      ],
+      "tags": [],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Now on offer in the municipal-bond market: returns so high they are rivaling those in the stock market—at a fraction of the risk.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">There is renewed enthusiasm for relatively staid munis, where yields are the highest in nearly 20 years, thanks to a surge in U.S. Treasury yields, heavy debt issuance by states and cities and a couple volatile quarters for stocks.</p>",
+      "id": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88",
+      "url": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88",
+      "external_url": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88"
+    },
+    {
+      "title": "The Investing Calls I Got Right—and Wrong—and What It Means for the Year Ahead",
+      "date_published": "2026-12-28T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-28T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "James Mackintosh",
+          "url": "https://www.wsj.com/news/author/james-mackintosh"
+        }
+      ],
+      "tags": [],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/james-mackintosh\"><img alt=\"James Mackintosh\" src=\"https://images.wsj.net/im-66905517\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Black and white photo of singer Meat Loaf performing on stage.\" src=\"https://images.wsj.net/im-41918636?width=700&height=486\"></picture></figure><figcaption><figcaption>Buyers of AI-related stocks should take some advice from Meat Loaf.</figcaption> <span>Rick Diamond/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">There were three big investment calls that mattered in 2026: Recognize the AI bubble, recognize the gold bubble and buy the dollar.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As Meat Loaf sang, two out of three ain’t bad. As usual this year, Streetwise’s mistakes will be of more interest to readers, so I’ll start with the dollar and another error.</p>",
+      "id": "https://www.wsj.com/finance/stocks/the-investing-calls-i-got-rightand-wrongand-what-it-means-for-the-year-ahead-bbb0361f",
+      "url": "https://www.wsj.com/finance/stocks/the-investing-calls-i-got-rightand-wrongand-what-it-means-for-the-year-ahead-bbb0361f",
+      "external_url": "https://www.wsj.com/finance/stocks/the-investing-calls-i-got-rightand-wrongand-what-it-means-for-the-year-ahead-bbb0361f",
+      "image": "https://images.wsj.net/im-66905517"
+    },
+    {
+      "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+      "date_published": "2026-12-28T06:07:00.0000000+00:00",
+      "date_modified": "2026-12-28T06:07:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Raffaele Huang",
+          "url": "https://www.wsj.com/news/author/raffaele-huang"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Megaspeed office in Singapore.\" src=\"https://images.wsj.net/im-06174696?width=700&height=466\"></picture></figure><figcaption><figcaption>Megaspeed office in Singapore.</figcaption> <span>Taryn Ng/<wbr>Agence France-Presse/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">SINGAPORE—Authorities in <a href=\"https://www.wsj.com/topics/place/singapore\">Singapore</a> said Megaspeed International conspired to illegally transfer nearly $162 million worth of servers with <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a></span> chips, outlining their case against the company whose executive had an affair with Nvidia’s <a href=\"https://www.wsj.com/topics/person/jensen-huang\">Jensen Huang</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Singapore released details of the criminal charges against Megaspeed on Monday after saying last week that <a href=\"https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=article_inline\">a case was forthcoming</a>. The Singapore-based cloud-computing company is also being investigated in the U.S. for alleged smuggling of advanced artificial-intelligence chips in violation of U.S. export controls.</p>",
+      "id": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84",
+      "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84",
+      "external_url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84",
+      "image": "https://images.wsj.net/im-06174696?width=700&height=466"
+    },
+    {
+      "title": "Europe Hasn’t Made This Many Weapons Since the Cold War. It’s Still Not Enough.",
+      "date_published": "2026-12-28T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-28T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Alistair MacDonald",
+          "url": "https://www.wsj.com/news/author/alistair-macdonald"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The MBDA stand during the DSEI defense exhibition.\" src=\"https://images.wsj.net/im-41119794?width=700&height=466\"></picture></figure><figcaption><figcaption>The MBDA stand at the Defence and Security Equipment International trade exhibition in London last year.</figcaption> <span>Leon Neal/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Europe is on an arms-making spree, outpacing the U.S. in defense production growth for the first time in a generation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Factories and weapons systems, which previously took many years to build, are sprouting up. Britain’s Cambridge Aerospace designed and launched a new air-defense missile in less than a year. In Norway, arms maker Kongsberg constructed a factory to make ship-sinking missiles in 18 months.</p>",
+      "id": "https://www.wsj.com/world/europe/europe-hasnt-made-this-many-weapons-since-the-cold-war-its-still-not-enough-79db3f63",
+      "url": "https://www.wsj.com/world/europe/europe-hasnt-made-this-many-weapons-since-the-cold-war-its-still-not-enough-79db3f63",
+      "external_url": "https://www.wsj.com/world/europe/europe-hasnt-made-this-many-weapons-since-the-cold-war-its-still-not-enough-79db3f63",
+      "image": "https://images.wsj.net/im-41119794?width=700&height=466"
+    },
+    {
       "title": "Bar Exam Scandal Throws Arkansas Into Legal Chaos",
       "date_published": "2026-12-27T16:13:00.0000000+00:00",
       "date_modified": "2026-12-27T16:13:00.0000000+00:00",
@@ -25,6 +127,169 @@
       "url": "https://www.wsj.com/us-news/law/bar-exam-scandal-throws-arkansas-into-legal-chaos-fb481de1",
       "external_url": "https://www.wsj.com/us-news/law/bar-exam-scandal-throws-arkansas-into-legal-chaos-fb481de1",
       "image": "https://images.wsj.net/im-02640216?width=700&height=525"
+    },
+    {
+      "title": "DHS Agents Failed to Aid Many People They Shot—and Left Some to Die",
+      "date_published": "2026-12-28T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-28T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Brenna T. Smith",
+          "url": "https://www.wsj.com/news/author/brenna-t-smith"
+        },
+        {
+          "name": "Belle Cushing",
+          "url": "https://www.wsj.com/news/author/belle-cushing"
+        },
+        {
+          "name": "Emma Scott",
+          "url": "https://www.wsj.com/news/author/emma-scott"
+        }
+      ],
+      "tags": [],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">A line of blood soaked through the white shirt where José Marcos Izaguirre Cardoza was shot while running from two federal officers at a strip mall in San Antonio.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“We need an ambulance,” a bystander told the agent who had fired at Izaguirre.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As Izaguirre’s blood spilled onto the parking lot, neither of the two Immigration and Customs Enforcement agents gave first aid to the fallen man.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I’m going to die,” Izaguirre called out in Spanish.</p>",
+      "id": "https://www.wsj.com/articles/immigration-agents-shooting-citizens-3da32d0b",
+      "url": "https://www.wsj.com/articles/immigration-agents-shooting-citizens-3da32d0b",
+      "external_url": "https://www.wsj.com/articles/immigration-agents-shooting-citizens-3da32d0b"
+    },
+    {
+      "title": "DHS Agents Have Fired on at Least 51 People Over Two Years. See Our Database.",
+      "date_published": "2026-12-28T01:45:00.0000000+00:00",
+      "date_modified": "2026-12-28T01:45:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jaclyn Jeffrey-Wilensky",
+          "url": "https://www.wsj.com/news/author/jaclyn-jeffrey-wilensky"
+        },
+        {
+          "name": "Hannah Critchfield",
+          "url": "https://www.wsj.com/news/author/hannah-critchfield"
+        },
+        {
+          "name": "Brenna T. Smith",
+          "url": "https://www.wsj.com/news/author/brenna-t-smith"
+        },
+        {
+          "name": "Emma Scott",
+          "url": "https://www.wsj.com/news/author/emma-scott"
+        },
+        {
+          "name": "Belle Cushing",
+          "url": "https://www.wsj.com/news/author/belle-cushing"
+        },
+        {
+          "name": "Annie Ng",
+          "url": "https://www.wsj.com/news/author/annie-ng"
+        },
+        {
+          "name": "Juanje Gómez",
+          "url": "https://www.wsj.com/news/author/juanje-gomez"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-27855988/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Federal immigration agents working for the Department of Homeland Security have fired on at least 51 people since President Trump stepped up immigration enforcement in January 2025.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The agents struck at least 34 civilians, <a href=\"https://www.wsj.com/articles/immigration-agents-shooting-citizens-3da32d0b?mod=article_inline\">killing 13 people</a>, including at least seven U.S. citizens. Another citizen was killed in a shootout with police and a Border Patrol agent.</p>",
+      "id": "https://www.wsj.com/articles/immigration-killings-database-9b1a5e0f",
+      "url": "https://www.wsj.com/articles/immigration-killings-database-9b1a5e0f",
+      "external_url": "https://www.wsj.com/articles/immigration-killings-database-9b1a5e0f",
+      "image": "https://images.wsj.net/im-27855988/social"
+    },
+    {
+      "title": "Americans Are Commuting Longer for Far-Flung Houses They Can Afford",
+      "date_published": "2026-12-28T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-28T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Nicholas G. Miller",
+          "url": "https://www.wsj.com/news/author/nicholas-g-miller"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of cars traveling on the San Francisco-Oakland Bay Bridge.\" src=\"https://images.wsj.net/im-60779854?width=700&height=483\"></picture></figure><figcaption><figcaption>Traffic in Oakland, Calif. Average U.S. workers live farther from work than they did before the pandemic.</figcaption> <span>Justin Sullivan/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Americans are traveling far and wide to find housing they can afford.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The combined impact of elevated mortgage rates, record-high home prices and rising property taxes is pushing home seekers out of city centers and first-ring suburbs and into outer-ring communities and exurbs with cheaper housing. The advent of hybrid work arrangements since the pandemic is helping such buyers put up with longer travel times, which are rising as traffic levels rebound.</p>",
+      "id": "https://www.wsj.com/real-estate/americans-are-commuting-longer-for-far-flung-houses-they-can-afford-45a31fd8",
+      "url": "https://www.wsj.com/real-estate/americans-are-commuting-longer-for-far-flung-houses-they-can-afford-45a31fd8",
+      "external_url": "https://www.wsj.com/real-estate/americans-are-commuting-longer-for-far-flung-houses-they-can-afford-45a31fd8",
+      "image": "https://images.wsj.net/im-60779854?width=700&height=483"
+    },
+    {
+      "title": "From Austin Progressive to Texas Governor: Gina Hinojosa’s Tightrope Act Begins",
+      "date_published": "2026-12-28T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-28T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Elizabeth Findell",
+          "url": "https://www.wsj.com/news/author/elizabeth-findell"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Governor-elect Gina Hinojosa smiling while posing with a school mariachi band.\" src=\"https://images.wsj.net/im-19795520?width=1280&height=853\"></picture></figure><figcaption><figcaption>Texas Gov.-elect Gina Hinojosa was serenaded by the Homer Hanna High School mariachi band in Brownsville.</figcaption> <span>Gabriel V. Cardenas for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">SAN ANTONIO—Gina Hinojosa hadn’t taken the oath of office yet, but she was already facing one of the first tests of her governorship.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">When Immigration and Customs Enforcement agents shot a man in San Antonio in early December, the Democratic governor-elect quickly condemned what she called a “pattern of violence” by the agency and <a href=\"https://www.wsj.com/politics/policy/newly-blue-states-lay-plans-to-curb-immigration-crackdown-0bc04ab5?mod=article_inline\">demanded greater accountability</a>. The public response immediately pulled her in opposite directions.</p>",
+      "id": "https://www.wsj.com/politics/policy/from-austin-progressive-to-texas-governor-gina-hinojosas-tightrope-act-begins-3042f263",
+      "url": "https://www.wsj.com/politics/policy/from-austin-progressive-to-texas-governor-gina-hinojosas-tightrope-act-begins-3042f263",
+      "external_url": "https://www.wsj.com/politics/policy/from-austin-progressive-to-texas-governor-gina-hinojosas-tightrope-act-begins-3042f263",
+      "image": "https://images.wsj.net/im-19795520?width=1280&height=853"
+    },
+    {
+      "title": "Mexico’s Drug Lords Can’t Shake Their Cute Nicknames",
+      "date_published": "2026-12-28T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-28T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Robert P. Walzer",
+          "url": "https://www.wsj.com/news/author/robert-p-walzer"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Edgar Valdez Villarreal, or ‘La Barbie,’ got the name from high school classmates for his resemblance to Ken. \" src=\"https://images.wsj.net/im-95085631?width=700&height=467\"></picture></figure><figcaption><figcaption>Edgar Valdez Villarreal, or ‘La Barbie,’ got the name from high school classmates for his resemblance to Ken. </figcaption> <span>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">CULIACÁN, Mexico—A 36-year-old Sinaloa Cartel gunman and drug courier has a nickname he would rather you didn’t use: “El Huevo,” or “The Egg.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The explanation is unflattering but straightforward. “I have a very large and oval head,” he said.</p>",
+      "id": "https://www.wsj.com/world/americas/mexicos-drug-lords-nicknames-el-chapo-64813307",
+      "url": "https://www.wsj.com/world/americas/mexicos-drug-lords-nicknames-el-chapo-64813307",
+      "external_url": "https://www.wsj.com/world/americas/mexicos-drug-lords-nicknames-el-chapo-64813307",
+      "image": "https://images.wsj.net/im-95085631?width=700&height=467"
+    },
+    {
+      "title": "How Ukraine’s Invisible Infantry Is Forging a New Way of War as ‘Living Sensors’",
+      "date_published": "2026-12-27T23:00:00.0000000+00:00",
+      "date_modified": "2026-12-27T23:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "James Marson",
+          "url": "https://www.wsj.com/news/author/james-marson"
+        },
+        {
+          "name": "Nikita Nikolaienko",
+          "url": "https://www.wsj.com/news/author/nikita-nikolaienko"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">ZAPORIZHZHIA, Ukraine—The two Ukrainian infantrymen could see the tightly wrapped supply package lying barely 10 yards from their tiny dugout. Mice had begun gnawing at the dried sausage inside. The men’s parched tongues craved water after six hot days without.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But even a quick dash for it would make them an easy target for the Russian drones that hovered constantly overhead. If the drones struck and the soldiers were no longer there to radio in enemy movements at a nearby road junction, the Russians would take another bite out of <a href=\"https://www.wsj.com/topics/place/ukraine\">Ukraine</a>’s southeast.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">So they waited. One of them, Pvt. Oleksandr Alikseyenko, had a maxim that kept them alive for nearly six months in no man’s land: “It’s better to be hungry and alive than full and dead.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The proliferation of drones in the war in Ukraine has revolutionized the role of the infantry, the mainstay of battlefields for most of history. In wars past, the foot soldier’s job was to hold the line, standing shoulder-to-shoulder with other infantrymen—be they Roman legionaries, medieval pikemen or American doughboys.</p>",
+      "id": "https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea",
+      "url": "https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea",
+      "external_url": "https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea"
+    },
+    {
+      "title": "8 Ways to Have a Better Monday Routine in 2027",
+      "date_published": "2026-12-28T11:00:00.0000000+00:00",
+      "date_modified": "2026-12-28T11:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Lane Florsheim",
+          "url": "https://www.wsj.com/news/author/lane-florsheim"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"From left: Marc Jacobs, Pusha T and Gayle King.\" src=\"https://images.wsj.net/im-39647923?width=700&height=466\"></picture></figure><figcaption><figcaption>From left: Marc Jacobs, Pusha T and Gayle King.</figcaption> <span>JB Lacroix/<wbr>FilmMagic, Pusha T, Michele Crowe/<wbr>CBS News, iStock</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The best way to have an amazing week is to start it right.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For the last six years, WSJ’s My Monday Morning column has been premised on this idea. Celebrities, business leaders and other visionaries talk about their routines, creative processes and other ways they set themselves up for success.</p>",
+      "id": "https://www.wsj.com/style/best-monday-morning-routines-inspiration-800d4f6a",
+      "url": "https://www.wsj.com/style/best-monday-morning-routines-inspiration-800d4f6a",
+      "external_url": "https://www.wsj.com/style/best-monday-morning-routines-inspiration-800d4f6a",
+      "image": "https://images.wsj.net/im-39647923?width=700&height=466"
+    },
+    {
+      "title": "The Quarterback Nightmare Upending the NFL’s Playoff Race",
+      "date_published": "2026-12-28T12:00:00.0000000+00:00",
+      "date_modified": "2026-12-28T12:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Andrew Beaton",
+          "url": "https://www.wsj.com/news/author/andrew-beaton"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-26863857?width=700&amp;height=467\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">“We got our butts whooped, plain and simple,” said Patriots safety Kevin Byard III. “Just an embarrassing overall loss.” </p><p style=\"margin-top:0;margin-bottom:1.25em;\">There was, however, some solace for New England far from its pratfall in New Jersey. The franchises they’re competing against for the final two playoff spots in the AFC, the Pittsburgh Steelers and Cleveland Browns, also squandered huge opportunities to gain ground by falling to beatable opponents. Cleveland lost to the Baltimore Ravens 23-20 in overtime while Pittsburgh slumped to a 16-6 defeat to the Carolina Panthers. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">It’s no coincidence that the Patriots, Steelers and Browns have turned in duds: They’re all navigating the same problem. The three quarterbacks who kick-started those teams are nowhere near their huddles—and their backups have come up short. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">But unlike other teams ravaged by the plague of quarterback injuries, two of these three are virtual locks to reach the postseason, if their replacements under center can get their acts together.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“This is not fun,” Steelers coach Mike McCarthy said. “It’s not where I thought I would be standing when I pulled into this stadium this morning.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">McCarthy is dealing with the most maddening problems of the bunch. First, Aaron Rodgers left the team after he blasted McCarthy in a surreal television interview. Then his replacement, the veteran Mason Rudolph, suffered a hamstring injury. That left McCarthy to entrust Will Howard, the quarterback who led Ohio State to a national championship two years ago, with his first NFL start on Sunday. </p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Pittsburgh Steelers quarterback Will Howard throws an interception under pressure from Jaelan Phillips of the Carolina Panthers.\" src=\"https://images.wsj.net/im-26863857?width=700&height=467\"></picture></figure><figcaption><figcaption>Pittsburgh Steelers quarterback Will Howard throws an interception under pressure from Jaelan Phillips of the Carolina Panthers.</figcaption> <span>Joe Sargent/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">By the fourth quarter, Howard was back on the bench after throwing four interceptions and generating zero points. So McCarthy turned to rookie Drew Allar, originally the team’s fourth-stringer, and there was a glimmer of hope when he led a touchdown drive. That didn’t last long. Allar proceeded to throw Pittsburgh’s fifth interception of the afternoon and wasted yet another superb defensive performance.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">With an 8-6-1 record, the Steelers hold a half-game lead over the Patriots and Browns, who are both 8-7. But as McCarthy prepares to give Allar another shot next week, time is running out for him to prove he can adequately replace Rodgers. The Pittsburgh crowd let him know as much, chanting “Fire Mike.” </p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’s not good enough,” McCarthy said. “And it’s my responsibility to get it right.” </p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Browns, meanwhile, emerged as one of the biggest surprises of this season with Deshaun Watson under center. And even after Watson’s season ended with a knee injury, second-year quarterback Shedeur Sanders gave them reason to be optimistic with back-to-back victories. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">But over the past two weeks, Sanders has looked more like the quarterback who struggled as a rookie, taking a high number of sacks and tossing a pair of interceptions. Now the season’s most unlikely playoff run is at risk of going up in smoke. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I lead the offense,” Sanders said. “I’ve got to be more efficient to get us in scoring opportunities.” </p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Cleveland Browns quarterback Shedeur Sanders is sacked by Baltimore Ravens defensive lineman Nnamdi Madubuike.\" src=\"https://images.wsj.net/im-33681925?width=700&height=466\"></picture></figure><figcaption><figcaption>Cleveland Browns quarterback Shedeur Sanders is sacked by Baltimore Ravens defensive lineman Nnamdi Madubuike.</figcaption> <span>Mitch Stringer/<wbr>Imagn Images/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For the Patriots, it has been up-and-down ever since Drake Maye, the quarterback that led them to last season’s Super Bowl, went down with a leg injury. Just a week ago, his backup Tommy DeVito impressed in a win over the Kansas City Chiefs. He followed that up by being completely shut down by the Jets. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Ironically enough, the Patriots were shredded by another backup. Rookie Cade Klubnik entered the game after Geno Smith hurt his knee, and proceeded to pick apart New England’s defense. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">That leaves the Patriots with problems on both sides of the ball at the worst possible time. Next on their schedule are the playoff-bound Denver Broncos. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">“They did everything to win that game,” DeVito said, “and we did everything to lose it.” </p>",
+      "id": "https://www.wsj.com/sports/football/patriots-steelers-browns-nfl-playoff-race-af5b1ddc",
+      "url": "https://www.wsj.com/sports/football/patriots-steelers-browns-nfl-playoff-race-af5b1ddc",
+      "external_url": "https://www.wsj.com/sports/football/patriots-steelers-browns-nfl-playoff-race-af5b1ddc",
+      "image": "https://images.wsj.net/im-26863857?width=700&height=467"
     },
     {
       "title": "Israel Kills Top Hezbollah Military Commander in Lebanon",
@@ -114,254 +379,6 @@
       "url": "https://www.wsj.com/personal-finance/retirement/a-guide-to-picking-a-continuing-care-retirement-community-a11ffd80",
       "external_url": "https://www.wsj.com/personal-finance/retirement/a-guide-to-picking-a-continuing-care-retirement-community-a11ffd80",
       "image": "https://images.wsj.net/im-68392669?width=700&height=457"
-    },
-    {
-      "title": "The Massive Pay Cut Behind College Football’s Best Quarterback",
-      "date_published": "2026-12-27T12:00:00.0000000+00:00",
-      "date_modified": "2026-12-27T12:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Robert O’Connell",
-          "url": "https://www.wsj.com/news/author/robert-oconnell"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Wake Forest quarterback Gio Lopez threw for 25 touchdowns and ran for 12 more, finishing as a Heisman Trophy finalist.\" src=\"https://images.wsj.net/im-71561214?width=700&height=467\"></picture></figure><figcaption><figcaption>Wake Forest quarterback Gio Lopez threw for 25 touchdowns and ran for 12 more, finishing as a Heisman Trophy finalist.</figcaption> <span>Jacob Kupferman/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Twelve months before he became the best quarterback in college football, Gio Lopez was stuck in the worst season of his life.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Lopez had gone to <a href=\"https://www.wsj.com/topics/place/north-carolina\">North Carolina</a> to be the first signal-caller of <a href=\"https://www.wsj.com/topics/person/bill-belichick\">Bill Belichick’s</a> foray into college and learn from the man who built Tom Brady. More than that, he was playing under an NIL contract worth approximately $4 million over two years, according to a person familiar with the deal. But that dreamy setup soon turned into a nightmare. The Tar Heels limped to a 4-8 record, while Lopez struggled in Belichick’s rigid system.</p>",
-      "id": "https://www.wsj.com/sports/football/gio-lopez-wake-forest-belichick-unc-fa09a33e",
-      "url": "https://www.wsj.com/sports/football/gio-lopez-wake-forest-belichick-unc-fa09a33e",
-      "external_url": "https://www.wsj.com/sports/football/gio-lopez-wake-forest-belichick-unc-fa09a33e",
-      "image": "https://images.wsj.net/im-71561214?width=700&height=467"
-    },
-    {
-      "title": "The Bitter Breakup That Uprooted Idaho’s Annual Potato Drop",
-      "date_published": "2026-12-27T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-27T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jim Carlton",
-          "url": "https://www.wsj.com/news/author/jim-carlton"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://m.wsj.net/video-atmo/20261224/ee76362f-eaf3-4075-b401-7f6be66bdcc9/2/5d71e263-f205-46af-9241-1cf8084a743b_1920x1080.jpg\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div><figcaption>VIDEO: IDAHO POTATO DROP </figcaption></figure></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">CALDWELL, Idaho—Dylan Cline rolled up to the downtown plaza here last month, unhitched his 3,200-pound potato and used a hand controller to make it light up and ooze fog.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I thought it was gonna start flying,” Caldwell Mayor Eric Phillips recalls.</p>",
-      "id": "https://www.wsj.com/us-news/idaho-potato-drop-new-years-boise-caldwell-6e469591",
-      "url": "https://www.wsj.com/us-news/idaho-potato-drop-new-years-boise-caldwell-6e469591",
-      "external_url": "https://www.wsj.com/us-news/idaho-potato-drop-new-years-boise-caldwell-6e469591",
-      "image": "https://m.wsj.net/video-atmo/20261224/ee76362f-eaf3-4075-b401-7f6be66bdcc9/2/5d71e263-f205-46af-9241-1cf8084a743b_1920x1080.jpg"
-    },
-    {
-      "title": "From Austin Progressive to Texas Governor: Gina Hinojosa’s Tightrope Act Begins",
-      "date_published": "2026-12-28T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-28T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Elizabeth Findell",
-          "url": "https://www.wsj.com/news/author/elizabeth-findell"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Governor-elect Gina Hinojosa smiling while posing with a school mariachi band.\" src=\"https://images.wsj.net/im-19795520?width=1280&height=853\"></picture></figure><figcaption><figcaption>Texas Gov.-elect Gina Hinojosa was serenaded by the Homer Hanna High School mariachi band in Brownsville.</figcaption> <span>Gabriel V. Cardenas for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">SAN ANTONIO—Gina Hinojosa hadn’t taken the oath of office yet, but she was already facing one of the first tests of her governorship.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">When Immigration and Customs Enforcement agents shot a man in San Antonio in early December, the Democratic governor-elect quickly condemned what she called a “pattern of violence” by the agency and <a href=\"https://www.wsj.com/politics/policy/newly-blue-states-lay-plans-to-curb-immigration-crackdown-0bc04ab5?mod=article_inline\">demanded greater accountability</a>. The public response immediately pulled her in opposite directions.</p>",
-      "id": "https://www.wsj.com/politics/policy/from-austin-progressive-to-texas-governor-gina-hinojosas-tightrope-act-begins-3042f263",
-      "url": "https://www.wsj.com/politics/policy/from-austin-progressive-to-texas-governor-gina-hinojosas-tightrope-act-begins-3042f263",
-      "external_url": "https://www.wsj.com/politics/policy/from-austin-progressive-to-texas-governor-gina-hinojosas-tightrope-act-begins-3042f263",
-      "image": "https://images.wsj.net/im-19795520?width=1280&height=853"
-    },
-    {
-      "title": "How Ukraine’s Invisible Infantry Is Forging a New Way of War as ‘Living Sensors’",
-      "date_published": "2026-12-27T23:00:00.0000000+00:00",
-      "date_modified": "2026-12-27T23:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "James Marson",
-          "url": "https://www.wsj.com/news/author/james-marson"
-        },
-        {
-          "name": "Nikita Nikolaienko",
-          "url": "https://www.wsj.com/news/author/nikita-nikolaienko"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">ZAPORIZHZHIA, Ukraine—The two Ukrainian infantrymen could see the tightly wrapped supply package lying barely 10 yards from their tiny dugout. Mice had begun gnawing at the dried sausage inside. The men’s parched tongues craved water after six hot days without.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But even a quick dash for it would make them an easy target for the Russian drones that hovered constantly overhead. If the drones struck and the soldiers were no longer there to radio in enemy movements at a nearby road junction, the Russians would take another bite out of <a href=\"https://www.wsj.com/topics/place/ukraine\">Ukraine</a>’s southeast.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">So they waited. One of them, Pvt. Oleksandr Alikseyenko, had a maxim that kept them alive for nearly six months in no man’s land: “It’s better to be hungry and alive than full and dead.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The proliferation of drones in the war in Ukraine has revolutionized the role of the infantry, the mainstay of battlefields for most of history. In wars past, the foot soldier’s job was to hold the line, standing shoulder-to-shoulder with other infantrymen—be they Roman legionaries, medieval pikemen or American doughboys.</p>",
-      "id": "https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea",
-      "url": "https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea",
-      "external_url": "https://www.wsj.com/world/how-ukraines-invisible-infantry-is-forging-a-new-way-of-war-as-living-sensors-925db4ea"
-    },
-    {
-      "title": "Wealthy Buyers Are Finding Their ‘Spiritual Home’ in the Scottish Highlands",
-      "date_published": "2026-12-27T12:00:00.0000000+00:00",
-      "date_modified": "2026-12-27T12:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ruth Bloomfield",
-          "url": "https://www.wsj.com/news/author/ruth-bloomfield"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-72685582/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Rory Webster, 61, lives in <a href=\"https://www.wsj.com/topics/place/london\">London</a> with his wife and daughter, but has always yearned for a home in his native Scotland. The couple decided to build a vacation home in the Highlands, a roughly 10,200-square-mile area of Scotland known for its dramatic seascapes, moorlands and lochs.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Highlands also has some of the U.K’s tallest mountains, and Webster, a chief financial officer of a healthcare company, grew up climbing and hiking in the Cairngorms, the U.K.’s largest national park. “It is very much his spiritual home,” said Webster’s wife, Siobhan Turner, a 59-year-old wine expert and consultant. “The views are the most gorgeous thing you have ever seen.”</p>",
-      "id": "https://www.wsj.com/real-estate/luxury-homes/scottish-highlands-home-market-d680f2bc",
-      "url": "https://www.wsj.com/real-estate/luxury-homes/scottish-highlands-home-market-d680f2bc",
-      "external_url": "https://www.wsj.com/real-estate/luxury-homes/scottish-highlands-home-market-d680f2bc",
-      "image": "https://images.wsj.net/im-72685582/social"
-    },
-    {
-      "title": "See How Trump’s Policies Are Remaking Global Business Ties",
-      "date_published": "2026-12-27T18:00:00.0000000+00:00",
-      "date_modified": "2026-12-27T18:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Daniel Michaels",
-          "url": "https://www.wsj.com/news/author/daniel-michaels"
-        },
-        {
-          "name": "Andrew Barnett",
-          "url": "https://www.wsj.com/news/author/andrew-barnett"
-        }
-      ],
-      "tags": [],
-      "content_html": "<img src=\"https://images.wsj.net/im-90435895/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">The U.S. and its allies are going through a breakup that is hitting American pocketbooks as the global political rupture in President Trump’s second term accelerates an economic rupture.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Since Trump returned to office, the U.S. has cranked up measures impeding global trade, according to specialists at the Global Trade Alert, a research nonprofit in Switzerland. History shows that such rules can be hard to unwind.</p>",
-      "id": "https://www.wsj.com/economy/trade/see-how-trumps-policies-are-remaking-global-business-ties-d9badd19",
-      "url": "https://www.wsj.com/economy/trade/see-how-trumps-policies-are-remaking-global-business-ties-d9badd19",
-      "external_url": "https://www.wsj.com/economy/trade/see-how-trumps-policies-are-remaking-global-business-ties-d9badd19",
-      "image": "https://images.wsj.net/im-90435895/social"
-    },
-    {
-      "title": "The 11 Winter Movies You Need to Know About",
-      "date_published": "2026-12-27T12:16:00.0000000+00:00",
-      "date_modified": "2026-12-27T12:16:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Esther Zuckerman",
-          "url": "https://www.wsj.com/news/author/esther-zuckerman"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Elle and Dakota Fanning star in ‘The Nightingale,’ out March 19, an adaptation of Kristin Hannah’s novel about siblings in Nazi-occupied France during WWII.\" src=\"https://images.wsj.net/im-73007638?width=700&height=466\"></picture></figure><figcaption><figcaption>Elle and Dakota Fanning star in ‘The Nightingale,’ out March 19, an adaptation of Kristin Hannah’s novel about siblings in Nazi-occupied France during WWII.</figcaption> <span>Katalin Vermes</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The early months of the year used to be the doldrums for movies. Not anymore. Even while 2026’s films are still vying for Oscars, a thrilling 2027 slate is hitting screens. Options range from tantalizing horror, a new action classic in the making, and one of Netflix’s biggest swings yet with director Greta Gerwig’s take on Narnia. Here’s what to watch.</p><h3>‘Children of Blood and Bone’ (Jan. 15)</h3><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Amandla Stenberg in ‘Children of Blood and Bone.’ \" src=\"https://images.wsj.net/im-26434684?width=700&height=514\"></picture></figure><figcaption><figcaption>Amandla Stenberg in ‘Children of Blood and Bone.’ </figcaption> <span>Paramount/<wbr>Everett Collection</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><strong>What it is:</strong> An all-star ensemble including Cynthia Erivo, Regina King, Idris Elba and Viola Davis takes on this young-adult story about the fictional land of Orïsha, where magic-possessing people are oppressed and a young woman (Thuso Mbedu) seeks to change the status quo.</p>",
-      "id": "https://www.wsj.com/arts-culture/film/the-11-winter-movies-you-need-to-know-about-73791c13",
-      "url": "https://www.wsj.com/arts-culture/film/the-11-winter-movies-you-need-to-know-about-73791c13",
-      "external_url": "https://www.wsj.com/arts-culture/film/the-11-winter-movies-you-need-to-know-about-73791c13",
-      "image": "https://images.wsj.net/im-73007638?width=700&height=466"
-    },
-    {
-      "title": "How HBO Began Its Decadelong Adaptation of ‘Harry Potter’",
-      "date_published": "2026-12-26T20:24:00.0000000+00:00",
-      "date_modified": "2026-12-26T20:24:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "John Jurgensen",
-          "url": "https://www.wsj.com/news/author/john-jurgensen"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Francesca Gardiner on set interacting with young actors in Hogwarts robes.\" src=\"https://images.wsj.net/im-43642861?width=700&height=394\"></picture></figure><figcaption><figcaption>Francesca Gardiner, showrunner of HBO’s ‘Harry Potter’ TV series, with the cast.</figcaption> <span>Aidan Monaghan/<wbr>HBO</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">With the premiere of its new “Harry Potter” TV series, HBO unveiled one of the biggest commitments in TV history: a decadelong plan to adapt each of J.K. Rowling’s seven books.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">At Warner Bros. Studios Leavesden, near London, the production built more than 200 sets across about 15 acres, many re-creating the interiors of Hogwarts School of Witchcraft and Wizardry. An accredited school on site allows the hundreds of children appearing in the show to keep up with their real-life studies while filming is under way.</p>",
-      "id": "https://www.wsj.com/arts-culture/television/harry-potter-series-hbo-1d61c3ad",
-      "url": "https://www.wsj.com/arts-culture/television/harry-potter-series-hbo-1d61c3ad",
-      "external_url": "https://www.wsj.com/arts-culture/television/harry-potter-series-hbo-1d61c3ad",
-      "image": "https://images.wsj.net/im-43642861?width=700&height=394"
-    },
-    {
-      "title": "See How China’s Navy Is Advancing in the Pacific",
-      "date_published": "2026-12-27T03:00:00.0000000+00:00",
-      "date_modified": "2026-12-27T03:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Niharika Mandhana",
-          "url": "https://www.wsj.com/news/author/niharika-mandhana"
-        },
-        {
-          "name": "Junko Fukutome",
-          "url": "https://www.wsj.com/news/author/junko-fukutome"
-        },
-        {
-          "name": "Daniel Kiss",
-          "url": "https://www.wsj.com/news/author/daniel-kiss"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">TOKYO—On a late-October morning, <a href=\"https://www.wsj.com/topics/place/japan\">Japan</a>’s military tracked a stream of Chinese navy ships sailing through the straits that cut through the country’s island chain.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In the space of an hour, they counted two guided-missile cruisers, two destroyers, two frigates, and a replenishment vessel, as well as a coast guard ship—headed from the seas along China’s coasts to the open expanse of the Pacific Ocean beyond.</p>",
-      "id": "https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d",
-      "url": "https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d",
-      "external_url": "https://www.wsj.com/world/asia/see-how-chinas-navy-is-advancing-in-the-pacific-30807f7d"
-    },
-    {
-      "title": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
-      "date_published": "2026-12-27T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-27T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Hannah Erin Lang",
-          "url": "https://www.wsj.com/news/author/hannah-erin-lang"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of an Amazon Web Services data center under construction.\" src=\"https://images.wsj.net/im-81556387?width=700&height=466\"></picture></figure><figcaption><figcaption>An Amazon data center under construction in Canton, Miss. </figcaption> <span>Vincent Alban/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Megacap tech stocks are back on top. Just don’t call them the Magnificent Seven.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Mag Seven had their moment a few years ago, and chip stocks have faded badly after an electric start to 2026. But for 2027, Wall Street analysts have anointed a new group of tech giants to benefit from the artificial-intelligence boom and pace the market in the new year: the AI hyperscalers. </p>",
-      "id": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826",
-      "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826",
-      "external_url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826",
-      "image": "https://images.wsj.net/im-81556387?width=700&height=466"
-    },
-    {
-      "title": "Democrats Have a Fresh Opening on Immigration—and an Early Dilemma",
-      "date_published": "2026-12-27T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-27T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Marianne LeVine",
-          "url": "https://www.wsj.com/news/author/marianne-levine"
-        },
-        {
-          "name": "Michelle Hackman",
-          "url": "https://www.wsj.com/news/author/michelle-hackman"
-        },
-        {
-          "name": "Sabrina Rodriguez",
-          "url": "https://www.wsj.com/news/author/sabrina-rodriguez"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Silhouette of a crane lifting a new section of border wall in Arizona at sunset.\" src=\"https://images.wsj.net/im-35676796?width=700&height=466\"></picture></figure><figcaption><figcaption>A section of the U.S. border wall under construction in Arizona last year.</figcaption> <span>Cheney Orr/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Democrats are heading back into power on Capitol Hill and eyeing the 2028 presidential race with a fresh political opening on immigration—and an early debate over what to do with it.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As Democrats prepare to retake Congress, lawmakers and potential presidential contenders are discussing how best to tackle and talk about the issue without repeating the mistakes that hurt the party in 2020 and 2024.</p>",
-      "id": "https://www.wsj.com/politics/policy/democrats-have-a-fresh-opening-on-immigrationand-an-early-dilemma-f0e3884c",
-      "url": "https://www.wsj.com/politics/policy/democrats-have-a-fresh-opening-on-immigrationand-an-early-dilemma-f0e3884c",
-      "external_url": "https://www.wsj.com/politics/policy/democrats-have-a-fresh-opening-on-immigrationand-an-early-dilemma-f0e3884c",
-      "image": "https://images.wsj.net/im-35676796?width=700&height=466"
-    },
-    {
-      "title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
-      "date_published": "2026-12-27T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-27T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "AnnaMaria Andriotis",
-          "url": "https://www.wsj.com/news/author/annamaria-andriotis"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Ian Ziering struggles to escape a car as sharks fly past in a scene from &quot;Sharknado 3: Oh Hell No!&quot;\" src=\"https://images.wsj.net/im-59597120?width=700&height=394\"></picture></figure><figcaption><figcaption>The low-budget movie studio behind the ‘Sharknado’ series turned to private credit to finance its films.</figcaption> <span>Syfy/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">When low-budget movie studio the Asylum needed money to produce more films, it turned to the private-credit industry. There, it found lenders willing to take as collateral its library of cult-favorite films such as the “Sharknado” series featuring airborne sharks.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Asylum was able to borrow roughly $35 million in two batches from MEP Capital, an investment-management firm that pools investors’ money to fund loans.</p>",
-      "id": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e",
-      "url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e",
-      "external_url": "https://www.wsj.com/finance/investing/private-credit-wants-to-back-cult-movies-garbage-trucks-and-whiskey-3c9d989e",
-      "image": "https://images.wsj.net/im-59597120?width=700&height=394"
-    },
-    {
-      "title": "Trump’s Right-Wing Allies in South America Hit a Wall of Discontent",
-      "date_published": "2026-12-27T03:00:00.0000000+00:00",
-      "date_modified": "2026-12-27T03:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ryan Dubé",
-          "url": "https://www.wsj.com/news/author/ryan-dube"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Argentinian President Javier Milei against a blue background.\" src=\"https://images.wsj.net/im-25674692?width=700&height=466\"></picture></figure><figcaption><figcaption>Argentine President Javier Milei faces a high-stakes vote next October.</figcaption> <span>Chandan Khanna/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Argentine President <a href=\"https://www.wsj.com/topics/person/javier-milei\">Javier Milei</a>’s free-market economy is mired in a recession. Approval for <a href=\"https://www.wsj.com/topics/place/chile\">Chile</a>’s conservative leader, José Antonio Kast, has plummeted amid an unemployment crisis. And in Ecuador, right-wing President Daniel Noboa struggled in recent local elections as a brutal drug war drags on.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Across South America, right-wing leaders allied with the Trump administration came to power promising to fix broken economies and violent crime. They are finding out just how difficult it is to tackle some of the region’s most formidable challenges.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“They’re falling short,” said Michael Shifter, a senior fellow at the Inter-American Dialogue policy group in Washington. “In all these countries, the electorates are impatient and increasingly frustrated.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The discontent poses a risk to the political stability of the Trump administration’s right-wing coalition in <a href=\"https://www.wsj.com/topics/place/latin-america\">Latin America</a>, which Washington wants to use to deepen security cooperation, curb immigration and limit China’s inroads into the region.</p>",
-      "id": "https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4",
-      "url": "https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4",
-      "external_url": "https://www.wsj.com/world/americas/trumps-right-wing-allies-in-south-america-hit-a-wall-of-discontent-b3628be4",
-      "image": "https://images.wsj.net/im-25674692?width=700&height=466"
-    },
-    {
-      "title": "It’s the Hottest Sport for Girls—and a Gold Rush for Private Equity",
-      "date_published": "2026-12-27T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-27T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Harriet Ryan",
-          "url": "https://www.wsj.com/news/author/harriet-ryan"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">MCKINNEY, Texas—Victoria Gonzalez and her parents this month drove eight hours from their home in the Rio Grande Valley for the kind of athletic recruiting showcase that has become commonplace in the pressurized world of youth sports.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The 16-year-old high-school junior and scores of other girls from as far away as <a href=\"https://www.wsj.com/topics/place/kansas\">Kansas</a> and Arizona spent hundreds of dollars for the opportunity to sprint, jump and perform skill drills under the gaze of 20 coaches, all in hopes of securing a college scholarship. Friends and relatives pitched in to help the Gonzalez family defray the costs.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“We’re in it to win it and to get scouted,” said Victoria, who aspires to be a trauma surgeon.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">This is not lacrosse, volleyball, soccer or any of the other sports that have become notorious for breaking family budgets and fraying nerves. It’s flag football, a sport that barely existed as an organized high-school activity at the end of the pandemic and which is now exploding in popularity.</p>",
-      "id": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74",
-      "url": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74",
-      "external_url": "https://www.wsj.com/sports/its-the-hottest-sport-for-girlsand-a-gold-rush-for-private-equity-65ed3c74"
     }
   ]
 }
