@@ -7,6 +7,33 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
+      "title": "How Trump Landed on Cuba Warning Shot After 12-Month Pressure Campaign",
+      "date_published": "2026-12-29T01:28:00.0000000+00:00",
+      "date_modified": "2026-12-29T01:28:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Vera Bergengruen",
+          "url": "https://www.wsj.com/news/author/vera-bergengruen"
+        },
+        {
+          "name": "Alex Leary",
+          "url": "https://www.wsj.com/news/author/alex-leary"
+        },
+        {
+          "name": "Philip Wegmann",
+          "url": "https://www.wsj.com/news/author/philip-wegmann"
+        },
+        {
+          "name": "Alexander Ward",
+          "url": "https://www.wsj.com/news/author/alexander-ward"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump’s mind had been made up for days. He was determined to end the year with a dramatic show of force aimed at rattling Cuban leaders, who had resisted months of U.S. pressure and offers to seek exile in other countries, according to people involved in the discussions.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The question was how far he was willing to go.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">At the president’s request, U.S. military officials laid out in recent weeks options ranging from applying more economic pressure to killing or capturing senior regime figures. Some officials, including Secretary of State Marco Rubio, cautioned that a major military intervention risked drawing the U.S. into a protracted conflict that would make it responsible for the economically devastated island.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In the end, Trump settled for a <a href=\"https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=article_inline\">warning shot</a>. At 1:25 a.m. ET Monday, from a makeshift situation room at his <a href=\"https://www.wsj.com/topics/place/florida\">Florida</a> estate, he directed U.S. Southern Command Chief Gen. Francis Donovan to execute the operation. Half an hour later, four F-35A jet fighters <a href=\"https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news?mod=article_inline\">bombed a naval shipyard</a> in <a href=\"https://www.wsj.com/topics/place/havana\">Havana</a> that U.S. officials said contained an arsenal of drones capable of threatening the U.S.</p>",
+      "id": "https://www.wsj.com/politics/national-security/how-trump-landed-on-a-warning-shot-for-cuba-after-12-month-pressure-campaign-c1d1a95c",
+      "url": "https://www.wsj.com/politics/national-security/how-trump-landed-on-a-warning-shot-for-cuba-after-12-month-pressure-campaign-c1d1a95c",
+      "external_url": "https://www.wsj.com/politics/national-security/how-trump-landed-on-a-warning-shot-for-cuba-after-12-month-pressure-campaign-c1d1a95c"
+    },
+    {
       "title": "Trump’s Rationale That Cuba Posed Drone Threat to U.S. Draws Scrutiny",
       "date_published": "2026-12-28T17:54:00.0000000+00:00",
       "date_modified": "2026-12-28T19:49:00.0000000+00:00",
@@ -49,22 +76,6 @@
       "url": "https://www.wsj.com/world/cuba-targets-dissent-with-arrests-surveillance-and-snitching-b8461c9a",
       "external_url": "https://www.wsj.com/world/cuba-targets-dissent-with-arrests-surveillance-and-snitching-b8461c9a",
       "image": "https://images.wsj.net/im-46334547/social"
-    },
-    {
-      "title": "Who Is Actually Running Cuba? These Are the Key Figures to Know",
-      "date_published": "2026-12-26T03:00:00.0000000+00:00",
-      "date_modified": "2026-12-26T03:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "José de Córdoba",
-          "url": "https://www.wsj.com/news/author/jose-decordoba"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Cuba's Prime Minister Manuel Marrero, President Miguel Diaz-Canel, former President Raul Castro, and Commander Ramiro Valdez attend National Rebellion Day celebrations.\" src=\"https://images.wsj.net/im-23334457?width=1280&height=846\"></picture></figure><figcaption><figcaption>Cuban Prime Minister Manuel Marrero, President Miguel Díaz-Canel and former President Raúl Castro in 2025. </figcaption> <span>yamil lage/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For almost a year, senior Trump administration officials trying to get Havana to kowtow to their demands have wrestled with a crucial question: Who runs <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a>?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The answer is that power is spread among the island’s ruling family, now headed by 95-year-old retired President Raúl Castro, the generals who run the armed forces and a vast security apparatus, and top officials of the Communist Party.</p>",
-      "id": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048",
-      "url": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048",
-      "external_url": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048",
-      "image": "https://images.wsj.net/im-23334457?width=1280&height=846"
     },
     {
       "title": "What We Know About the U.S. Strike on Cuba",
@@ -127,12 +138,110 @@
           "url": "https://www.wsj.com/news/author/james-freeman"
         }
       ],
-      "tags": [],
       "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Demonstrators in Miami, Florida on Monday cheer the U.S. strike on a military facility in the Port of Havana in Cuba.\" src=\"https://opinion-images.wsj.net/im-26612700?width=1280&size=1.501\"></picture></figure><figcaption><figcaption>Demonstrators in Miami, Florida on Monday cheer the U.S. strike on a military facility in the Port of Havana in Cuba.</figcaption> <span>Daniel A Varela/<wbr>EPA/<wbr>Shutterstock</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Today’s headline carries the words of President <a href=\"https://www.wsj.com/topics/person/donald-trump\">Donald Trump</a> from a press conference at Mar-a-Lago, where he addressed his decision to launch an air strike on a weapons facility in <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a> early this morning. As usual during his presidency no one can argue whether the recipients of American attacks are deserving, but of course good intentions are not enough. Cuba is now added to a list of unresolved Trump interventions with huge potential upside for the world but also significant risks. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Cuba is unlike the others in its close proximity to the United States. This morning the President noted that the “hostile and aggressive totalitarian dictatorship a short distance” from the Florida coast has “been allowed to simmer for many years, far too many years, and this… should have been done long ago by other presidents.” Mr. Trump added:</p><blockquote>But now the evolving nature of modern warfare has created a new and deadly threat that the United States could not allow to continue, and we would not be subject to. Cuba has been covertly building, developing and testing a weapons program that involved aerial drones, menacing missiles and unmanned underwater attack systems, including systems that were unbelievably sophisticated, we were surprised to learn.</blockquote><p style=\"margin-top:0;margin-bottom:1.25em;\">Mr. Trump also described the nature of the communist dictatorship in <a href=\"https://www.wsj.com/topics/place/havana\">Havana</a> and noted how it had taken what was “once among the richest and most successful nations in Latin America, turning it into a prison camp of torture and death, killing, murder, and subjecting its people to decades of misery and suffering.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s an excerpt of a <a href=\"https://rollcall.com/factbase/trump/transcript/donald-trump-press-conference-mar-a-lago-cuba-strikes-december-28-2026/\">transcript</a> published by Roll Call:</p>",
       "id": "https://www.wsj.com/opinion/cuba-will-be-free-81cc8049",
       "url": "https://www.wsj.com/opinion/cuba-will-be-free-81cc8049",
       "external_url": "https://www.wsj.com/opinion/cuba-will-be-free-81cc8049",
       "image": "https://opinion-images.wsj.net/im-26612700?width=1280&size=1.501"
+    },
+    {
+      "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
+      "date_published": "2026-12-29T03:00:00.0000000+00:00",
+      "date_modified": "2026-12-29T03:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Mark Maurer",
+          "url": "https://www.wsj.com/news/author/mark-maurer"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Founder and CEO of Thrive Capital Josh Kushner talks on his phone outdoors.\" src=\"https://images.wsj.net/im-06798665?width=700&height=875\"></picture></figure><figcaption><figcaption>Josh Kushner, CEO of Thrive Holdings, which spun out of his venture-capital firm Thrive Capital in 2025.</figcaption> <span>Kevin Dietsch/<wbr>Getty Images</span></figcaption></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Michael Lee did the unthinkable for an unproven investment firm attempting its first big acquisition: He convinced Michael Dell’s family office to commit $4.6 billion.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The backing helped Lee’s roughly year-old firm clinch a $7.7 billion deal in September to take the <span><a href=\"https://www.wsj.com/market-data/stock/bwin?mod=article_chiclet\">Baldwin Insurance Group</a></span> private, beating out dozens of other investors. Lee’s firm, Sequence Holdings, says its pitch as a new AI holding company that will invest in businesses over the long term helped put it ahead of the private-equity competition.</p>",
+      "id": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac",
+      "url": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac",
+      "external_url": "https://www.wsj.com/finance/investing/a-new-breed-of-firms-is-encroaching-on-private-equitys-turf-03bdcbac",
+      "image": "https://images.wsj.net/im-06798665?width=700&height=875"
+    },
+    {
+      "title": "The Wall Street Capital Bonanza Is About to Get More Intense",
+      "date_published": "2026-12-29T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-29T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Sam Goldfarb",
+          "url": "https://www.wsj.com/news/author/sam-goldfarb"
+        }
+      ],
+      "tags": [],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Wall Street hosted a historic brawl for capital in 2026. Round two threatens to get even uglier.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As the <a href=\"https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=article_inline\">artificial-intelligence investment boom</a> collided with a huge federal budget deficit, markets absorbed a record $3.2 trillion of new corporate bonds, stocks and convertible notes, along with $4.7 trillion of U.S. Treasury notes and bonds this year. All of that paper drove up interest rates and weighed on share prices.</p>",
+      "id": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6",
+      "url": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6",
+      "external_url": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6"
+    },
+    {
+      "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
+      "date_published": "2026-12-29T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-29T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Stephen Wilmot",
+          "url": "https://www.wsj.com/news/author/stephen-wilmot"
+        },
+        {
+          "name": "Joshua Kirby",
+          "url": "https://www.wsj.com/news/author/joshua-kirby"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"An employee working with robotic equipment at a factory building parts for Leapmotor electric vehicles.\" src=\"https://images.wsj.net/im-19243941?width=1280&height=853\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">At another factory half an hour away, the Leapmotor B10 electric sport-utility vehicle is one of the first Chinese models to roll off a European assembly line, part of <a href=\"https://www.wsj.com/business/autos/china-is-exporting-its-factories-across-the-world-and-spooking-the-competition-39e63291?mod=article_inline\">China’s bet on building cars on the continent</a>. By having the B10 and some of its parts assembled in <a href=\"https://www.wsj.com/topics/place/spain\">Spain</a>, Leapmotor is sidestepping the European Union’s <a href=\"https://www.wsj.com/business/autos/eu-to-move-ahead-with-new-tariffs-on-chinese-made-evs-1d9e7a05?mod=article_inline\">high tariffs on Chinese EVs</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The bustling production lines, opened this fall, are among the first of many set to help Chinese brands further expand into Europe, offering customers cheaper and often more technologically advanced alternatives to homegrown icons such as Volkswagen. Proponents for the factories say they also can boost the economies in vulnerable industrial corridors such as this one, bringing jobs that Europeans can fill.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Robotic assembly of a car door frame in a factory in Spain.\" src=\"https://images.wsj.net/im-21537286?width=700&height=466\"></picture></figure><figcaption><figcaption>Spain has become a magnet for Chinese car brands looking for local manufacturing bases.</figcaption> </figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Robotic assembly of a car door frame in a factory in Spain.\" src=\"https://images.wsj.net/im-21537286?width=700&height=700\"></picture></figure><figcaption><figcaption>Spain has become a magnet for Chinese car brands looking for local manufacturing bases.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">But they come with anxieties. Most of the parts in the Leapmotor B10 are shipped in from China. So too are many of the first staff at a nearby battery plant that is expected to open next year, raising questions about whether Europe is building new industrial capability of its own. Mechanisms for transferring Chinese expertise to Europe, which once brought its own technology to China, remain unclear.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Are we producing or are we just assembling? Localization cannot be just a way of dodging trade barriers,” said Mario Esteban Rodríguez, a China specialist with posts at Spain’s Elcano Royal Institute and Autonomous University of Madrid.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Spain—with a well-established car industry, relatively low production costs and accommodating politicians—has become a magnet for Chinese car brands looking for local manufacturing bases. The country has long welcomed foreign automakers, partly because, unlike Germany or France, it has no big brands of its own, analysts say. Relations with China aren’t politically contentious here.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Javier Camo Monterde, who is responsible for investment in the Zaragoza region, said Europe’s automotive industry <a href=\"https://www.wsj.com/business/autos/a-ban-on-chinese-cars-challenges-u-s-automakers-to-build-affordable-alternatives-64645b21?mod=article_inline\">needed technology from the U.S. or China</a> after falling behind. With <span><a href=\"https://www.wsj.com/market-data/stock/tsla?mod=article_chiclet\">Tesla</a></span> settled in Germany, other European regions had little choice but to turn to China, he added.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I think it’s a natural law of industrialization in a globalized world,” he said.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A car carrier truck loaded with new vehicles passes the Stellantis automobile plant in Figueruelas, Spain.\" src=\"https://images.wsj.net/im-74386757?width=700&height=1049\"></picture></figure><figcaption><figcaption>In May, Stellantis and Leapmotor said they would produce cars together in Spain.</figcaption> </figcaption></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Built by <span><a href=\"https://www.wsj.com/market-data/stock/gm?mod=article_chiclet\">General Motors</a></span> for its German brand Opel in 1982, the Opel factory, as it is known to Zaragozans, still makes a small hatchback for the badge. For current owner <span><a href=\"https://www.wsj.com/market-data/stock/stla?mod=article_chiclet\">Stellantis</a> <a href=\"https://www.wsj.com/market-data/stock/stla?mod=article_chiclet\">STLA <span>-3.73%</span><span><span>decrease; down pointing triangle</span></span></a></span>, which has recorded mounting losses in Europe, making the Leapmotor B10 there helps lift production at its factories in the region.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In 2023, Stellantis took a roughly 21% stake in Leapmotor and the companies formed a joint venture to sell the Chinese brand outside China. <a href=\"https://www.wsj.com/business/autos/stellantis-and-chinas-leapmotor-deepen-ties-to-drive-european-ev-expansion-99a47e70?mod=article_inline\">In May this year</a>, the partners said they would also produce cars together, starting outside Zaragoza. Leapmotor has been one of Europe’s fastest-growing brands this year, with sales more than quadrupling on the continent.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In interviews, Spanish employees at the Opel factory said they welcomed the extra work and job security. Around 400 workers were hired for a new night shift, bringing the total workforce to some 4,700. Luminita Gatej, who works on the plant’s assembly lines for doors and dashboards, was given a permanent contract after five years as a temporary worker.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I can sleep easy now,” she said. “It’s a good, stable job.”</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Luminita Gatej, a night-shift worker at the Stellantis auto plant, at the UGT union offices in Zaragoza, Spain.\" src=\"https://images.wsj.net/im-31465543?width=700&height=1049\"></picture></figure><figcaption><figcaption>Luminita Gatej</figcaption> </figcaption></div></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Locals had been concerned that Leapmotor executives might impose tougher productivity targets, but the JV has stuck to Stellantis’s existing ones.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“In Europe, we used to think we were the kings of the automotive world,” said José Juan Arceiz Villacampa, regional secretary-general of Spain’s UGT union. “We’ve had to come to terms with the fact we’ve been overtaken on all sides.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The plant that sends parts to the Stellantis factory also is run by a JV between a local supplier, Fagor Ederlan, and a Chinese one, Duoli Automotive. The project revitalized a site near the picturesque town of Borja, with around 170 jobs created since production restarted in October.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Among the hires is Josu Dominguez Gutiérrez, 26, who commutes to work in a Chinese BYD with his father Jesús Dominguez Moneo, a longtime employee at the Borja plant in its previous iteration. He returned as production manager for the JV after a stint in Mexico.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Jesus Domininguez Moneo, Production Director of Lieder Automotive, walks through the plant with his son Josu Dominguez in Borja, Spain.\" src=\"https://images.wsj.net/im-80890316?width=700&height=466\"></picture></figure><figcaption><figcaption>Josu Dominguez Gutiérrez and his father Jesús Dominguez Moneo both work at the plant in Borja.</figcaption> </figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Jesus Domininguez Moneo, Production Director of Lieder Automotive, walks through the plant with his son Josu Dominguez in Borja, Spain.\" src=\"https://images.wsj.net/im-80890316?width=700&height=700\"></picture></figure><figcaption><figcaption>Josu Dominguez Gutiérrez and his father Jesús Dominguez Moneo both work at the plant in Borja.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">About a fifth of the components that make the Leapmotor parts come from the local region, with the rest being shipped in from China. Overall, above 40% of the Leapmotor B10 by value comes from Europe—enough to qualify as European according to the region’s current rules, though policymakers in Brussels are considering raising the threshold.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“This is not an assembly. This is a European car,” said Danilo Annese, who leads the Stellantis-Leapmotor JV.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">EVs contain many fewer components than traditional cars, and the most important part—the battery—has little overlap with Europe’s historic car industry. To supply the Zaragoza plant and increase the local-content share, Stellantis is building an adjacent $4.5 billion battery factory in a 50:50 JV with China’s CATL, the world’s largest battery company.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Who will staff the plant, which received around $325 million of EU funding, has been a subject of intense local scrutiny. The plans include a residential complex designed to house up to 1,700 Chinese battery workers brought in on temporary visas.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The model of collaboration pioneered in the Zaragoza region is now being deployed across the continent. The <a href=\"https://www.wsj.com/business/volvo-car-sells-china-plant-to-geely-auto-forms-jv-to-run-belgian-factory-217d8fd3?mod=article_inline\">latest deal came this month</a>, when cash-strapped Volvo Cars agreed to sell a majority stake in a Belgian plant to its Chinese owner, Geely Holding, and the owner’s Chinese carmaker Geely Auto.</p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A Leapmotor B10 electric SUV on display at a dealership.\" src=\"https://images.wsj.net/im-30427410?width=700&height=466\"></picture></figure><figcaption><figcaption>The Leapmotor B10 is one of the first Chinese models to roll off a European assembly line.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">EU policymakers want to get ahead of the trend with rules designed to ensure Chinese production benefits European industry. Chinese EV and battery makers will need to employ Europeans and share intellectual property with local partners, according to the draft legislation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Jon Zuazo Urionaguena, CEO of Fagor Ederlan, the European supplier working with a Chinese one to send parts to the Stellantis plant, said Europe needs to balance restrictions with cooperation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Without barriers they will come here and probably destroy jobs,” he said. But the barriers shouldn’t be “so high that the Chinese cannot come” at all.</p>",
+      "id": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537",
+      "url": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537",
+      "external_url": "https://www.wsj.com/business/autos/how-chinese-carmakers-are-avoiding-europes-tariffs-building-evs-in-spain-78dc4537",
+      "image": "https://images.wsj.net/im-19243941?width=1280&height=853"
+    },
+    {
+      "title": "The Misguided Government Rule Creating AI Blind Spots",
+      "date_published": "2026-12-29T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-29T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jonathan Weil",
+          "url": "https://www.wsj.com/news/author/jonathan-weil"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The CoreWeave booth at the Nvidia GTC conference, featuring a large illuminated logo and attendees.\" src=\"https://images.wsj.net/im-70175998?width=700&height=467\"></picture></figure><figcaption><figcaption>CoreWeave is at the center of the artificial-intelligence trade.</figcaption> <span>Jason Henry for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">When turbulence hit the artificial-intelligence trade in 2026, investors had less visibility into its key players and customer relationships than in past market cycles. Now regulators are weighing rule changes that would weaken reporting requirements further.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">It used to be normal for companies to report the names of customers accounting for 10% or more of their revenue. U.S. securities rules typically required them at least annually. Then in 2020 the Securities and Exchange Commission dropped that requirement, as part of what it called a “modernization” toward more “principles-based” disclosures.</p>",
+      "id": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2",
+      "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2",
+      "external_url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2",
+      "image": "https://images.wsj.net/im-70175998?width=700&height=467"
+    },
+    {
+      "title": "AI’s Impact on Jobs Is Becoming Clearer",
+      "date_published": "2026-12-28T19:05:00.0000000+00:00",
+      "date_modified": "2026-12-28T19:05:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Justin Lahart",
+          "url": "https://www.wsj.com/news/author/justin-lahart"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Will AI be a job killer that destroys the need for human work, or will it boost productivity and usher in a new era of wealth and advancement? A debate that has been mostly theoretical began to come into focus this year as more companies adopted AI, and researchers were able to study the effects. The reality, so far, has been messier than anyone expected.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s what we’ve learned about AI’s impacts on the job market in 2026, and how that could play out in 2027.</p>",
+      "id": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a",
+      "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a",
+      "external_url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a"
+    },
+    {
+      "title": "House Democrats’ Longest-Serving Member Has Some Advice for His Colleagues",
+      "date_published": "2026-12-29T10:00:00.0000000+00:00",
+      "date_modified": "2026-12-29T10:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Natalie Andrews",
+          "url": "https://www.wsj.com/news/author/natalie-andrews"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Rep. Steny Hoyer walks down the steps of the U.S. Capitol.\" src=\"https://images.wsj.net/im-56632330?width=1280&height=960\"></picture></figure><figcaption><figcaption>Rep. Steny Hoyer of Maryland exited the Capitol after voting earlier this month.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—The longest-serving member of the House Democratic Caucus has some advice for his colleagues as he prepares to retire: Define an agenda.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“They’re all going to have to think, ‘Well, if I want to be back here next time, how are all these voters going to feel…when Trump is not the issue?’” Steny Hoyer, a longtime Democratic leader in the House, said in an interview in his nearly packed-up office. President Trump, who has been a reliable foil for Democrats for more than a decade, won’t be on the ballot in 2028.</p>",
+      "id": "https://www.wsj.com/politics/house-democrats-longest-serving-member-has-some-advice-for-his-colleagues-98597641",
+      "url": "https://www.wsj.com/politics/house-democrats-longest-serving-member-has-some-advice-for-his-colleagues-98597641",
+      "external_url": "https://www.wsj.com/politics/house-democrats-longest-serving-member-has-some-advice-for-his-colleagues-98597641",
+      "image": "https://images.wsj.net/im-56632330?width=1280&height=960"
     },
     {
       "title": "The Online Gig Economy Is Supercharging Organized Crime",
@@ -148,6 +257,38 @@
       "id": "https://www.wsj.com/world/europe/the-online-gig-economy-is-supercharging-organized-crime-1ca69ed0",
       "url": "https://www.wsj.com/world/europe/the-online-gig-economy-is-supercharging-organized-crime-1ca69ed0",
       "external_url": "https://www.wsj.com/world/europe/the-online-gig-economy-is-supercharging-organized-crime-1ca69ed0"
+    },
+    {
+      "title": "Ohio State’s Risky Bet on an ‘AI-First’ Education",
+      "date_published": "2026-12-29T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-29T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Douglas Belkin",
+          "url": "https://www.wsj.com/news/author/douglas-belkin"
+        }
+      ],
+      "tags": [],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">COLUMBUS, Ohio—Most of the talk about artificial intelligence on college campuses is about its existential threat to learning. <a href=\"https://www.wsj.com/topics/place/ohio\">Ohio</a> State University President Ravi Bellamkonda, on the other hand, is betting that the way to ensure that a college degree remains relevant is to squeeze AI into every corner of his school.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In what may be the most consequential gamble in Ohio State’s 156-year history, Bellamkonda is weaving the technology deeply into the university’s coursework. Faculty are being trained to teach it. A chatbot helps business students build supply chains. Literature students use it to map linguistic patterns in historic texts. In philosophy, students can debate AI tutors programmed to mimic ancient scholars.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The way Bellamkonda sees it, he has little choice. His job is to prepare graduates to find work and succeed, and he needs only to look out his office window to see what that now demands. Columbus is undergoing a construction boom, with AI-driven manufacturing fueling growth that locals liken to the tech surge that remade Austin over the past decade.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Yet Bellamkonda, a pragmatic biomedical engineer, knows that saturation carries risk. Professors and students say many aren’t using AI to learn but to avoid learning. Dependence on AI has already led to more cheating, social isolation and a deterioration of initiative and intellectual rigor, they say.</p>",
+      "id": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+      "url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+      "external_url": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22"
+    },
+    {
+      "title": "Who Is Actually Running Cuba? These Are the Key Figures to Know",
+      "date_published": "2026-12-26T03:00:00.0000000+00:00",
+      "date_modified": "2026-12-26T03:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "José de Córdoba",
+          "url": "https://www.wsj.com/news/author/jose-decordoba"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Cuba's Prime Minister Manuel Marrero, President Miguel Diaz-Canel, former President Raul Castro, and Commander Ramiro Valdez attend National Rebellion Day celebrations.\" src=\"https://images.wsj.net/im-23334457?width=1280&height=846\"></picture></figure><figcaption><figcaption>Cuban Prime Minister Manuel Marrero, President Miguel Díaz-Canel and former President Raúl Castro in 2025. </figcaption> <span>yamil lage/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For almost a year, senior Trump administration officials trying to get Havana to kowtow to their demands have wrestled with a crucial question: Who runs <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a>?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The answer is that power is spread among the island’s ruling family, now headed by 95-year-old retired President Raúl Castro, the generals who run the armed forces and a vast security apparatus, and top officials of the Communist Party.</p>",
+      "id": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048",
+      "url": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048",
+      "external_url": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048",
+      "image": "https://images.wsj.net/im-23334457?width=1280&height=846"
     },
     {
       "title": "Health Costs Are Skyrocketing—and Companies Are Facing Brutal Choices",
@@ -216,139 +357,6 @@
       "url": "https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db",
       "external_url": "https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db",
       "image": "https://images.wsj.net/im-34726978?width=700&height=466"
-    },
-    {
-      "title": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
-      "date_published": "2026-12-28T03:00:00.0000000+00:00",
-      "date_modified": "2026-12-28T03:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Brian Spegele",
-          "url": "https://www.wsj.com/news/author/brian-spegele"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://m.wsj.net/video-atmo/20261221/fe76b1a8-2461-49af-91e7-cee7514d0ea5/2/93cad916-3b38-464f-870d-f791ad27fffd_1920x1080.jpg\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div><figcaption>Robot soldiers were on display at a recent aviation and aerospace show in Zhuhai, China. Video: Reuters </figcaption></figure></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">China’s state television this past summer aired footage of Chinese troops practicing an amphibious assault landing—a maneuver they might one day use to invade Taiwan. Racing up a beach under machine-gun fire, a soldier reached into his pocket and pulled out a remote control. A four-legged robot with a rocket launcher on its back climbed a sandbank, took aim and fired.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">China leads the world in industrial robots. Its companies installed 354,000 of them last year—more than every other country combined. Now, the breadth of Beijing’s efforts to use that expertise to build robots for its military is coming more fully into view, as Chinese leader Xi Jinping seeks to transform the People’s Liberation Army into a fighting force on par with the U.S.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Chinese military is experimenting with robots across a range of applications, including for underwater and ground forces as well as in space. This month, state-controlled weapons giant Norinco unveiled a humanoid robot soldier at an airshow in the southern Chinese city of Zhuhai. The company said the robot would eventually be able to carry out tasks such as conducting patrols, though it didn’t give a timeline for development.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Chinese defense contractors have set up laboratories in Hangzhou—China’s equivalent of Silicon Valley—connecting them with leading robotics talent. And they are teaming up with private firms to tackle thorny technical problems such as low-latency video.</p>",
-      "id": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb",
-      "url": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb",
-      "external_url": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb",
-      "image": "https://m.wsj.net/video-atmo/20261221/fe76b1a8-2461-49af-91e7-cee7514d0ea5/2/93cad916-3b38-464f-870d-f791ad27fffd_1920x1080.jpg"
-    },
-    {
-      "title": "Munis Are Now Offering Stock-Like Returns—at a Fraction of the Risk",
-      "date_published": "2026-12-28T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-28T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Miriam Gottfried",
-          "url": "https://www.wsj.com/news/author/miriam-gottfried"
-        }
-      ],
-      "tags": [],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Now on offer in the municipal-bond market: returns so high they are rivaling those in the stock market—at a fraction of the risk.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">There is renewed enthusiasm for relatively staid munis, where yields are the highest in nearly 20 years, thanks to a surge in U.S. Treasury yields, heavy debt issuance by states and cities and a couple volatile quarters for stocks.</p>",
-      "id": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88",
-      "url": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88",
-      "external_url": "https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88"
-    },
-    {
-      "title": "There Are Two Playoff Slots Left in the NFL. Nobody Wants Them, Apparently.",
-      "date_published": "2026-12-28T14:23:00.0000000+00:00",
-      "date_modified": "2026-12-28T14:23:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jason Gay",
-          "url": "https://www.wsj.com/news/author/jason-gay"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/jason-gay\"><img alt=\"Jason Gay\" src=\"https://images.wsj.net/im-32030532\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Steelers coach Mike McCarthy looks on during a 16-6 loss to the Panthers.\" src=\"https://images.wsj.net/im-91427598?width=700&height=466\"></picture></figure><figcaption><figcaption>Steelers coach Mike McCarthy looks on during a 16-6 loss to the Panthers.</figcaption> <span>Justin K. Aller/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Who wants this?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Would anyone like to take the last two playoff spots in the NFL’s American Football Conference? </p>",
-      "id": "https://www.wsj.com/sports/football/steelers-patriots-browns-afc-playoffs-ffc32945",
-      "url": "https://www.wsj.com/sports/football/steelers-patriots-browns-afc-playoffs-ffc32945",
-      "external_url": "https://www.wsj.com/sports/football/steelers-patriots-browns-afc-playoffs-ffc32945",
-      "image": "https://images.wsj.net/im-32030532"
-    },
-    {
-      "title": "What Trump Told WSJ About the Strikes on Cuba",
-      "date_published": "2026-12-28T12:09:00.0000000+00:00",
-      "date_modified": "2026-12-28T16:35:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Philip Wegmann",
-          "url": "https://www.wsj.com/news/author/philip-wegmann"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-96163768/social\" alt=\"President Trump speaks in front of an American flag.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>In a phone interview with WSJ’s Philip Wegmann, President Trump said he wasn’t expecting further strikes on Cuba. <span> Photo: Eric Lee/Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—President Trump detailed the first direct military confrontation between the U.S. and <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a>’s military on the island nation during a Monday morning telephone interview with The Wall Street Journal.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">At Trump’s direction, the U.S. <a href=\"https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news?mod=article_inline\">launched a strike against a Cuban naval shipyard</a> in <a href=\"https://www.wsj.com/topics/place/havana\">Havana</a> that the president said was aimed at eliminating drone and missile programs.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here are the takeaways from the interview:</p><h3>No more strikes expected</h3>",
-      "id": "https://www.wsj.com/politics/national-security/what-trump-told-wsj-about-the-strikes-on-cuba-5e858f5a",
-      "url": "https://www.wsj.com/politics/national-security/what-trump-told-wsj-about-the-strikes-on-cuba-5e858f5a",
-      "external_url": "https://www.wsj.com/politics/national-security/what-trump-told-wsj-about-the-strikes-on-cuba-5e858f5a",
-      "image": "https://images.wsj.net/im-96163768/social"
-    },
-    {
-      "title": "Opinion | Does Trump Have a Plan for Cuba?",
-      "date_published": "2026-12-27T20:51:00.0000000+00:00",
-      "date_modified": "2026-12-27T20:51:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "The Editorial Board",
-          "url": "https://www.wsj.com/news/author/editorial-board"
-        }
-      ],
-      "content_html": "<img src=\"https://opinion-images.wsj.net/im-00027236/social\" alt=\"image\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>Iran, Ukraine, Putin, China: All demand attention. <span> Photo: ISNA/AFP via Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The evidence is growing that President Trump might be planning a military operation against <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a>’s regime. The question many Americans will want answered is whether Mr. Trump has a plan for the island if he does topple the dictatorship.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A U.S. warship has been spotted not far from Cuba, and multiple U.S. Air Force aerial refueling aircraft have been tracked heading to Florida. President Trump has been notably silent, though he has made clear he wants regime change in Cuba. The U.S. has been exerting economic pressure on the island by reducing oil supplies from Venezuela, and U.S. officials have proposed that Cuban president Miguel Díaz-Canel, Raúl Castro and others go into exile. </p>",
-      "id": "https://www.wsj.com/opinion/does-trump-have-a-plan-for-cuba-5b74c62e",
-      "url": "https://www.wsj.com/opinion/does-trump-have-a-plan-for-cuba-5b74c62e",
-      "external_url": "https://www.wsj.com/opinion/does-trump-have-a-plan-for-cuba-5b74c62e",
-      "image": "https://opinion-images.wsj.net/im-00027236/social"
-    },
-    {
-      "title": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
-      "date_published": "2026-12-28T12:33:00.0000000+00:00",
-      "date_modified": "2026-12-28T12:33:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Austin Ramzy",
-          "url": "https://www.wsj.com/news/author/austin-ramzy"
-        },
-        {
-          "name": "Joyu Wang",
-          "url": "https://www.wsj.com/news/author/joyu-wang"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"President Donald Trump greets China's President Xi Jinping.\" src=\"https://images.wsj.net/im-10476831?width=700&height=466\"></picture></figure><figcaption><figcaption>President Trump has shown a closeness with Chinese leader Xi Jinping despite the trade war with China.</figcaption> <span>Julia Demaree Nikhinson/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A fiery protest by President Trump against legislation intended to keep China from getting advanced semiconductors raised the prospect that two complicated U.S. relationships—with Beijing and self-ruled <a href=\"https://www.wsj.com/topics/place/taiwan\">Taiwan</a>—are in trouble.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Trump said in a social-media post on Sunday that he wouldn’t veto the bill, which was passed unanimously by both the House and Senate earlier this month, and that he wouldn’t sign it either.</p>",
-      "id": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f",
-      "url": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f",
-      "external_url": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f",
-      "image": "https://images.wsj.net/im-10476831?width=700&height=466"
-    },
-    {
-      "title": "Americans Are Commuting Longer for Far-Flung Houses They Can Afford",
-      "date_published": "2026-12-28T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-28T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Nicholas G. Miller",
-          "url": "https://www.wsj.com/news/author/nicholas-g-miller"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of cars traveling on the San Francisco-Oakland Bay Bridge.\" src=\"https://images.wsj.net/im-60779854?width=700&height=483\"></picture></figure><figcaption><figcaption>Traffic in Oakland, Calif. Average U.S. workers live farther from work than they did before the pandemic.</figcaption> <span>Justin Sullivan/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Americans are traveling far and wide to find housing they can afford.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The combined impact of elevated mortgage rates, record-high home prices and rising property taxes is pushing home seekers out of city centers and first-ring suburbs and into outer-ring communities and exurbs with cheaper housing. The advent of hybrid work arrangements since the pandemic is helping such buyers put up with longer travel times, which are rising as traffic levels rebound.</p>",
-      "id": "https://www.wsj.com/real-estate/americans-are-commuting-longer-for-far-flung-houses-they-can-afford-45a31fd8",
-      "url": "https://www.wsj.com/real-estate/americans-are-commuting-longer-for-far-flung-houses-they-can-afford-45a31fd8",
-      "external_url": "https://www.wsj.com/real-estate/americans-are-commuting-longer-for-far-flung-houses-they-can-afford-45a31fd8",
-      "image": "https://images.wsj.net/im-60779854?width=700&height=483"
-    },
-    {
-      "title": "From Austin Progressive to Texas Governor: Gina Hinojosa’s Tightrope Act Begins",
-      "date_published": "2026-12-28T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-28T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Elizabeth Findell",
-          "url": "https://www.wsj.com/news/author/elizabeth-findell"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Governor-elect Gina Hinojosa smiling while posing with a school mariachi band.\" src=\"https://images.wsj.net/im-19795520?width=1280&height=853\"></picture></figure><figcaption><figcaption>Texas Gov.-elect Gina Hinojosa was serenaded by the Homer Hanna High School mariachi band in Brownsville.</figcaption> <span>Gabriel V. Cardenas for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">SAN ANTONIO—Gina Hinojosa hadn’t taken the oath of office yet, but she was already facing one of the first tests of her governorship.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">When Immigration and Customs Enforcement agents shot a man in San Antonio in early December, the Democratic governor-elect quickly condemned what she called a “pattern of violence” by the agency and <a href=\"https://www.wsj.com/politics/policy/newly-blue-states-lay-plans-to-curb-immigration-crackdown-0bc04ab5?mod=article_inline\">demanded greater accountability</a>. The public response immediately pulled her in opposite directions.</p>",
-      "id": "https://www.wsj.com/politics/policy/from-austin-progressive-to-texas-governor-gina-hinojosas-tightrope-act-begins-3042f263",
-      "url": "https://www.wsj.com/politics/policy/from-austin-progressive-to-texas-governor-gina-hinojosas-tightrope-act-begins-3042f263",
-      "external_url": "https://www.wsj.com/politics/policy/from-austin-progressive-to-texas-governor-gina-hinojosas-tightrope-act-begins-3042f263",
-      "image": "https://images.wsj.net/im-19795520?width=1280&height=853"
     }
   ]
 }
