@@ -7,20 +7,103 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
-      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
-      "date_published": "2026-12-30T19:11:00.0000000+00:00",
-      "date_modified": "2026-12-30T19:54:00.0000000+00:00",
+      "title": "Trump Is Considering New Strikes on Iran",
+      "date_published": "2026-12-31T01:31:00.0000000+00:00",
+      "date_modified": "2026-12-31T12:47:00.0000000+00:00",
       "authors": [
         {
-          "name": "Matt Grossman",
-          "url": "https://www.wsj.com/news/author/matt-grossman"
+          "name": "Lara Seligman",
+          "url": "https://www.wsj.com/news/author/lara-seligman"
+        },
+        {
+          "name": "Natalie Andrews",
+          "url": "https://www.wsj.com/news/author/natalie-andrews"
+        },
+        {
+          "name": "Alexander Ward",
+          "url": "https://www.wsj.com/news/author/alexander-ward"
         }
       ],
-      "content_html": "<img src=\"https://images.wsj.net/im-22174091/social\" alt=\"Fed Chairman Kevin Warsh speaking at a news conference.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>WSJ’s Nick Timiraos explains what he’s watching from the central bank in 2027 after the Fed hiked interest rates despite pressure from President Trump to lower them. <span> Photo: Gent Shkullaku/ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The <a href=\"https://www.wsj.com/topics/subject/federal-reserve\">Federal Reserve</a> wrapped up its final policy meeting of the year this month with officials firmly focused on stubborn inflation and committed to raising rates further to bring it under control, <a href=\"https://prod-i.a.dj.com/public/resources/documents/fomcminutes20261209.pdf\">minutes of the meeting</a> published on Wednesday show.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">At <a href=\"https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b?mod=article_inline\">the Dec. 8-9 meeting</a>, most of the 19 officials who participate in policy deliberations were concerned that progress on corralling price increases had stalled, the written record of the meeting showed.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Fed raised rates twice this year, and those increases have begun to push up borrowing costs throughout the economy. None of the officials who commented on the matter, however, believed that factors like financial-market volatility or higher borrowing costs were helping to cool <a href=\"https://www.wsj.com/topics/subject/inflation\">inflation</a> yet, though a couple of officials noted “ongoing weakness in the housing and non-AI-related commercial real estate sectors resulting from high mortgage rates.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That view likely sets the stage for more rate increases to come, possibly as soon as the Fed’s next meeting in late January.</p>",
-      "id": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e",
-      "url": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e",
-      "external_url": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e",
-      "image": "https://images.wsj.net/im-22174091/social"
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US President Donald Trump during the Shield of the Americas Leaders' event at Mar-a-Lago.\" src=\"https://images.wsj.net/im-92690326?width=700&height=481\"></picture></figure><figcaption><figcaption>President Trump</figcaption> <span>Eric Lee/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump is weighing new strikes against <a href=\"https://www.wsj.com/topics/place/iran\">Iran</a>, according to U.S. officials, after weeks of frustration over lack of progress on diplomatic talks and continued Iranian attacks on shipping in the Strait of Hormuz.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Trump hasn’t made a final decision, the officials said, cautioning that the president could change his mind up to minutes before any strikes are carried out.</p>",
+      "id": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a",
+      "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a",
+      "external_url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a",
+      "image": "https://images.wsj.net/im-92690326?width=700&height=481"
+    },
+    {
+      "title": "Bitcoin Has Flunked Every Test",
+      "date_published": "2026-12-31T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-31T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Sebastian Pellejero",
+          "url": "https://www.wsj.com/news/author/sebastian-pellejero"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A glowing bitcoin logo on display in Hong Kong.\" src=\"https://images.wsj.net/im-46649531?width=700&height=466\"></picture></figure><figcaption><figcaption>Funds, exchanges, companies and some governments hold about 18% of all bitcoin.</figcaption> <span>Lamaxitie/<wbr>Nexpher Images/<wbr>ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Fears of code-cracking computers set off <a href=\"https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5?mod=article_inline\">bitcoin’s latest slump</a>. But the case for owning it has been crumbling for years.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The cryptocurrency fell below $42,000 in December, its lowest level in nearly three years, after a National Security Agency warning that artificial intelligence and quantum computing could eventually <a href=\"https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=article_inline\">break the encryption</a> that secures it. The token now trades around $48,000.</p>",
+      "id": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee",
+      "url": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee",
+      "external_url": "https://www.wsj.com/finance/currencies/bitcoin-has-flunked-every-test-a316eaee",
+      "image": "https://images.wsj.net/im-46649531?width=700&height=466"
+    },
+    {
+      "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
+      "date_published": "2026-12-31T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-31T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Hannah Erin Lang",
+          "url": "https://www.wsj.com/news/author/hannah-erin-lang"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>WSJ’s David Wainer explains what could determine the future of the AI trade. <span> Photo Illustration: Xavier Tianyang Wang/WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The market’s roaring artificial-intelligence boom started to sputter in 2026. Wall Street is betting that stocks can pick up speed in the new year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The AI trade had long been volatile, but this past year marked a turning point. Investors went on a wild ride as early exuberance, marked by steep run-ups in virtually any AI name, gave way to mounting doubts and sharp selloffs over the past several months.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Semiconductor stocks soared, only to take a big hit later. The <a href=\"https://www.wsj.com/topics/subject/federal-reserve\">Federal Reserve</a> <a href=\"https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b?mod=article_inline\">raised borrowing costs</a> just as major tech firms piled on debt to fund their data-center plans. <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a></span> Chief Executive Jensen Huang’s sex-and-spy scandal knocked trillions of dollars off the company’s market value, and the share price only recovered partially after the board—urged on by President Trump—<a href=\"https://www.wsj.com/business/nvidia-jensen-huang-white-house-9ad03961?mod=article_inline\">reversed its decision</a> to oust him.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">All of it together shook Wall Street’s confidence. The S&amp;P 500, on pace for double-digit increases in July, saw a chunk of those gains reversed by year-end, set to close only 7% higher for the year. The Dow Jones Industrial Average was on track to rise about 4%. The Nasdaq was headed for a 6.4% gain, rescued by a late-December rally that lifted it out of negative territory for 2026.</p>",
+      "id": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108",
+      "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108",
+      "external_url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108"
+    },
+    {
+      "title": "North Korean Accused of Scamming Americans Is Arrested",
+      "date_published": "2026-12-31T09:29:00.0000000+00:00",
+      "date_modified": "2026-12-31T09:29:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Timothy W. Martin",
+          "url": "https://www.wsj.com/news/author/timothy-w-martin"
+        },
+        {
+          "name": "Gabriele Steinhauser",
+          "url": "https://www.wsj.com/news/author/gabriele-steinhauser"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A glowing golden temple set against a skyline of high-rise buildings in Phnom Penh at dusk.\" src=\"https://images.wsj.net/im-75536967?width=700&height=466\"></picture></figure><figcaption><figcaption>Phnom Penh, the capital of Cambodia, which plays a central role in the Kim regime’s cyberheist operations.</figcaption> <span>Zuma Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">SEOUL—Cambodian authorities said they arrested a North Korean man for allegedly scamming Americans and Canadians, marking a rare arrest of an apparent overseas cyber operative of Kim Jong Un.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Tong Kang Ryok, 25, was found with a fake Laotian passport, a luxury BYD minivan and more than $768,000 in cash, according to Cambodian prosecutors. A court in the capital, Phnom Penh, on Wednesday placed him in pretrial detention.</p>",
+      "id": "https://www.wsj.com/world/asia/north-korean-accused-of-scamming-americans-is-arrested-418f2384",
+      "url": "https://www.wsj.com/world/asia/north-korean-accused-of-scamming-americans-is-arrested-418f2384",
+      "external_url": "https://www.wsj.com/world/asia/north-korean-accused-of-scamming-americans-is-arrested-418f2384",
+      "image": "https://images.wsj.net/im-75536967?width=700&height=466"
+    },
+    {
+      "title": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
+      "date_published": "2026-12-31T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-31T03:03:00.0000000+00:00",
+      "content_html": "<img src=\"https://images.wsj.net/im-02181704/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>Rubio praises Trump for taking action on Cuba, saying the president ‘identified a threat’ from the Cuban regime. <span> Photo: Mandel Ngan/AFP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Vice President <a href=\"https://www.wsj.com/topics/person/jd-vance\">JD Vance</a> flew into Mar-a-Lago hours after the U.S. strike on <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a> and returned to his home state of Ohio later that day without saying a word publicly about the most significant U.S. military attack on Cuban territory since the failed Bay of Pigs invasion in 1961.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump spoke for his vice president. Asked if Vance had opposed the U.S. attack, he replied, “No, not at all.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Secretary of State <a href=\"https://www.wsj.com/topics/person/marco-rubio\">Marco Rubio</a> was at the center of the action, watching from a makeshift situation room as <a href=\"https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?page=1&mod=article_inline\">bombs dropped on Havana</a> and standing next to Trump as the president put him in charge of negotiating Cuba’s future.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Both Vance and Rubio are making difficult calculations as they consider presidential runs and define their place in the political order that will follow Trump.</p>",
+      "authors": [
+        {
+          "name": "Natalie Andrews",
+          "url": "https://www.wsj.com/news/author/natalie-andrews"
+        },
+        {
+          "name": "Alex Leary",
+          "url": "https://www.wsj.com/news/author/alex-leary"
+        },
+        {
+          "name": "Vera Bergengruen",
+          "url": "https://www.wsj.com/news/author/vera-bergengruen"
+        }
+      ],
+      "id": "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742",
+      "url": "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742",
+      "external_url": "https://www.wsj.com/world/vance-and-rubio-are-navigating-a-2028-tightrope-after-u-s-strike-on-cuba-67baf742",
+      "image": "https://images.wsj.net/im-02181704/social"
     },
     {
       "title": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
@@ -40,11 +123,198 @@
           "url": "https://www.wsj.com/news/author/vera-bergengruen"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A woman wipes her eyes while holding a U.S. flag during a gathering in Miami following U.S. military strikes on Cuba.\" src=\"https://images.wsj.net/im-34601312?width=1280&height=853\"></picture></figure><figcaption><figcaption>A woman wiped her eyes with a U.S. flag outside Versailles, a Cuban restaurant in Miami, after news of a U.S. strike in Havana on Monday.</figcaption> <span>Chandan Khanna/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">MIAMI—Unclaimed luggage, wrapped parcels and suitcases stuffed with food and medicine are stacked up in heaps across the floor of <a href=\"https://www.wsj.com/topics/place/miami\">Miami</a> International Airport’s baggage claim. Almost all of it is intended for Cuba, carried by U.S. residents flying to see their relatives on the impoverished island.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Now it is all stranded in the airport and in warehouses after U.S. airlines suspended flights, reflecting the on-the-ground fallout from <a href=\"https://www.wsj.com/world/the-32-minutes-from-order-to-impact-see-how-the-u-s-struck-cuba-155a4c86?mod=article_inline\">airstrikes on the Port of Havana</a>, where American officials said <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a>’s military had a cache of drones. The attack ruptured already-tense U.S.-Cuba relations and threatens one of the main lifelines propping up Cuba’s hollowed-out economy—the cash, gifts and family travel flowing from the American mainland.</p>",
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A woman wipes her eyes while holding a U.S. flag during a gathering in Miami following U.S. military strikes on Cuba.\" src=\"https://images.wsj.net/im-34601312?width=1280&height=853\"></picture></figure><figcaption><figcaption>A woman in Miami reacted to the news of a U.S. strike in Havana on Monday.</figcaption> <span>Chandan Khanna/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A woman wipes her eyes while holding a U.S. flag during a gathering in Miami following U.S. military strikes on Cuba.\" src=\"https://images.wsj.net/im-34601312?width=1280&height=1280\"></picture></figure><figcaption><figcaption>A woman in Miami reacted to the news of a U.S. strike in Havana on Monday.</figcaption> <span>Chandan Khanna/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">MIAMI—Unclaimed luggage, wrapped parcels and suitcases stuffed with food and medicine are stacked up in heaps across the floor of <a href=\"https://www.wsj.com/topics/place/miami\">Miami</a> International Airport’s baggage claim. Almost all of it is intended for Cuba, carried by U.S. residents flying to see their relatives on the impoverished island.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Now it is all stranded in the airport and in warehouses after U.S. airlines suspended flights, reflecting the on-the-ground fallout from <a href=\"https://www.wsj.com/world/the-32-minutes-from-order-to-impact-see-how-the-u-s-struck-cuba-155a4c86?mod=article_inline\">airstrikes on the Port of Havana</a>, where American officials said <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a>’s military had a cache of drones. The attack ruptured already-tense U.S.-Cuba relations and threatens one of the main lifelines propping up Cuba’s hollowed-out economy—the cash, gifts and family travel flowing from the American mainland.</p>",
       "id": "https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797",
       "url": "https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797",
       "external_url": "https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797",
       "image": "https://images.wsj.net/im-34601312?width=1280&height=853"
+    },
+    {
+      "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
+      "date_published": "2026-12-31T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-31T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Erin Mulvaney",
+          "url": "https://www.wsj.com/news/author/erin-mulvaney"
+        },
+        {
+          "name": "Alexander Gladstone",
+          "url": "https://www.wsj.com/news/author/alexander-gladstone"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Signage for law firm Weil, Gotshal &amp; Manges.\" src=\"https://images.wsj.net/im-04935493?width=700&height=466\"></picture></figure><figcaption><figcaption></figcaption> <span>Cam Pollack/<wbr>WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">In November, a bankruptcy lawyer hired by Weil, Gotshal &amp; Manges stood in one of the conference rooms at the law firm’s headquarters near Central Park and laid out a “waterfall” payment plan to pay back its creditors and lawyers in orderly cascading tiers.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As the respected 95-year-old law firm prepares to officially close its doors at the end of 2026, that plan for a tidy exit is already showing cracks.</p>",
+      "id": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4",
+      "url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4",
+      "external_url": "https://www.wsj.com/finance/weil-gotshal-was-the-bankruptcy-expert-its-own-wind-down-is-getting-messy-c339c2c4",
+      "image": "https://images.wsj.net/im-04935493?width=700&height=466"
+    },
+    {
+      "title": "The Legal Roadblocks Looming Over Democrats’ Plans to Investigate Trump",
+      "date_published": "2026-12-31T10:00:00.0000000+00:00",
+      "date_modified": "2026-12-31T10:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "James Romoser",
+          "url": "https://www.wsj.com/news/author/james-romoser"
+        },
+        {
+          "name": "Louise Radnofsky",
+          "url": "https://www.wsj.com/news/author/louise-radnofsky"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Members of the Democratic Senate leadership (from left, Mark Warner, Chuck Schumer, Elizabeth Warren and Cory Booker) speaking to reporters earlier this month about their agenda for the new session of Congress. \" src=\"https://images.wsj.net/im-73845851?width=700&height=466\"></picture></figure><figcaption><figcaption>Members of the Democratic Senate leadership (from left, Mark Warner, Chuck Schumer, Elizabeth Warren and Cory Booker) speaking to reporters earlier this month about their agenda for the new session of Congress. </figcaption> <span>J. Scott Applewhite/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—When the new Congress convenes on Jan. 3, Democrats will take the reins with a mission—and a mandate—to investigate President Trump. But while lawmakers are girding for battle with the White House, another obstacle looms across the street.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Supreme Court has drawn a more challenging road map for the legislative branch this time around, thanks to a pair of decisions stemming from Trump’s first term that narrowed the lanes for investigating the executive branch.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A 2020 decision, arising from a fight over Trump’s financial records, reinforced a requirement that congressional subpoenas be tightly connected to subjects on which lawmakers can actually legislate.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A second limitation came in 2024, when the court granted Trump broad immunity from prosecution. That case involved a criminal indictment of Trump for his efforts to overturn the 2020 election, but the decision seems to apply to the current moment because the court said Congress can’t act on subjects that the Constitution assigns to the president alone.</p>",
+      "id": "https://www.wsj.com/politics/policy/the-legal-roadblocks-looming-over-democrats-plans-to-investigate-trump-e5ae15f8",
+      "url": "https://www.wsj.com/politics/policy/the-legal-roadblocks-looming-over-democrats-plans-to-investigate-trump-e5ae15f8",
+      "external_url": "https://www.wsj.com/politics/policy/the-legal-roadblocks-looming-over-democrats-plans-to-investigate-trump-e5ae15f8",
+      "image": "https://images.wsj.net/im-73845851?width=700&height=466"
+    },
+    {
+      "title": "America’s Fight With Canada Has a Surprise Winner: China",
+      "date_published": "2026-12-31T00:00:00.0000000+00:00",
+      "date_modified": "2026-12-31T00:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Drew Hinshaw",
+          "url": "https://www.wsj.com/news/author/drew-hinshaw"
+        },
+        {
+          "name": "Joe Parkinson",
+          "url": "https://www.wsj.com/news/author/joe-parkinson"
+        },
+        {
+          "name": "Lingling Wei",
+          "url": "https://www.wsj.com/news/author/lingling-wei"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">It was a behind-the-scenes drama from the geopolitical divorce <a href=\"https://www.wsj.com/topics/person/mark-carney\">Mark Carney</a> calls the “Rupture.”&nbsp;</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Nearly two years into a trade war with the U.S., the Canadian prime minister was in China last month to find new customers for <a href=\"https://www.wsj.com/topics/place/canada\">Canada</a>’s farms, fisheries and energy—and show that middle-sized economies long anchored to America have options in a recalibrating world order.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Canadians, accustomed to being disparaged as “lapdogs of the United States” by Chinese officials, were pleasantly surprised by the warmth of their meeting with leader Xi Jinping. “Now, it’s all red carpets,” said one senior official.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">What they didn’t know: China was welcoming them with one hand, and planning something quite different with the other. </p>",
+      "id": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0",
+      "url": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0",
+      "external_url": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0"
+    },
+    {
+      "title": "Exclusive | America’s Nuclear Sites Are Testing Lasers to Combat Drone Threats",
+      "date_published": "2026-12-31T01:00:00.0000000+00:00",
+      "date_modified": "2026-12-31T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Heather Somerville",
+          "url": "https://www.wsj.com/news/author/heather-somerville"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://images.wsj.net/im-92317007?width=1920&height=1080\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div><figcaption> <span> Illustration: Emil Lendof/WSJ, Getty Images</span></figcaption></figure></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A drone appeared over a nuclear-weapons testing site in Nevada one day in October 2023. No one knew where it came from or who was operating it.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Over the next two days, more drones showed up. Government officials reported a total of five sightings at the site, an Energy Department facility for experiments with nuclear weapons. No origin was ever identified.</p>",
+      "id": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b",
+      "url": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b",
+      "external_url": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b",
+      "image": "https://images.wsj.net/im-92317007?width=1920&height=1080"
+    },
+    {
+      "title": "This Simple Step Can Help You Avoid IRA and 401(k) Catastrophes",
+      "date_published": "2026-12-31T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-31T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Laura Saunders",
+          "url": "https://www.wsj.com/news/author/laura-saunders"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of a hand stamping an error on a yellow egg.\" src=\"https://images.wsj.net/im-29940879?width=700&height=506\"></picture></figure><figcaption><figcaption></figcaption> <span>Kiersten Essenpreis for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Do you have a traditional IRA, Roth IRA, or SEP IRA? How about a 401(k), Roth 401(k), or other workplace retirement plan? A health savings account? <a href=\"https://www.wsj.com/topics/industry/life-insurance\">Life insurance</a> or annuities?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">If so, make this New Year’s tax resolution and keep it: I<em> will </em>check the beneficiary forms for these accounts.</p>",
+      "id": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78",
+      "url": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78",
+      "external_url": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78",
+      "image": "https://images.wsj.net/im-29940879?width=700&height=506"
+    },
+    {
+      "title": "What Happens When Executives Say What They Really Think About Their Customers",
+      "date_published": "2026-12-31T01:42:00.0000000+00:00",
+      "date_modified": "2026-12-31T01:42:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Allison Pohle",
+          "url": "https://www.wsj.com/news/author/allison-pohle"
+        },
+        {
+          "name": "Vanessa Fuhrmans",
+          "url": "https://www.wsj.com/news/author/vanessa-fuhrmans"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Luca de Meo, CEO of Kering, looking thoughtful with his hand near his chin.\" src=\"https://images.wsj.net/im-09476659?width=700&height=466\"></picture></figure><figcaption><figcaption>Luca de Meo, the CEO of Gucci parent Kering</figcaption> <span>Gonzalo Fuentes/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Thousands of miles apart, top executives at Gucci and <span><a href=\"https://www.wsj.com/market-data/stock/meta?mod=article_chiclet\">Meta</a> <a href=\"https://www.wsj.com/market-data/stock/meta?mod=article_chiclet\">META <span>-2.34%</span><span><span>decrease; down pointing triangle</span></span></a></span> this week learned the same lesson the hard way: Unscripted remarks said behind closed doors aren’t always private, especially when they disparage the very people their companies rely on.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The backlash to both episodes serves as a cautionary tale to CEOs everywhere. In video clips of a Dec. 4 meeting that surfaced online Tuesday, two executives leading Gucci’s turnaround used unusually frank language to describe the Italian luxury brand’s customers.</p>",
+      "id": "https://www.wsj.com/business/what-happens-when-executives-say-what-they-really-think-about-their-customers-0e48e664",
+      "url": "https://www.wsj.com/business/what-happens-when-executives-say-what-they-really-think-about-their-customers-0e48e664",
+      "external_url": "https://www.wsj.com/business/what-happens-when-executives-say-what-they-really-think-about-their-customers-0e48e664",
+      "image": "https://images.wsj.net/im-09476659?width=700&height=466"
+    },
+    {
+      "title": "Why a Remarkably Good Economy Has Only More Room to Run",
+      "date_published": "2026-12-31T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-31T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Greg Ip",
+          "url": "https://www.wsj.com/news/author/greg-ip"
+        }
+      ],
+      "tags": [],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/greg-ip\"><img alt=\"Greg Ip\" src=\"https://images.wsj.net/im-82131306\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A cashier scans the barcode of a product at a grocery store checkout.\" src=\"https://images.wsj.net/im-67137800?width=700&height=466\"></picture></figure><figcaption><figcaption>Inflation remains a threat to the economy.</figcaption> <span>Allison Joyce/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">This year, the U.S. economy probably grew between 2.3% and 2.7%, depending on how the fourth quarter—which ends Thursday—turns out.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Though in line with the previous three years, the growth is still remarkable, for two reasons. First, it is as fast as or faster than economists’ <a href=\"https://www.wsj.com/economy/economist-survey-2026-growth-outlook-7e5d8feb?mod=article_inline\">prediction at the start of the year</a>, at 2.2%, or <a href=\"https://www.wsj.com/topics/subject/federal-reserve\">Federal Reserve</a> officials’ projection, at 2.3%.</p>",
+      "id": "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1",
+      "url": "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1",
+      "external_url": "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1",
+      "image": "https://images.wsj.net/im-82131306"
+    },
+    {
+      "title": "The New Starter Home in Westchester County Costs $560,000—and It’s a Condo",
+      "date_published": "2026-12-31T11:00:00.0000000+00:00",
+      "date_modified": "2026-12-31T11:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Libertina Brandt",
+          "url": "https://www.wsj.com/news/author/libertina-brandt"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-66048246/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/place/new-york\">New York</a>’s Westchester County is famous for its picturesque suburbs of Colonial Revivals, Tudor Revivals and Victorians—but another corner of the market is gaining ground.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Alongside its booming single-family home market, median condo prices jumped 56% over the past decade, according to data compiled by the Zach and Heather Harrison Team at <span><a href=\"https://www.wsj.com/market-data/stock/comp?mod=article_chiclet\">Compass</a></span>.</p>",
+      "id": "https://www.wsj.com/real-estate/luxury-homes/westchester-county-condo-market-e7531fdf",
+      "url": "https://www.wsj.com/real-estate/luxury-homes/westchester-county-condo-market-e7531fdf",
+      "external_url": "https://www.wsj.com/real-estate/luxury-homes/westchester-county-condo-market-e7531fdf",
+      "image": "https://images.wsj.net/im-66048246/social"
+    },
+    {
+      "title": "Tech That Will Change Your Life in 2027",
+      "date_published": "2026-12-31T00:00:00.0000000+00:00",
+      "date_modified": "2026-12-31T00:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Christopher Mims",
+          "url": "https://www.wsj.com/news/author/christopher-mims"
+        },
+        {
+          "name": "Nicole Nguyen",
+          "url": "https://www.wsj.com/news/author/nicole-nguyen"
+        },
+        {
+          "name": "Tim Higgins",
+          "url": "https://www.wsj.com/news/author/tim-higgins"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Predicting the future in tech is usually a fool’s errand. Remember when the metaverse was supposed to take over? And before that the blockchain? Lately, it’s gotten easier, for the same reason that it’s gotten crazier: There are shorter gaps between a technology’s arrival and the moment we feel its impact.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Artificial intelligence is the most visible example, but it sure <em>feels</em> like many things we’ve been promised for a while are suddenly arriving.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">If there’s a theme for 2027, it’s vertigo: Everything seems to be happening everywhere all at once. Things that weren’t on anyone’s radar a year ago, such as massive, AI-enabled cyberattacks, are likely to only intensify in the year ahead. And things that have long been waiting in the wings, like cheap EVs, commercially viable humanoid robots and the mass rollout of self-driving vehicles, are all just beginning to appear.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s your cheat sheet for the year ahead:</p>",
+      "id": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7",
+      "url": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7",
+      "external_url": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7"
+    },
+    {
+      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
+      "date_published": "2026-12-30T19:11:00.0000000+00:00",
+      "date_modified": "2026-12-30T19:54:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Matt Grossman",
+          "url": "https://www.wsj.com/news/author/matt-grossman"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-22174091/social\" alt=\"Fed Chairman Kevin Warsh speaking at a news conference.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>WSJ’s Nick Timiraos explains what he’s watching from the central bank in 2027 after the Fed hiked interest rates despite pressure from President Trump to lower them. <span> Photo: Gent Shkullaku/ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The <a href=\"https://www.wsj.com/topics/subject/federal-reserve\">Federal Reserve</a> wrapped up its final policy meeting of the year this month with officials firmly focused on stubborn inflation and committed to raising rates further to bring it under control, <a href=\"https://prod-i.a.dj.com/public/resources/documents/fomcminutes20261209.pdf\">minutes of the meeting</a> published on Wednesday show.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">At <a href=\"https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b?mod=article_inline\">the Dec. 8-9 meeting</a>, most of the 19 officials who participate in policy deliberations were concerned that progress on corralling price increases had stalled, the written record of the meeting showed.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Fed raised rates twice this year, and those increases have begun to push up borrowing costs throughout the economy. None of the officials who commented on the matter, however, believed that factors like financial-market volatility or higher borrowing costs were helping to cool <a href=\"https://www.wsj.com/topics/subject/inflation\">inflation</a> yet, though a couple of officials noted “ongoing weakness in the housing and non-AI-related commercial real estate sectors resulting from high mortgage rates.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That view likely sets the stage for more rate increases to come, possibly as soon as the Fed’s next meeting in late January.</p>",
+      "id": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e",
+      "url": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e",
+      "external_url": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e",
+      "image": "https://images.wsj.net/im-22174091/social"
     },
     {
       "title": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
@@ -122,285 +392,6 @@
       "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c",
       "external_url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c",
       "image": "https://images.wsj.net/im-55837460?width=700&height=466"
-    },
-    {
-      "title": "Exclusive | How Ukrainian Special Forces Ended Up Aiding Sudanese Rebels Accused of Massacre",
-      "date_published": "2026-12-31T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-31T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ian Lovett",
-          "url": "https://www.wsj.com/news/author/ian-lovett"
-        },
-        {
-          "name": "Nicholas Bariyo",
-          "url": "https://www.wsj.com/news/author/nicholas-bariyo"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Armed defectors from the RSF in vehicles, arriving to surrender.\" src=\"https://images.wsj.net/im-84613731?width=1280&height=853\"></picture></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A secret mission took a Ukrainian special-operations team more than 2,000 miles from the front lines in Eastern Europe to the outskirts of El Fasher in Sudan’s western Darfur region.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Ukrainians were there to help the Rapid Support Forces, a rebel group fighting Sudan’s Russia-allied government, as they sought to capture the city in 2025, according to RSF members and Ukrainian soldiers who took part in the mission.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For months, RSF commanders gave the Ukrainians coordinates, those people said, and the Ukrainians launched attack drones at the targets—usually vehicles, equipment and buildings used by pro-government militias.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">When El Fasher fell in October last year, RSF fighters killed thousands of people including civilians in the city, according to a report by the United Nations.</p>",
-      "id": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479",
-      "url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479",
-      "external_url": "https://www.wsj.com/world/how-ukrainian-special-forces-ended-up-aiding-sudanese-rebels-accused-of-massacre-0b79e479",
-      "image": "https://images.wsj.net/im-84613731?width=1280&height=853"
-    },
-    {
-      "title": "America’s Fight With Canada Has a Surprise Winner: China",
-      "date_published": "2026-12-31T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-31T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Drew Hinshaw",
-          "url": "https://www.wsj.com/news/author/drew-hinshaw"
-        },
-        {
-          "name": "Joe Parkinson",
-          "url": "https://www.wsj.com/news/author/joe-parkinson"
-        },
-        {
-          "name": "Lingling Wei",
-          "url": "https://www.wsj.com/news/author/lingling-wei"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">It was a behind-the-scenes drama from the geopolitical divorce <a href=\"https://www.wsj.com/topics/person/mark-carney\">Mark Carney</a> calls the “Rupture.”&nbsp;</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Nearly two years into a trade war with the U.S., the Canadian prime minister was in China last month to find new customers for <a href=\"https://www.wsj.com/topics/place/canada\">Canada</a>’s farms, fisheries and energy—and show that middle-sized economies long anchored to America have options in a recalibrating world order.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Canadians, accustomed to being disparaged as “lapdogs of the United States” by Chinese officials, were pleasantly surprised by the warmth of their meeting with leader Xi Jinping. “Now, it’s all red carpets,” said one senior official.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">What they didn’t know: China was welcoming them with one hand, and planning something quite different with the other. </p>",
-      "id": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0",
-      "url": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0",
-      "external_url": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0"
-    },
-    {
-      "title": "Exclusive | America’s Nuclear Sites Are Testing Lasers to Combat Drone Threats",
-      "date_published": "2026-12-31T01:00:00.0000000+00:00",
-      "date_modified": "2026-12-31T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Heather Somerville",
-          "url": "https://www.wsj.com/news/author/heather-somerville"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://images.wsj.net/im-92317007?width=1920&height=1080\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div><figcaption> <span> Illustration: Emil Lendof/WSJ, Getty Images</span></figcaption></figure></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A drone appeared over a nuclear-weapons testing site in Nevada one day in October 2023. No one knew where it came from or who was operating it.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Over the next two days, more drones showed up. Government officials reported a total of five sightings at the site, an Energy Department facility for experiments with nuclear weapons. No origin was ever identified.</p>",
-      "id": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b",
-      "url": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b",
-      "external_url": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b",
-      "image": "https://images.wsj.net/im-92317007?width=1920&height=1080"
-    },
-    {
-      "title": "America’s Car Dealers Have Finally Run Into a Negotiator They Can’t Wear Down",
-      "date_published": "2026-12-30T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-30T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Christopher Otts",
-          "url": "https://www.wsj.com/news/author/christopher-otts"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Collage of illustrations showing a car dealer gesturing next to a vehicle and a shopper holding a phone against a digital circuit background.\" src=\"https://images.wsj.net/im-37948441?width=700&height=467\"></picture></figure><figcaption><figcaption></figcaption> <span>Daisy Korpics/<wbr>WSJ, Getty, Bloomberg</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Marcus Kelley was a relentless negotiator. He flooded Detroit-area Kia dealers with inquiries for an SUV and spent days pushing them to go lower and lower on price.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Eventually, after dozens of emails with five dealers, Kelley got about $1,000 off the cost of a three-year lease for a hybrid Kia Sportage in the color he wanted, Heritage Blue.</p>",
-      "id": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab",
-      "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab",
-      "external_url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab",
-      "image": "https://images.wsj.net/im-37948441?width=700&height=467"
-    },
-    {
-      "title": "Tech That Will Change Your Life in 2027",
-      "date_published": "2026-12-31T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-31T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Christopher Mims",
-          "url": "https://www.wsj.com/news/author/christopher-mims"
-        },
-        {
-          "name": "Nicole Nguyen",
-          "url": "https://www.wsj.com/news/author/nicole-nguyen"
-        },
-        {
-          "name": "Tim Higgins",
-          "url": "https://www.wsj.com/news/author/tim-higgins"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Predicting the future in tech is usually a fool’s errand. Remember when the metaverse was supposed to take over? And before that the blockchain? Lately, it’s gotten easier, for the same reason that it’s gotten crazier: There are shorter gaps between a technology’s arrival and the moment we feel its impact.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Artificial intelligence is the most visible example, but it sure <em>feels</em> like many things we’ve been promised for a while are suddenly arriving.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">If there’s a theme for 2027, it’s vertigo: Everything seems to be happening everywhere all at once. Things that weren’t on anyone’s radar a year ago, such as massive, AI-enabled cyberattacks, are likely to only intensify in the year ahead. And things that have long been waiting in the wings, like cheap EVs, commercially viable humanoid robots and the mass rollout of self-driving vehicles, are all just beginning to appear.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s your cheat sheet for the year ahead:</p>",
-      "id": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7",
-      "url": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7",
-      "external_url": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7"
-    },
-    {
-      "title": "The Man Trying to Fix Gucci Says Its Biggest Customers Are ‘Crazy’",
-      "date_published": "2026-12-30T12:46:00.0000000+00:00",
-      "date_modified": "2026-12-30T21:52:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Nick Kostov",
-          "url": "https://www.wsj.com/news/author/nick-kostov"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Luca de Meo, CEO of Kering, delivers a speech at a podium during the company's General Assembly meeting.\" src=\"https://images.wsj.net/im-41816792?width=700&height=466\"></picture></figure><figcaption><figcaption>Luca de Meo, a veteran of the auto industry, has been at Kering since last year.</figcaption> <span>Tom Nicholson/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">PARIS—Luxury’s biggest spenders have been milked like cows. Other shoppers have been screwed.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That, at least, is how the two executives charged with reviving Gucci described some of the industry’s business practices in a meeting with employees earlier this month.</p>",
-      "id": "https://www.wsj.com/business/retail/the-man-trying-to-fix-gucci-says-its-biggest-customers-are-crazy-4e48b66d",
-      "url": "https://www.wsj.com/business/retail/the-man-trying-to-fix-gucci-says-its-biggest-customers-are-crazy-4e48b66d",
-      "external_url": "https://www.wsj.com/business/retail/the-man-trying-to-fix-gucci-says-its-biggest-customers-are-crazy-4e48b66d",
-      "image": "https://images.wsj.net/im-41816792?width=700&height=466"
-    },
-    {
-      "title": "Six Decades After Cuban Missile Crisis, Rising Tension Returns to Guantanamo Bay",
-      "date_published": "2026-12-30T18:14:00.0000000+00:00",
-      "date_modified": "2026-12-30T18:14:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Rachel Wolfe",
-          "url": "https://www.wsj.com/news/author/rachel-wolfe"
-        },
-        {
-          "name": "Nicholas G. Miller",
-          "url": "https://www.wsj.com/news/author/nicholas-g-miller"
-        },
-        {
-          "name": "Shelby Holliday",
-          "url": "https://www.wsj.com/news/author/shelby-holliday"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">On a Monday in October, the speaker at the William T. Sampson school crackled to life: Students would be picked up by buses and immediately taken home.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">It was 1962, and Eric Ball was a high-school senior in Guantanamo Bay, the U.S. naval base in <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a> where his father was commanding officer and the U.S. and Soviet Union were locked in a nuclear standoff that had the whole world on edge.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">More than six decades later, after the U.S. struck Cuba this week, Ball’s thoughts drifted back to the island where he spent his formative years. The situation is nowhere near the stakes of the missile crisis, but U.S.-Cuban tensions are once again unnervingly close to home for the Americans who live on the base.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“They are probably puzzled and concerned as to what’s going to happen, and that I understand,” said Ball, 81, who now lives in northern Vermont.</p>",
-      "id": "https://www.wsj.com/arts-culture/books/six-decades-after-cuban-missile-crisis-rising-tension-returns-to-guantanamo-bay-9e1f5a3a",
-      "url": "https://www.wsj.com/arts-culture/books/six-decades-after-cuban-missile-crisis-rising-tension-returns-to-guantanamo-bay-9e1f5a3a",
-      "external_url": "https://www.wsj.com/arts-culture/books/six-decades-after-cuban-missile-crisis-rising-tension-returns-to-guantanamo-bay-9e1f5a3a"
-    },
-    {
-      "title": "Is a $100,000-a-Year College Degree Worth It? How One Family Made the Decision",
-      "date_published": "2026-12-30T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-30T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Oyin Adedoyin",
-          "url": "https://www.wsj.com/news/author/oyin-adedoyin"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Caitlyn Liu poses for a portrait near New York University.\" src=\"https://images.wsj.net/im-38483493?width=1280&height=853\"></picture></figure><figcaption><figcaption>Caitlyn Liu applied through the early-decision application to New York University, her top choice. </figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Linda and Roger Liu started saving for their daughter Caitlyn’s college shortly after she was born, amassing $180,000 in a 529 account by her senior year of high school.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But their careful planning was jeopardized when Caitlyn said she wanted to apply to <a href=\"https://www.wsj.com/topics/place/new-york\">New York</a> University through the early-decision application, which is binding if students are accepted.</p>",
-      "id": "https://www.wsj.com/personal-finance/is-a-100-000-a-year-college-degree-worth-it-how-one-family-made-the-decision-96efc342",
-      "url": "https://www.wsj.com/personal-finance/is-a-100-000-a-year-college-degree-worth-it-how-one-family-made-the-decision-96efc342",
-      "external_url": "https://www.wsj.com/personal-finance/is-a-100-000-a-year-college-degree-worth-it-how-one-family-made-the-decision-96efc342",
-      "image": "https://images.wsj.net/im-38483493?width=1280&height=853"
-    },
-    {
-      "title": "James Russell, Whose Invention Made the CD and DVD Possible, Dies at 95",
-      "date_published": "2026-12-30T20:00:00.0000000+00:00",
-      "date_modified": "2026-12-30T20:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Chris Kornelis",
-          "url": "https://www.wsj.com/news/author/chris-kornelis"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Black-and-white photo of James Russell holding a small optical disc in a laboratory.\" src=\"https://images.wsj.net/im-40979851?width=700&height=563\"></picture></figure><figcaption><figcaption>James Russell developed digital optical recording and playback technology.</figcaption> <span>Pacific Northwest National Laboratory</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">James Russell was the kid who played with junk. Neighbors around Bremerton, Wash., in the 1930s and ’40s knew he would take their old radios and phonographs. He loved tearing them apart and studying their insides. He hung out with an electrical contractor and learned how to wire houses and repair refrigerators. He got himself an old crank gramophone with a big horn that, technically, could play records. It sounded terrible, but he listened anyway.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As he told me in 2014 when I interviewed him for an article in LA Weekly, “what are you going to do about it?”</p>",
-      "id": "https://www.wsj.com/arts-culture/music/james-russell-inventor-dies-34d1e25c",
-      "url": "https://www.wsj.com/arts-culture/music/james-russell-inventor-dies-34d1e25c",
-      "external_url": "https://www.wsj.com/arts-culture/music/james-russell-inventor-dies-34d1e25c",
-      "image": "https://images.wsj.net/im-40979851?width=700&height=563"
-    },
-    {
-      "title": "Trump’s Strike on Cuba Has Made It Harder to Negotiate the Deal He Wants",
-      "date_published": "2026-12-30T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-30T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Vera Bergengruen",
-          "url": "https://www.wsj.com/news/author/vera-bergengruen"
-        },
-        {
-          "name": "José de Córdoba",
-          "url": "https://www.wsj.com/news/author/jose-decordoba"
-        },
-        {
-          "name": "Santiago Pérez",
-          "url": "https://www.wsj.com/news/author/santiago-perez"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-06769762/social\" alt=\"President Trump at Mar-a-Lago following U.S. strikes on Cuba. \" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>WSJ’s Vera Bergengruen explores what Washington is demanding from Cuba and what the attack means for a potential deal. </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump’s <a href=\"https://www.wsj.com/world/the-32-minutes-from-order-to-impact-see-how-the-u-s-struck-cuba-155a4c86?mod=article_inline\">decision to bomb Cuba</a> was intended in part to scare the island’s communist leaders into making concessions they had resisted for much of the year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Instead, the strike on a naval shipyard in <a href=\"https://www.wsj.com/topics/place/havana\">Havana</a> to destroy drones and other hardware might have complicated the very negotiations Trump said the attack was meant to advance, and which had made some progress earlier in the year, according to people familiar with the talks.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Since the strike, Secretary of State Marco Rubio has had a brief conversation with Raúl Rodríguez Castro, grandson of former Cuban President Raúl Castro. He intends to hold more talks in the coming days, according to people familiar with the conversation.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Secretary Rubio has been dispatched to deliver our terms, and he’s been speaking to them on a daily basis, an hourly basis,” Trump said Tuesday evening at a dinner with Latin American leaders at Mar-a-Lago.</p>",
-      "id": "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015",
-      "url": "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015",
-      "external_url": "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015",
-      "image": "https://images.wsj.net/im-06769762/social"
-    },
-    {
-      "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
-      "date_published": "2026-12-30T03:00:00.0000000+00:00",
-      "date_modified": "2026-12-30T03:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Rebecca Feng",
-          "url": "https://www.wsj.com/news/author/rebecca-feng"
-        },
-        {
-          "name": "Georgi Kantchev",
-          "url": "https://www.wsj.com/news/author/georgi-kantchev"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Drone view of numerous vessels anchored in the Strait of Hormuz with mountains in the background.\" src=\"https://images.wsj.net/im-48491414?width=700&height=700\"></picture></figure><figcaption><figcaption>Ships in the Strait of Hormuz.</figcaption> <span>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">When <a href=\"https://www.wsj.com/topics/place/iran\">Iran</a> effectively closed the Strait of Hormuz earlier this year, the brightest minds on Wall Street raced to figure out what it meant for the world’s oil market.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The strategic waterway had never been closed before. Overwhelmingly, analysts warned of a dire scenario, with prices reaching around $200 a barrel if the conflict didn’t resolve quickly.</p>",
-      "id": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f",
-      "url": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f",
-      "external_url": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f",
-      "image": "https://images.wsj.net/im-48491414?width=700&height=700"
-    },
-    {
-      "title": "How Elon Musk Became a One-Man Superpower in the Ukraine War",
-      "date_published": "2026-12-30T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-30T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Marcus Walker",
-          "url": "https://www.wsj.com/news/author/marcus-walker"
-        },
-        {
-          "name": "Annie Linskey",
-          "url": "https://www.wsj.com/news/author/annie-linskey"
-        },
-        {
-          "name": "Alexander Ward",
-          "url": "https://www.wsj.com/news/author/alexander-ward"
-        },
-        {
-          "name": "Thomas Grove",
-          "url": "https://www.wsj.com/news/author/thomas-grove"
-        },
-        {
-          "name": "Lara Seligman",
-          "url": "https://www.wsj.com/news/author/lara-seligman"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">On the sidelines of a NATO summit in Turkey, <a href=\"https://www.wsj.com/topics/person/volodymyr-zelensky\">Volodymyr Zelensky</a> pitched a bold idea to <a href=\"https://www.wsj.com/topics/person/donald-trump\">Donald Trump</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Russian ballistic missiles were pounding <a href=\"https://www.wsj.com/topics/place/ukraine\">Ukraine</a>’s cities. The Ukrainian president wanted to send drones into Russia to destroy the missile launchers. The hitch: <a href=\"https://www.wsj.com/topics/person/elon-musk\">Elon Musk’s</a> company <span><a href=\"https://www.wsj.com/market-data/stock/spcx?mod=article_chiclet\">SpaceX</a> <a href=\"https://www.wsj.com/market-data/stock/spcx?mod=article_chiclet\">SPCX <span>-3.74%</span><span><span>decrease; red down pointing triangle</span></span></a></span> provided satellite communications to Ukrainian forces only inside <a href=\"https://www.wsj.com/topics/place/ukraine\">Ukraine</a>. To take the fight over the border, Zelensky would need new permissions.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Trump was supportive of the idea, according to people familiar with the meeting in Ankara in July. He pulled out his mobile phone to call Musk right away.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Musk didn’t pick up.</p>",
-      "id": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a",
-      "url": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a",
-      "external_url": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a"
-    },
-    {
-      "title": "Bitcoin Is in Crisis Mode After Losing Half Its Value This Year",
-      "date_published": "2026-12-30T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-30T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Vicky Ge Huang",
-          "url": "https://www.wsj.com/news/author/vicky-ge-huang"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Bitcoin signage displayed on a large digital billboard in Times Square, New York.\" src=\"https://images.wsj.net/im-04523343?width=700&height=467\"></picture></figure><figcaption><figcaption></figcaption> <span>Michael Nagle/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Bitcoin is showing signs of a midlife crisis, and it hasn’t even turned 18 yet.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As the year draws to a close, bitcoin remains mired in the longest bear market in its history, with token prices continuing to slide. The relentless decline, coupled with a seemingly endless stream of bad news, has left investors wondering when the crypto market will finally hit bottom.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Bitcoin, the world’s largest cryptocurrency, is now trading at just over half its value at the start of the year and down more than 60% from its October 2025 peak above $126,000. Over the same stretch, the total market value of all digital assets shrank from more than $4 trillion to $1.75 trillion.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Stomach-churning swings have defined crypto since its earliest days, with bitcoin losing more than 80% of its value in past “crypto winters” before rebounding. And while proponents often call it digital gold, the digital currency has behaved much more like a volatile tech stock over the past few years, tanking when inflation surged and the Fed hiked interest rates.</p>",
-      "id": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5",
-      "url": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5",
-      "external_url": "https://www.wsj.com/finance/currencies/how-bitcoin-lost-its-mojo-3d0c6bd5",
-      "image": "https://images.wsj.net/im-04523343?width=700&height=467"
-    },
-    {
-      "title": "Snap to Pay Up to $500 Million to Settle Teen-Addiction Suits",
-      "date_published": "2026-12-30T15:35:00.0000000+00:00",
-      "date_modified": "2026-12-30T16:11:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Gareth Vipers",
-          "url": "https://www.wsj.com/news/author/gareth-vipers"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A person holding a smartphone displaying the Snapchat logo.\" src=\"https://images.wsj.net/im-12316226?width=700&height=467\"></picture></figure><figcaption><figcaption></figcaption> <span>Brent Lewin/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Social-media platform Snap said it would pay up to $500 million and make changes to its products to settle <a href=\"https://www.wsj.com/tech/snap-failed-to-warn-users-about-sextortion-risks-state-lawsuit-alleges-0b170fc7?mod=article_inline\">claims from dozens of states</a> that <span><a href=\"https://www.wsj.com/market-data/stock/snap?mod=article_chiclet\">Snapchat</a> <a href=\"https://www.wsj.com/market-data/stock/snap?mod=article_chiclet\">SNAP <span>1.97%</span><span><span>increase; green up pointing triangle</span></span></a></span> endangered minors with addictive features, the latest in a string of legal payouts by social-media companies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The settlement, announced Wednesday, resolves claims brought by 39 attorneys general accusing the company of violating federal child-privacy statutes and state consumer-protection laws.</p>",
-      "id": "https://www.wsj.com/tech/snap-to-pay-up-to-500-million-to-settle-teen-addiction-suits-254c9c16",
-      "url": "https://www.wsj.com/tech/snap-to-pay-up-to-500-million-to-settle-teen-addiction-suits-254c9c16",
-      "external_url": "https://www.wsj.com/tech/snap-to-pay-up-to-500-million-to-settle-teen-addiction-suits-254c9c16",
-      "image": "https://images.wsj.net/im-12316226?width=700&height=467"
     }
   ]
 }
