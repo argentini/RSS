@@ -24,11 +24,64 @@
           "url": "https://www.wsj.com/news/author/alexander-ward"
         }
       ],
+      "tags": [],
       "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US President Donald Trump during the Shield of the Americas Leaders' event at Mar-a-Lago.\" src=\"https://images.wsj.net/im-92690326?width=700&height=481\"></picture></figure><figcaption><figcaption>President Trump</figcaption> <span>Eric Lee/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump is weighing new strikes against <a href=\"https://www.wsj.com/topics/place/iran\">Iran</a>, according to U.S. officials, after weeks of frustration over lack of progress on diplomatic talks and continued Iranian attacks on shipping in the Strait of Hormuz.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Trump hasn’t made a final decision, the officials said, cautioning that the president could change his mind up to minutes before any strikes are carried out.</p>",
       "id": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a",
       "url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a",
       "external_url": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a",
       "image": "https://images.wsj.net/im-92690326?width=700&height=481"
+    },
+    {
+      "title": "Why a Remarkably Good Economy Has Only More Room to Run",
+      "date_published": "2026-12-31T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-31T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Greg Ip",
+          "url": "https://www.wsj.com/news/author/greg-ip"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/greg-ip\"><img alt=\"Greg Ip\" src=\"https://images.wsj.net/im-82131306\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A cashier scans the barcode of a product at a grocery store checkout.\" src=\"https://images.wsj.net/im-67137800?width=700&height=466\"></picture></figure><figcaption><figcaption>Inflation remains a threat to the economy.</figcaption> <span>Allison Joyce/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">This year, the U.S. economy probably grew between 2.3% and 2.7%, depending on how the fourth quarter—which ends Thursday—turns out.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Though in line with the previous three years, the growth is still remarkable, for two reasons. First, it is as fast as or faster than economists’ <a href=\"https://www.wsj.com/economy/economist-survey-2026-growth-outlook-7e5d8feb?mod=article_inline\">prediction at the start of the year</a>, at 2.2%, or <a href=\"https://www.wsj.com/topics/subject/federal-reserve\">Federal Reserve</a> officials’ projection, at 2.3%.</p>",
+      "id": "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1",
+      "url": "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1",
+      "external_url": "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1",
+      "image": "https://images.wsj.net/im-82131306"
+    },
+    {
+      "title": "The U.S. Has Banned Chinese Cars. Here Are Five Things to Know.",
+      "date_published": "2026-12-31T15:34:00.0000000+00:00",
+      "date_modified": "2026-12-31T18:06:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Patrick George",
+          "url": "https://www.wsj.com/news/author/patrick-george"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Workers inspect rows of Geely electric cars at a port.\" src=\"https://images.wsj.net/im-97798924?width=700&height=449\"></picture></figure><figcaption><figcaption>Workers checking Chinese-made Geely electric cars at a port in China</figcaption> <span>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The auto industry in America won’t have to deal with fierce competition from low-cost, high-tech Chinese carmakers—for now, at least.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump on Wednesday signed the Connected Vehicle Security Act, <a href=\"https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046?mod=article_inline\">banning Chinese automakers</a> from the U.S. market for the next 15 years, a White House spokesperson said.</p>",
+      "id": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd",
+      "url": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd",
+      "external_url": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd",
+      "image": "https://images.wsj.net/im-97798924?width=700&height=449"
+    },
+    {
+      "title": "North Korean Accused of Scamming Americans Is Arrested",
+      "date_published": "2026-12-31T09:29:00.0000000+00:00",
+      "date_modified": "2026-12-31T09:29:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Timothy W. Martin",
+          "url": "https://www.wsj.com/news/author/timothy-w-martin"
+        },
+        {
+          "name": "Gabriele Steinhauser",
+          "url": "https://www.wsj.com/news/author/gabriele-steinhauser"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-75536967/social\" alt=\"A glowing golden temple set against a skyline of high-rise buildings in Phnom Penh at dusk.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>WSJ’s Dasl Yoon examines how North Korea’s state-backed hackers are harnessing AI to sharpen their capabilities and bankroll Pyongyang’s nuclear ambitions. <span> Photo: Keith Park for WSJ, KRT via Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">SEOUL—Cambodian authorities said they arrested a North Korean man for allegedly scamming Americans and Canadians, marking a rare arrest of an apparent overseas cyber operative of Kim Jong Un.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Tong Kang Ryok, 25, was found with a fake Laotian passport, a luxury BYD minivan and more than $768,000 in cash, according to Cambodian prosecutors. A court in the capital, Phnom Penh, on Wednesday placed him in pretrial detention.</p>",
+      "id": "https://www.wsj.com/world/asia/north-korean-accused-of-scamming-americans-is-arrested-418f2384",
+      "url": "https://www.wsj.com/world/asia/north-korean-accused-of-scamming-americans-is-arrested-418f2384",
+      "external_url": "https://www.wsj.com/world/asia/north-korean-accused-of-scamming-americans-is-arrested-418f2384",
+      "image": "https://images.wsj.net/im-75536967/social"
     },
     {
       "title": "Bitcoin Has Flunked Every Test",
@@ -47,39 +100,146 @@
       "image": "https://images.wsj.net/im-46649531?width=700&height=466"
     },
     {
-      "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
-      "date_published": "2026-12-31T02:00:00.0000000+00:00",
-      "date_modified": "2026-12-31T02:00:00.0000000+00:00",
+      "title": "Inside the $19 Billion Overhaul of New York’s JFK International",
+      "date_published": "2026-12-31T15:02:00.0000000+00:00",
+      "date_modified": "2026-12-31T15:02:00.0000000+00:00",
       "authors": [
         {
-          "name": "Hannah Erin Lang",
-          "url": "https://www.wsj.com/news/author/hannah-erin-lang"
+          "name": "Michael Tabb",
+          "url": "https://www.wsj.com/news/author/michael-tabb"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>WSJ’s David Wainer explains what could determine the future of the AI trade. <span> Photo Illustration: Xavier Tianyang Wang/WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The market’s roaring artificial-intelligence boom started to sputter in 2026. Wall Street is betting that stocks can pick up speed in the new year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The AI trade had long been volatile, but this past year marked a turning point. Investors went on a wild ride as early exuberance, marked by steep run-ups in virtually any AI name, gave way to mounting doubts and sharp selloffs over the past several months.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Semiconductor stocks soared, only to take a big hit later. The <a href=\"https://www.wsj.com/topics/subject/federal-reserve\">Federal Reserve</a> <a href=\"https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b?mod=article_inline\">raised borrowing costs</a> just as major tech firms piled on debt to fund their data-center plans. <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a></span> Chief Executive Jensen Huang’s sex-and-spy scandal knocked trillions of dollars off the company’s market value, and the share price only recovered partially after the board—urged on by President Trump—<a href=\"https://www.wsj.com/business/nvidia-jensen-huang-white-house-9ad03961?mod=article_inline\">reversed its decision</a> to oust him.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">All of it together shook Wall Street’s confidence. The S&amp;P 500, on pace for double-digit increases in July, saw a chunk of those gains reversed by year-end, set to close only 7% higher for the year. The Dow Jones Industrial Average was on track to rise about 4%. The Nasdaq was headed for a 6.4% gain, rescued by a late-December rally that lifted it out of negative territory for 2026.</p>",
-      "id": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108",
-      "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108",
-      "external_url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108"
+      "content_html": "<img src=\"https://images.wsj.net/im-20257930/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption> <span> Photo: Daniel Vergara</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">JFK International Airport is undergoing a $19 billion transformation, adding two brand-new terminals, two major expansions and miles of new roadways while handling more than 1,000 flights a day. Rather than foot the entire bill itself, the Port Authority turned to private investors to finance, build and operate the new facilities—making JFK a landmark test of private capital in U.S. <a href=\"https://www.wsj.com/topics/industry/airports\">airports</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Watch WSJ’s exclusive access to go behind the construction barriers over six months to see how operators are pulling off the rebuild, and whether new terminals can overcome the airport’s longstanding challenges.</p>",
+      "id": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0",
+      "url": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0",
+      "external_url": "https://www.wsj.com/business/logistics/inside-the-19-billion-overhaul-of-new-yorks-jfk-international-f009c5c0",
+      "image": "https://images.wsj.net/im-20257930/social"
     },
     {
-      "title": "North Korean Accused of Scamming Americans Is Arrested",
-      "date_published": "2026-12-31T09:29:00.0000000+00:00",
-      "date_modified": "2026-12-31T09:29:00.0000000+00:00",
+      "title": "This Simple Step Can Help You Avoid IRA and 401(k) Catastrophes",
+      "date_published": "2026-12-31T10:30:00.0000000+00:00",
+      "date_modified": "2026-12-31T10:30:00.0000000+00:00",
       "authors": [
         {
-          "name": "Timothy W. Martin",
-          "url": "https://www.wsj.com/news/author/timothy-w-martin"
-        },
-        {
-          "name": "Gabriele Steinhauser",
-          "url": "https://www.wsj.com/news/author/gabriele-steinhauser"
+          "name": "Laura Saunders",
+          "url": "https://www.wsj.com/news/author/laura-saunders"
         }
       ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A glowing golden temple set against a skyline of high-rise buildings in Phnom Penh at dusk.\" src=\"https://images.wsj.net/im-75536967?width=700&height=466\"></picture></figure><figcaption><figcaption>Phnom Penh, the capital of Cambodia, which plays a central role in the Kim regime’s cyberheist operations.</figcaption> <span>Zuma Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">SEOUL—Cambodian authorities said they arrested a North Korean man for allegedly scamming Americans and Canadians, marking a rare arrest of an apparent overseas cyber operative of Kim Jong Un.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Tong Kang Ryok, 25, was found with a fake Laotian passport, a luxury BYD minivan and more than $768,000 in cash, according to Cambodian prosecutors. A court in the capital, Phnom Penh, on Wednesday placed him in pretrial detention.</p>",
-      "id": "https://www.wsj.com/world/asia/north-korean-accused-of-scamming-americans-is-arrested-418f2384",
-      "url": "https://www.wsj.com/world/asia/north-korean-accused-of-scamming-americans-is-arrested-418f2384",
-      "external_url": "https://www.wsj.com/world/asia/north-korean-accused-of-scamming-americans-is-arrested-418f2384",
-      "image": "https://images.wsj.net/im-75536967?width=700&height=466"
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of a hand stamping an error on a yellow egg.\" src=\"https://images.wsj.net/im-29940879?width=700&height=506\"></picture></figure><figcaption><figcaption></figcaption> <span>Kiersten Essenpreis for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Do you have a traditional IRA, Roth IRA, or SEP IRA? How about a 401(k), Roth 401(k), or other workplace retirement plan? A health savings account? <a href=\"https://www.wsj.com/topics/industry/life-insurance\">Life insurance</a> or annuities?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">If so, make this New Year’s tax resolution and keep it: I<em> will </em>check the beneficiary forms for these accounts.</p>",
+      "id": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78",
+      "url": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78",
+      "external_url": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78",
+      "image": "https://images.wsj.net/im-29940879?width=700&height=506"
+    },
+    {
+      "title": "Peloton Used to Mock the Gym. Now It’s Central to the Company’s Revival.",
+      "date_published": "2026-12-31T16:19:00.0000000+00:00",
+      "date_modified": "2026-12-31T16:19:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Natasha Khan",
+          "url": "https://www.wsj.com/news/author/natasha-khan"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Peloton CEO Peter Stern poses by a new treadmill model at the company's New York City headquarters.\" src=\"https://images.wsj.net/im-66935973?width=1280&height=896\"></picture></figure><figcaption><figcaption>Peter Stern, the CEO of Peloton, poses by one of the new treadmill models at the company’s New York City headquarters in Hudson Yards. </figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The company known for bringing fitness into American homes is now taking its home workouts to the gym.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/pton?mod=article_chiclet\">Peloton</a> <a href=\"https://www.wsj.com/market-data/stock/pton?mod=article_chiclet\">PTON <span>-1.87%</span><span><span>decrease; red down pointing triangle</span></span></a></span> became a household name during the pandemic with its sleek at-home <a href=\"https://www.wsj.com/topics/subject/cycling\">cycling</a> bikes and theatrical virtual classes led by celebrity-like instructors. At its peak, in early 2021, it was valued at $50 billion.</p>",
+      "id": "https://www.wsj.com/business/peloton-used-to-mock-the-gym-now-its-central-to-the-companys-revival-598e4708",
+      "url": "https://www.wsj.com/business/peloton-used-to-mock-the-gym-now-its-central-to-the-companys-revival-598e4708",
+      "external_url": "https://www.wsj.com/business/peloton-used-to-mock-the-gym-now-its-central-to-the-companys-revival-598e4708",
+      "image": "https://images.wsj.net/im-66935973?width=1280&height=896"
+    },
+    {
+      "title": "A 1998 Program Let Cops Moonlight as Security. A Mass Shooting Is Testing It.",
+      "date_published": "2026-12-31T17:16:00.0000000+00:00",
+      "date_modified": "2026-12-31T17:16:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jack Morphet",
+          "url": "https://www.wsj.com/news/author/jack-morphet"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The NYPD held a one-year memorial for  Detective Didarul Islam, who was shot  and killed while working an off-duty security detail.\" src=\"https://images.wsj.net/im-11559084?width=700&height=466\"></picture></figure><figcaption><figcaption>The NYPD held a one-year memorial for Detective Didarul Islam, who was shot and killed while working an off-duty security detail.</figcaption> <span>David Dee Delgado/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">It is a decades-old practice for private companies to hire uniformed <a href=\"https://www.wsj.com/topics/place/new-york-city\">New York City</a> Police Department officers for security.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The popular moonlighting service allows officers to supplement their pay, the NYPD to collect administrative fees and businesses to hire trained guards.</p>",
+      "id": "https://www.wsj.com/us-news/a-1998-program-let-cops-moonlight-as-security-a-mass-shooting-is-testing-it-5f59b5a8",
+      "url": "https://www.wsj.com/us-news/a-1998-program-let-cops-moonlight-as-security-a-mass-shooting-is-testing-it-5f59b5a8",
+      "external_url": "https://www.wsj.com/us-news/a-1998-program-let-cops-moonlight-as-security-a-mass-shooting-is-testing-it-5f59b5a8",
+      "image": "https://images.wsj.net/im-11559084?width=700&height=466"
+    },
+    {
+      "title": "America’s Fight With Canada Has a Surprise Winner: China",
+      "date_published": "2026-12-31T00:00:00.0000000+00:00",
+      "date_modified": "2026-12-31T00:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Drew Hinshaw",
+          "url": "https://www.wsj.com/news/author/drew-hinshaw"
+        },
+        {
+          "name": "Joe Parkinson",
+          "url": "https://www.wsj.com/news/author/joe-parkinson"
+        },
+        {
+          "name": "Lingling Wei",
+          "url": "https://www.wsj.com/news/author/lingling-wei"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">It was a behind-the-scenes drama from the geopolitical divorce <a href=\"https://www.wsj.com/topics/person/mark-carney\">Mark Carney</a> calls the “Rupture.”&nbsp;</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Nearly two years into a trade war with the U.S., the Canadian prime minister was in China last month to find new customers for <a href=\"https://www.wsj.com/topics/place/canada\">Canada</a>’s farms, fisheries and energy—and show that middle-sized economies long anchored to America have options in a recalibrating world order.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Canadians, accustomed to being disparaged as “lapdogs of the United States” by Chinese officials, were pleasantly surprised by the warmth of their meeting with leader Xi Jinping. “Now, it’s all red carpets,” said one senior official.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">What they didn’t know: China was welcoming them with one hand, and planning something quite different with the other. </p>",
+      "id": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0",
+      "url": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0",
+      "external_url": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0"
+    },
+    {
+      "title": "The New Starter Home in Westchester County Costs $560,000—and It’s a Condo",
+      "date_published": "2026-12-31T11:00:00.0000000+00:00",
+      "date_modified": "2026-12-31T11:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Libertina Brandt",
+          "url": "https://www.wsj.com/news/author/libertina-brandt"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-66048246/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/place/new-york\">New York</a>’s Westchester County is famous for its picturesque suburbs of Colonial Revivals, Tudor Revivals and Victorians—but another corner of the market is gaining ground.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Alongside its booming single-family home market, median condo prices jumped 56% over the past decade, according to data compiled by the Zach and Heather Harrison Team at <span><a href=\"https://www.wsj.com/market-data/stock/comp?mod=article_chiclet\">Compass</a></span>.</p>",
+      "id": "https://www.wsj.com/real-estate/luxury-homes/westchester-county-condo-market-e7531fdf",
+      "url": "https://www.wsj.com/real-estate/luxury-homes/westchester-county-condo-market-e7531fdf",
+      "external_url": "https://www.wsj.com/real-estate/luxury-homes/westchester-county-condo-market-e7531fdf",
+      "image": "https://images.wsj.net/im-66048246/social"
+    },
+    {
+      "title": "Tech That Will Change Your Life in 2027",
+      "date_published": "2026-12-31T00:00:00.0000000+00:00",
+      "date_modified": "2026-12-31T00:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Christopher Mims",
+          "url": "https://www.wsj.com/news/author/christopher-mims"
+        },
+        {
+          "name": "Nicole Nguyen",
+          "url": "https://www.wsj.com/news/author/nicole-nguyen"
+        },
+        {
+          "name": "Tim Higgins",
+          "url": "https://www.wsj.com/news/author/tim-higgins"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Predicting the future in tech is usually a fool’s errand. Remember when the metaverse was supposed to take over? And before that the blockchain? Lately, it’s gotten easier, for the same reason that it’s gotten crazier: There are shorter gaps between a technology’s arrival and the moment we feel its impact.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Artificial intelligence is the most visible example, but it sure <em>feels</em> like many things we’ve been promised for a while are suddenly arriving.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">If there’s a theme for 2027, it’s vertigo: Everything seems to be happening everywhere all at once. Things that weren’t on anyone’s radar a year ago, such as massive, AI-enabled cyberattacks, are likely to only intensify in the year ahead. And things that have long been waiting in the wings, like cheap EVs, commercially viable humanoid robots and the mass rollout of self-driving vehicles, are all just beginning to appear.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s your cheat sheet for the year ahead:</p>",
+      "id": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7",
+      "url": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7",
+      "external_url": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7"
+    },
+    {
+      "title": "The Bill Belichick NFL Coaching Debate Gets a Noisy Revival",
+      "date_published": "2026-12-31T15:19:00.0000000+00:00",
+      "date_modified": "2026-12-31T15:19:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Jason Gay",
+          "url": "https://www.wsj.com/news/author/jason-gay"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-25498628?width=700&amp;height=466\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">Perhaps Belichick would reject the mayo bath all together, waving off the sponsors and condiment handlers, declaring the Duke’s gimmick to be over and announcing he was “on to mustard?” Maybe we would have watched a six-time Super Bowl winner sprinting in circles, doing Barry Sanders side steps and cutbacks as a pair of mayo attachés chased him while carrying an open tub.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">We may never know. Congrats on the win, but thanks for nothing, Illinois.  </p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illinois coach Bret Bielema gets the ceremonial mayo dump after winning the Dukes Mayo Bowl against North Carolina.\" src=\"https://images.wsj.net/im-25498628?width=700&height=466\"></picture></figure><figcaption><figcaption>Illinois coach Bret Bielema gets the ceremonial mayo dump after winning the Dukes Mayo Bowl against North Carolina.</figcaption> <span>Brian Villanueva/<wbr>Image of Sports/<wbr>Newscom/<wbr>ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The silly season of college football is upon us, and amid the genuine feats of the moment—<a href=\"https://www.wsj.com/sports/football/utah-devon-dampier-miami-college-football-playoff-707fc9fe?mod=article_inline\">Utah smoking Miami</a> in the playoff Wednesday night, serving notice that the Utes are undefeated for a reason—there is revived discussion and debate over the coaching future and employment status of Wesleyan’s most famous center-tight end and the NFL’s second-most winningest coach. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Could Belichick be on the move?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The conversation ticked up a notch in early December, with a report from Ringer/Netflix insider Tom Pelissero that “<a href=\"https://x.com/TomPelissero/status/2129216400581415143\">multiple NFL teams</a>” had reached out to Belichick about potential coaching vacancies and that the possibility of him coaching professionally next year was “very real.” This was followed by a nugget in Sally Jenkins’s Atlantic magazine <a href=\"https://www.theatlantic.com/culture/2026/12/bill-belichick-unc-football-jordon-hudson/689819/\">profile of Belichick</a> in which an unnamed confidante said Belichick would consider coaching the Cowboys, “if Dallas reached out.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">This, of course, has triggered the usual round of will he/won’t he/can he/should he regarding Belichick returning to the Big Show. It is intertwined with the comical drama of whether or not Belichick will get stamped for approval by the Pro Football Hall of Fame, a body <a href=\"https://www.wsj.com/sports/football/bill-belichick-hall-of-fame-1f656646?mod=article_inline\">which denied his admission last winter</a>, triggering a baleful outcry that dragged into Super Bowl week. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Belichick is predicted to ride into the HOF in February, kicking off at least a mild Belichickassaince, which, combined with an expected half-dozen to 10 coaching openings atop crummy NFL teams that can barely put on their cleats, will fuel a new round of Bill-Watching. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Also keep in mind: Belichick, despite his few charms, is gangbusters business for the football content machine. If you’re Stephen A. or Pat McAfee, or even a lowly sports columnist at a financial newspaper, who would you rather spend 10 minutes yapping about: the taciturn Yoda who conspired with Tom Brady to reshape modern football, or, uh, Jesse Minter?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The last time we were truly here was in 2024, after Belichick and his former employer, the New England Patriots, frostily agreed to part ways with a theatrically awkward public send off. That winter, Belichick was expected to find new work—he was all but hitched to Atlanta, until the Falcons ditched him before the rehearsal dinner.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Groupthink emerged: Belichick was too old, too stubborn, too much of a My Guy for an Our Way league. He was an Ahab amid a fresh generation of people-pleasers, skinny young men with buzz haircuts and trick plays who answered ownership’s texts and responded to the media with more than faint grunts. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">NFL exile led to Belichick’s surprise move to Carolina and the collegiate roots of his childhood in Chapel Hill and Annapolis, where his father was briefly an assistant for UNC, then forever at Navy. </p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Belichick hasn’t said he’s interested in a return to the NFL, but he hasn’t said he’s not, either.\" src=\"https://images.wsj.net/im-21711870?width=700&height=466\"></picture></figure><figcaption><figcaption>Belichick hasn’t said he’s interested in a return to the NFL, but he hasn’t said he’s not, either.</figcaption> <span>David Dermer/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Results have been mixed at best: 4-8 last season, 6-7 this year including the drubbing in the mayonnaise championship. Mild improvement is detectable, but this season began in <a href=\"https://www.wsj.com/sports/football/bill-belichick-north-carolina-mac-jones-55268334?mod=article_inline\">upheaval</a> with the resignations of <a href=\"https://apnews.com/article/unc-football-michael-lombardi-belichick-b1093e4cbd5fc6177bcc5359d3ee576f\">Belichick pal and GM Mike Lombardi </a>and <a href=\"https://www.nbcnews.com/sports/college-football/unc-defensive-coordinator-steve-belichick-resigns-rcna598340\">Belichick’s son, Steve</a>, Carolina’s defensive coordinator. Belichick was reported to <a href=\"https://www.tmz.com/2026/10/30/bill-belichick-and-jordon-hudson-break-up/\">have parted ways</a> with <a href=\"https://www.wsj.com/sports/football/bill-belichick-jordon-hudson-interview-fdb33b57?mod=article_inline\">girlfriend Jordon Hudson</a>, though neither party has confirmed any split, the pair <a href=\"https://people.com/jordon-hudson-and-bill-belichick-step-out-together-at-nyc-gala-over-a-month-after-breakup-news-12378011\">remain friendly</a>, and if you think it feels super weird to type that in a column about a football coach, you’re right.   </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Is any of it enough to persuade an NFL team to say: Get Me Bill? One should never underestimate the desperation of a football club that can’t make the playoffs, but it’s hard to see how the dilemma is vastly different than it was a couple of years ago, when the league treated Belichick as a fossilized headache. The leaguewide preference remains the same: Sean McVay, or a talking 3-D print of Sean McVay. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Then again, who do these teams think they are? What mismanaged football outfit should ever snub a head coach with a half-dozen Super Bowl rings (or eight rings overall, as <a href=\"https://www.instagram.com/p/C19uCr9MdPF/\">Belichick’s handsome dual-console Grady-White</a> reminds?) Imagine the frenzy if doddering Dallas actually got involved. You can hear the entire employee roster of ESPN trying to will a Belichick-Jerry Jones marriage into existence as some kind of clickbait supernova.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Belichick hasn’t said he’s interested, but he hasn’t said he’s not, either. It’s worth at least a call. Hold the mayo. </p>",
+      "id": "https://www.wsj.com/sports/football/bill-belichick-nfl-coaching-debate-cowboys-81a15b78",
+      "url": "https://www.wsj.com/sports/football/bill-belichick-nfl-coaching-debate-cowboys-81a15b78",
+      "external_url": "https://www.wsj.com/sports/football/bill-belichick-nfl-coaching-debate-cowboys-81a15b78",
+      "image": "https://images.wsj.net/im-25498628?width=700&height=466"
     },
     {
       "title": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
@@ -130,6 +290,21 @@
       "image": "https://images.wsj.net/im-34601312?width=1280&height=853"
     },
     {
+      "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
+      "date_published": "2026-12-31T02:00:00.0000000+00:00",
+      "date_modified": "2026-12-31T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Hannah Erin Lang",
+          "url": "https://www.wsj.com/news/author/hannah-erin-lang"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>WSJ’s David Wainer explains what could determine the future of the AI trade. <span> Photo Illustration: Xavier Tianyang Wang/WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The market’s roaring artificial-intelligence boom started to sputter in 2026. Wall Street is betting that stocks can pick up speed in the new year.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The AI trade had long been volatile, but this past year marked a turning point. Investors went on a wild ride as early exuberance, marked by steep run-ups in virtually any AI name, gave way to mounting doubts and sharp selloffs over the past several months.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Semiconductor stocks soared, only to take a big hit later. The <a href=\"https://www.wsj.com/topics/subject/federal-reserve\">Federal Reserve</a> <a href=\"https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b?mod=article_inline\">raised borrowing costs</a> just as major tech firms piled on debt to fund their data-center plans. <span><a href=\"https://www.wsj.com/market-data/stock/nvda?mod=article_chiclet\">Nvidia</a></span> Chief Executive Jensen Huang’s sex-and-spy scandal knocked trillions of dollars off the company’s market value, and the share price only recovered partially after the board—urged on by President Trump—<a href=\"https://www.wsj.com/business/nvidia-jensen-huang-white-house-9ad03961?mod=article_inline\">reversed its decision</a> to oust him.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">All of it together shook Wall Street’s confidence. The S&amp;P 500, on pace for double-digit increases in July, saw a chunk of those gains reversed by year-end, set to close only 7% higher for the year. The Dow Jones Industrial Average was on track to rise about 4%. The Nasdaq was headed for a 6.4% gain, rescued by a late-December rally that lifted it out of negative territory for 2026.</p>",
+      "id": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108",
+      "url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108",
+      "external_url": "https://www.wsj.com/finance/stocks/turbulence-in-the-ai-trade-has-barely-dented-wall-streets-optimistic-outlook-f6f4d108"
+    },
+    {
       "title": "Weil Gotshal Was the Bankruptcy Expert. Its Own Wind-Down Is Getting Messy.",
       "date_published": "2026-12-31T02:00:00.0000000+00:00",
       "date_modified": "2026-12-31T02:00:00.0000000+00:00",
@@ -170,29 +345,6 @@
       "image": "https://images.wsj.net/im-73845851?width=700&height=466"
     },
     {
-      "title": "America’s Fight With Canada Has a Surprise Winner: China",
-      "date_published": "2026-12-31T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-31T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Drew Hinshaw",
-          "url": "https://www.wsj.com/news/author/drew-hinshaw"
-        },
-        {
-          "name": "Joe Parkinson",
-          "url": "https://www.wsj.com/news/author/joe-parkinson"
-        },
-        {
-          "name": "Lingling Wei",
-          "url": "https://www.wsj.com/news/author/lingling-wei"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">It was a behind-the-scenes drama from the geopolitical divorce <a href=\"https://www.wsj.com/topics/person/mark-carney\">Mark Carney</a> calls the “Rupture.”&nbsp;</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Nearly two years into a trade war with the U.S., the Canadian prime minister was in China last month to find new customers for <a href=\"https://www.wsj.com/topics/place/canada\">Canada</a>’s farms, fisheries and energy—and show that middle-sized economies long anchored to America have options in a recalibrating world order.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Canadians, accustomed to being disparaged as “lapdogs of the United States” by Chinese officials, were pleasantly surprised by the warmth of their meeting with leader Xi Jinping. “Now, it’s all red carpets,” said one senior official.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">What they didn’t know: China was welcoming them with one hand, and planning something quite different with the other. </p>",
-      "id": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0",
-      "url": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0",
-      "external_url": "https://www.wsj.com/world/china-winner-carney-trade-fight-ac4dd8b0"
-    },
-    {
       "title": "Exclusive | America’s Nuclear Sites Are Testing Lasers to Combat Drone Threats",
       "date_published": "2026-12-31T01:00:00.0000000+00:00",
       "date_modified": "2026-12-31T01:00:00.0000000+00:00",
@@ -207,22 +359,6 @@
       "url": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b",
       "external_url": "https://www.wsj.com/politics/national-security/antidrone-lasers-are-coming-to-americas-nuclear-weapons-sites-7b94604b",
       "image": "https://images.wsj.net/im-92317007?width=1920&height=1080"
-    },
-    {
-      "title": "This Simple Step Can Help You Avoid IRA and 401(k) Catastrophes",
-      "date_published": "2026-12-31T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-31T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Laura Saunders",
-          "url": "https://www.wsj.com/news/author/laura-saunders"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Illustration of a hand stamping an error on a yellow egg.\" src=\"https://images.wsj.net/im-29940879?width=700&height=506\"></picture></figure><figcaption><figcaption></figcaption> <span>Kiersten Essenpreis for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Do you have a traditional IRA, Roth IRA, or SEP IRA? How about a 401(k), Roth 401(k), or other workplace retirement plan? A health savings account? <a href=\"https://www.wsj.com/topics/industry/life-insurance\">Life insurance</a> or annuities?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">If so, make this New Year’s tax resolution and keep it: I<em> will </em>check the beneficiary forms for these accounts.</p>",
-      "id": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78",
-      "url": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78",
-      "external_url": "https://www.wsj.com/personal-finance/retirement/this-simple-step-can-help-you-avoid-ira-and-401-k-catastrophes-1d5b4f78",
-      "image": "https://images.wsj.net/im-29940879?width=700&height=506"
     },
     {
       "title": "What Happens When Executives Say What They Really Think About Their Customers",
@@ -243,155 +379,6 @@
       "url": "https://www.wsj.com/business/what-happens-when-executives-say-what-they-really-think-about-their-customers-0e48e664",
       "external_url": "https://www.wsj.com/business/what-happens-when-executives-say-what-they-really-think-about-their-customers-0e48e664",
       "image": "https://images.wsj.net/im-09476659?width=700&height=466"
-    },
-    {
-      "title": "Why a Remarkably Good Economy Has Only More Room to Run",
-      "date_published": "2026-12-31T10:30:00.0000000+00:00",
-      "date_modified": "2026-12-31T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Greg Ip",
-          "url": "https://www.wsj.com/news/author/greg-ip"
-        }
-      ],
-      "tags": [],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/greg-ip\"><img alt=\"Greg Ip\" src=\"https://images.wsj.net/im-82131306\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A cashier scans the barcode of a product at a grocery store checkout.\" src=\"https://images.wsj.net/im-67137800?width=700&height=466\"></picture></figure><figcaption><figcaption>Inflation remains a threat to the economy.</figcaption> <span>Allison Joyce/<wbr>Bloomberg News</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">This year, the U.S. economy probably grew between 2.3% and 2.7%, depending on how the fourth quarter—which ends Thursday—turns out.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Though in line with the previous three years, the growth is still remarkable, for two reasons. First, it is as fast as or faster than economists’ <a href=\"https://www.wsj.com/economy/economist-survey-2026-growth-outlook-7e5d8feb?mod=article_inline\">prediction at the start of the year</a>, at 2.2%, or <a href=\"https://www.wsj.com/topics/subject/federal-reserve\">Federal Reserve</a> officials’ projection, at 2.3%.</p>",
-      "id": "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1",
-      "url": "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1",
-      "external_url": "https://www.wsj.com/economy/why-a-remarkably-good-economy-has-only-more-room-to-run-bb654cc1",
-      "image": "https://images.wsj.net/im-82131306"
-    },
-    {
-      "title": "The New Starter Home in Westchester County Costs $560,000—and It’s a Condo",
-      "date_published": "2026-12-31T11:00:00.0000000+00:00",
-      "date_modified": "2026-12-31T11:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Libertina Brandt",
-          "url": "https://www.wsj.com/news/author/libertina-brandt"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-66048246/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/place/new-york\">New York</a>’s Westchester County is famous for its picturesque suburbs of Colonial Revivals, Tudor Revivals and Victorians—but another corner of the market is gaining ground.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Alongside its booming single-family home market, median condo prices jumped 56% over the past decade, according to data compiled by the Zach and Heather Harrison Team at <span><a href=\"https://www.wsj.com/market-data/stock/comp?mod=article_chiclet\">Compass</a></span>.</p>",
-      "id": "https://www.wsj.com/real-estate/luxury-homes/westchester-county-condo-market-e7531fdf",
-      "url": "https://www.wsj.com/real-estate/luxury-homes/westchester-county-condo-market-e7531fdf",
-      "external_url": "https://www.wsj.com/real-estate/luxury-homes/westchester-county-condo-market-e7531fdf",
-      "image": "https://images.wsj.net/im-66048246/social"
-    },
-    {
-      "title": "Tech That Will Change Your Life in 2027",
-      "date_published": "2026-12-31T00:00:00.0000000+00:00",
-      "date_modified": "2026-12-31T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Christopher Mims",
-          "url": "https://www.wsj.com/news/author/christopher-mims"
-        },
-        {
-          "name": "Nicole Nguyen",
-          "url": "https://www.wsj.com/news/author/nicole-nguyen"
-        },
-        {
-          "name": "Tim Higgins",
-          "url": "https://www.wsj.com/news/author/tim-higgins"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Predicting the future in tech is usually a fool’s errand. Remember when the metaverse was supposed to take over? And before that the blockchain? Lately, it’s gotten easier, for the same reason that it’s gotten crazier: There are shorter gaps between a technology’s arrival and the moment we feel its impact.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Artificial intelligence is the most visible example, but it sure <em>feels</em> like many things we’ve been promised for a while are suddenly arriving.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">If there’s a theme for 2027, it’s vertigo: Everything seems to be happening everywhere all at once. Things that weren’t on anyone’s radar a year ago, such as massive, AI-enabled cyberattacks, are likely to only intensify in the year ahead. And things that have long been waiting in the wings, like cheap EVs, commercially viable humanoid robots and the mass rollout of self-driving vehicles, are all just beginning to appear.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Here’s your cheat sheet for the year ahead:</p>",
-      "id": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7",
-      "url": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7",
-      "external_url": "https://www.wsj.com/tech/tech-predictions-2027-ai-robotaxis-robots-regulation-c6b374a7"
-    },
-    {
-      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
-      "date_published": "2026-12-30T19:11:00.0000000+00:00",
-      "date_modified": "2026-12-30T19:54:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Matt Grossman",
-          "url": "https://www.wsj.com/news/author/matt-grossman"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-22174091/social\" alt=\"Fed Chairman Kevin Warsh speaking at a news conference.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>WSJ’s Nick Timiraos explains what he’s watching from the central bank in 2027 after the Fed hiked interest rates despite pressure from President Trump to lower them. <span> Photo: Gent Shkullaku/ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The <a href=\"https://www.wsj.com/topics/subject/federal-reserve\">Federal Reserve</a> wrapped up its final policy meeting of the year this month with officials firmly focused on stubborn inflation and committed to raising rates further to bring it under control, <a href=\"https://prod-i.a.dj.com/public/resources/documents/fomcminutes20261209.pdf\">minutes of the meeting</a> published on Wednesday show.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">At <a href=\"https://www.wsj.com/economy/central-banking/federal-reserve-hikes-interest-rates-ad1cc66b?mod=article_inline\">the Dec. 8-9 meeting</a>, most of the 19 officials who participate in policy deliberations were concerned that progress on corralling price increases had stalled, the written record of the meeting showed.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Fed raised rates twice this year, and those increases have begun to push up borrowing costs throughout the economy. None of the officials who commented on the matter, however, believed that factors like financial-market volatility or higher borrowing costs were helping to cool <a href=\"https://www.wsj.com/topics/subject/inflation\">inflation</a> yet, though a couple of officials noted “ongoing weakness in the housing and non-AI-related commercial real estate sectors resulting from high mortgage rates.”</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That view likely sets the stage for more rate increases to come, possibly as soon as the Fed’s next meeting in late January.</p>",
-      "id": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e",
-      "url": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e",
-      "external_url": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e",
-      "image": "https://images.wsj.net/im-22174091/social"
-    },
-    {
-      "title": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
-      "date_published": "2026-12-30T03:00:00.0000000+00:00",
-      "date_modified": "2026-12-30T03:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ryan Dubé",
-          "url": "https://www.wsj.com/news/author/ryan-dube"
-        },
-        {
-          "name": "Samantha Pearson",
-          "url": "https://www.wsj.com/news/author/samantha-pearson"
-        },
-        {
-          "name": "Juan Forero",
-          "url": "https://www.wsj.com/news/author/juan-forero"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A Cuban flag flutters in Havana near a monument and a street following U.S. military strikes.\" src=\"https://images.wsj.net/im-09851960?width=700&height=466\"></picture></figure><figcaption><figcaption>Gaesa has financed Cuba’s armed forces since the 1990s, giving its generals a vast degree of control over the economy.</figcaption> <span>Norlys Perez/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Despite crippling American sanctions, financial mismanagement and near-total isolation from the world, <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a>’s Communist Party has kept its grip on power with the help of a military-run conglomerate that controls about 40% of the island’s economy.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But that model was starting to come undone even before President Trump <a href=\"https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/what-to-know-about-the-u-s-attack-on-cuba-40jnKt9pHf4LiwfxywkD?mod=article_inline\">launched airstrikes on Havana’s port</a> Monday in an escalation of his campaign to force concessions from the communist government.</p>",
-      "id": "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb",
-      "url": "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb",
-      "external_url": "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb",
-      "image": "https://images.wsj.net/im-09851960?width=700&height=466"
-    },
-    {
-      "title": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans",
-      "date_published": "2026-12-30T16:44:00.0000000+00:00",
-      "date_modified": "2026-12-30T19:51:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Isabella Simonetti",
-          "url": "https://www.wsj.com/news/author/isabella-simonetti"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Meta’s head of AI, Alexandr Wang, speaking on stage during a keynote.\" src=\"https://images.wsj.net/im-83297881?width=700&height=466\"></picture></figure><figcaption><figcaption>Alexandr Wang, head of Meta Superintelligence Labs</figcaption> <span>Jason Henry for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><span><a href=\"https://www.wsj.com/market-data/stock/meta?mod=article_chiclet\">Meta Platforms’</a> <a href=\"https://www.wsj.com/market-data/stock/meta?mod=article_chiclet\">META <span>-2.34%</span><span><span>decrease; down pointing triangle</span></span></a></span> artificial-intelligence chief apologized for private remarks he made disparaging the ability of humans to compete with advanced AI after their disclosure inflamed debate about the technology’s impact on society.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">At a private event over the summer, Alexandr Wang, the 29-year-old head of Meta Superintelligence Labs, referred to humans as “retards” and “so stupid” and said AI would soon be better than them at building businesses, the New York Times reported, citing a recording of the discussion. The Wall Street Journal wasn’t able to independently confirm Wang’s remarks.</p>",
-      "id": "https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df",
-      "url": "https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df",
-      "external_url": "https://www.wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df",
-      "image": "https://images.wsj.net/im-83297881?width=700&height=466"
-    },
-    {
-      "title": "Trump Issues Surprise Vetoes in New Challenge to Congress",
-      "date_published": "2026-12-30T23:32:00.0000000+00:00",
-      "date_modified": "2026-12-30T23:32:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Marianne LeVine",
-          "url": "https://www.wsj.com/news/author/marianne-levine"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"US President Donald Trump wearing a blue suit and red tie.\" src=\"https://images.wsj.net/im-58686844?width=700&height=494\"></picture></figure><figcaption><figcaption>President Trump in Palm Beach, Fla., Tuesday.</figcaption> <span>Eric Lee/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">WASHINGTON—President Trump issued a surprise veto of a bipartisan set of changes to a landmark permitting-overhaul law, flexing his power over lawmakers just days before Democrats take over on Capitol Hill.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The veto of the amendment to the Bipartisan American Affordability and Jobs Act, or BAAJA, was one of three unexpected vetoes he issued Wednesday as the current Congress winds down. He also rejected a bill related to a water project championed by former Rep. Lauren Boebert (R., Colo.)—the second time he has blocked the proposal—as well as a measure related to a California Indian tribe.</p>",
-      "id": "https://www.wsj.com/politics/policy/trump-issues-surprise-vetoes-in-new-challenge-to-congress-53c483c3",
-      "url": "https://www.wsj.com/politics/policy/trump-issues-surprise-vetoes-in-new-challenge-to-congress-53c483c3",
-      "external_url": "https://www.wsj.com/politics/policy/trump-issues-surprise-vetoes-in-new-challenge-to-congress-53c483c3",
-      "image": "https://images.wsj.net/im-58686844?width=700&height=494"
-    },
-    {
-      "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws",
-      "date_published": "2026-12-31T00:50:00.0000000+00:00",
-      "date_modified": "2026-12-31T00:50:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Sam Schechner",
-          "url": "https://www.wsj.com/news/author/sam-schechner"
-        },
-        {
-          "name": "Caitlin Ostroff",
-          "url": "https://www.wsj.com/news/author/caitlin-ostroff"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A closed shop decorated with Bitcoin signs as people pass by on the street.\" src=\"https://images.wsj.net/im-55837460?width=700&height=466\"></picture></figure><figcaption><figcaption>Bitcoin’s security relies on elliptic curve cryptography.</figcaption> <span>Jewel Samad/<wbr>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">U.S. intelligence and cybersecurity agencies warned that companies should quickly phase out a specific family of encryption used to secure mobile apps, web browsers and cryptocurrencies because of discoveries by artificial-intelligence developers.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Wednesday’s warning from the National Security Agency and other agencies was their first to name families of cybersecurity algorithms that could one day be vulnerable to flaws that AI developers had discovered. The agencies had <a href=\"https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc?mod=article_inline\">issued an alert</a> about possible dangers early this month, but they hadn’t named the algorithms in question.</p>",
-      "id": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c",
-      "url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c",
-      "external_url": "https://www.wsj.com/tech/ai/u-s-urges-faster-exit-from-older-encryption-after-ai-finds-flaws-2cd3f98c",
-      "image": "https://images.wsj.net/im-55837460?width=700&height=466"
     }
   ]
 }
