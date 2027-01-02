@@ -290,7 +290,12 @@ public static class GoogleNewsParser
 
     public static IReadOnlyList<FeedArticle> ParseLatestArticles(
         string xml,
-        int latestCount)
+        int latestCount) => ParseLatestArticles(xml, latestCount, null);
+
+    internal static IReadOnlyList<FeedArticle> ParseLatestArticles(
+        string xml,
+        int latestCount,
+        Func<Uri, bool>? excludesSourceHost)
     {
         if (latestCount <= 0)
             throw new ArgumentOutOfRangeException(nameof(latestCount));
@@ -317,6 +322,7 @@ public static class GoogleNewsParser
             Uri? link = null;
             string? title = null;
             string? source = null;
+            var excludedSource = false;
             DateTimeOffset? published = null;
 
             while (itemReader.EOF == false)
@@ -344,7 +350,13 @@ public static class GoogleNewsParser
                 else if (itemReader.LocalName == "title")
                     title = itemReader.ReadElementContentAsString().Trim();
                 else if (itemReader.LocalName == "source")
+                {
+                    excludedSource = excludesSourceHost is not null &&
+                        Uri.TryCreate(itemReader.GetAttribute("url"), UriKind.Absolute, out var sourceUrl) &&
+                        sourceUrl.Scheme is "http" or "https" &&
+                        excludesSourceHost(sourceUrl);
                     source = itemReader.ReadElementContentAsString().Trim();
+                }
                 else if (itemReader.LocalName == "pubDate")
                 {
                     var value = itemReader
@@ -364,7 +376,7 @@ public static class GoogleNewsParser
                     itemReader.Read();
             }
 
-            if (link is not null)
+            if (link is not null && excludedSource == false)
             {
                 if (string.IsNullOrWhiteSpace(source) == false &&
                     title?.EndsWith(" - " + source, StringComparison.OrdinalIgnoreCase) == true)

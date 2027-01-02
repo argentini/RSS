@@ -313,6 +313,45 @@ public sealed class GeneratorRunnerTests
     }
 
     [TestMethod]
+    public async Task PrepareHtmlAsync_ExcludedFeedSource_SkipsLinkResolution()
+    {
+        using var workspace = new TestWorkspace();
+        var settings = workspace.CreateSettings(excludedHosts: ["catalog.source.test"]);
+        var configuration = ConfigurationLoader.Load(workspace.WriteConfiguration("News", settings), workspace.Context);
+        var resolved = new List<string>();
+        var scraped = new List<string>();
+        var feedClient = new FakeFeedClient("""
+            <rss><channel>
+                <item><link>https://news.test/catalog</link>
+                    <source url="https://catalog.source.test/products">Catalog</source></item>
+                <item><link>https://news.test/unlisted-product</link>
+                    <source url="unknown">Catalog</source></item>
+                <item><link>https://news.test/report</link>
+                    <source url="https://source.test/">Publisher</source></item>
+                <item><link>https://news.test/another-report</link></item>
+            </channel></rss>
+            """, url =>
+            {
+                resolved.Add(url.AbsolutePath);
+                var host = url.AbsolutePath is "/catalog" or "/unlisted-product"
+                    ? "https://catalog.source.test"
+                    : "https://source.test";
+                return new Uri(host + url.AbsolutePath);
+            });
+        var runner = CreateRunner(feedClient, new DelegatePageScraper(url =>
+        {
+            scraped.Add(url.AbsolutePath);
+            return "<article>Full reporting.</article>";
+        }), new RecordingGitPublisher(), new RecordingGeneratorConsole());
+
+        var summary = await runner.PrepareHtmlAsync(workspace.Context, [configuration], CancellationToken.None);
+
+        Assert.AreEqual(new RunSummary(1, 2, 0, 0), summary);
+        CollectionAssert.AreEqual(new[] { "/unlisted-product", "/report", "/another-report" }, resolved);
+        CollectionAssert.AreEqual(new[] { "/report", "/another-report" }, scraped);
+    }
+
+    [TestMethod]
     public async Task RunAsync_ExcludedPaths_RefillsSlotsAndRemovesPriorTopics()
     {
         using var workspace = new TestWorkspace();

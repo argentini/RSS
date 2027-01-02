@@ -251,7 +251,7 @@ public sealed class GeneratorRunner(
                         sourceContent,
                         settings,
                         cancellationToken)).Select(url => new FeedArticle(url)).ToArray()
-                    : GoogleNewsParser.ParseLatestArticles(sourceContent, int.MaxValue);
+                    : GoogleNewsParser.ParseLatestArticles(sourceContent, int.MaxValue, settings.ExcludesHost);
                 progress.Report(1, $"{articles.Count} candidates");
                 return articles;
             });
