@@ -82,6 +82,37 @@ public sealed class LMStudioIndexPageParserTests
     }
 
     [TestMethod]
+    public async Task ParseAsync_FeaturedCoverage_PreservesLeadAndSidebarCandidates()
+    {
+        var handler = new ModelResponseHandler("{\"article_link_ids\":[0,2]}");
+        using var client = CreateClient(handler);
+
+        var links = await CreateParser(client).ParseAsync("""
+            <main>
+                <section aria-label="Top story">
+                    <h1><a href="/latest">Live reporting on the election</a></h1>
+                    <p>Written updates from reporters following the count.</p>
+                </section>
+                <section><a href="/watch">Watch the count live</a></section>
+                <aside aria-label="Featured analysis">
+                    <h2><a href="/analysis">What the count means</a></h2>
+                </aside>
+            </main>
+            """, Configuration(), CancellationToken.None);
+
+        CollectionAssert.AreEqual(
+            new[] { "https://source.test/latest", "https://source.test/analysis" },
+            links.Select(url => url.AbsoluteUri).ToArray());
+        Assert.IsNotNull(handler.RequestContent);
+        using var payload = JsonDocument.Parse(handler.RequestContent);
+        var prompt = payload.RootElement.GetProperty("messages")[1].GetProperty("content").GetString();
+        Assert.IsNotNull(prompt);
+        Assert.Contains("written live coverage", prompt);
+        Assert.Contains("video-only", prompt);
+        Assert.Contains("Featured analysis", prompt);
+    }
+
+    [TestMethod]
     public async Task ParseAsync_NoSelectedArticles_ReturnsEmpty()
     {
         var handler = new ModelResponseHandler("{\"article_link_ids\":[]}");

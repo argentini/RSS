@@ -9,7 +9,7 @@ internal sealed record IndexPageContent(string Html, IReadOnlyList<Uri> Links)
         StringComparer.OrdinalIgnoreCase)
     {
         "script", "style", "noscript", "template", "svg", "iframe",
-        "object", "embed", "canvas", "nav", "aside", "footer", "base"
+        "object", "embed", "canvas", "nav", "footer", "base"
     };
     private static readonly HashSet<string> KeptAttributes = new(
         StringComparer.OrdinalIgnoreCase)
