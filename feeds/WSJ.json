@@ -7,6 +7,205 @@
   "favicon": "https://www.wsj.com/favicon.ico",
   "items": [
     {
+      "title": "U.S. and Israel Reignite Iran War With Wave of New Strikes",
+      "date_published": "2027-01-01T23:13:14.5760000+00:00",
+      "date_modified": "2027-01-02T03:38:34.3860000+00:00",
+      "authors": [
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"><img alt=\"\" src=\"https://images.wsj.net/im-34076257?width=620&height=413\"></p></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The U.S. struck Iran in a series of missile, aerial and drone attacks Friday, with <a href=\"https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-outlines-reasons-for-renewed-attacks-on-iran-voNybkzhgPIj4pNTE4ob\">President Trump citing</a> Tehran’s “increasingly brazen conduct in recent months,” marking the first major action against targets inside the country since the summer. Democrats <a href=\"https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/democrats-vow-action-to-rein-in-trump-after-iran-strike-Fu2Q2CCCNoOVMEVYi4Ku\">vowed to rein in Trump</a> when they take control of Congress later this month.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Iran fired back, with Israel and Gulf states intercepting waves of incoming missiles. The head of Iranian parliament’s National Security Committee <a href=\"https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iranian-lawmaker-warns-u-s-and-israeli-assets-are-now-targets-Uoz3IEUZ4zgXWnpf8146\">warned</a> that all U.S. and Israeli assets could be targeted.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“I had an absolute duty to act,” <a href=\"https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/-an-absolute-duty-to-act-trump-says-of-new-u-s-attacks-on-iran-GC601siBI7gzc4e3wMEA\">Trump wrote on social media,</a> saying that the U.S. had intelligence of Iran plotting assassination attempts on him and other American politicians, “a rapid development of chemical weapons,” and other threats.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-tried-to-kill-iran-s-supreme-leader-MG3Hdq3ty11JMX2inBQJ\">Israel tried to kill</a> Iranian Supreme Leader Mojtaba Khamenei as part of the joint U.S.-Israeli airstrikes, people familiar with the situation said. An adviser, Saeed Jalili, was killed, Iranian state television reported.</p>",
+      "id": "https://www.wsj.com/livecoverage/us-iran-war-latest-news",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news",
+      "external_url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news",
+      "image": "https://images.wsj.net/im-34076257?width=620&height=413"
+    },
+    {
+      "title": "Iran Declares Missile and Drone Campaign Against U.S. and Israel",
+      "date_published": "2027-01-02T01:50:01.9930000+00:00",
+      "date_modified": "2027-01-02T01:50:01.9930000+00:00",
+      "authors": [
+        {
+          "name": "Jared Malsin",
+          "url": "https://www.wsj.com/news/author/jared-malsin"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"><img alt=\"Ballistic missile trails launched from Iran move toward Central Israel.\" src=\"https://images.wsj.net/im-10179177?width=620&height=413\"></p><figcaption>Ballistic missile trails launched from Iran move toward Central Israel. <span>Amir Levy/Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Iran said early Saturday morning local time that it had launched a first wave of a missile and drone campaign against American and Israeli targets.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Commanders of the forces and ranks of the Islamic Revolutionary Guard Corps (IRGC), directing combat units, are carrying out heavy and forceful missile and drone fire against American-Zionist enemy targets,” according to a report from the Islamic Republic News Agency, a state-run channel.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Iran used waves of missile and drone strikes to target American military bases, vital oil infrastructure and other targets across the region in an effort to push back on the U.S.-Israeli attack last year. Iran’s response tested American air defenses and depleted regional supplies of key air defense munitions.</p>",
+      "id": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-declares-missile-and-drone-campaign-against-u-s-and-israel-2TClJ9RVzaXcNkAWgNeG",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-declares-missile-and-drone-campaign-against-u-s-and-israel-2TClJ9RVzaXcNkAWgNeG",
+      "external_url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iran-declares-missile-and-drone-campaign-against-u-s-and-israel-2TClJ9RVzaXcNkAWgNeG",
+      "image": "https://images.wsj.net/im-10179177?width=620&height=413"
+    },
+    {
+      "title": "U.S. Drops ‘Mother of All Bombs’ on Iran",
+      "date_published": "2027-01-02T01:31:43.7070000+00:00",
+      "date_modified": "2027-01-02T01:52:47.4950000+00:00",
+      "authors": [
+        {
+          "name": "Lara Seligman",
+          "url": "https://www.wsj.com/news/author/lara-seligman"
+        },
+        {
+          "name": "Michael R. Gordon",
+          "url": "https://www.wsj.com/news/author/michael-r-gordon"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"><img alt=\"The GBU-43/B Massive Ordnance Air Blast bomb, known as &quot;the mother of all bombs, in a file photo provided by Eglin Air Force Base.\" src=\"https://images.wsj.net/im-05553217?width=620&height=413\"></p><figcaption>The GBU-43/B Massive Ordnance Air Blast bomb, known as \"the mother of all bombs, in a file photo provided by Eglin Air Force Base. <span>Eglin Air Force Base/AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The U.S. military dropped its largest non-nuclear bomb on Iran as part of a new campaign of airstrikes against Tehran, according to U.S. officials.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The U.S. Air Force launched a single GBU-43/B Massive Ordnance Air Blast, known as the “mother of all bombs” or MOAB, from a C-130 cargo aircraft, some of the officials said. The C-130 plane is potentially vulnerable to enemy air defenses, and the aircraft is generally used in areas where the U.S. has clear control of the skies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump authorized the first U.S. use of the MOAB in 2017, when U.S. forces dropped it against an Islamic State tunnel complex in Afghanistan.</p>",
+      "id": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-drops-mother-of-all-bombs-on-iran-f6Uq8UvmwOu44WoLO3Io",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-drops-mother-of-all-bombs-on-iran-f6Uq8UvmwOu44WoLO3Io",
+      "external_url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/u-s-drops-mother-of-all-bombs-on-iran-f6Uq8UvmwOu44WoLO3Io",
+      "image": "https://images.wsj.net/im-05553217?width=620&height=413"
+    },
+    {
+      "title": "Who Is Actually Running Iran?",
+      "date_published": "2027-01-02T00:22:11.5670000+00:00",
+      "date_modified": "2027-01-02T00:22:11.5670000+00:00",
+      "authors": [
+        {
+          "name": "Robert P. Walzer",
+          "url": "https://www.wsj.com/news/author/robert-p-walzer"
+        },
+        {
+          "name": "Bertrand Benoit",
+          "url": "https://www.wsj.com/news/author/bertrand-benoit"
+        }
+      ],
+      "tags": [],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">Who is calling the shots in Tehran? Mojtaba Khamenei <a href=\"https://www.wsj.com/world/middle-east/iran-picks-supreme-leaders-son-to-run-country-f281dbb1\">is formally Iran's supreme leader</a>, but the Revolutionary Guard and a circle of senior military and political figures have assumed an increasingly prominent role in running the country.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Ayatollah Mojtaba Khamenei succeeded his father, Ali Khamenei, after the elder leader was killed in U.S.-Israeli strikes in February. But Mojtaba hasn’t appeared publicly since taking power, fueling questions about his health and ability to govern. The uncertainty has created an opening for the Islamic Revolutionary Guard Corps, the powerful military and intelligence organization that has become increasingly central to wartime decision-making.</p><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/world/middle-east/irans-mysterious-ruler-signals-a-hard-line-on-trump-with-new-leadership-4ae054ea\">The Guards' influence</a> is embodied by figures such as Maj. Gen. Ahmad Vahidi, its commander, and Mohsen Rezaei, a former Guards chief who now heads the Supreme National Security Council. Parliament Speaker Mohammad Baqer Qalibaf and President Masoud Pezeshkian are also important players, though the civilian government operates within limits set by the supreme leader and security establishment. The result is a system in which formal authority remains with Mojtaba Khamenei, but practical power appears increasingly dispersed among military and political insiders.</p>",
+      "id": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/who-is-actually-running-iran--TTfIxkAeXjlOvHic5ay7",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/who-is-actually-running-iran--TTfIxkAeXjlOvHic5ay7",
+      "external_url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/who-is-actually-running-iran--TTfIxkAeXjlOvHic5ay7"
+    },
+    {
+      "title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
+      "date_published": "2027-01-02T02:00:00.0000000+00:00",
+      "date_modified": "2027-01-02T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Dan Lyon",
+          "url": "https://www.wsj.com/news/author/dan-lyon"
+        },
+        {
+          "name": "José de Córdoba",
+          "url": "https://www.wsj.com/news/author/jose-decordoba"
+        },
+        {
+          "name": "Benoit Faucon",
+          "url": "https://www.wsj.com/news/author/benoit-faucon"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"President  Trump speaks at a press conference in front of a screen showing an orange military drone.\" src=\"https://images.wsj.net/im-46179825?width=1280&height=853\"></picture></figure><figcaption><figcaption>President Trump at a press conference after U.S. strikes on Cuba.</figcaption> <span>Eric Lee/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Military experts say the Cuban military drones revealed by the U.S. are too rudimentary to pose a threat to the American mainland. Instead, they say, the cheap contraptions are the modern-day guerrilla’s weapon of choice, meant for harassing an invading conventional army.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">For Communist rulers who still lionize the 1959 revolution that brought Fidel Castro to power, drones can be the 21st-century equivalent of the Molotov cocktails that proved so effective for Cuban rebels against the conventional army they defeated almost 70 years ago. Experts said commercially available drones would fit neatly into the Cuban doctrine of the War of All the People, a blueprint for fighting an invading force with asymmetric tactics that draw ordinary citizens and makeshift weapons into the fight.</p>",
+      "id": "https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209",
+      "url": "https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209",
+      "external_url": "https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209",
+      "image": "https://images.wsj.net/im-46179825?width=1280&height=853"
+    },
+    {
+      "title": "JetBlue Flight Makes Emergency Landing After Malfunction in Fort Lauderdale",
+      "date_published": "2027-01-02T01:19:00.0000000+00:00",
+      "date_modified": "2027-01-02T01:19:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Collin Eaton",
+          "url": "https://www.wsj.com/news/author/collin-eaton"
+        }
+      ],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A JetBlue airplane with its nose gear collapsed and emergency evacuation slides deployed on an airfield.\" src=\"https://images.wsj.net/im-87891627?width=700&height=700\"></picture></figure><figcaption><figcaption>A JetBlue flight at Fort Lauderdale-Hollywood International on Friday.</figcaption> <span>Joshua Davie/<wbr>HONS/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A <span><a href=\"https://www.wsj.com/market-data/stock/jblu?mod=article_chiclet\">JetBlue Airways</a> <a href=\"https://www.wsj.com/market-data/stock/jblu?mod=article_chiclet\">JBLU <span>-13.13%</span><span><span>decrease; down pointing triangle</span></span></a></span> flight in Fort Lauderdale skidded to a stop on its nose after a landing-gear malfunction Friday afternoon, prompting a temporary closure of the Fort Lauderdale-Hollywood International Airport. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Five passengers aboard the plane were transported to a local hospital after the aircraft was evacuated, according to JetBlue. The Broward County Sheriff’s Office had earlier said two injured passengers were taken to Broward Health Medical Center with non-life-threatening injuries.</p>",
+      "id": "https://www.wsj.com/business/airlines/jetblue-flight-makes-emergency-landing-after-malfunction-in-fort-lauderdale-1cd249c6",
+      "url": "https://www.wsj.com/business/airlines/jetblue-flight-makes-emergency-landing-after-malfunction-in-fort-lauderdale-1cd249c6",
+      "external_url": "https://www.wsj.com/business/airlines/jetblue-flight-makes-emergency-landing-after-malfunction-in-fort-lauderdale-1cd249c6",
+      "image": "https://images.wsj.net/im-87891627?width=700&height=700"
+    },
+    {
+      "title": "Rose Bowl Postponed as Storms, Floods Sweep Through Southern California",
+      "date_published": "2027-01-01T22:13:00.0000000+00:00",
+      "date_modified": "2027-01-01T22:13:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Joseph Pisani",
+          "url": "https://www.wsj.com/news/author/joseph-pisani"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Rose Bowl field covered in a wet tarp with a person walking across it near a yellow goalpost.\" src=\"https://images.wsj.net/im-23570526?width=700&height=467\"></picture></figure><figcaption><figcaption>The Rose Bowl field was tarped after the college football playoff game between Texas and Wake Forest was postponed Friday because of weather.</figcaption> <span>Caroline Brehman/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A powerful storm brought heavy rain, life-threatening flooding and at least one tornado to Southern <a href=\"https://www.wsj.com/topics/place/california\">California</a> on New Year’s Day, forcing the postponement of major events, including the Rose Bowl.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As much as 8 inches of rain was expected in parts of the region on Friday, with the National Weather Service putting <a href=\"https://www.wsj.com/topics/place/los-angeles\">Los Angeles</a> and San Diego at its highest risk level, warning of flash flooding, mud flows and strong winds.</p>",
+      "id": "https://www.wsj.com/us-news/climate-environment/rose-bowl-postponed-as-storms-floods-sweep-through-southern-california-7898bc91",
+      "url": "https://www.wsj.com/us-news/climate-environment/rose-bowl-postponed-as-storms-floods-sweep-through-southern-california-7898bc91",
+      "external_url": "https://www.wsj.com/us-news/climate-environment/rose-bowl-postponed-as-storms-floods-sweep-through-southern-california-7898bc91",
+      "image": "https://images.wsj.net/im-23570526?width=700&height=467"
+    },
+    {
+      "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
+      "date_published": "2027-01-02T03:00:00.0000000+00:00",
+      "date_modified": "2027-01-02T03:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Anastasiia Malenko",
+          "url": "https://www.wsj.com/news/author/anastasiia-malenko"
+        }
+      ],
+      "content_html": "<img src=\"https://images.wsj.net/im-89710908/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">KYIV—In the carefully curated aisles of the Silpo supermarket here, customers can get just about anything.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Oranges from Barcelona, panettone from Italy—or a hot drink and a blow-dry if a Russian attack leaves them without power while taking a shower.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Iryna Kostyna, who manages the store, one of Kyiv’s largest supermarkets, keeps her personal hair dryer handy for just such a scenario.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“It’s dark and cold at home. People come here to the store, and we do everything we can for a warm welcome,” said Kostyna as she inspected the store’s new Lego area, where children play while parents shop.</p>",
+      "id": "https://www.wsj.com/world/russia-wants-to-crush-ukraines-economy-businesses-are-putting-up-a-fight-ec5de204",
+      "url": "https://www.wsj.com/world/russia-wants-to-crush-ukraines-economy-businesses-are-putting-up-a-fight-ec5de204",
+      "external_url": "https://www.wsj.com/world/russia-wants-to-crush-ukraines-economy-businesses-are-putting-up-a-fight-ec5de204",
+      "image": "https://images.wsj.net/im-89710908/social"
+    },
+    {
+      "title": "The Game of Chicken at the Center of France’s Election",
+      "date_published": "2027-01-02T03:00:00.0000000+00:00",
+      "date_modified": "2027-01-02T03:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Noemie Bisserbe",
+          "url": "https://www.wsj.com/news/author/noemie-bisserbe"
+        },
+        {
+          "name": "Stacy Meichtry",
+          "url": "https://www.wsj.com/news/author/stacy-meichtry"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Edouard Philippe attending a national tribute ceremony in Paris.\" src=\"https://images.wsj.net/im-38744051?width=700&height=466\"></picture></figure><figcaption><figcaption>Édouard Philippe is one of several centrist candidates vying for the French presidency.</figcaption> <span>Lafargue Raphael/<wbr>Abaca/<wbr>ZUMA Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">PARIS—<a href=\"https://www.wsj.com/topics/place/france\">France</a>’s political establishment is engaged in a dangerous game of chicken over the coming presidential election.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Polls show the country heading for a runoff between far-right leader Marine Le Pen and far-left firebrand Jean-Luc Mélenchon unless several establishment candidates drop out and unite behind a single contender. Without a major cull, France will face a stark choice between Mélenchon, who has investors worried over his vow to freeze or cancel hundreds of billions of euros in debt held by the Bank of France, and Le Pen, who has the continent on edge over her plans to slash billions in French funding to the European Union and Ukraine.</p>",
+      "id": "https://www.wsj.com/world/europe/the-game-of-chicken-at-the-center-of-frances-election-d28981ef",
+      "url": "https://www.wsj.com/world/europe/the-game-of-chicken-at-the-center-of-frances-election-d28981ef",
+      "external_url": "https://www.wsj.com/world/europe/the-game-of-chicken-at-the-center-of-frances-election-d28981ef",
+      "image": "https://images.wsj.net/im-38744051?width=700&height=466"
+    },
+    {
+      "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
+      "date_published": "2027-01-01T20:08:00.0000000+00:00",
+      "date_modified": "2027-01-01T20:08:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Erin Mulvaney",
+          "url": "https://www.wsj.com/news/author/erin-mulvaney"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of the QTS Microsoft data center under construction in Fayetteville, Georgia.\" src=\"https://images.wsj.net/im-39632722?width=700&height=466\"></picture></figure><figcaption><figcaption>The QTS Microsoft data center under construction in Fayetteville, Ga., a project for Microsoft’s flagship AI site.</figcaption> <span>Dustin Chambers for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Artificial intelligence has seemed to spell the <a href=\"https://www.wsj.com/business/david-fox-lawyer-big-law-ai-304ec652?mod=article_inline\">end of the law firm</a> as we know it, as computers can increasingly <a href=\"https://www.wsj.com/tech/end-of-the-billable-hour-law-firms-get-on-board-with-artificial-intelligence-17ebd3f8?mod=article_inline\">draft a contract or find a case</a> to cite faster than even the most eager 25-year-old associate.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That reckoning may well still arrive, but for now the technology is creating an unexpected boom in the legal industry.</p>",
+      "id": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
+      "url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
+      "external_url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
+      "image": "https://images.wsj.net/im-39632722?width=700&height=466"
+    },
+    {
+      "title": "Why Trump’s Latest Show of Force Won’t Rebuild America’s Global Dominance",
+      "date_published": "2027-01-02T02:00:00.0000000+00:00",
+      "date_modified": "2027-01-02T02:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Yaroslav Trofimov",
+          "url": "https://www.wsj.com/news/author/yaroslav-trofimov"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\">America—and President Trump—seemed unstoppable a year ago. The capture of Venezuela’s ruler Nicolás Maduro stunned the world with a display of unmatched military prowess. Buoyed by this success, Trump rapidly moved to assert American dominance worldwide, from Canada to Greenland to <a href=\"https://www.wsj.com/topics/place/iran\">Iran</a>.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">A year later, Trump is targeting <a href=\"https://www.wsj.com/topics/place/cuba\">Cuba</a>, a move seemingly designed to bolster the so-called Donroe Doctrine of U.S. regional hegemony. If only things were that simple. If 2026 has shown anything, it’s that America’s global standing—just as the president’s authority at home—has been dramatically diminished. No action in Cuba will turn that around.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Trump’s inability to defeat Iran, and the resulting disruption in global energy flows, have exposed the stark limits of American military power. His attempt to seize Greenland from Denmark, as well as his coddling of Russia, triggered the biggest trans-Atlantic crisis in generations, prompting Europe to seek alternatives to American weapons and tech. Canada, too, has resisted his pressure as it sought to offset a hostile Washington by developing trade and political ties with other powers.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">“Trump is searching for a foreign-policy victory, which he hasn’t had in a year as nothing worked out for him since Venezuela,” said Jorge Castañeda, a former foreign minister of Mexico who now teaches at the Sciences Po university in Paris. “He may think that there’s an easy low-hanging fruit to pick in Cuba. But it’s not a low-hanging fruit.”</p>",
+      "id": "https://www.wsj.com/world/trump-cuba-iran-83d862f6",
+      "url": "https://www.wsj.com/world/trump-cuba-iran-83d862f6",
+      "external_url": "https://www.wsj.com/world/trump-cuba-iran-83d862f6"
+    },
+    {
       "title": "Exclusive | U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands",
       "date_published": "2027-01-01T20:59:00.0000000+00:00",
       "date_modified": "2027-01-01T20:59:00.0000000+00:00",
@@ -33,6 +232,64 @@
       "url": "https://www.wsj.com/politics/national-security/u-s-prepares-for-possible-second-round-of-cuba-strikes-renews-sweeping-demands-2532e965",
       "external_url": "https://www.wsj.com/politics/national-security/u-s-prepares-for-possible-second-round-of-cuba-strikes-renews-sweeping-demands-2532e965",
       "image": "https://images.wsj.net/im-17672802?width=700&height=451"
+    },
+    {
+      "title": "Thinking AI Is a Person Isn’t Just Weird—It’s Risky",
+      "date_published": "2027-01-02T01:00:00.0000000+00:00",
+      "date_modified": "2027-01-02T01:00:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Tim Higgins",
+          "url": "https://www.wsj.com/news/author/tim-higgins"
+        }
+      ],
+      "tags": [],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/tim-higgins\"><img alt=\"Tim Higgins\" src=\"https://images.wsj.net/im-40403431\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Mustafa Suleyman, CEO of Microsoft AI, outdoors in front of leafy green trees.\" src=\"https://images.wsj.net/im-62755608?width=700&height=700\"></picture></figure><figcaption><figcaption>Mustafa Suleyman, CEO of Microsoft AI, issued warnings about the technology this past week.</figcaption> <span>Chona Kasinger</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">One of the challenges for AI going mainstream is that the industry is filled with philosophers eager to debate the meaning of life.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">In this case, AI’s existence. Or, as they call it, “model welfare.”</p>",
+      "id": "https://www.wsj.com/tech/ai/ai-personhood-philosophy-concerns-e6494a12",
+      "url": "https://www.wsj.com/tech/ai/ai-personhood-philosophy-concerns-e6494a12",
+      "external_url": "https://www.wsj.com/tech/ai/ai-personhood-philosophy-concerns-e6494a12",
+      "image": "https://images.wsj.net/im-40403431"
+    },
+    {
+      "title": "Forget Humanoids. The Real Robot Revolution Is 52 Tons of Construction Muscle.",
+      "date_published": "2027-01-01T10:30:00.0000000+00:00",
+      "date_modified": "2027-01-01T10:30:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Christopher Mims",
+          "url": "https://www.wsj.com/news/author/christopher-mims"
+        }
+      ],
+      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/christopher-mims\"><img alt=\"Christopher Mims\" src=\"https://images.wsj.net/im-81019522\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://images.wsj.net/im-41658578?width=1920&height=1080\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div><figcaption>VIDEO: Bedrock Robotics </figcaption></figure></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">LOCKHART, TEXAS—Just outside the official barbecue capital of Texas, in a vast and muddy flatland scoured by construction equipment, I’m watching a 52-ton excavator score the earth with a 10-foot-deep trench—and there’s no one behind the wheel.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">This device, and a menagerie of others like it, are tackling the dangerous, dirty and demanding jobs required for major construction projects. These aren’t mere demonstrations. On dozens of real jobsites around the world, they’re operating alongside human teams. Leveraging the same AI, sensors and onboard computers that make self-driving vehicles possible, they’re doing jobs that until recently were impossible to automate.</p>",
+      "id": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b",
+      "url": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b",
+      "external_url": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b",
+      "image": "https://images.wsj.net/im-81019522"
+    },
+    {
+      "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada",
+      "date_published": "2026-12-31T22:54:00.0000000+00:00",
+      "date_modified": "2027-01-01T23:59:00.0000000+00:00",
+      "authors": [
+        {
+          "name": "Gavin Bade",
+          "url": "https://www.wsj.com/news/author/gavin-bade"
+        },
+        {
+          "name": "Christopher Otts",
+          "url": "https://www.wsj.com/news/author/christopher-otts"
+        },
+        {
+          "name": "Amanda Coletta",
+          "url": "https://www.wsj.com/news/author/amanda-coletta"
+        }
+      ],
+      "tags": [],
+      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A freight truck crosses the Ambassador Bridge beneath a Canadian flag.\" src=\"https://images.wsj.net/im-27823021?width=700&height=466\"></picture></figure><figcaption><figcaption>Freight trucks crossing the Ambassador Bridge from the U.S. to Canada in November.</figcaption> <span>Sarah Yenesel/<wbr>EPA/<wbr>Shutterstock</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The Canadian government and North American automakers expressed hope Friday that the U.S. and <a href=\"https://www.wsj.com/topics/place/canada\">Canada</a> could reach an agreement to avert higher tariffs on vehicles after President Trump moved to increase the levies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Trump administration issued a proclamation Thursday to increase tariffs on Canadian vehicles and auto parts from 25% to 35%. The higher levies, however, only go into effect seven days after the tariff order is published in the Federal Register, which had not happened as of Friday afternoon. That gives the nations at least a week more to come to an agreement, and a top Canadian official said Friday that he viewed the action as a move by Trump to increase his negotiating leverage.</p>",
+      "id": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754",
+      "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754",
+      "external_url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754",
+      "image": "https://images.wsj.net/im-27823021?width=700&height=466"
     },
     {
       "title": "The Bar for American Military Intervention Has Been Slipping for Decades",
@@ -112,23 +369,6 @@
       "image": "https://images.wsj.net/im-66104753?width=700&height=466"
     },
     {
-      "title": "Law Firms Feared an AI Bust. Instead They Got a Boom.",
-      "date_published": "2027-01-01T20:08:00.0000000+00:00",
-      "date_modified": "2027-01-01T20:08:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Erin Mulvaney",
-          "url": "https://www.wsj.com/news/author/erin-mulvaney"
-        }
-      ],
-      "tags": [],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Aerial view of the QTS Microsoft data center under construction in Fayetteville, Georgia.\" src=\"https://images.wsj.net/im-39632722?width=700&height=466\"></picture></figure><figcaption><figcaption>The QTS Microsoft data center under construction in Fayetteville, Ga., a project for Microsoft’s flagship AI site.</figcaption> <span>Dustin Chambers for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Artificial intelligence has seemed to spell the <a href=\"https://www.wsj.com/business/david-fox-lawyer-big-law-ai-304ec652?mod=article_inline\">end of the law firm</a> as we know it, as computers can increasingly <a href=\"https://www.wsj.com/tech/end-of-the-billable-hour-law-firms-get-on-board-with-artificial-intelligence-17ebd3f8?mod=article_inline\">draft a contract or find a case</a> to cite faster than even the most eager 25-year-old associate.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">That reckoning may well still arrive, but for now the technology is creating an unexpected boom in the legal industry.</p>",
-      "id": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
-      "url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
-      "external_url": "https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb",
-      "image": "https://images.wsj.net/im-39632722?width=700&height=466"
-    },
-    {
       "title": "California Court Rejects Newsom Bid to Commute All Death Sentences",
       "date_published": "2027-01-01T16:38:00.0000000+00:00",
       "date_modified": "2027-01-01T19:01:00.0000000+00:00",
@@ -143,240 +383,6 @@
       "url": "https://www.wsj.com/us-news/law/california-court-rejects-newsom-bid-to-commute-all-death-sentences-686152e0",
       "external_url": "https://www.wsj.com/us-news/law/california-court-rejects-newsom-bid-to-commute-all-death-sentences-686152e0",
       "image": "https://images.wsj.net/im-55288669?width=700&height=466"
-    },
-    {
-      "title": "Why Miami Is the Epicenter of Medicaid’s Autism Spending Explosion",
-      "date_published": "2027-01-01T02:00:00.0000000+00:00",
-      "date_modified": "2027-01-01T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Mark Maremont",
-          "url": "https://www.wsj.com/news/author/mark-maremont"
-        },
-        {
-          "name": "Christopher Weaver",
-          "url": "https://www.wsj.com/news/author/christopher-weaver"
-        },
-        {
-          "name": "Tom McGinty",
-          "url": "https://www.wsj.com/news/author/tom-mcginty"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/place/florida\">Florida</a> officials accused a former charter-school principal of fraud, suspended her teaching license and barred her from participating in the state’s school-voucher program.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Not long after that scandal, she launched North Academy, a <a href=\"https://www.wsj.com/topics/place/miami\">Miami</a>-area school promising free tuition for children with autism and other disorders. It opened its doors in 2021.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">North Academy began billing the state’s Medicaid program for about 30 hours of weekly autism therapy per child, among the highest averages in the country, a Wall Street Journal analysis of Medicaid data shows. It has collected millions of dollars in taxpayer funds.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">North Academy claimed individual workers sometimes provided more hours of one-on-one therapy in a week than the school itself was open, the data show. Former workers and parents who sent their children to the school said they saw documents claiming autism therapy hours for students who were absent or when the school was closed.</p>",
-      "id": "https://www.wsj.com/health/healthcare/autism-therapy-florida-miami-medicaid-24d48e2c",
-      "url": "https://www.wsj.com/health/healthcare/autism-therapy-florida-miami-medicaid-24d48e2c",
-      "external_url": "https://www.wsj.com/health/healthcare/autism-therapy-florida-miami-medicaid-24d48e2c"
-    },
-    {
-      "title": "Forget Humanoids. The Real Robot Revolution Is 52 Tons of Construction Muscle.",
-      "date_published": "2027-01-01T10:30:00.0000000+00:00",
-      "date_modified": "2027-01-01T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Christopher Mims",
-          "url": "https://www.wsj.com/news/author/christopher-mims"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><div><img alt=\"Atmospheric video preview\" src=\"https://images.wsj.net/im-41658578?width=1920&height=1080\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p></div><figcaption>VIDEO: Bedrock Robotics </figcaption></figure></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">LOCKHART, TEXAS—Just outside the official barbecue capital of Texas, in a vast and muddy flatland scoured by construction equipment, I’m watching a 52-ton excavator score the earth with a 10-foot-deep trench—and there’s no one behind the wheel.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">This device, and a menagerie of others like it, are tackling the dangerous, dirty and demanding jobs required for major construction projects. These aren’t mere demonstrations. On dozens of real jobsites around the world, they’re operating alongside human teams. Leveraging the same AI, sensors and onboard computers that make self-driving vehicles possible, they’re doing jobs that until recently were impossible to automate.</p>",
-      "id": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b",
-      "url": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b",
-      "external_url": "https://www.wsj.com/tech/ai/construction-industry-autonomous-excavator-bba3937b",
-      "image": "https://images.wsj.net/im-41658578?width=1920&height=1080"
-    },
-    {
-      "title": "Rose Bowl Postponed as Storms, Floods Sweep Through Southern California",
-      "date_published": "2027-01-01T22:13:00.0000000+00:00",
-      "date_modified": "2027-01-01T22:13:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Joseph Pisani",
-          "url": "https://www.wsj.com/news/author/joseph-pisani"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"The Rose Bowl field covered in a wet tarp with a person walking across it near a yellow goalpost.\" src=\"https://images.wsj.net/im-23570526?width=700&height=467\"></picture></figure><figcaption><figcaption>The Rose Bowl field was tarped after the college football playoff game between Texas and Wake Forest was postponed Friday because of weather.</figcaption> <span>Caroline Brehman/<wbr>AP</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">A powerful storm brought heavy rain, life-threatening flooding and at least one tornado to Southern <a href=\"https://www.wsj.com/topics/place/california\">California</a> on New Year’s Day, forcing the postponement of major events, including the Rose Bowl.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As much as 8 inches of rain was expected in parts of the region on Friday, with the National Weather Service putting <a href=\"https://www.wsj.com/topics/place/los-angeles\">Los Angeles</a> and San Diego at its highest risk level, warning of flash flooding, mud flows and strong winds.</p>",
-      "id": "https://www.wsj.com/us-news/climate-environment/rose-bowl-postponed-as-storms-floods-sweep-through-southern-california-7898bc91",
-      "url": "https://www.wsj.com/us-news/climate-environment/rose-bowl-postponed-as-storms-floods-sweep-through-southern-california-7898bc91",
-      "external_url": "https://www.wsj.com/us-news/climate-environment/rose-bowl-postponed-as-storms-floods-sweep-through-southern-california-7898bc91",
-      "image": "https://images.wsj.net/im-23570526?width=700&height=467"
-    },
-    {
-      "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada",
-      "date_published": "2026-12-31T22:54:00.0000000+00:00",
-      "date_modified": "2027-01-01T23:59:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Gavin Bade",
-          "url": "https://www.wsj.com/news/author/gavin-bade"
-        },
-        {
-          "name": "Christopher Otts",
-          "url": "https://www.wsj.com/news/author/christopher-otts"
-        },
-        {
-          "name": "Amanda Coletta",
-          "url": "https://www.wsj.com/news/author/amanda-coletta"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A freight truck crosses the Ambassador Bridge beneath a Canadian flag.\" src=\"https://images.wsj.net/im-27823021?width=700&height=466\"></picture></figure><figcaption><figcaption>Freight trucks crossing the Ambassador Bridge from the U.S. to Canada in November.</figcaption> <span>Sarah Yenesel/<wbr>EPA/<wbr>Shutterstock</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The Canadian government and North American automakers expressed hope Friday that the U.S. and <a href=\"https://www.wsj.com/topics/place/canada\">Canada</a> could reach an agreement to avert higher tariffs on vehicles after President Trump moved to increase the levies.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The Trump administration issued a proclamation Thursday to increase tariffs on Canadian vehicles and auto parts from 25% to 35%. The higher levies, however, only go into effect seven days after the tariff order is published in the Federal Register, which had not happened as of Friday afternoon. That gives the nations at least a week more to come to an agreement, and a top Canadian official said Friday that he viewed the action as a move by Trump to increase his negotiating leverage.</p>",
-      "id": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754",
-      "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754",
-      "external_url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754",
-      "image": "https://images.wsj.net/im-27823021?width=700&height=466"
-    },
-    {
-      "title": "The U.S. Has Banned Chinese Cars. Here Are Five Things to Know.",
-      "date_published": "2026-12-31T15:34:00.0000000+00:00",
-      "date_modified": "2026-12-31T18:06:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Patrick George",
-          "url": "https://www.wsj.com/news/author/patrick-george"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Workers inspect rows of Geely electric cars at a port.\" src=\"https://images.wsj.net/im-97798924?width=700&height=449\"></picture></figure><figcaption><figcaption>Workers checking Chinese-made Geely electric cars at a port in China</figcaption> <span>AFP/<wbr>Getty Images</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">The auto industry in America won’t have to deal with fierce competition from low-cost, high-tech Chinese carmakers—for now, at least.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">President Trump on Wednesday signed the Connected Vehicle Security Act, <a href=\"https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046?mod=article_inline\">banning Chinese automakers</a> from the U.S. market for the next 15 years, a White House spokesperson said.</p>",
-      "id": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd",
-      "url": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd",
-      "external_url": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd",
-      "image": "https://images.wsj.net/im-97798924?width=700&height=449"
-    },
-    {
-      "title": "Essay | This Economist Has a Way to Make Resolutions Stick. It Involves Rolling the Dice.",
-      "date_published": "2027-01-01T11:00:00.0000000+00:00",
-      "date_modified": "2027-01-01T11:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ian Ayres"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Two dice with a happy face and a sad face, representing randomization resolution.\" src=\"https://images.wsj.net/im-33888928?width=700&height=495\"></picture></figure><figcaption><figcaption></figcaption> <span>Jim Stoten for WSJ</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><em>Ian Ayres is the Oscar M. Ruebhausen Professor at Yale Law School and a professor at Yale’s School of Management and School of Public Health.</em></p><p style=\"margin-top:0;margin-bottom:1.25em;\">We all know the best way to learn is to make mistakes. In practice, who wants to do that?</p><p style=\"margin-top:0;margin-bottom:1.25em;\">It’s a great dichotomy of the human condition: Growing requires trying new things. But making personal changes opens us up to vulnerabilities and frustrating setbacks.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The good news: I have a tried-and-true method for making it easier to embrace New Year’s resolutions. Just throw in some randomization.</p>",
-      "id": "https://www.wsj.com/lifestyle/randomization-resolution-new-years-97ebc64a",
-      "url": "https://www.wsj.com/lifestyle/randomization-resolution-new-years-97ebc64a",
-      "external_url": "https://www.wsj.com/lifestyle/randomization-resolution-new-years-97ebc64a",
-      "image": "https://images.wsj.net/im-33888928?width=700&height=495"
-    },
-    {
-      "title": "The Toll of China’s Real-Estate Crisis, Told by Homeowners on the Ground",
-      "date_published": "2027-01-01T03:00:00.0000000+00:00",
-      "date_modified": "2027-01-01T03:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Hannah Miao",
-          "url": "https://www.wsj.com/news/author/hannah-miao"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Overgrown vegetation overtakes an abandoned fairytale-style street at the Evergrande Cultural Tourism City in Meishan, China.\" src=\"https://images.wsj.net/im-44793993?width=700&height=525\"></picture></figure><figcaption><figcaption>The abandoned Evergrande Fairyland theme park in Meishan, China.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">MEISHAN, China—Before one of the biggest <a href=\"https://www.wsj.com/real-estate/china-real-estate-bubble-bust-35a2b7db?mod=article_inline\">property bubbles</a> in history popped, China Evergrande Group set out to build a fairy-tale theme park rivaling Disneyland in this southwestern city. It envisioned high-rise homes and shopping alongside the theme park, calling it Evergrande Cultural Tourism City.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Chen Yan and her husband, who works at a restaurant, bought a 950-square-foot apartment there in 2019 before the unit was built for the equivalent of about $120,000. The restaurant’s chicken supplier, who sold real estate on the side, persuaded her husband it would be a good investment.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The theme park never opened. Evergrande, then one of China’s biggest property developers, ended up bankrupt. Today, Chen said, her apartment is worth less than a third of what it cost. About half of her husband’s roughly $750 monthly income goes to paying down the $75,000 they borrowed to buy the home. They save as much as possible of the rest.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">On a recent Sunday, Chen watched her 7-year-old son on a playground next to the abandoned Evergrande sales office. “We’re just ordinary people. It was hard-earned money,” said Chen, 30. “We don’t dare spend money like we did before.”</p>",
-      "id": "https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85",
-      "url": "https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85",
-      "external_url": "https://www.wsj.com/world/china/the-toll-of-chinas-real-estate-crisis-told-by-homeowners-on-the-ground-acea5c85",
-      "image": "https://images.wsj.net/im-44793993?width=700&height=525"
-    },
-    {
-      "title": "In Ukraine’s Kill Zone, a Soldier’s Medic Is Whoever Happens to Be Next to Him",
-      "date_published": "2027-01-01T01:00:00.0000000+00:00",
-      "date_modified": "2027-01-01T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "James Marson",
-          "url": "https://www.wsj.com/news/author/james-marson"
-        },
-        {
-          "name": "Nikita Nikolaienko",
-          "url": "https://www.wsj.com/news/author/nikita-nikolaienko"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-09577135/social\" alt=\"\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\">DNIPRO, Ukraine—Ukrainian Sgt. Viktor Sharov was fading fast. Blood had been draining from his body in the hours since his legs were shattered by an antipersonnel mine, and he had just passed out.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">His teammate, Capt. Yuriy Karpyn, had stemmed the blood flow after the explosion and pulled him into a basement near the embattled eastern city of Dobropillya. But Karpyn, a former vehicle inspector, had neither the means nor the skills to treat Sharov further.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">The threat from Russian drones meant there was no quick and safe way out for the men—or in for a medical team.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">So their brigade’s medical service swung into action—by drone and by phone.</p>",
-      "id": "https://www.wsj.com/world/europe/in-ukraines-kill-zone-a-soldiers-medic-is-whoever-happens-to-be-next-to-him-5b36f6f8",
-      "url": "https://www.wsj.com/world/europe/in-ukraines-kill-zone-a-soldiers-medic-is-whoever-happens-to-be-next-to-him-5b36f6f8",
-      "external_url": "https://www.wsj.com/world/europe/in-ukraines-kill-zone-a-soldiers-medic-is-whoever-happens-to-be-next-to-him-5b36f6f8",
-      "image": "https://images.wsj.net/im-09577135/social"
-    },
-    {
-      "title": "Before the U.S. Strike, Cuba’s Tourism Industry Was Already in Free Fall",
-      "date_published": "2027-01-01T00:00:00.0000000+00:00",
-      "date_modified": "2027-01-01T00:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Ryan Dubé",
-          "url": "https://www.wsj.com/news/author/ryan-dube"
-        },
-        {
-          "name": "Samantha Pearson",
-          "url": "https://www.wsj.com/news/author/samantha-pearson"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"A restaurant host stands in a deserted Old Square in Havana, surrounded by colonial-style buildings.\" src=\"https://images.wsj.net/im-73235237?width=1280&height=853\"></picture></figure><figcaption><figcaption>Tourism once accounted for 10% of Cuba’s economic output.</figcaption> <span>Norlys Perez/<wbr>Reuters</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Johnny Considine had never heard a bomb go off.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">But when explosions jolted the Irish tour operator awake in <a href=\"https://www.wsj.com/topics/place/havana\">Havana</a> early Monday, he instinctively knew what was happening: a U.S. attack that could finish off Cuba’s ailing tourism industry.</p>",
-      "id": "https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60",
-      "url": "https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60",
-      "external_url": "https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60",
-      "image": "https://images.wsj.net/im-73235237?width=1280&height=853"
-    },
-    {
-      "title": "How Warren Buffett Learned to Face Death in His Final Years",
-      "date_published": "2027-01-01T01:00:00.0000000+00:00",
-      "date_modified": "2027-01-01T01:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Gregory Zuckerman",
-          "url": "https://www.wsj.com/news/author/gregory-zuckerman"
-        }
-      ],
-      "content_html": "<img src=\"https://images.wsj.net/im-04676956/social\" alt=\"Warren Buffett posing for a portrait wearing a suit and red tie.\" style=\"display:block;margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><p style=\"margin-top:0;margin-bottom:1.25em;\"></p><figcaption>WSJ’s Krystal Hur visits Omaha, Neb., to explore the city that shaped Warren Buffett. <span> Photo: Ava Anderson</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/topics/person/warren-buffett\">Warren Buffett</a> wished to be remembered as a teacher. In his final months, he shared a final lesson: how to face death.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Buffett built <span><a href=\"https://www.wsj.com/market-data/stock/brk.b?mod=article_chiclet\">Berkshire Hathaway</a> <a href=\"https://www.wsj.com/market-data/stock/brk.b?mod=article_chiclet\">BRK.B <span>-0.74%</span><span><span>decrease; down pointing triangle</span></span></a></span> into a $1.2 trillion conglomerate, becoming one of the greatest investors of modern times before <a href=\"https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=article_inline\">his death in December at the age of 96</a>. He was known for his optimism, expressing confidence that the country could overcome its various challenges.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Privately, though, Buffett wrestled with concerns, especially about his mortality. He relished life and couldn’t imagine it ending, friends say. Some of them worried how he would handle his last stage.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As the end approached, however, Buffett’s perspective changed, a relief to his loved ones. His newfound peace made it easier for them to let him go.</p>",
-      "id": "https://www.wsj.com/business/how-warren-buffett-learned-to-face-death-in-his-final-years-c881f20d",
-      "url": "https://www.wsj.com/business/how-warren-buffett-learned-to-face-death-in-his-final-years-c881f20d",
-      "external_url": "https://www.wsj.com/business/how-warren-buffett-learned-to-face-death-in-his-final-years-c881f20d",
-      "image": "https://images.wsj.net/im-04676956/social"
-    },
-    {
-      "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
-      "date_published": "2027-01-01T10:30:00.0000000+00:00",
-      "date_modified": "2027-01-01T10:30:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Gina Heeb",
-          "url": "https://www.wsj.com/news/author/gina-heeb"
-        },
-        {
-          "name": "Ben Glickman",
-          "url": "https://www.wsj.com/news/author/ben-glickman"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Terry Turner, former CEO of Pinnacle Financial Partners, and current CEO Kevin Blair on a rooftop terrace in Nashville.\" src=\"https://images.wsj.net/im-16984517?width=700&height=525\"></picture></figure><figcaption><figcaption>Terry Turner was the longtime CEO of Pinnacle Financial until he was succeeded by Kevin Blair following a merger with Synovus Financial.</figcaption> </figcaption></figure><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Terry Turner, former CEO of Pinnacle Financial Partners, and current CEO Kevin Blair on a rooftop terrace in Nashville.\" src=\"https://images.wsj.net/im-16984517?width=780&height=780\"></picture></figure><figcaption><figcaption>Terry Turner was the longtime CEO of Pinnacle Financial until he was succeeded by Kevin Blair following a merger with Synovus Financial.</figcaption> </figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">For years Terry Turner would scan the Nashville, Tenn., skyline from his office on the 23rd floor at <span><a href=\"https://www.wsj.com/market-data/stock/pnfp?mod=article_chiclet\">Pinnacle Financial Partners</a> <a href=\"https://www.wsj.com/market-data/stock/pnfp?mod=article_chiclet\">PNFP <span>-0.42%</span><span><span>decrease; down pointing triangle</span></span></a></span>, triumphant as he looked at the buildings the regional bank had financed on his watch.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">As the longtime chief executive of a bank like Pinnacle, with hundreds of branches across the Southeast, “you’re involved in the whole economic engine of your community,” Turner, 71 years old, said in an interview. “Everywhere you go, people are slapping you on the back.”</p>",
-      "id": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2",
-      "url": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2",
-      "external_url": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2",
-      "image": "https://images.wsj.net/im-16984517?width=700&height=525"
-    },
-    {
-      "title": "The Bill Belichick NFL Coaching Debate Gets a Noisy Revival",
-      "date_published": "2026-12-31T15:19:00.0000000+00:00",
-      "date_modified": "2026-12-31T15:19:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Jason Gay",
-          "url": "https://www.wsj.com/news/author/jason-gay"
-        }
-      ],
-      "content_html": "<p style=\"margin-top:0;margin-bottom:1.25em;\"><a href=\"https://www.wsj.com/news/author/jason-gay\"><img alt=\"Jason Gay\" src=\"https://images.wsj.net/im-32030532\"></a></p><figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Results have been mixed for Bill Belichick at North Carolina.\" src=\"https://images.wsj.net/im-60804588?width=700&height=466\"></picture></figure><figcaption><figcaption>Results have been mixed for Bill Belichick at North Carolina.</figcaption> <span>Chris Seward/<wbr>Associated Press</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">On Dec. 26, the University of <a href=\"https://www.wsj.com/topics/place/illinois\">Illinois</a> football team performed a great disservice to the nation. The Illini defeated North Carolina 35-14 in the Duke’s Mayo Bowl, denying America the glorious opportunity to witness Tar Heels coach Bill Belichick <a href=\"https://www.youtube.com/watch?v=Lg9I5KGRCeY\">getting drenched</a> in ooey, gooey<a href=\"https://www.facebook.com/reel/29125358610475662/\"> sponsored mayonnaise</a>. </p><p style=\"margin-top:0;margin-bottom:1.25em;\">Like every American, I wondered how the Grumpy Lobster Boat Captain might respond to a celebratory condiment plunge. Would Belichick gamely go with the barbaric ritual, as other victorious Duke’s coaches before him had, pushing out a flinty smile as mayo dripped across his 74-year-old hairline? Or would he silently rage as the “twangy” egg yolks and soybean oil soaked the cotton of his bespoke hoodie, grimacing like a rousted tabby cat, wondering if George Halas or Amos Alonzo Stagg would have ever submitted themselves to such a humiliation?</p>",
-      "id": "https://www.wsj.com/sports/football/bill-belichick-nfl-coaching-debate-cowboys-81a15b78",
-      "url": "https://www.wsj.com/sports/football/bill-belichick-nfl-coaching-debate-cowboys-81a15b78",
-      "external_url": "https://www.wsj.com/sports/football/bill-belichick-nfl-coaching-debate-cowboys-81a15b78",
-      "image": "https://images.wsj.net/im-32030532"
-    },
-    {
-      "title": "They Got Hooked on Farming in Videogames. Now They’re Trying to Do It for Real.",
-      "date_published": "2027-01-01T02:00:00.0000000+00:00",
-      "date_modified": "2027-01-01T02:00:00.0000000+00:00",
-      "authors": [
-        {
-          "name": "Bob Tita",
-          "url": "https://www.wsj.com/news/author/bob-tita"
-        }
-      ],
-      "content_html": "<figure style=\"margin-top:0;margin-bottom:1.25em;\"><figure style=\"margin-top:0;margin-bottom:1.25em;\"><picture><img alt=\"Nathan Fischer, who fixes tractors at an equipment dealer, wants his own farm. \" src=\"https://images.wsj.net/im-97252952?width=700&height=700\"></picture></figure><figcaption><figcaption>Nathan Fischer, who fixes tractors at an equipment dealer, wants his own farm. </figcaption> <span>Nathan Fischer</span></figcaption></figure><p style=\"margin-top:0;margin-bottom:1.25em;\">Nathan Fischer grew up in rural southwest Minnesota, but never gave much thought to crop rotations or nitrogen fertilizer.</p><p style=\"margin-top:0;margin-bottom:1.25em;\">Then he started playing <a href=\"https://www.wsj.com/topics/industry/farming\">farming</a> videogames and got hooked on the challenge of coming up with strategies to improve the virtual farm’s performance, like spreading lime on the soil to make it less acidic and increase crop yields.</p>",
-      "id": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
-      "url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
-      "external_url": "https://www.wsj.com/business/they-got-hooked-on-farming-in-videogames-now-theyre-trying-to-do-it-for-real-f6dd7474",
-      "image": "https://images.wsj.net/im-97252952?width=700&height=700"
     }
   ]
 }
